@@ -1,13 +1,13 @@
 {
  "meta": {
-  "gerado_em": "2026-10-22T13:37:38.538254+00:00",
-  "gerado_em_brt": "22/10/2026 10h37",
+  "gerado_em": "2026-10-22T13:40:02.999184+00:00",
+  "gerado_em_brt": "22/10/2026 10h40",
   "data": "2026-10-22",
   "janela_horas": 30,
-  "feeds_ok": 44,
-  "feeds_total": 46,
-  "itens": 543,
-  "historias": 475
+  "feeds_ok": 45,
+  "feeds_total": 45,
+  "itens": 548,
+  "historias": 481
  },
  "status": [
   {
@@ -31,7 +31,7 @@
   {
    "src": "G1",
    "ok": true,
-   "itens": 15,
+   "itens": 14,
    "erro": null
   },
   {
@@ -43,7 +43,7 @@
   {
    "src": "G1 Economia",
    "ok": true,
-   "itens": 15,
+   "itens": 14,
    "erro": null
   },
   {
@@ -73,7 +73,7 @@
   {
    "src": "ge",
    "ok": true,
-   "itens": 15,
+   "itens": 13,
    "erro": null
   },
   {
@@ -109,7 +109,7 @@
   {
    "src": "Poder360",
    "ok": true,
-   "itens": 10,
+   "itens": 8,
    "erro": null
   },
   {
@@ -121,20 +121,20 @@
   {
    "src": "InfoMoney",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "erro": null
   },
   {
    "src": "Agência Senado",
    "ok": true,
-   "itens": 15,
+   "itens": 12,
    "erro": null
   },
   {
    "src": "Agência Câmara",
-   "ok": false,
-   "itens": 0,
-   "erro": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "itens": 15,
+   "erro": null
   },
   {
    "src": "Conjur",
@@ -275,12 +275,6 @@
    "erro": null
   },
   {
-   "src": "Lance",
-   "ok": false,
-   "itens": 0,
-   "erro": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
    "src": "Gazeta Esportiva",
    "ok": true,
    "itens": 15,
@@ -291,11 +285,7 @@
   {
    "nome": "Dólar PTAX (venda)",
    "fonte": "Banco Central (SGS)",
-   "valor": 5.0277,
-   "data": "21/10/2026",
-   "anterior": 5.014,
-   "data_anterior": "20/10/2026",
-   "var_pct": 0.27
+   "erro": "TimeoutError: The read operation timed out"
   },
   {
    "nome": "Selic meta (% a.a.)",
@@ -309,56 +299,56 @@
   {
    "nome": "Ibovespa",
    "fonte": "Yahoo Finance (não oficial)",
-   "valor": 205774.6875,
+   "valor": 205913.3125,
    "data": "22/10/2026",
    "anterior": 206495.0,
    "data_anterior": "21/10/2026",
-   "var_pct": -0.35
+   "var_pct": -0.28
   },
   {
    "nome": "S&P 500",
    "fonte": "Yahoo Finance (não oficial)",
-   "valor": 7695.9502,
+   "valor": 7696.5298,
    "data": "22/10/2026",
    "anterior": 7757.1699,
    "data_anterior": "21/10/2026",
-   "var_pct": -0.79
+   "var_pct": -0.78
   },
   {
    "nome": "Nasdaq",
    "fonte": "Yahoo Finance (não oficial)",
-   "valor": 26329.2988,
+   "valor": 26321.0762,
    "data": "22/10/2026",
    "anterior": 26702.8594,
    "data_anterior": "21/10/2026",
-   "var_pct": -1.4
+   "var_pct": -1.43
   },
   {
    "nome": "Petróleo Brent (US$)",
    "fonte": "Yahoo Finance (não oficial)",
-   "valor": 112.27,
+   "valor": 112.48,
    "data": "22/10/2026",
    "anterior": 108.82,
    "data_anterior": "21/10/2026",
-   "var_pct": 3.17
+   "var_pct": 3.36
   },
   {
    "nome": "Ouro (US$/oz)",
    "fonte": "Yahoo Finance (não oficial)",
-   "valor": 4092.6001,
+   "valor": 4093.1001,
    "data": "22/10/2026",
    "anterior": 4150.0,
    "data_anterior": "21/10/2026",
-   "var_pct": -1.38
+   "var_pct": -1.37
   },
   {
    "nome": "Dólar/Real (mercado)",
    "fonte": "Yahoo Finance (não oficial)",
-   "valor": 5.0254,
+   "valor": 5.0276,
    "data": "22/10/2026",
    "anterior": 5.0227,
    "data_anterior": "20/10/2026",
-   "var_pct": 0.05
+   "var_pct": 0.1
   }
  ],
  "historias": [
@@ -368,6 +358,7 @@
    "resumo": "France has reported the first-ever recorded case of a human contracting the Shamonda livestock virus, which is most commonly found in cattle. Public health authorities stressed that there did not appear to be any health risk to the public, adding that the…",
    "secao": "D",
    "n_veiculos": 4,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:46:00+00:00",
    "fontes": [
     {
@@ -402,6 +393,7 @@
    "resumo": "Similar withdrawals from UAE, Jordan, Qatar and Bahrain reported as concerns grow about restart of war on Iran after US midterm elections The US state department has ordered some diplomats and the families of US government employees to leave Saudi Arabia as…",
    "secao": "D",
    "n_veiculos": 3,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:34:27+00:00",
    "fontes": [
     {
@@ -425,46 +417,25 @@
    ]
   },
   {
-   "id": "sa420d0",
-   "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai com balanços, eleições e exterior em foco",
-   "resumo": "Índices futuros dos EUA caem balanços e alta do petróleo The post Ibovespa Hoje Ao Vivo: Bolsa cai com balanços, eleições e exterior em foco appeared first on InfoMoney .",
-   "secao": "C",
-   "n_veiculos": 2,
-   "mais_recente": "2026-10-22T13:21:39+00:00",
-   "fontes": [
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai com balanços, eleições e exterior em foco",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22102026/",
-     "data": "2026-10-22T13:21:39+00:00"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Ibovespa abre estável com eleições e balanços em foco; dólar sobe",
-     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-22-outubro-2026/",
-     "data": "2026-10-22T13:06:36+00:00"
-    }
-   ]
-  },
-  {
-   "id": "scadd4e",
-   "titulo": "Mega-Sena sorteia prêmio acumulado de R$ 200 milhões nesta 5ª feira",
-   "resumo": "Como funciona a Mega-Sena? O concurso 3.072 da Mega-Sena pode pagar um prêmio de R$ 200 milhões para os apostadores que acertarem as seis dezenas. O sorteio ocorre às 21h desta quinta-feira (22), em São Paulo. 📱Favorite o g1 no Google e acompanhe as…",
+   "id": "sacbe42",
+   "titulo": "Câmara e Senado fazem cobertura integrada do segundo turno das eleições",
+   "resumo": "No segundo turno das eleições, neste domingo (25), as emissoras do Senado e da Câmara, em parceria com outras rádios e TVs legislativas do país, vão acompanhar a votação até a divulgação dos resultados oficiais. A cobertura terá boletins, entradas ao vivo…",
    "secao": "B",
    "n_veiculos": 2,
-   "mais_recente": "2026-10-22T13:17:23+00:00",
+   "relevancia": 4,
+   "mais_recente": "2026-10-22T13:23:00+00:00",
    "fontes": [
     {
-     "veiculo": "Poder360",
-     "titulo": "Mega-Sena sorteia prêmio acumulado de R$ 200 milhões nesta 5ª feira",
-     "url": "https://www.poder360.com.br/poder-economia/mega-sena-sorteia-premio-acumulado-de-r-200-milhoes-nesta-5a-feira/",
-     "data": "2026-10-22T13:17:23+00:00"
+     "veiculo": "Agência Câmara",
+     "titulo": "Câmara e Senado fazem cobertura integrada do segundo turno das eleições",
+     "url": "https://www.camara.leg.br/noticias/1313047-camara-e-senado-fazem-cobertura-integrada-do-segundo-turno-das-eleicoes",
+     "data": "2026-10-22T13:23:00+00:00"
     },
     {
-     "veiculo": "G1 Economia",
-     "titulo": "Mega-Sena pode pagar R$ 200 milhões nesta quinta-feira; g1 transmite ao vivo",
-     "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/10/22/mega-sena-pode-pagar-r-200-milhoes-nesta-quinta-feira-g1-transmite-ao-vivo.ghtml",
-     "data": "2026-10-22T03:00:00+00:00"
+     "veiculo": "Agência Senado",
+     "titulo": "Áudio: Senado e Câmara farão cobertura integrada do segundo turno das eleições",
+     "url": "https://www12.senado.leg.br/noticias/audios/2026/10/senado-e-camara-farao-cobertura-integrada-do-segundo-turno-das-eleicoes",
+     "data": "2026-10-22T11:42:55+00:00"
     }
    ]
   },
@@ -474,6 +445,7 @@
    "resumo": "French government will show ‘absolute’ determination to stop the riots, Macron says As we are waiting for Macron , first details of the planned police response to this weekend’s protests are emerging. Junior interior minister, Jean-Didier Berger , said that…",
    "secao": "D",
    "n_veiculos": 2,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:12:22+00:00",
    "fontes": [
     {
@@ -496,6 +468,7 @@
    "resumo": "An endangered shark swam back into a canal in South Korea after rescuers had led it back out to sea.",
    "secao": "D",
    "n_veiculos": 2,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:05:42+00:00",
    "fontes": [
     {
@@ -518,6 +491,7 @@
    "resumo": "U.K. banks Barclays said Thursday it plans to cut 5,000 staff, citing efficiency savings from AI.",
    "secao": "E",
    "n_veiculos": 2,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:54:36+00:00",
    "fontes": [
     {
@@ -540,6 +514,7 @@
    "resumo": "O que é PHP e a falha grave de segurança detectada por IA que tirou sites do ar Getty Images via BBC Durante mais de uma década, falhas graves passaram despercebidas em uma tecnologia usada por grande parte da internet. Foi preciso que a inteligência…",
    "secao": "C",
    "n_veiculos": 2,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:14:54+00:00",
    "fontes": [
     {
@@ -557,33 +532,12 @@
    ]
   },
   {
-   "id": "s29a905",
-   "titulo": "El Salvador's president threatens Haitian gangs over military hostages",
-   "resumo": "Four members of El Salvador’s military were abducted Sunday in Haiti, and their president wants them back.",
-   "secao": "D",
-   "n_veiculos": 2,
-   "mais_recente": "2026-10-22T10:17:48+00:00",
-   "fontes": [
-    {
-     "veiculo": "BBC World",
-     "titulo": "El Salvador's president threatens Haitian gangs over military hostages",
-     "url": "https://www.bbc.co.uk/news/articles/cq33xpjekve4o?at_medium=RSS&at_campaign=rss",
-     "data": "2026-10-22T10:17:48+00:00"
-    },
-    {
-     "veiculo": "NYT World",
-     "titulo": "El Salvador’s President Issues Harsh Warning to Haitian Gangs After 4 Soldiers Are Abducted",
-     "url": "https://www.nytimes.com/2026/10/21/world/americas/el-salvador-military-haiti-gangs.html",
-     "data": "2026-10-21T23:13:39+00:00"
-    }
-   ]
-  },
-  {
    "id": "s8caad5",
    "titulo": "🔴 International Criminal Court wins EU's Sakharov human rights prize",
    "resumo": "The EU has announced the International Criminal Court as the winner of this year's Sakharov Prize. The annual prize is awarded to individuals and organizations for their work in supporting human rights and democracy.",
    "secao": "D",
    "n_veiculos": 2,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:11:23+00:00",
    "fontes": [
     {
@@ -606,6 +560,7 @@
    "resumo": "Soon after Putin and Zelenskyy expressed willingness to resume US-mediated talks, Russia and Ukraine traded major attacks on each other's capitals.",
    "secao": "D",
    "n_veiculos": 2,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T09:57:47+00:00",
    "fontes": [
     {
@@ -628,6 +583,7 @@
    "resumo": "A revista britânica The Economist publicou uma reportagem na quarta-feira (21) na qual afirma que o segundo turno da eleição brasileira será provavelmente o mais acirrado desde a redemocratização do país. Leia mais (10/22/2026 - 09h34)",
    "secao": "D",
    "n_veiculos": 2,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T09:34:00-03:00",
    "fontes": [
     {
@@ -656,6 +612,7 @@
    "resumo": "O presidente Luiz Inácio Lula da Silva ( PT ) está diante de uma possível derrota que pode representar o fim de sua carreira e alinhar o Brasil a uma onda de direita que tomou grande parte da América Latina , diz uma coluna na revista americana New Yorker…",
    "secao": "D",
    "n_veiculos": 2,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T08:39:00-03:00",
    "fontes": [
     {
@@ -684,6 +641,7 @@
    "resumo": "Facebook e Instagram AP Photo/Richard Drew A Meta, controladora do Facebook e do Instagram, enfrenta uma ação coletiva na Austrália que a acusa de expor crianças a conteúdos prejudiciais e de mantê-las viciadas nas plataformas por meio de algoritmos. 🗒️ Tem…",
    "secao": "D",
    "n_veiculos": 2,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T08:37:00-03:00",
    "fontes": [
     {
@@ -706,6 +664,7 @@
    "resumo": "Lula (à esq) e Flávio Bolsonaro (à dir) participaram de sabatinas na TV Globo Divulgação Os planos de governo de Luiz Inácio Lula da Silva (PT) e Flávio Bolsonaro (PL) para a Presidência da República trazem diferentes diretrizes para temas estruturais do…",
    "secao": "B",
    "n_veiculos": 2,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T08:00:00+00:00",
    "fontes": [
     {
@@ -723,11 +682,41 @@
    ]
   },
   {
+   "id": "s726bb9",
+   "titulo": "Nova lei amplia limite de faturamento do MEI e prevê perdão de dívidas",
+   "resumo": "Entrou em vigor a lei que amplia o limite de faturamento anual do microempreendedor individual (MEI), prevê o perdão de dívidas com a União e permite a contratação de até dois empregados. A Lei Complementar 238, de 2026, foi publicada em edição extra do…",
+   "secao": "B",
+   "n_veiculos": 2,
+   "relevancia": 0,
+   "mais_recente": "2026-10-21T23:09:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Nova lei amplia limite de faturamento do MEI e prevê perdão de dívidas",
+     "url": "https://www.camara.leg.br/noticias/1312953-nova-lei-amplia-limite-de-faturamento-do-mei-e-preve-perdao-de-dividas",
+     "data": "2026-10-21T23:09:00+00:00"
+    },
+    {
+     "veiculo": "Agência Senado",
+     "titulo": "Nova lei amplia limite de faturamento do MEI e prevê perdão de dívidas",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/10/21/nova-lei-amplia-limite-de-faturamento-do-mei-e-preve-perdao-de-dividas",
+     "data": "2026-10-21T18:50:47+00:00"
+    },
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Motta comemora sanção de novo limite de MEI e o perdão de dívidas de microempreendedores",
+     "url": "https://www.camara.leg.br/noticias/1312795-motta-comemora-sancao-de-novo-limite-de-mei-e-o-perdao-de-dividas-de-microempreendedores",
+     "data": "2026-10-21T17:29:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "s33c689",
    "titulo": "Tesla Profit Slumps as Elon Musk’s Car Company Considers Merging With SpaceX",
    "resumo": "The carmaker, which is controlled by Elon Musk and is considering merging with another of his companies, SpaceX, spent heavily on artificial intelligence and other new technologies.",
    "secao": "E",
    "n_veiculos": 2,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T23:06:24+00:00",
    "fontes": [
     {
@@ -757,11 +746,29 @@
    ]
   },
   {
+   "id": "s46165f",
+   "titulo": "Brent crude tops $112 as U.S. and Israel reportedly weigh fresh Iran strikes",
+   "resumo": "The Middle East conflict could flare up again as the U.S. reportedly plans to resume strikes against Iran.",
+   "secao": "E",
+   "n_veiculos": 1,
+   "relevancia": 3,
+   "mais_recente": "2026-10-22T13:38:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "CNBC",
+     "titulo": "Brent crude tops $112 as U.S. and Israel reportedly weigh fresh Iran strikes",
+     "url": "https://www.cnbc.com/2026/10/22/oil-prices-today-wti-brent-saudi-arabia.html",
+     "data": "2026-10-22T13:38:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "sabd7e5",
    "titulo": "California's Proposition 40: What voters need to know about billionaire wealth tax battle",
    "resumo": "California's billionaire wealth tax, Proposition 40, looks like a close call based on recent polls. Here is what to know before Election Day on Nov. 3.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:37:21+00:00",
    "fontes": [
     {
@@ -778,6 +785,7 @@
    "resumo": "Guia de Investimento \" data-image-caption=\" Renda Fixa (Imagem gerada com auxílio de IA/Rodrigo Petry) \"…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:36:41+00:00",
    "fontes": [
     {
@@ -789,18 +797,19 @@
    ]
   },
   {
-   "id": "s46165f",
-   "titulo": "Brent crude tops $112 as U.S. and Israel reportedly weigh fresh Iran strikes",
-   "resumo": "The Middle East conflict could flare up again as the U.S. reportedly plans to resume strikes against Iran.",
-   "secao": "E",
+   "id": "s5cf39e",
+   "titulo": "Ilhan Omar says 'bizarre' pre-dawn raid on her home is forcing her to leave",
+   "resumo": "The congresswoman said federal agents seized over a dozen items, including cell phones and notebooks, as part of a federal investigation.",
+   "secao": "D",
    "n_veiculos": 1,
-   "mais_recente": "2026-10-22T13:36:34+00:00",
+   "relevancia": 0,
+   "mais_recente": "2026-10-22T13:36:21+00:00",
    "fontes": [
     {
-     "veiculo": "CNBC",
-     "titulo": "Brent crude tops $112 as U.S. and Israel reportedly weigh fresh Iran strikes",
-     "url": "https://www.cnbc.com/2026/10/22/oil-prices-today-wti-brent-saudi-arabia.html",
-     "data": "2026-10-22T13:36:34+00:00"
+     "veiculo": "BBC World",
+     "titulo": "Ilhan Omar says 'bizarre' pre-dawn raid on her home is forcing her to leave",
+     "url": "https://www.bbc.co.uk/news/articles/cm75p1kxryl5o?at_medium=RSS&at_campaign=rss",
+     "data": "2026-10-22T13:36:21+00:00"
     }
    ]
   },
@@ -810,6 +819,7 @@
    "resumo": "Procter & Gamble topped Wall Street's estimates for its quarterly earnings and revenue.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:36:07+00:00",
    "fontes": [
     {
@@ -826,6 +836,7 @@
    "resumo": "FILE PHOTO: A silhouette of Elon Musk and the Tesla logo are seen in this illustration created on June 11, 2026. REUTERS/Dado Ruvic/Illustration/File Photo \"…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:35:45+00:00",
    "fontes": [
     {
@@ -842,6 +853,7 @@
    "resumo": "O presidente brasileiro Luiz Inácio Lula da Silva, candidato à reeleição pelo Partido dos Trabalhadores (PT), participa de um comício de campanha antes do segundo turno das…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T13:35:44+00:00",
    "fontes": [
     {
@@ -858,6 +870,7 @@
    "resumo": "Placa anunciando vaga de trabalho em Arlington, EUA 07/04/2023. REUTERS/Elizabeth Frantz/ File Photo \" data-image-caption=\" Placa anunciando vaga de trabalho em Arlington, EUA…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:34:00+00:00",
    "fontes": [
     {
@@ -874,6 +887,7 @@
    "resumo": "Alta no período foi impulsionada pela forte demanda do medicamento Ocrevus contra a esclerose múltipla",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:31:25+00:00",
    "fontes": [
     {
@@ -890,6 +904,7 @@
    "resumo": "Com Dirceu Lopes presente, Cruzeiro segue preparação para enfrentar o Remo O post Com Dirceu Lopes presente, Cruzeiro segue preparação para enfrentar o Remo apareceu primeiro em…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:31:21+00:00",
    "fontes": [
     {
@@ -906,6 +921,7 @@
    "resumo": "The European Union’s perception that China is yielding to its pressure tactics on trade is a “serious misjudgment”, as Beijing proved during last year’s tariff war with the United…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T13:30:09+00:00",
    "fontes": [
     {
@@ -922,6 +938,7 @@
    "resumo": "Concorrência internacional, valorização de promessas e fortalecimento da base ajudam a explicar a mudança no perfil das contratações das Águias; CNN Brasil e Itatiaia transmitem…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:30:08+00:00",
    "fontes": [
     {
@@ -938,6 +955,7 @@
    "resumo": "Volunteers say they have been campaigning for 30 years to keep a wild space free from development.",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:30:04+00:00",
    "fontes": [
     {
@@ -954,6 +972,7 @@
    "resumo": "Oito empresas arremataram os 20 lotes ofertados com propostas que partiram de US$ 1,86 por milhão BTU; entregas estão previstas para iniciar em março de 2027",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:30:03+00:00",
    "fontes": [
     {
@@ -970,6 +989,7 @@
    "resumo": "Com salários atrasados, elenco do Atlético-GO faz \"greve\" de entrevista O Atlético-GO tem um desfalque certo para o duelo contra o Novorizontino, sábado: Junior Barreto. O…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:29:51+00:00",
    "fontes": [
     {
@@ -986,6 +1006,7 @@
    "resumo": "Regra para microempreendedores e nanoempreendedores federais está condicionada a deliberações e entra em vigor na data da publicação",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:29:36+00:00",
    "fontes": [
     {
@@ -1002,6 +1023,7 @@
    "resumo": "Vila Nova está a uma vitória de garantir vaga pelo menos no G-6 Dudu, que desfalcou o Vila Nova no empate contra o Novorizontino no último domingo, segue como dúvida para a…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:29:24+00:00",
    "fontes": [
     {
@@ -1013,27 +1035,12 @@
    ]
   },
   {
-   "id": "sca987d",
-   "titulo": "Athletico-PR x Londrina - Copa Paraná 2026 - globoesporte.com",
-   "resumo": "Copa Paraná 2026 no globoesporte.com - acompanhe tudo sobre Athletico-PR x Londrina: escalação, informações sobre o jogo, fotos e muito mais",
-   "secao": "G",
-   "n_veiculos": 1,
-   "mais_recente": "2026-10-22T13:29:12+00:00",
-   "fontes": [
-    {
-     "veiculo": "ge",
-     "titulo": "Athletico-PR x Londrina - Copa Paraná 2026 - globoesporte.com",
-     "url": "https://ge.globo.com/pr/futebol/taca-fpf/jogo/27-10-2026/atletico-pr-londrina.ghtml",
-     "data": "2026-10-22T13:29:12+00:00"
-    }
-   ]
-  },
-  {
    "id": "sbe5ff0",
    "titulo": "Caixa de Pandora: Justiça do DF absolve Arruda e outros três réus por improbidade administrativa",
    "resumo": "José Roberto Arruda em entrevista na TV Globo TV Globo O ex-governador José Roberto Arruda (PSD) foi absolvido em um caso de improbidade administrativa no âmbito da operação Caixa…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:29:07+00:00",
    "fontes": [
     {
@@ -1050,6 +1057,7 @@
    "resumo": "Pan Sports encaminha saída da SC do Figueirense A saída da PanSports do projeto de aquisição da SAF do Figueirense encerra um período de mais de quatro meses de negociações sem…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:28:49+00:00",
    "fontes": [
     {
@@ -1061,27 +1069,12 @@
    ]
   },
   {
-   "id": "s97317c",
-   "titulo": "VÍDEO: Homem de 75 anos morre atropelado e motociclista foge na Grande BH",
-   "resumo": "Homem de 75 anos morre atropelado e motociclista foge na Grande BH Um homem de 75 anos morreu depois de ser atropelado por uma moto em Contagem, na Região Metropolitana de Belo…",
-   "secao": "X",
-   "n_veiculos": 1,
-   "mais_recente": "2026-10-22T13:28:43+00:00",
-   "fontes": [
-    {
-     "veiculo": "G1",
-     "titulo": "VÍDEO: Homem de 75 anos morre atropelado e motociclista foge na Grande BH",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/10/22/video-homem-de-75-anos-morre-atropelado-e-motociclista-foge-na-grande-bh.ghtml",
-     "data": "2026-10-22T13:28:43+00:00"
-    }
-   ]
-  },
-  {
    "id": "s58300a",
    "titulo": "Colégio João XXIII prorroga prazo de inscrições para sorteio de vagas em Juiz de Fora",
    "resumo": "Após as chuvas de fevereiro em Juiz de Fora, o Colégio João XXIII passou a funcionar na sede do Pio XII. Foto: Gabriela Said/UFJF O prazo de inscrições para participar do sorteio…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:28:28+00:00",
    "fontes": [
     {
@@ -1098,6 +1091,7 @@
    "resumo": "Imagem: Unsplash \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/08/Bandeira-Noruega.png?fit=1280%2C720&quality=70&strip=all\" />Retorno do fundo ficou 0,18…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:28:02+00:00",
    "fontes": [
     {
@@ -1114,6 +1108,7 @@
    "resumo": "Short stay é o nome usado no mercado para locações de curta duração. O proprietário oferece estadias temporárias a diferentes hóspedes, em vez de manter um único ocupante por um…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:27:45+00:00",
    "fontes": [
     {
@@ -1130,6 +1125,7 @@
    "resumo": "Vista de satélite mostra o tufão Dujuan sobre o Oceano Pacífico – 18/09/2026 (Foto: Imagem capturada de um arquivo de satélite em time-lapse/CSU/CIRA e KMA/NMSC/Handout via…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T13:27:21+00:00",
    "fontes": [
     {
@@ -1146,6 +1142,7 @@
    "resumo": "Impulsionamento de conteúdos será proibido a partir de 6ª feira (23.out); publicações orgânicas continuam permitidas",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:27:07+00:00",
    "fontes": [
     {
@@ -1162,6 +1159,7 @@
    "resumo": "O que é PHP e a falha grave de segurança detectada por IA que tirou sites do ar A Agência Nacional de Telecomunicações (Anatel) e tribunais suspenderam, por precaução, o uso do…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:27:04+00:00",
    "fontes": [
     {
@@ -1178,6 +1176,7 @@
    "resumo": "Sesc Maranhão e suas diversas atividades. Ana Mendes/SESC Estão abertas as inscrições para vagas gratuitas na Educação Infantil do Serviço Social do Comércio (Sesc) no Maranhão…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:26:53+00:00",
    "fontes": [
     {
@@ -1194,6 +1193,7 @@
    "resumo": "Roberto Carlos, MC Ryan SP e Tasha & Tracie Alexandre Lago/Reprodução/Isabelle Índia O fim de semana está chegando e não faltam opções para quem quer sair de casa e aproveitar!…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:25:40+00:00",
    "fontes": [
     {
@@ -1210,6 +1210,7 @@
    "resumo": "Motociclista de 67 anos morre após ser atingido por moto conduzida por adolescente em Boa Vista. Reprodução/Polícia Militar Um idoso, identificado como Lício Torreia da Silva, de…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:25:27+00:00",
    "fontes": [
     {
@@ -1226,6 +1227,7 @@
    "resumo": "Homem é baleado após ser atraído para emboscada por adolescente no Marajó TV Liberal/Reprodução Um homem foi baleado na barriga e nas costas durante uma tentativa de homicídio em…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:25:13+00:00",
    "fontes": [
     {
@@ -1242,6 +1244,7 @@
    "resumo": "Campeonato Brasileiro 2026 no globoesporte.com - acompanhe tudo sobre Coritiba x Grêmio: escalação, informações sobre o jogo, fotos e muito mais",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T13:25:11+00:00",
    "fontes": [
     {
@@ -1258,6 +1261,7 @@
    "resumo": "A vítima já havia cumprido pena em regime fechado e era conhecida no meio criminoso Serginho Lapada Um homem de 37 anos identificado como Relison Pessoa de Barros foi encontrado…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:24:10+00:00",
    "fontes": [
     {
@@ -1274,6 +1278,7 @@
    "resumo": "Jogador divulgou números de processos sobre disputa de propriedade em ilha em Angra dos Reis e questionou demora na regularização do imóvel",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:23:58+00:00",
    "fontes": [
     {
@@ -1290,6 +1295,7 @@
    "resumo": "Guanaes aponta fator emocional em vitória do Mirassol sobre o Internacional no Maião Às vésperas do confronto contra o São Paulo, o goleiro Walter acredita que a pressão sobre os…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:23:47+00:00",
    "fontes": [
     {
@@ -1306,6 +1312,7 @@
    "resumo": "Motociclista morre atropelado por carreta na Anchieta; motorista fugiu Um motociclista, ainda não identificado, morreu após ser atropelado por uma carreta na Rodovia Anchieta…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:23:42+00:00",
    "fontes": [
     {
@@ -1322,6 +1329,7 @@
    "resumo": "Logo do Deepseek em foto de ilustração 27/01/2025 REUTERS/Dado Ruvic \"…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:23:37+00:00",
    "fontes": [
     {
@@ -1338,6 +1346,7 @@
    "resumo": "RN define regras da Lei Seca Freepik O Rio Grande do Norte não terá a chamada \"Lei Seca\" no segundo turno das Eleições de 2026. Dessa forma, o consumo e a venda de bedidas…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:23:34+00:00",
    "fontes": [
     {
@@ -1354,6 +1363,7 @@
    "resumo": "Nível do Rio Tapajós chegou a 1,30 metros nesta quinta-feira (22). Marcos Santos O governo federal reconheceu a situação de emergência em Santarém, no oeste do Pará, em razão da…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:23:26+00:00",
    "fontes": [
     {
@@ -1370,6 +1380,7 @@
    "resumo": "The Swiss government told the BBC that the freed national was on her way back to Switzerland.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:22:39+00:00",
    "fontes": [
     {
@@ -1386,6 +1397,7 @@
    "resumo": "Luisa González durante comício na sexta em Quito, no Equador Daniel Becerril/Reuters A polícia do Equador deteve, na quinta-feira, a ex-candidata presidencial de esquerda Luisa…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:22:36+00:00",
    "fontes": [
     {
@@ -1402,6 +1414,7 @@
    "resumo": "Carro antigo passa por rua em Havana, Cuba – 07/07/2026 (Foto: REUTERS/Norlys Perez) \"…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:22:08+00:00",
    "fontes": [
     {
@@ -1418,6 +1431,7 @@
    "resumo": "Câmara Municipal de Nova York decide sobre proibição das charretes a partir de 1º de janeiro de 2028; tradição remonta a 1858, quando o parque foi construído",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:21:58+00:00",
    "fontes": [
     {
@@ -1434,6 +1448,7 @@
    "resumo": "Initial filings for unemployment insurance slipped to a seasonally adjusted 194,000.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:21:27+00:00",
    "fontes": [
     {
@@ -1450,6 +1465,7 @@
    "resumo": "(REUTERS/Hamad I Mohammed) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/09/Cristiano-Ronaldo.jpg?fit=788%2C536&quality=70&strip=all\" />O francês Kylian…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:21:04+00:00",
    "fontes": [
     {
@@ -1466,6 +1482,7 @@
    "resumo": "Age-related macular degeneration has also left actor, 91, unable to read or recognise faces any more Judi Dench has said she can no longer perform on stage or in films because of…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:19:14+00:00",
    "fontes": [
     {
@@ -1482,6 +1499,7 @@
    "resumo": "Homem suspeito de envolvimento em homicídio morreu em confronto com a PM Um homem de 30 anos, suspeito de ter matado o adolescente de 16 anos em Araguari, foi morto em confronto…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:19:03+00:00",
    "fontes": [
     {
@@ -1498,6 +1516,7 @@
    "resumo": "Eight out of 10 Americans now rate the economy as fair or poor, one of several findings in a CNBC poll that show why Republican candidates face uphill battles.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T13:18:36+00:00",
    "fontes": [
     {
@@ -1514,6 +1533,7 @@
    "resumo": "Chapecoense contrata joia da base do JEC a custo zero Chapecoense e Fluminense se enfrentam no próximo sábado, às 19h30, na Arena Condá. Com objetivos diferentes entre as equipes…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T13:17:50+00:00",
    "fontes": [
     {
@@ -1530,6 +1550,7 @@
    "resumo": "Nancy Mace said: ‘This ad is going to go down as the most shameful, disgusting, offensive ad this election season’ Sign up for the Breaking News US email How will Trump’s mass…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:16:13+00:00",
    "fontes": [
     {
@@ -1541,27 +1562,12 @@
    ]
   },
   {
-   "id": "se91ba2",
-   "titulo": "Vídeo: Ao vivo: CMA debate efeitos do tarifaço dos EUA sobre o Brasil - 22/10/26",
-   "resumo": "",
-   "secao": "B",
-   "n_veiculos": 1,
-   "mais_recente": "2026-10-22T13:15:14+00:00",
-   "fontes": [
-    {
-     "veiculo": "Agência Senado",
-     "titulo": "Vídeo: Ao vivo: CMA debate efeitos do tarifaço dos EUA sobre o Brasil - 22/10/26",
-     "url": "https://www12.senado.leg.br/noticias/videos/2026/10/ao-vivo-cma-debate-efeitos-do-tarifaco-dos-eua-sobre-o-brasil-22-10-26",
-     "data": "2026-10-22T13:15:14+00:00"
-    }
-   ]
-  },
-  {
    "id": "s7d53c7",
    "titulo": "Minister says 32 government services offline due to PHP code flaw – UK politics live",
    "resumo": "Organisations around the world scrambling to fix a critical security flaw in the programming language PHP used by the majority of websites The Office for National Statistics has…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:15:07+00:00",
    "fontes": [
     {
@@ -1578,6 +1584,7 @@
    "resumo": "Laura D. Keesman, an assistant professor of sociology based in Amsterdam, analysed recent French mobilisations and the government's police response. After weekend of unrest and…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:15:01+00:00",
    "fontes": [
     {
@@ -1594,6 +1601,7 @@
    "resumo": "By providing national authorities with detailed evidence, civil society can empower national authorities to investigate atrocity crimes. The post How Civil Society Can Help Unlock…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:14:08+00:00",
    "fontes": [
     {
@@ -1610,6 +1618,7 @@
    "resumo": "The officer says he took possession of the property and renovated it ‘to prevent criminal activity’ and ‘squatting’ A Florida police officer who discovered a man dead during a…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:13:54+00:00",
    "fontes": [
     {
@@ -1626,6 +1635,7 @@
    "resumo": "Pesquisas em neuroarquitetura ajudam a explicar por que igrejas, casarões e centros históricos transmitem calma, enquanto o apartamento onde se vive pode aumentar o estresse e a…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:13:28+00:00",
    "fontes": [
     {
@@ -1642,6 +1652,7 @@
    "resumo": "Jogador afirmou que protegerá os companheiros até o fim e exaltou o feito histórico de quatro conquistas consecutivas da Premier League",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:12:48+00:00",
    "fontes": [
     {
@@ -1658,6 +1669,7 @@
    "resumo": "A cláusula penal estipulada em contrato de cessão de créditos incide sobre a totalidade dos títulos ainda não recebidos pelo cessionário em caso de descumprimento contratual, e…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:12:33+00:00",
    "fontes": [
     {
@@ -1674,6 +1686,7 @@
    "resumo": "Prosecutors have requested a 12-year prison sentence for Leopoldo Luque, one of seven healthcare professionals on trial.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:10:22+00:00",
    "fontes": [
     {
@@ -1690,6 +1703,7 @@
    "resumo": "Comcast is in the process of spinning off its media business into a separate publicly traded company.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:10:07+00:00",
    "fontes": [
     {
@@ -1706,6 +1720,7 @@
    "resumo": "O Maranhão Atlético Clube começa a se movimentar nos bastidores para a próxima eleição presidencial. Atual presidente do clube, Carlos Eduardo afirmou ao ge que está reavaliando a…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:09:30+00:00",
    "fontes": [
     {
@@ -1722,6 +1737,7 @@
    "resumo": "Anitta, Fábio Porchat, Luana Piovani e Marrone estão entre artistas que se posicionaram, mas não compareceram no 1º turno",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T13:09:13+00:00",
    "fontes": [
     {
@@ -1738,6 +1754,7 @@
    "resumo": "Élio Sizenando vai para sua quinta temporada no comando do Capivariano O Capivariano anunciou nesta quinta-feira o retorno de Elio Sizenando para comandar a equipe profissional na…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:08:25+00:00",
    "fontes": [
     {
@@ -1749,27 +1766,12 @@
    ]
   },
   {
-   "id": "s3a4b7d",
-   "titulo": "Campeonato Piauiense Série B 2026: públicos pagantes e rendas líquidas dos jogos da Segundona",
-   "resumo": "River-PI é campeão! Atletas levantam a taça de campeão do Piauiense Série B 2026 O Campeonato Piauiense Série B de 2026 chegou ao fim com o título do River-PI, conquistado após…",
-   "secao": "G",
-   "n_veiculos": 1,
-   "mais_recente": "2026-10-22T13:08:05+00:00",
-   "fontes": [
-    {
-     "veiculo": "ge",
-     "titulo": "Campeonato Piauiense Série B 2026: públicos pagantes e rendas líquidas dos jogos da Segundona",
-     "url": "https://ge.globo.com/pi/futebol/piauiense-segunda-divisao/noticia/2026/10/22/campeonato-piauiense-serie-b-2026-publicos-pagantes-e-rendas-liquidas-dos-jogos-da-segundona.ghtml",
-     "data": "2026-10-22T13:08:05+00:00"
-    }
-   ]
-  },
-  {
    "id": "s248cbf",
    "titulo": "Campeões da Etapa Rio Branco do Acreano de Vôlei serão conhecidos nesta quinta",
    "resumo": "O Ginásio do Sesc Bosque, em Rio Branco, será o palco das finais da Etapa Rio Branco do Campeonato Acreano de Vôlei nesta quinta-feira (22). A rodada decisiva começa às 19h com a…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:08:00+00:00",
    "fontes": [
     {
@@ -1786,6 +1788,7 @@
    "resumo": "One expert said the likelihood that a mayor announces closure of work and school because of a typhoon increases 31 percent during an election year.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:07:10+00:00",
    "fontes": [
     {
@@ -1797,11 +1800,29 @@
    ]
   },
   {
+   "id": "s60cad1",
+   "titulo": "Ibovespa abre estável com eleições e balanços em foco; dólar sobe",
+   "resumo": "Indicação do principal índice da bolsa de valores reflete prudência dos investidores a poucos dias da votação decisiva para disputa presidencial de 2026",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 3,
+   "mais_recente": "2026-10-22T13:06:36+00:00",
+   "fontes": [
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Ibovespa abre estável com eleições e balanços em foco; dólar sobe",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-22-outubro-2026/",
+     "data": "2026-10-22T13:06:36+00:00"
+    }
+   ]
+  },
+  {
    "id": "s0e4c84",
    "titulo": "Secretaria investiga visita de prefeita de Belford Roxo a Canella na prisão",
    "resumo": "Mariana Malta entrou na unidade prisional após se apresentar como advogada, segundo a Secretaria de Estado de Polícia Penal do Rio de Janeiro, que comunicou o caso à Polícia…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:05:35+00:00",
    "fontes": [
     {
@@ -1818,6 +1839,7 @@
    "resumo": "LNF: técnico do Campo Mourão fala da expectativa para encarar o Joinville, pelas quartas O Campo Mourão encara o Joinville nesta quinta-feira, às 20h, no Centreventos Cau Hansen…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:05:32+00:00",
    "fontes": [
     {
@@ -1834,6 +1856,7 @@
    "resumo": "French President ​Emmanuel Macron spoke to the press on Thursday after a meeting with security chiefs. He said that \"illegitimate\" protests would be banned in ​coming ‌days…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:04:45+00:00",
    "fontes": [
     {
@@ -1850,6 +1873,7 @@
    "resumo": "Seabed mining is in the news. Distinctions on who, what, where, when, and why this U.S. mining might occur to guide legal governance. The post United States Seabed Mineral…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:04:06+00:00",
    "fontes": [
     {
@@ -1866,6 +1890,7 @@
    "resumo": "O ator e comediante britânico Russell Brand chega ao Tribunal da Coroa de Southwark durante a segunda semana de seu julgamento por acusações de estupro e agressão sexual…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:03:00+00:00",
    "fontes": [
     {
@@ -1877,11 +1902,29 @@
    ]
   },
   {
+   "id": "s1976c5",
+   "titulo": "Projeto amplia proteção a pessoas com autismo na adolescência e na vida adulta",
+   "resumo": "Com a aprovação do regime de urgência, o projeto poderá ser analisado diretamente pelo Plenário",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-22T13:03:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Projeto amplia proteção a pessoas com autismo na adolescência e na vida adulta",
+     "url": "https://www.camara.leg.br/noticias/1313062-projeto-amplia-protecao-a-pessoas-com-autismo-na-adolescencia-e-na-vida-adulta",
+     "data": "2026-10-22T13:03:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "s569950",
    "titulo": "From screen to stage: 'Singin' in the Rain' comes to Paris",
    "resumo": "One of the most recognisable and beloved musicals of all time has hit the stage in Paris. \"Singin' in the Rain\" is on at the Lido theatre until January 10. In this edition of…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:02:40+00:00",
    "fontes": [
     {
@@ -1898,6 +1941,7 @@
    "resumo": "Luka Dončić faz cesta do meio da quadra no estouro do cronômetro contra o Golden State No primeiro jogo sem a presença de LeBron James na equipe - contratado pelo Philadelphia…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:02:36+00:00",
    "fontes": [
     {
@@ -1914,6 +1958,7 @@
    "resumo": "Aromatizador natural e infusão: a união perfeita para bem-estar e foco",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:02:28+00:00",
    "fontes": [
     {
@@ -1930,6 +1975,7 @@
    "resumo": "Friedrich Merz alertou que as atividades da inteligência russa no país permanecem em nível alto e prevê novos casos",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T13:02:02+00:00",
    "fontes": [
     {
@@ -1946,6 +1992,7 @@
    "resumo": "Flávio Bolsonaro (PL) e Lula (PT) durante o horário eleitoral gratuito dessa quarta-feira (21) Reprodução O debate presidencial da TV Globo entre Flávio Bolsonaro (PL) e Lula (PT)…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:01:34+00:00",
    "fontes": [
     {
@@ -1962,6 +2009,7 @@
    "resumo": "A senadora Dra. Eudócia (PSDB-AL) apresentou projeto de lei para fortalecer a rede de proteção a mulheres vítimas de violência doméstica (PL 5.185/2026). A proposta prevê o…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:01:13+00:00",
    "fontes": [
     {
@@ -1978,6 +2026,7 @@
    "resumo": "Indústria amplia previsão de processamento e estima produção recorde de farelo e óleo; demanda por biocombustíveis e alimentos sustenta crescimento",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:00:56+00:00",
    "fontes": [
     {
@@ -1994,6 +2043,7 @@
    "resumo": "Competição inicia nesta sexta (23) em Santarém Prefeitura de Schroeder O voleibol do oeste paraense ganha um grande impulso a partir desta semana. Começa nesta sexta-feira (23) a…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T13:00:54+00:00",
    "fontes": [
     {
@@ -2010,6 +2060,7 @@
    "resumo": "Fenômeno pode atingir força de furacão de categoria 1 enquanto se move em direção ao oceano aberto",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:00:51+00:00",
    "fontes": [
     {
@@ -2026,6 +2077,7 @@
    "resumo": "Combinações com água sanitária, amônia e vinagre podem liberar gases tóxicos; a orientação é usar cada produto separadamente para evitar riscos à saúde",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:00:27+00:00",
    "fontes": [
     {
@@ -2042,6 +2094,7 @@
    "resumo": "With the climate crisis and diseases threatening one of the world’s most popular fruits, researchers are hoping a breakthrough in breeding techniques could give the Cavendish…",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T13:00:05+00:00",
    "fontes": [
     {
@@ -2053,27 +2106,12 @@
    ]
   },
   {
-   "id": "s21cc29",
-   "titulo": "Ao vivo: TSE julga pedido de resposta contra Lula por uso de foto",
-   "resumo": "PT exibiu imagem não autorizada de Val Meliga, que trabalhou para Flávio Bolsonaro, no horário eleitoral gratuito",
-   "secao": "B",
-   "n_veiculos": 1,
-   "mais_recente": "2026-10-22T13:00:02+00:00",
-   "fontes": [
-    {
-     "veiculo": "Poder360",
-     "titulo": "Ao vivo: TSE julga pedido de resposta contra Lula por uso de foto",
-     "url": "https://www.poder360.com.br/poder-justica/ao-vivo-tse-julga-pedido-de-resposta-contra-lula-por-uso-de-foto/",
-     "data": "2026-10-22T13:00:02+00:00"
-    }
-   ]
-  },
-  {
    "id": "sf50b4b",
    "titulo": "No Nilton Santos, Vasco tem apenas duas vitórias e retrospecto ruim contra o Flamengo",
    "resumo": "Voz do Setorista: Vasco não deve jogar contra o Flamengo no Maracanã; entenda O Vasco tem planos de levar para o Nilton Santos o clássico contra o Flamengo da semana que vem, pela…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 4,
    "mais_recente": "2026-10-22T13:00:00+00:00",
    "fontes": [
     {
@@ -2090,6 +2128,7 @@
    "resumo": "The requested removal of \"objectionable\" photos from a cultural center took place in state run by Modi's BJP. DW has more.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:58:00+00:00",
    "fontes": [
     {
@@ -2106,6 +2145,7 @@
    "resumo": "Moradores do RJ terão transporte gratuito neste domingo Tânia Rêgo / Agência Brasil Os eleitores do Rio de Janeiro terão transporte público gratuito novamente no dia de votação do…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:57:39+00:00",
    "fontes": [
     {
@@ -2122,6 +2162,7 @@
    "resumo": "Criatórios alertam para cuidados com coelhos Alex Freitas A cidade de Trento, no norte da Itália, vai retirar do Cemitério Monumental local cerca de 30 coelhos selvagens que há…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:56:49+00:00",
    "fontes": [
     {
@@ -2138,6 +2179,7 @@
    "resumo": "Empresa norueguesa de fertilizantes informou que reduziu a produção europeia em resposta aos preços elevados do gás natural",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:56:43+00:00",
    "fontes": [
     {
@@ -2154,6 +2196,7 @@
    "resumo": "Documentos divulgados pelo jornal britânico The Guardian indicam que Cristiano Ronaldo pediu publicamente uma punição sem atenuantes após deixar a concentração da seleção…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:56:24+00:00",
    "fontes": [
     {
@@ -2170,6 +2213,7 @@
    "resumo": "Abel festeja mais uma final de Libertadores e não escolhe rival: \"Parece fácil\" O post Abel festeja mais uma final de Libertadores e não escolhe rival: “Parece fácil” apareceu…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:56:18+00:00",
    "fontes": [
     {
@@ -2186,6 +2230,7 @@
    "resumo": "Caso mais recente foi registrado próximo a um supermercado na região de Sapopemba; corpos foram encontrados em diferentes regiões da capital, e polícia afirma que não há indício…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:56:17+00:00",
    "fontes": [
     {
@@ -2202,6 +2247,7 @@
    "resumo": "Vinicius Júnior aparece como o quinto jogador de futebol mais bem pago do mundo na temporada 2026/27, segundo levantamento da Forbes. O atacante do Real Madrid soma ganhos…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:55:19+00:00",
    "fontes": [
     {
@@ -2218,6 +2264,7 @@
    "resumo": "France is facing a mounting economic crisis that pushed its 10-year government bond yield to a new 24-year high on Thursday.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:52:48+00:00",
    "fontes": [
     {
@@ -2234,6 +2281,7 @@
    "resumo": "Argentinia's Javier Milei launched a barrage of insults at Spain’s left-wing Prime Minister Pedro Sanchez on a visit to Madrid, calling on voters to oust him.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T12:52:41+00:00",
    "fontes": [
     {
@@ -2250,6 +2298,7 @@
    "resumo": "Roche Diabetes Care, detentora do Accu-Chek Active, alertou a agência sobre lotes do produto",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:52:21+00:00",
    "fontes": [
     {
@@ -2266,6 +2315,7 @@
    "resumo": "Senador eleito Guilherme Derrite (PP-SP) publicou vídeo de 3 homens sendo detidos; campanha do presidente afirma que episódio foi forjado e aciona Ministério Público",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:51:20+00:00",
    "fontes": [
     {
@@ -2282,6 +2332,7 @@
    "resumo": "More needs to be done to create a meaningful, viable, effective, and transparent evaluation system for frontier AI. The post Frontier AI and Independent Evaluations: Some…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:49:41+00:00",
    "fontes": [
     {
@@ -2298,6 +2349,7 @@
    "resumo": "Judi Dench na cerimônia do Oscar em 2022 Mike Blake/Reuters A atriz britânica Judi Dench disse que sua visão se deteriorou a ponto de ela não conseguir mais atuar no palco ou em…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:48:56+00:00",
    "fontes": [
     {
@@ -2309,11 +2361,29 @@
    ]
   },
   {
+   "id": "sc85b15",
+   "titulo": "Projeto proíbe exibição de anúncios em planos pagos de streaming",
+   "resumo": "Texto está em análise na Câmara dos Deputados",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-22T12:48:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Projeto proíbe exibição de anúncios em planos pagos de streaming",
+     "url": "https://www.camara.leg.br/noticias/1311955-projeto-proibe-exibicao-de-anuncios-em-planos-pagos-de-streaming",
+     "data": "2026-10-22T12:48:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "saea551",
    "titulo": "Como a figura de Maduro vai se apagando na nova Venezuela de Delcy Rodríguez: 'Não há intenção de manter viva sua memória'",
    "resumo": "Quase 10 meses depois da sua captura pelos EUA, o ex-presidente Nicolás Maduro está cada vez menos presente nos discursos e na agenda do governo venezuelano.",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:47:44+00:00",
    "fontes": [
     {
@@ -2330,6 +2400,7 @@
    "resumo": "Critical PHP security flaws trigger global warnings as Google, OpenAI and Amazon respond to potential cyber threats.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T12:46:15+00:00",
    "fontes": [
     {
@@ -2346,6 +2417,7 @@
    "resumo": "The move is the latest illustration of a company saying it believes it can be more efficient with fewer workers because of artificial intelligence.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:45:53+00:00",
    "fontes": [
     {
@@ -2362,6 +2434,7 @@
    "resumo": "São válidos os dispositivos da Lei Orgânica da Polícia Penal de São Paulo que tratam da organização da corporação, dos deveres dos agentes e do desenvolvimento na carreira. Isso…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T12:45:52+00:00",
    "fontes": [
     {
@@ -2378,6 +2451,7 @@
    "resumo": "A Met Office weather warning is in place from 18:00 BST on Saturday until 15:00 GMT on Sunday.",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:43:39+00:00",
    "fontes": [
     {
@@ -2394,6 +2468,7 @@
    "resumo": "Rússia ataca Ucrânia após aceitar negociações de paz com os EUA O presidente da Ucrânia, Volodymyr Zelensky, afirmou que três dos mísseis balísticos usados pela Rússia para um…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T12:42:04+00:00",
    "fontes": [
     {
@@ -2410,6 +2485,7 @@
    "resumo": "Southwest Airlines became the third major U.S. airline this month to cut its 2026 profit forecast due to higher fuel prices.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:42:01+00:00",
    "fontes": [
     {
@@ -2426,6 +2502,7 @@
    "resumo": "[allAfrica] Dakar -- Senegal's labour unions have called for a 72-hour general strike, from October 21 to 23, 2026. The government disputes the legality of the strike, saying the…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:40:06+00:00",
    "fontes": [
     {
@@ -2442,6 +2519,7 @@
    "resumo": "The vulnerability allows a hacker to change a website or extract data, including personal information.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:37:34+00:00",
    "fontes": [
     {
@@ -2458,6 +2536,7 @@
    "resumo": "Servers that use the popular PHP programming language were exposed to a critical security bug. Millions of websites have their data at risk.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:35:08+00:00",
    "fontes": [
     {
@@ -2474,6 +2553,7 @@
    "resumo": "Os Houthis, grupo extremista do Iêmen, afirmaram nesta quinta-feira (22) que lançaram ataques contra o Ministério da Defesa da Arábia Saudita, em Riade, capital do país. ✅ Siga o…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:32:34+00:00",
    "fontes": [
     {
@@ -2490,6 +2570,7 @@
    "resumo": "[RFI] Kenyan authorities are searching for a Ugandan national who came into contact with the country's first Ebola patient in Nairobi, as the number of confirmed cases linked to…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:31:51+00:00",
    "fontes": [
     {
@@ -2506,6 +2587,7 @@
    "resumo": "Depósito cobre parcelas previdenciárias atrasadas; clube ainda precisa regularizar R$ 19,3 milhões de outras obrigações do acordo",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:31:50+00:00",
    "fontes": [
     {
@@ -2522,6 +2604,7 @@
    "resumo": "As Brazilians head to the polls on Sunday for the second round of presidential elections, our correspondents take us to the heart of the country's favelas, where residents live in…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:31:01+00:00",
    "fontes": [
     {
@@ -2538,6 +2621,7 @@
    "resumo": "Carrefour Reprodução/TV Globo O Carrefour Brasil confirmou a venda de 22 imóveis da rede ao fundo imobiliário Pátria Renda Urbana, ligado à gestora Pátria Investimentos. Após a…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:30:23+00:00",
    "fontes": [
     {
@@ -2554,6 +2638,7 @@
    "resumo": "This month alone, Europe has threatened China with a trade “kill switch”, rebuked it in parliament, sent its trade commissioner on a much-trumpeted trip to Beijing and announced…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T12:30:07+00:00",
    "fontes": [
     {
@@ -2570,6 +2655,7 @@
    "resumo": "Domínguez aponta caminho para Atlético virar a página em finais O post Domínguez aponta caminho para Atlético virar a página em finais apareceu primeiro em Gazeta Esportiva .",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:29:57+00:00",
    "fontes": [
     {
@@ -2586,6 +2672,7 @@
    "resumo": "Projeto deve fornecer serviços de computação em nuvem para norte-americanos e para a América Latina",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:28:44+00:00",
    "fontes": [
     {
@@ -2602,6 +2689,7 @@
    "resumo": "Violent storms overnight knocked over utility poles and carried thunder and heavy winds through central Arizona Trees fell on to homes and utility poles were knocked down by a…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:28:21+00:00",
    "fontes": [
     {
@@ -2618,6 +2706,7 @@
    "resumo": "Nasdaq-listed fintech company Solana and healthcare giant Johnson & Johnson are among the latest batch of enterprises in artificial intelligence, healthtech and advanced…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:23:55+00:00",
    "fontes": [
     {
@@ -2634,6 +2723,7 @@
    "resumo": "[Premium Times] There have been incidents of pre-election violence across states in Nigeria as the country prepares for the 2027 general election.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:22:06+00:00",
    "fontes": [
     {
@@ -2650,6 +2740,7 @@
    "resumo": "[Premium Times] The announcement has triggered scepticism among some Nigerians online, with some questioning whether the case could be connected to political activities ahead of…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T12:22:05+00:00",
    "fontes": [
     {
@@ -2672,6 +2763,7 @@
    "resumo": "Fears over lack of scrutiny for key sectors as health editor position also to go in cuts aimed at saving £5.5m The BBC will no longer have a dedicated education editor as part of…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:21:33+00:00",
    "fontes": [
     {
@@ -2688,6 +2780,7 @@
    "resumo": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR Iran’s…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:19:08+00:00",
    "fontes": [
     {
@@ -2710,6 +2803,7 @@
    "resumo": "Com a inclusão da ADI 7.708 na pauta do Plenário Virtual, o Supremo Tribunal Federal se prepara para julgar o mérito da ação ajuizada pela Abrintel contra o artigo 12, II, da Lei…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:18:54+00:00",
    "fontes": [
     {
@@ -2726,6 +2820,7 @@
    "resumo": "The BBC's technology correspondent Joe Tidy explains how it happened, and what it means for you.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T12:17:44+00:00",
    "fontes": [
     {
@@ -2742,6 +2837,7 @@
    "resumo": "O Palmeiras já garantiu uma premiação milionária na Libertadores ao bater o Fluminense e avançar à final da competição. Confira. O post Saiba quanto o Palmeiras já garantiu em…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T12:14:57+00:00",
    "fontes": [
     {
@@ -2758,6 +2854,7 @@
    "resumo": "The defence secretary says the UK is \"back in the business of making weapons\" for its armed forces.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:14:19+00:00",
    "fontes": [
     {
@@ -2769,27 +2866,12 @@
    ]
   },
   {
-   "id": "s4248aa",
-   "titulo": "Vídeo: Abstenção eleitoral: Minas Gerais concentra municípios com mais ausências",
-   "resumo": "A abstenção no primeiro turno das eleições de 2026 chegou a 21,08%, segundo o Tribunal Superior Eleitoral (TSE). Oito dos dez municípios com maior índice de ausências estão em…",
-   "secao": "B",
-   "n_veiculos": 1,
-   "mais_recente": "2026-10-22T12:13:52+00:00",
-   "fontes": [
-    {
-     "veiculo": "Agência Senado",
-     "titulo": "Vídeo: Abstenção eleitoral: Minas Gerais concentra municípios com mais ausências",
-     "url": "https://www12.senado.leg.br/noticias/videos/2026/10/abstencao-eleitoral-minas-gerais-concentra-municipios-com-mais-ausencias",
-     "data": "2026-10-22T12:13:52+00:00"
-    }
-   ]
-  },
-  {
    "id": "sff3182",
    "titulo": "Iran reveals ‘offensive’ doctrine, US issues alert: Is war imminent?",
    "resumo": "US orders diplomatic staff out of Saudi Arabia amid escalating conflict and reports of potential US strikes on Iran.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T12:12:32+00:00",
    "fontes": [
     {
@@ -2806,6 +2888,7 @@
    "resumo": "Nonato desperdiça cobrança de pênalti contra o Palmeiras; confira O post Nonato desperdiça cobrança de pênalti contra o Palmeiras; confira apareceu primeiro em Gazeta Esportiva .",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T12:12:28+00:00",
    "fontes": [
     {
@@ -2822,6 +2905,7 @@
    "resumo": "Earnings reports from big technology companies spooked investors and the price of oil jumped to its highest level in months.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:11:17+00:00",
    "fontes": [
     {
@@ -2838,6 +2922,7 @@
    "resumo": "New designation of the Land of Standing-Up Rocks, known for its historic rock spires, passed with bipartisan support An area of towering rock spires in south-eastern Arizona known…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:08:40+00:00",
    "fontes": [
     {
@@ -2854,6 +2939,7 @@
    "resumo": "John Lawrence Smart charged with being armed in a way that may cause fear but Perth lawyer expresses concern for mental health Get our breaking news email , free app or daily news…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:08:11+00:00",
    "fontes": [
     {
@@ -2870,6 +2956,7 @@
    "resumo": "The agreement that Mark Zuckerberg, Meta’s chief executive, cut to stay in California underscores businesses’ fears about a major tax proposal.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:07:43+00:00",
    "fontes": [
     {
@@ -2881,33 +2968,12 @@
    ]
   },
   {
-   "id": "s91ebfa",
-   "titulo": "Vídeo: Outubro Rosa: Exposição retrata sobreviventes do câncer de mama",
-   "resumo": "O Senado Galeria inauguroiu na quarta-feira (21) a exposição fotográfica “Cicatrizes”, organizada pela Associação Recomeçar. A mostra reúne fotos de 12 pessoas que compartilham…",
-   "secao": "B",
-   "n_veiculos": 1,
-   "mais_recente": "2026-10-22T12:04:10+00:00",
-   "fontes": [
-    {
-     "veiculo": "Agência Senado",
-     "titulo": "Vídeo: Outubro Rosa: Exposição retrata sobreviventes do câncer de mama",
-     "url": "https://www12.senado.leg.br/noticias/videos/2026/10/outubro-rosa-exposicao-retrata-sobreviventes-do-cancer-de-mama",
-     "data": "2026-10-22T12:04:10+00:00"
-    },
-    {
-     "veiculo": "Agência Senado",
-     "titulo": "Áudio: Exposição 'Cicatrizes' retrata histórias de luta contra o câncer de mama",
-     "url": "https://www12.senado.leg.br/noticias/audios/2026/10/exposicao-cicatrizes-retrata-historias-de-luta-contra-o-cancer-de-mama",
-     "data": "2026-10-22T12:00:19+00:00"
-    }
-   ]
-  },
-  {
    "id": "s1ec410",
    "titulo": "Sob ataque do governo Trump, Tribunal Penal Internacional recebe prêmio de diretos humanos do Parlamento Europeu",
    "resumo": "Tribunal Penal Internacional Divulgação O Tribunal Penal Internacional (TPI) venceu o Prêmio Sakharov de Direitos Humanos de 2026, concedido pela União Europeia (UE). O anúncio…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T12:02:04+00:00",
    "fontes": [
     {
@@ -2924,6 +2990,7 @@
    "resumo": "Assessment finds global heating is endangering 96% of coral reefs across 80 countries – a figure scientists say should serve as a ‘wake-up call’ Sign up for climate and…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T12:00:45+00:00",
    "fontes": [
     {
@@ -2940,6 +3007,7 @@
    "resumo": "New study reveals dramatic population drops in fish, cephalopods and more after the Deepwater Horizon spill Marine life in the Gulf of Mexico plummeted by about 60% after BP’s…",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T12:00:44+00:00",
    "fontes": [
     {
@@ -2956,6 +3024,7 @@
    "resumo": "Entenda o que faz o preço do dólar subir ou cair O dólar abriu a sessão desta quinta-feira (22) em alta, com um avanço de 0,45% perto das 9h, cotado a R$ 5,0500. Já as negociações…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T12:00:25+00:00",
    "fontes": [
     {
@@ -2967,11 +3036,29 @@
    ]
   },
   {
+   "id": "sd2abe0",
+   "titulo": "Áudio: Exposição 'Cicatrizes' retrata histórias de luta contra o câncer de mama",
+   "resumo": "O Senado Galeria inauguroiu na quarta-feira (21) a exposição fotográfica “Cicatrizes”, organizada pela Associação Recomeçar. A mostra reúne fotos de 12 pessoas que compartilham…",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-22T12:00:19+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Senado",
+     "titulo": "Áudio: Exposição 'Cicatrizes' retrata histórias de luta contra o câncer de mama",
+     "url": "https://www12.senado.leg.br/noticias/audios/2026/10/exposicao-cicatrizes-retrata-historias-de-luta-contra-o-cancer-de-mama",
+     "data": "2026-10-22T12:00:19+00:00"
+    }
+   ]
+  },
+  {
    "id": "sb63679",
    "titulo": "Who blinked first? Fragile EU-China trade peace sparks new war of words",
    "resumo": "Less than two weeks after Brussels and Beijing struck a surprise deal to avert an escalating trade dispute, their fragile rapprochement has descended into a battle over who…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 4,
    "mais_recente": "2026-10-22T12:00:18+00:00",
    "fontes": [
     {
@@ -2988,6 +3075,7 @@
    "resumo": "Deepening “symbiosis” with artificial intelligence model start-up DeepSeek is helping Chinese tech champion Huawei Technologies catch up with Nvidia’s chip hardware and software…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T12:00:14+00:00",
    "fontes": [
     {
@@ -3004,6 +3092,7 @@
    "resumo": "The president of the American Chamber of Commerce in China (AmCham China) has urged Beijing and Washington to push more negotiations down to working-level officials, saying…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T12:00:10+00:00",
    "fontes": [
     {
@@ -3020,6 +3109,7 @@
    "resumo": "More than 1 million Airbnb listings are now available to book through Amex Travel, allowing customers to earn membership points on prepaid bookings.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T12:00:02+00:00",
    "fontes": [
     {
@@ -3036,6 +3126,7 @@
    "resumo": "Jim O'Callaghan described the video as \"inappropriate and demeaning to grandparents\".",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:58:34+00:00",
    "fontes": [
     {
@@ -3052,6 +3143,7 @@
    "resumo": "O técnico Marcão explicou a presença de Nonato entre os cobradores do Fluminense na disputa de pênaltis contra o Palmeiras, que culminou na eliminação tricolor na semifinal da…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T11:58:16+00:00",
    "fontes": [
     {
@@ -3068,6 +3160,7 @@
    "resumo": "It's the fourth major U.S. carrier to cut its 2026 forecast this month because of a spike in fuel costs.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:56:43+00:00",
    "fontes": [
     {
@@ -3084,6 +3177,7 @@
    "resumo": "A Corte Especial do Superior Tribunal de Justiça vai definir se as empresas brasileiras podem se aproveitar da impenhorabilidade de quantias de até 40 salários mínimos, conforme…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:54:57+00:00",
    "fontes": [
     {
@@ -3100,6 +3194,7 @@
    "resumo": "Atualmente, o presidente não responde a acusações na Justiça; as principais condenações que ele enfrentou foram anuladas pelo STF.",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:51:50+00:00",
    "fontes": [
     {
@@ -3116,6 +3211,7 @@
    "resumo": "A mob of about 50 people beat a foreign national to death on Thursday in South Africa’s port city of Durban, a flashpoint for anti-migrant sentiment, police said. Durban has been…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:50:50+00:00",
    "fontes": [
     {
@@ -3132,6 +3228,7 @@
    "resumo": "Governments and businesses in Kenya, the Netherlands and elsewhere were scrambling to prevent hackers from exploiting a vulnerability in PHP, a widely used programming language.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:48:14+00:00",
    "fontes": [
     {
@@ -3148,6 +3245,7 @@
    "resumo": "Violence is on the rise in Iran's border region with Afghanistan and Pakistan. The Iran war could shift the strategic balance for militant groups operating in the area.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T11:48:00+00:00",
    "fontes": [
     {
@@ -3164,6 +3262,7 @@
    "resumo": "Senador é alvo de novo inquérito no STF para apurar suposto crime de lavagem de dinheiro com advogado.",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:46:56+00:00",
    "fontes": [
     {
@@ -3175,11 +3274,29 @@
    ]
   },
   {
+   "id": "s7bf69f",
+   "titulo": "Projeto cria programa para proteger animais em aglomerações e ruídos intensos",
+   "resumo": "Texto está em análise na Câmara dos Deputados",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-22T11:46:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Projeto cria programa para proteger animais em aglomerações e ruídos intensos",
+     "url": "https://www.camara.leg.br/noticias/1311927-projeto-cria-programa-para-proteger-animais-em-aglomeracoes-e-ruidos-intensos",
+     "data": "2026-10-22T11:46:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "se9fd88",
    "titulo": "Kenya: Mudavadi Calls for Accountability, Fairer Global Institutions to Rebuild Public Confidence",
    "resumo": "[Capital FM] Nairobi -- Kenya's Prime Cabinet Secretary Musalia Mudavadi has called for stronger accountability, inclusive governance and more representative international…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:44:51+00:00",
    "fontes": [
     {
@@ -3196,6 +3313,7 @@
    "resumo": "As Russian continues to attack Sloviansk in eastern Ukraine, thousands of residents refuse to leave or struggle to find a way out. For many, poverty, family ties and beloved pets…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:44:00+00:00",
    "fontes": [
     {
@@ -3212,6 +3330,7 @@
    "resumo": "The suspect is thought to have gathered defense-related information on the production of tanks and munitions, as well as details about NATO's eastern flank.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T11:43:00+00:00",
    "fontes": [
     {
@@ -3223,27 +3342,12 @@
    ]
   },
   {
-   "id": "s6b6085",
-   "titulo": "Áudio: Senado e Câmara farão cobertura integrada do segundo turno das eleições",
-   "resumo": "No segundo turno das eleições, neste domingo (25), as emissoras do Senado e da Câmara, em parceria com outras rádios e TVs legislativas do país, vão acompanhar a votação até a…",
-   "secao": "B",
-   "n_veiculos": 1,
-   "mais_recente": "2026-10-22T11:42:55+00:00",
-   "fontes": [
-    {
-     "veiculo": "Agência Senado",
-     "titulo": "Áudio: Senado e Câmara farão cobertura integrada do segundo turno das eleições",
-     "url": "https://www12.senado.leg.br/noticias/audios/2026/10/senado-e-camara-farao-cobertura-integrada-do-segundo-turno-das-eleicoes",
-     "data": "2026-10-22T11:42:55+00:00"
-    }
-   ]
-  },
-  {
    "id": "sd8711e",
    "titulo": "Veja a disputa de pênaltis entre Palmeiras x Fluminense pela Libertadores",
    "resumo": "Veja a disputa de pênaltis entre Palmeiras x Fluminense pela Libertadores O post Veja a disputa de pênaltis entre Palmeiras x Fluminense pela Libertadores apareceu primeiro em…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 4,
    "mais_recente": "2026-10-22T11:40:50+00:00",
    "fontes": [
     {
@@ -3260,6 +3364,7 @@
    "resumo": "In its first formal statement with a Red Sea nation on the fallout from the US-Iran war, China said in a joint communique with Djibouti that it backs “constructive efforts” to…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T11:39:20+00:00",
    "fontes": [
     {
@@ -3276,6 +3381,7 @@
    "resumo": "Um projeto de emenda à Constituição (PEC) em análise no Senado permite que povos indígenas exerçam atividades florestais e agropecuárias, comercializem sua produção e celebrem…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T11:38:39+00:00",
    "fontes": [
     {
@@ -3292,6 +3398,7 @@
    "resumo": "Alemanha testa míssil balístico israelense em meio a tensão com Rússia A polícia da Alemanha prendeu nesta quinta-feira (22) um ucraniano acusado de espionagem para uma agência de…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 4,
    "mais_recente": "2026-10-22T11:36:39+00:00",
    "fontes": [
     {
@@ -3308,6 +3415,7 @@
    "resumo": "Eastern Libya’s parliament backs a sea border pact with Ankara, a shift that analysts say redraws Libya’s alliances.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:36:02+00:00",
    "fontes": [
     {
@@ -3324,6 +3432,7 @@
    "resumo": "[AIM] Maputo -- The chairman of Mozambique Civil Aviation Institute (IACM), Emanuel Chaves, believes that logistic solutions capable of meeting the country's growth also demand…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:33:39+00:00",
    "fontes": [
     {
@@ -3340,6 +3449,7 @@
    "resumo": "Exclusive: British Chambers of Commerce president calls for overhaul of business rates and greater powers for local leaders How Middleton’s revival could inspire struggling towns…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:32:45+00:00",
    "fontes": [
     {
@@ -3356,6 +3466,7 @@
    "resumo": "PRESS REVIEW – Thursday, October 22: The New York Times's sources report plans for fresh strikes on Iran after the US midterm elections. In other news, the French Senate publishes…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T11:32:22+00:00",
    "fontes": [
     {
@@ -3372,6 +3483,7 @@
    "resumo": "David's Bridal told CNBC exclusively that it's planning to spin off its AI platform, Pearl, into a stand-alone publicly traded company.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:32:08+00:00",
    "fontes": [
     {
@@ -3388,6 +3500,7 @@
    "resumo": "Treasury is revising all the numbers for the mid-year budget update as economists warn of a difficult six months ahead Get our new political email , free app or daily news podcast…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:30:43+00:00",
    "fontes": [
     {
@@ -3404,6 +3517,7 @@
    "resumo": "For 3 days this month, 333 exit nodes were hacked in hopes of stealing sensitive data.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:30:33+00:00",
    "fontes": [
     {
@@ -3420,6 +3534,7 @@
    "resumo": "Iran’s IRGC says it hit four vessels in the northern Gulf and three more struck mines near the strait of Hormuz Shipping workers: how is the Middle East conflict affecting you?…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:28:11+00:00",
    "fontes": [
     {
@@ -3436,6 +3551,7 @@
    "resumo": "Confira o pênalti decisivo de Marlon Freitas que garantiu a classificação do Palmeiras O post Confira o pênalti decisivo de Marlon Freitas que garantiu a classificação do…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T11:25:19+00:00",
    "fontes": [
     {
@@ -3452,6 +3568,7 @@
    "resumo": "Each place, selected from longlist of nine, will be given £125,000 to develop bids before winner is announced in new year Blackpool, Sheffield, Milton Keynes and Wrexham have been…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:24:44+00:00",
    "fontes": [
     {
@@ -3468,6 +3585,7 @@
    "resumo": "A 8ª Câmara do Tribunal Regional do Trabalho da 15ª Região (interior de São Paulo) condenou uma empresa de logística e transporte rodoviário a pagar uma indenização por danos…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:23:22+00:00",
    "fontes": [
     {
@@ -3484,6 +3602,7 @@
    "resumo": "The deaths include two women found drowned in a cellar in the Bouches-du-Rhône region.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:23:16+00:00",
    "fontes": [
     {
@@ -3500,6 +3619,7 @@
    "resumo": "Lakers, Miami Heat e mais: confira um resumo dos jogos da rodada da NBA que aconteceram na última quarta-feira. O post NBA: Lakers atropelam Warriors, e Timberwolves frustram…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:21:43+00:00",
    "fontes": [
     {
@@ -3516,6 +3636,7 @@
    "resumo": "ASEAN's consensus-driven approach and a lack of enforcement mechanisms make legal action difficult, experts say.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:19:38+00:00",
    "fontes": [
     {
@@ -3532,6 +3653,7 @@
    "resumo": "AI uncovered long-hidden programming flaws, triggering a rare global cyber-security response.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:15:58+00:00",
    "fontes": [
     {
@@ -3548,6 +3670,7 @@
    "resumo": "Best case is now an overshoot to 1.8º C, accompanied by massive carbon removal.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:15:36+00:00",
    "fontes": [
     {
@@ -3564,6 +3687,7 @@
    "resumo": "[Ghanaian Times] Takoradi -- THE Forestry Commission (FC) has arrested 20 suspected illegal miners during a surprise operation at the Subri Forest Reserve at Essaman in the Wassa…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:13:50+00:00",
    "fontes": [
     {
@@ -3580,6 +3704,7 @@
    "resumo": "Melhores momentos: São Paulo 7 x 0 União-TO pelas quartas de final da Copa do Brasil sub-20 O post Melhores momentos: São Paulo 7 x 0 União-TO pelas quartas de final da Copa do…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T11:11:56+00:00",
    "fontes": [
     {
@@ -3596,6 +3721,7 @@
    "resumo": "Russia has sought to separate the war in Ukraine from potential business deals and diplomacy with the United States. Its efforts now appear to be working.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:11:44+00:00",
    "fontes": [
     {
@@ -3612,6 +3738,7 @@
    "resumo": "The three year scheme is awarded £65,000 to collect seeds and plant them in the fells.",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:11:13+00:00",
    "fontes": [
     {
@@ -3628,6 +3755,7 @@
    "resumo": "[Daily News] Arusha -- ACCURATE data collection is essential to strengthening efforts to control tsetse flies in Africa, helping experts establish the extent of infestation…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:11:09+00:00",
    "fontes": [
     {
@@ -3644,6 +3772,7 @@
    "resumo": "Journalist Will Murray describes how he and a bystander saved an SUV driver from his vehicle.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:08:33+00:00",
    "fontes": [
     {
@@ -3660,6 +3789,7 @@
    "resumo": "O estudo de Milgram é uma das pesquisas sobre psicologia social mais perturbadoras da História. Suas réplicas modernas revelam o que leva pessoas comuns a obedecer ordens imorais…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:06:56+00:00",
    "fontes": [
     {
@@ -3676,6 +3806,7 @@
    "resumo": "Horseback archery is making a comeback at a time when modern warfare has become high-tech and impersonal. The sport was featured at the World Nomad Games.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:04:08+00:00",
    "fontes": [
     {
@@ -3692,6 +3823,7 @@
    "resumo": "Hércules marca para o Fluminense contra o Palmeiras no tempo normal; confira O post Hércules marca para o Fluminense contra o Palmeiras no tempo normal; confira apareceu primeiro…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T11:02:38+00:00",
    "fontes": [
     {
@@ -3708,6 +3840,7 @@
    "resumo": "[Liberian Observer] The Government of Liberia has intensified efforts to sustain the country's eligibility under the Millennium Challenge Corporation (MCC) framework, as the…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:00:49+00:00",
    "fontes": [
     {
@@ -3724,6 +3857,7 @@
    "resumo": "Polls show US voters are deeply upset by high gas prices and are likely to punish Republicans in the midterms as a result With fewer than two weeks until the midterm s, US voters…",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T11:00:40+00:00",
    "fontes": [
     {
@@ -3740,6 +3874,7 @@
    "resumo": "Onze anos. Esse foi o intervalo entre o pedido de licença para perfurar um único poço exploratório no bloco FZA-M-59, na bacia da Foz do Amazonas (Margem Equatorial), protocolado…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:00:28+00:00",
    "fontes": [
     {
@@ -3756,6 +3891,7 @@
    "resumo": "From the cockpit of an F-22 fighter to an aircraft carrier sailing in the Pacific, the US military is showing new ways to command uncrewed aircraft over vast distances. The United…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:00:16+00:00",
    "fontes": [
     {
@@ -3772,6 +3908,7 @@
    "resumo": "Um cidadão é condenado a pagar uma dívida que afirma já ter quitado. Apresentou um recibo emitido pelo credor, com o número do contrato e o valor pago. O credor sustenta que o…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:00:14+00:00",
    "fontes": [
     {
@@ -3788,6 +3925,7 @@
    "resumo": "Tesla’s “flying” Roadster stunt has set social media alight worldwide, turning a car launch into a debate about technological innovation and China-US rivalry. At an event in Texas…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T11:00:11+00:00",
    "fontes": [
     {
@@ -3804,6 +3942,7 @@
    "resumo": "US President Donald Trump praised a man who punched a protester at a midterm election rally held in South Carolina.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T10:58:20+00:00",
    "fontes": [
     {
@@ -3820,6 +3959,7 @@
    "resumo": "Zélia Duncan lança o single 'Pan y leche' amanhã, sexta-feira, 23 de outubro, em gravação produzida e arranjada por Maria Beraldo Reprodução /Vídeo ♫ NOTÍCIA ♬ Enquanto ensaiava o…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:58:05+00:00",
    "fontes": [
     {
@@ -3836,6 +3976,7 @@
    "resumo": "Tom Barrack says Washington's relationship with the Middle East needs to change from one of control to one of support.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:51:11+00:00",
    "fontes": [
     {
@@ -3852,6 +3993,7 @@
    "resumo": "O Habeas Corpus não é o instrumento adequado para discutir a validade da destinação de um menor para adoção quando a mudança é motivada pela falta de estrutura do abrigo que…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:49:58+00:00",
    "fontes": [
     {
@@ -3868,6 +4010,7 @@
    "resumo": "A Hong Kong tertiary student convicted of sexually assaulting at least four underage girls has been sentenced to 10 years in prison, with the judge slamming him as a “very sick…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:49:25+00:00",
    "fontes": [
     {
@@ -3884,6 +4027,7 @@
    "resumo": "[AIM] Maputo -- Mozambican President Daniel Chapo has announced that six commercial banks have signed agreements to provide loans to small and medium-sized enterprises (SMEs)…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:48:58+00:00",
    "fontes": [
     {
@@ -3900,6 +4044,7 @@
    "resumo": "Firebrand student leader has become face of the youth protest movement taking on Modi's Hindu majoritarian government.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:45:01+00:00",
    "fontes": [
     {
@@ -3916,6 +4061,7 @@
    "resumo": "",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:44:50+00:00",
    "fontes": [
     {
@@ -3932,6 +4078,7 @@
    "resumo": "[New Times] The Rwandan Community of France (CRF) has criticised French justice authorities for failing to bring former French gendarmerie captain Paul Barril to justice over…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:43:00+00:00",
    "fontes": [
     {
@@ -3948,6 +4095,7 @@
    "resumo": "Inspections into lift safety across Hong Kong have found no missing fire-resistant door frames among contractors other than Taizoom Elevator, authorities said on Thursday, after…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:39:32+00:00",
    "fontes": [
     {
@@ -3964,6 +4112,7 @@
    "resumo": "Facing US sanctions, the International Criminal Court was on Thursday awarded the European Union’s top rights prize, in a show of support that risks upsetting President Donald…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T10:37:56+00:00",
    "fontes": [
     {
@@ -3980,6 +4129,7 @@
    "resumo": "[ISS] Pending the outcome of ECOWAS-AES talks, cooperation between neighbouring states offers a starting point for rebuilding regional security ties.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:36:43+00:00",
    "fontes": [
     {
@@ -3996,6 +4146,7 @@
    "resumo": "The Met Office has named a new storm, Boelo, which is set to bring another round of stormy weather to the UK over the weekend.",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:34:17+00:00",
    "fontes": [
     {
@@ -4012,6 +4163,7 @@
    "resumo": "[Liberian Observer] The Ministry of Health has directed health facilities, border entry points, public buildings, and other institutions across Liberia to strengthen screening and…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:33:15+00:00",
    "fontes": [
     {
@@ -4028,6 +4180,7 @@
    "resumo": "A campanha de Luiz Inácio Lula da Silva (PT) usou, sem autorização, trechos de uma entrevista do general Santos Cruz à série de reportagens \"Revelando\" no horário eleitoral desta…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:33:00-03:00",
    "fontes": [
     {
@@ -4050,6 +4203,7 @@
    "resumo": "[Liberian Observer] The Plenary of the House of Representatives on Tuesday mandated its Joint Committees on Foreign Affairs, Judiciary, and National Security to investigate…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:32:18+00:00",
    "fontes": [
     {
@@ -4066,6 +4220,7 @@
    "resumo": "A onda de protestos na França tem dois beneficiários eleitorais: o ultradireitista Reunião Nacional, de Marine Le Pen e Jordan Bardella , e, em menor escala, o França Insubmissa…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:32:00-03:00",
    "fontes": [
     {
@@ -4082,6 +4237,7 @@
    "resumo": "A inclusão de dados do consumidor devedor no Sistema de Informações de Créditos (SCR) mantido pelo Banco Central não depende de sua prévia notificação, caso em que não há direito…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:31:56+00:00",
    "fontes": [
     {
@@ -4098,6 +4254,7 @@
    "resumo": "With the midterms approaching, the economy is a top concern for voters. Our chief economic correspondent, Ben Casselman, describes which aspects of the economy have voters so…",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:30:24+00:00",
    "fontes": [
     {
@@ -4114,6 +4271,7 @@
    "resumo": "Fayza Lamari, mãe de Kylian Mbappé , visitou uma escola técnica na zona leste de São Paulo e fez uma videochamada com o atacante francês. Leia mais (10/22/2026 - 10h30)",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:30:00-03:00",
    "fontes": [
     {
@@ -4130,6 +4288,7 @@
    "resumo": "Repórter de TV pula em enchente e salva motorista de carro afundando na Austrália Um repórter da televisão pública australiana ABC e um pedestre resgataram um motorista de dentro…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:29:46+00:00",
    "fontes": [
     {
@@ -4146,6 +4305,7 @@
    "resumo": "O Banco Central do Paraguai e seu presidente enfrentam crescentes pedidos de renúncia, à medida que se intensifica o questionamento sobre a forma como supervisionaram um banco…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:28:00-03:00",
    "fontes": [
     {
@@ -4168,6 +4328,7 @@
    "resumo": "In an interview with FRANCE 24, exiled former Tibetan leader Lobsang Sangay said any successor to the Dalai Lama appointed by China \"is going to be a fake one\". He also likened…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T10:22:48+00:00",
    "fontes": [
     {
@@ -4184,6 +4345,7 @@
    "resumo": "O truque não é novo, já foi usado por outros políticos em diversas situações, mas ainda assim o desafio da quebra de sigilos lançado por Luiz Inácio da Silva ( PT ) a Flávio…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:22:00-03:00",
    "fontes": [
     {
@@ -4206,6 +4368,7 @@
    "resumo": "O IVH (Instituto Vladimir Herzog) e a organização CTRL+Z acionaram o Congresso dos Estados Unidos para pedir uma investigação sobre suspeitas de favorecimento da Meta à…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T10:22:00-03:00",
    "fontes": [
     {
@@ -4222,6 +4385,7 @@
    "resumo": "A strong and united party leadership is vital to victory, Chinese President Xi Jinping said in a keynote speech on Thursday marking the 90th anniversary of the victory of the Long…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T10:18:11+00:00",
    "fontes": [
     {
@@ -4238,6 +4402,7 @@
    "resumo": "It has been a dramatic, public and global response, but the cyber event hasn't happened yet.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T10:17:26+00:00",
    "fontes": [
     {
@@ -4254,6 +4419,7 @@
    "resumo": "John Anderson, cantor que marcou a música country nos anos 1980 e 1990, morreu nesta quarta-feira (21) aos 71 anos, em sua casa, na Califórnia, nos Estados Unidos. A informação…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:12:00-03:00",
    "fontes": [
     {
@@ -4270,6 +4436,7 @@
    "resumo": "A gestão Ricardo Nunes ( MDB ) aplicou multa de R$ 11.428.615,57 à concessionária Enel por causa dos apagões registrados no segundo semestre do ano passado -especialmente no…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:11:00-03:00",
    "fontes": [
     {
@@ -4286,6 +4453,7 @@
    "resumo": "The wife of a diplomat based in Abuja travelled to Kampala for a vacation.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:10:13+00:00",
    "fontes": [
     {
@@ -4302,6 +4470,7 @@
    "resumo": "Chief executive agrees to remain in California for eight years even if the state brings in a one-off wealth tax Business live – latest updates Meta has struck a deal with Mark…",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:10:03+00:00",
    "fontes": [
     {
@@ -4318,6 +4487,7 @@
    "resumo": "'500 new vulnerabilities' found in government, says AI minister",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:08:44+00:00",
    "fontes": [
     {
@@ -4334,6 +4504,7 @@
    "resumo": "El-Sayed and Rogers also tackle immigration in Michigan while Kansas candidates spar over Ukraine.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:06:58+00:00",
    "fontes": [
     {
@@ -4350,6 +4521,7 @@
    "resumo": "Há lugares em que a palavra assume a força de um compromisso. O pátio das Arcadas é um deles. Nesta Faculdade de Direito do Largo de São Francisco, minha querida alma mater, a…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:05:45+00:00",
    "fontes": [
     {
@@ -4366,6 +4538,7 @@
    "resumo": "Cerca de 2 em cada 5 pessoas no continente americano convivem com pelo menos uma condição neurológica. Isso representa aproximadamente 470 milhões de portadores de demências…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:02:00-03:00",
    "fontes": [
     {
@@ -4382,6 +4555,7 @@
    "resumo": "Civilian with a disability shot dead during raid in Jamla, in western Deraa countryside, SANA reports.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:01:55+00:00",
    "fontes": [
     {
@@ -4398,6 +4572,7 @@
    "resumo": "O Corinthians vive sua pior campanha após 31 rodadas do Campeonato Brasileiro na era dos pontos corridos. Com 33 pontos e na 16ª colocação, o Timão supera negativamente os números…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T10:00:53+00:00",
    "fontes": [
     {
@@ -4414,6 +4589,7 @@
    "resumo": "Com Willian Arão e Lucas Veríssimo lesionados, o Santos pode acelerar a utilização de jovens na defesa. João Alencar, de 19 anos, deve ganhar uma oportunidade como titular contra…",
    "secao": "G",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T10:00:44+00:00",
    "fontes": [
     {
@@ -4430,6 +4606,7 @@
    "resumo": "Indonesia’s government has resisted mounting calls to declare widespread forest and land fires a national disaster, insisting it can handle the crisis alone as residents report…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:00:43+00:00",
    "fontes": [
     {
@@ -4446,6 +4623,7 @@
    "resumo": "Uma das principais atrações desta 50ª Mostra Internacional de Cinema de São Paulo é a retrospectiva dedicada aos filmes produzidos por Paulo Branco, com filmes de nomes como…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:00:00-03:00",
    "fontes": [
     {
@@ -4462,6 +4640,7 @@
    "resumo": "A página da revista Nature trouxe na segunda-feira (19) notícia instigante de que LSD ingerido em doses não psicodélicas (microdoses) traz benefício cognitivo menor para homens do…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T10:00:00-03:00",
    "fontes": [
     {
@@ -4478,6 +4657,7 @@
    "resumo": "A campanha de Flávio Bolsonaro ( PL ) à Presidência promete avanços na educação em temas que o governo do pai, Jair Bolsonaro (2019-2022), esvaziou e cortou recursos , como…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T10:00:00-03:00",
    "fontes": [
     {
@@ -4494,6 +4674,7 @@
    "resumo": "O advogado Willer Tomaz, amigo de Flávio Bolsonaro ( PL ) que é alvo de investigação por lavagem de dinheiro com bets junto do senador e candidato à presidência, tinha como…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T10:00:00-03:00",
    "fontes": [
     {
@@ -4516,6 +4697,7 @@
    "resumo": "Anger over housing, wages and public services tests European governments facing debt pressures and looming elections.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:58:21+00:00",
    "fontes": [
     {
@@ -4532,6 +4714,7 @@
    "resumo": "Roslynn Garner-Gatley starts using a hot water bottle, bed socks and earlier bedtimes to stay warm.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T09:55:16+00:00",
    "fontes": [
     {
@@ -4554,6 +4737,7 @@
    "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou novo medicamento para o tratamento do câncer de pulmão. O Emrelis (telisotuzumabe vedotina) é indicado para pacientes…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:48:00-03:00",
    "fontes": [
     {
@@ -4570,6 +4754,7 @@
    "resumo": "New South Wales Police say inquiries took place \"following a report of inappropriate content being shared\".",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:47:54+00:00",
    "fontes": [
     {
@@ -4586,6 +4771,7 @@
    "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) emitiu alerta para reforçar a proibição do uso do suplemento alimentar ashwagandha no Brasil. A erva asiática tem sido…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:45:00-03:00",
    "fontes": [
     {
@@ -4602,6 +4788,7 @@
    "resumo": "O dólar sobe nesta quinta-feira (22), com investidores à espera da pesquisa Datafolha para o segundo turno da eleição presidencial, que será divulgada nesta noite, e mais…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T09:43:00-03:00",
    "fontes": [
     {
@@ -4624,6 +4811,7 @@
    "resumo": "Poucas horas após o anúncio da reabertura de negociações pela paz na Ucrânia , as forças de Moscou e de Kiev trocaram ataques aéreos intensos mirando as capitais adversárias ao…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T09:42:00-03:00",
    "fontes": [
     {
@@ -4641,11 +4829,29 @@
    ]
   },
   {
+   "id": "s693e1b",
+   "titulo": "Birdbuddy’s budget feeder foiled my squirrels",
+   "resumo": "Birdbuddy's next-generation smart bird feeders have finally arrived. After spending a few days with the BirdBuddy Nook (from $99) and longer with the flagship Birdbuddy Home…",
+   "secao": "F",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-10-22T09:37:56-04:00",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Birdbuddy’s budget feeder foiled my squirrels",
+     "url": "https://www.theverge.com/tech/1015791/birdbuddy-home-nook-smart-bird-feeder-hands-on",
+     "data": "2026-10-22T09:37:56-04:00"
+    }
+   ]
+  },
+  {
    "id": "sb663ea",
    "titulo": "Bolsas pelo mundo caem com nova disparada do preço do petróleo",
    "resumo": "A disparada dos preços do petróleo desencadeou uma onda de vendas nas Bolsas pelo mundo nesta quinta-feira (22), em meio à inquietação dos mercados financeiros com o conflito no…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:36:00-03:00",
    "fontes": [
     {
@@ -4662,6 +4868,7 @@
    "resumo": "A Polícia Federal informou nesta quinta-feira (22) o cumprimento de 12 mandados de busca e apreensão contra grupos suspeitos de organizar pirâmides financeiras. Segundo…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T09:36:00-03:00",
    "fontes": [
     {
@@ -4678,6 +4885,7 @@
    "resumo": "Many view it as one of the most pivotal elections in Israel's history, with global implications.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T09:27:10+00:00",
    "fontes": [
     {
@@ -4694,6 +4902,7 @@
    "resumo": "Há três dias do segundo turno das eleições gerais, confira a agenda de campanha dos candidatos à presidência da República nesta quinta-feira (22): Luiz Inácio Lula da Silva (PT) O…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T09:27:00-03:00",
    "fontes": [
     {
@@ -4710,6 +4919,7 @@
    "resumo": "Em segundo turno disputado voto a voto, eleitores mais velhos são grupo estratégico para virada de Lula ou Flávio selar sua vitória, dizem analistas. Mas abstenção acima da média…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T09:26:02+00:00",
    "fontes": [
     {
@@ -4726,6 +4936,7 @@
    "resumo": "Apple is rolling out a new badge in the App Store to indicate whether an app is optimized for its new foldable. The new \"Made for iPhone Duo\" badge will appear across apps and…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T09:20:37-04:00",
    "fontes": [
     {
@@ -4742,6 +4953,7 @@
    "resumo": "Os direitos humanos são uma área que, historicamente, diferenciam de maneira significativa os candidatos que disputam o segundo turno das eleições presidenciais em 2026: o atual…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T09:20:00-03:00",
    "fontes": [
     {
@@ -4758,6 +4970,7 @@
    "resumo": "Meta Platforms CEO Mark Zuckerberg touted the company's progress on artificial intelligence during an earnings call on Wednesday and called for more investment. The tech giant's…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T09:18:14+00:00",
    "fontes": [
     {
@@ -4774,6 +4987,7 @@
    "resumo": "Following a decade long saga of delays, name changes, and Atari having to assure backers of a crowdfunding campaign that its retro console wasn't doomed, the Atari VCS platform is…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T09:17:59-04:00",
    "fontes": [
     {
@@ -4790,6 +5004,7 @@
    "resumo": "It is the latest in a series of attacks by the Houthi movement which have targeted airports and other sites in the kingdom.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:14:48+00:00",
    "fontes": [
     {
@@ -4806,6 +5021,7 @@
    "resumo": "Trump diz que CEO da Google rejeitou seu pedido para renomear Oceano Atlântico O presidente dos Estados Unidos, Donald Trump, afirmou que o ligou para o CEO da Google, Sundar…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T09:14:02+00:00",
    "fontes": [
     {
@@ -4822,6 +5038,7 @@
    "resumo": "O preço do petróleo chegou a subir mais de 3% na manhã desta quinta-feira (22) e renovou o maior valor desde 5 de maio. O temor dos negociadores aumentou com ataques ao aeroporto…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:11:00-03:00",
    "fontes": [
     {
@@ -4838,6 +5055,7 @@
    "resumo": "Conflicts, rising costs and Chinese competition are testing Germany's economic model like never before. Which new sectors could revive growth and contain the far-right AfD, whose…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:10:00+00:00",
    "fontes": [
     {
@@ -4854,6 +5072,7 @@
    "resumo": "As councillors prepare to banish the vehicles, views in Central Park are divided over the 160-year-old tradition.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:06:48+00:00",
    "fontes": [
     {
@@ -4870,6 +5089,7 @@
    "resumo": "Debris was found in Indonesia on Monday, just days after a farmer across the globe in Minnesota reported a massive metal object thought to be space junk in a cornfield.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:03:31+00:00",
    "fontes": [
     {
@@ -4886,6 +5106,7 @@
    "resumo": "The Trump administration’s policies could cost Republicans in a state that is being hit hard by expensive diesel prices and uncertainty over trade.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:03:19+00:00",
    "fontes": [
     {
@@ -4902,6 +5123,7 @@
    "resumo": "New surveys show that increases in premiums and deductibles are forcing people to forgo treatments or doctor’s visits while budgets are strained by higher food and gas prices.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:03:14+00:00",
    "fontes": [
     {
@@ -4918,6 +5140,7 @@
    "resumo": "Tech companies are painting data centers with gray coatings on top of gray concrete and steel to resist fire, rust and static electricity. That has made data centers a…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:02:51+00:00",
    "fontes": [
     {
@@ -4934,6 +5157,7 @@
    "resumo": "A originadora de crédito LibertyCard estruturou, em parceria com a B3 e com a plataforma Mercado de Investimentos, o primeiro certificado de recebíveis de crédito consignado…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:02:00-03:00",
    "fontes": [
     {
@@ -4950,6 +5174,7 @@
    "resumo": "Oliver Farry is pleased to welcome Steven Erlanger, Chief Diplomatic Correspondent in Europe for The New York Times, based in Berlin. Europe's political centre is confronting a…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:01:59+00:00",
    "fontes": [
     {
@@ -4966,6 +5191,7 @@
    "resumo": "Aleksandar Vucic, Serbia’s dominant political figure since 2012, may extend his grip, using the Balkans’ unresolved nationalist resentments.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T09:01:54+00:00",
    "fontes": [
     {
@@ -4982,6 +5208,7 @@
    "resumo": "Economists hope earlier episodes of labor disruption, from the Industrial Revolution to the Great Depression, can help us prepare for the age of artificial intelligence.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:01:53+00:00",
    "fontes": [
     {
@@ -4998,6 +5225,7 @@
    "resumo": "Saratoga Springs, N.Y., stands out for its preservation efforts. But some say strict designs have become a burden for residents.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:01:43+00:00",
    "fontes": [
     {
@@ -5014,6 +5242,7 @@
    "resumo": "The Cali Fund, set up to raise $1bn a year for biodiversity from drug companies, remains near empty Big pharmaceutical companies have been accused of “free-riding on nature”…",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T09:00:59+00:00",
    "fontes": [
     {
@@ -5030,6 +5259,7 @@
    "resumo": "On Tesla's earnings call Wednesday, CEO Elon Musk announced that the company had begun early production of its humanoid robot on its high-volume line in Fremont, California. Then…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:55:53-04:00",
    "fontes": [
     {
@@ -5046,6 +5276,7 @@
    "resumo": "No centro de uma investigação da Polícia Federal por lavagem de dinheiro com bets , o candidato à presidência pelo Partido Liberal ( PL ), Flávio Bolsonaro , e o advogado Willer…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T08:54:00-03:00",
    "fontes": [
     {
@@ -5068,6 +5299,7 @@
    "resumo": "Uma área de baixa pressão entre o norte da Argentina, o oeste do Paraguai e o sul da Bolívia aumenta as condições para a ocorrência de tempestades em todo o leste do país, nesta…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:42:00-03:00",
    "fontes": [
     {
@@ -5084,6 +5316,7 @@
    "resumo": "Online security officials have warned that it will take time to ascertain extent of any possible hacks. Meanwhile, far-right martial arts clubs are on the rise. DW has more.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:40:00+00:00",
    "fontes": [
     {
@@ -5100,6 +5333,7 @@
    "resumo": "An investment research firm wanted to prove AI could revolutionize drug development. So they teamed up with Anthropic to see whether an unreleased version of Claude could make…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:34:49-04:00",
    "fontes": [
     {
@@ -5116,6 +5350,7 @@
    "resumo": "The most prestigious individual prize in football will be awarded on Monday, with Bayern Munich's English striker Harry Kane the front runner. Kane has developed even more in the…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:33:00+00:00",
    "fontes": [
     {
@@ -5132,6 +5367,7 @@
    "resumo": "O presidente francês, Emmanuel Macron, anunciou nesta quinta-feira (22) a proibição, nos próximos dias, de ações de protesto avaliadas como “ilegítimas”. O anúncio foi feito após…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:32:00-03:00",
    "fontes": [
     {
@@ -5148,6 +5384,7 @@
    "resumo": "Bulgaria's presidential election campaign has been shaped by recent drone attacks on ships in the Black Sea and the government's reduced support for Ukraine, making foreign policy…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T08:31:00+00:00",
    "fontes": [
     {
@@ -5164,6 +5401,7 @@
    "resumo": "A Secretaria Nacional de Proteção e Defesa Civil reconheceu nesta quinta-feira (22) situação de emergência em sete municípios atingidos por tempestades na Região Sul . A Portaria…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:30:00-03:00",
    "fontes": [
     {
@@ -5175,27 +5413,12 @@
    ]
   },
   {
-   "id": "s693e1b",
-   "titulo": "Birdbuddy’s budget feeder foiled my squirrels",
-   "resumo": "Birdbuddy's next-generation smart bird feeders have finally arrived. After spending a few days with the BirdBuddy Nook (from $99) and longer with the flagship Birdbuddy Home…",
-   "secao": "F",
-   "n_veiculos": 1,
-   "mais_recente": "2026-10-22T08:26:58-04:00",
-   "fontes": [
-    {
-     "veiculo": "The Verge",
-     "titulo": "Birdbuddy’s budget feeder foiled my squirrels",
-     "url": "https://www.theverge.com/tech/1015791/birdbuddy-home-nook-smart-bird-feeder-hands-on",
-     "data": "2026-10-22T08:26:58-04:00"
-    }
-   ]
-  },
-  {
    "id": "sb66e12",
    "titulo": "Roche tem aumento de 7% nas vendas no 3° trimestre, mas ações caem",
    "resumo": "A farmacêutica suíça Roche divulgou nesta quinta-feira (22) que registrou um aumento de 7% na receita no terceiro trimestre, atingindo 16,13 bilhões de francos suíços (R$ 98,35…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:25:00-03:00",
    "fontes": [
     {
@@ -5212,6 +5435,7 @@
    "resumo": "Governments and companies are scrambling to protect their websites, as Amazon says it experienced attacks before the warning was made public.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T08:23:42+00:00",
    "fontes": [
     {
@@ -5228,6 +5452,7 @@
    "resumo": "A Nestlé divulgou nesta quinta-feira (22) um crescimento orgânico das vendas no terceiro trimestre acima do esperado e informou que excluiu sua unidade russa das demonstrações…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:16:00-03:00",
    "fontes": [
     {
@@ -5244,6 +5469,7 @@
    "resumo": "African health officials will hold a crisis meeting as the Ebola outbreak spreads from Congo to neighboring countries and beyond. The \"extraordinary virtual meeting\" will convene…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T08:16:00+00:00",
    "fontes": [
     {
@@ -5260,6 +5486,7 @@
    "resumo": "Youth-driven protests have been popping up all over Europe: in Belgium, Italy, Spain, Portugal, Albania, Serbia and Greece. The spark here in France was deteriorating conditions…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:12:29+00:00",
    "fontes": [
     {
@@ -5276,6 +5503,7 @@
    "resumo": "Empresas e governos em todo o mundo correram nesta quinta-feira (22) para corrigir falhas críticas na linguagem de programação PHP , que é amplamente utilizada em vários sites…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T08:09:00-03:00",
    "fontes": [
     {
@@ -5292,6 +5520,7 @@
    "resumo": "The European Union wants to relax rules for pesticides, saying it will be easier for farmers to adopt more environmentally friendly options. But health and environmental experts…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:07:00+00:00",
    "fontes": [
     {
@@ -5308,6 +5537,7 @@
    "resumo": "Many in Gaza and the West Bank are desperate to avoid more years of Prime Minister Benjamin Netanyahu’s right-wing government, which has made life close to unbearable.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T08:04:47+00:00",
    "fontes": [
     {
@@ -5319,27 +5549,12 @@
    ]
   },
   {
-   "id": "sc42d2d",
-   "titulo": "TO: eleitores escolherão entre Professora Dorinha e Vicentinho Júnior",
-   "resumo": "Neste domingo (25), os 1.182.307 eleitores do Tocantins retornam às urnas para escolher o novo governador . Disputam o cargo Professora Dorinha (União) e Vicentinho Júnior (PSDB)…",
-   "secao": "X",
-   "n_veiculos": 1,
-   "mais_recente": "2026-10-22T08:00:00-03:00",
-   "fontes": [
-    {
-     "veiculo": "Agência Brasil",
-     "titulo": "TO: eleitores escolherão entre Professora Dorinha e Vicentinho Júnior",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/eleitores-escolherao-entre-professora-dorinha-e-vicentinho-junior",
-     "data": "2026-10-22T08:00:00-03:00"
-    }
-   ]
-  },
-  {
    "id": "s726d0d",
    "titulo": "Eleitores do ES definem disputa para governo entre Ferraço e Pazolini",
    "resumo": "Neste domingo (25), os 2,9 milhões de eleitores do Espírito Santo retornam às urnas para votar para governador . Disputam o cargo Lorenzo Pazolini (Republicanos) e Ricardo Ferraço…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T08:00:00-03:00",
    "fontes": [
     {
@@ -5351,11 +5566,29 @@
    ]
   },
   {
+   "id": "sc42d2d",
+   "titulo": "TO: eleitores escolherão entre Professora Dorinha e Vicentinho Júnior",
+   "resumo": "Neste domingo (25), os 1.182.307 eleitores do Tocantins retornam às urnas para escolher o novo governador . Disputam o cargo Professora Dorinha (União) e Vicentinho Júnior (PSDB)…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-22T08:00:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Brasil",
+     "titulo": "TO: eleitores escolherão entre Professora Dorinha e Vicentinho Júnior",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/eleitores-escolherao-entre-professora-dorinha-e-vicentinho-junior",
+     "data": "2026-10-22T08:00:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "sc17ad1",
    "titulo": "RN: eleitores vão escolher entre Allyson e Cadu de Lula para governo",
    "resumo": "Os 2,6 milhões de eleitores do Rio Grande do Norte retornam às urnas neste domingo (25) para escolher o novo governador . Disputam o cargo Allyson Bezerra (União) e Cadu de Lula…",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T08:00:00-03:00",
    "fontes": [
     {
@@ -5372,6 +5605,7 @@
    "resumo": "EUA se preparam para as eleições de meio de mandato As eleições de meio de mandato nos Estados Unidos estão marcadas para o dia 3 de novembro, uma terça-feira. A votação vai…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T08:00:00+00:00",
    "fontes": [
     {
@@ -5394,6 +5628,7 @@
    "resumo": "A southern cassowary at the Adelaide Zoo has laid eggs there for the first time in 34 years, after a carefully managed breeding process.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T07:30:31+00:00",
    "fontes": [
     {
@@ -5410,6 +5645,7 @@
    "resumo": "Scottish Green Mark Ruskell, the SNP’s Keith Brown and Scottish Labour’s Jenny Young weigh up the Jackdaw decision.",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T07:26:18+00:00",
    "fontes": [
     {
@@ -5426,6 +5662,7 @@
    "resumo": "Na semana passada, Elon Musk, esse curioso estadista sem Estado, tomou uma decisão que teve consequências imediatas no campo de batalha ucraniano. Segundo uma investigação…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T07:00:00-03:00",
    "fontes": [
     {
@@ -5442,6 +5679,7 @@
    "resumo": "Diante do forte crescimento de novas marcas, há risco de bolha no segmento de lavanderias voltadas para autoatendimento, diz Fábio Roth, CEO da rede de franquias de origem…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T07:00:00-03:00",
    "fontes": [
     {
@@ -5458,6 +5696,7 @@
    "resumo": "Abóbora de quase 1.500 kg bate recorde mundial e entra para o Guinness Uma abóbora de 1.432 kg colhida nos Estados Unidos bateu o recorde mundial de peso e foi reconhecida pelo…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T07:00:00+00:00",
    "fontes": [
     {
@@ -5474,6 +5713,7 @@
    "resumo": "Entidades do setor de combustíveis pedem ao próximo governo mais medidas contra fraudes. Marcello Casal Jr./Agência Brasil O setor de combustíveis quer que o próximo presidente e…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T07:00:00+00:00",
    "fontes": [
     {
@@ -5490,6 +5730,7 @@
    "resumo": "Cinco países adotam restrições a produtos avícolas após caso de Newcastle em SC Foram abatidos os 6 mil perus da granja comercial em Nova Itaberaba, no Oeste de Santa Catarina…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T07:00:00+00:00",
    "fontes": [
     {
@@ -5506,6 +5747,7 @@
    "resumo": "O ator e comediante britânico Russell Brand chega ao Tribunal da Coroa de Southwark, onde será julgado por acusações de estupro e agressão sexual contra seis mulheres, acusações…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T07:00:00+00:00",
    "fontes": [
     {
@@ -5522,6 +5764,7 @@
    "resumo": "André Oliveira DB, dançarino de passinho que vai representar o Brasil na final do Red Bull Dance Your Style na Suíça Reprodução/Instagram André Oliveira DB já está na Suíça, onde…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T07:00:00+00:00",
    "fontes": [
     {
@@ -5538,6 +5781,7 @@
    "resumo": "\"Cara-de-Barro\", que chega aos cinemas brasileiros nesta quinta-feira (22), se diferencia de outras produções baseadas nos quadrinhos da DC Comics. O principal motivo é que o…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T07:00:00+00:00",
    "fontes": [
     {
@@ -5554,6 +5798,7 @@
    "resumo": "Eligible people in the care system will be able to access the savings once they turn 18.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T06:57:45+00:00",
    "fontes": [
     {
@@ -5570,6 +5815,7 @@
    "resumo": "Bombeiros ucranianos trabalham em área atacada pela Rússia. Genya Savilov/AFP Rússia e Ucrânia voltaram a trocar ataques na madrugada desta quinta-feira (22), poucas horas depois…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T06:49:40+00:00",
    "fontes": [
     {
@@ -5586,6 +5832,7 @@
    "resumo": "Michael Carrick's side saw their winless run extend to seven matches in all competitions as a Nico Paz double powered the Italian side to an emphatic 4-1 win on Wednesday night.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T06:13:33+00:00",
    "fontes": [
     {
@@ -5602,6 +5849,7 @@
    "resumo": "Scotland editor James Cook visits Rosebank - the UK's largest known untapped oilfield - in the North Atlantic.",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T06:09:44+00:00",
    "fontes": [
     {
@@ -5618,6 +5866,7 @@
    "resumo": "Um relatório da Polícia Militar de São Paulo acusa a campanha de Lula ( PT ) e órgãos do governo federal como Polícia Federal e GSI (Gabinete de Segurança Institucional) de…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T06:00:00-03:00",
    "fontes": [
     {
@@ -5634,6 +5883,7 @@
    "resumo": "Entidades que representam servidores públicos começaram a reavaliar o cenário após o primeiro turno, diante da perspectiva de um Congresso que toma posse em fevereiro de 2027 com…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T06:00:00-03:00",
    "fontes": [
     {
@@ -5650,6 +5900,7 @@
    "resumo": "Hackers invadiram os sistemas de email da AfD e disponibilizaram 280 gigabytes de informação reservada do partido de extrema direita da Alemanha para consulta pública. Cerca de…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T06:00:00-03:00",
    "fontes": [
     {
@@ -5666,6 +5917,7 @@
    "resumo": "Título de eleitor Foto: Agência Brasil/Divulgação Quem vai votar no segundo turno das eleições de 2026 pode consultar o número do título de eleitor, verificar a situação da…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T06:00:00+00:00",
    "fontes": [
     {
@@ -5682,6 +5934,7 @@
    "resumo": "Lula e Flávio Bolsonaro Amanda Perobelli/Reuters e Evaristo Sá/AFP Milhões de brasileiros sonham com uma vaga no serviço público e dedicam anos de estudo para conseguir a…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T06:00:00+00:00",
    "fontes": [
     {
@@ -5698,6 +5951,7 @@
    "resumo": "Por que Trump quer mudar o nome da IA? Você já parou para pensar por que a inteligência artificial (IA) tem esse nome? E quem foi que decidiu chamar essa tecnologia assim? A…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T06:00:00+00:00",
    "fontes": [
     {
@@ -5714,6 +5968,7 @@
    "resumo": "A emoção de ver menino escutar a voz da mãe pela 1ª vez, graças a tratamento genético O primeiro som do \"parabéns\", uma palma e a voz dos pais. Descobertas simples para a maioria…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T06:00:00+00:00",
    "fontes": [
     {
@@ -5730,6 +5985,7 @@
    "resumo": "‘Essa Tal de Adolescência': como celulares reconfiguraram a relação entre pais e filhos A adolescência nunca foi uma fase simples. Mas especialistas, pais e os próprios jovens…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T06:00:00+00:00",
    "fontes": [
     {
@@ -5746,6 +6002,7 @@
    "resumo": "Cooper Hoffman e Olivia Wilde em 'I Want Your Sex' (2026) Divulgação O diretor Gregg Araki, do movimento New Queer Cinema (\"novo cinema queer\"), sempre pautou boa parte do seu…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T06:00:00+00:00",
    "fontes": [
     {
@@ -5762,6 +6019,7 @@
    "resumo": "In Pavlohrad, a Ukrainian city less than 90km from the front line with Russia, there is no respite from war. Residents describe daily life under bombardment, caught between…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T05:54:29+00:00",
    "fontes": [
     {
@@ -5778,6 +6036,7 @@
    "resumo": "1Password is introducing a new feature that allows AI agents to sign into your accounts without actually seeing or handling your passwords. The aptly named 1Password for Agents…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T05:48:28-04:00",
    "fontes": [
     {
@@ -5794,6 +6053,7 @@
    "resumo": "Video released by Randwick city council shows a whale carcass floating in the water in a Sydney bay, causing the closure of two busy beaches. The whale's decomposed body was found…",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T05:38:31+00:00",
    "fontes": [
     {
@@ -5810,6 +6070,7 @@
    "resumo": "Disaffection has often driven down turnout among Arab Israelis, but there is a strong push to get rid of the right-wing governing coalition.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T05:30:22+00:00",
    "fontes": [
     {
@@ -5826,6 +6087,7 @@
    "resumo": "Teresa Goubert says heating is \"very expensive\" and she was struggling on her pension.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T05:24:13+00:00",
    "fontes": [
     {
@@ -5842,6 +6104,7 @@
    "resumo": "Housing association Curo defends large increases to leaseholder bills.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T05:19:53+00:00",
    "fontes": [
     {
@@ -5858,6 +6121,7 @@
    "resumo": "A committee hears that Northern Ireland could lose out on economic opportunities if action is not accelerated.",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T05:09:52+00:00",
    "fontes": [
     {
@@ -5874,6 +6138,7 @@
    "resumo": "How fair are AI recruitment tools that help decide our future, and what happens when we click \"apply\"?",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T05:01:31+00:00",
    "fontes": [
     {
@@ -5890,6 +6155,7 @@
    "resumo": "If Flávio Bolsonaro is elected, Brazil’s ecosystems will face collapse. The ruling class would rather burn the world than share it with the poor However grim the trajectory might…",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T05:00:07+00:00",
    "fontes": [
     {
@@ -5906,6 +6172,7 @@
    "resumo": "Eleições 2026: segunda pesquisa Quaest do 2º turno mostra Celina na liderança, com 50% Pesquisa Quaest divulgada nesta quarta-feira (21) mostra como está a disputa pelo governo do…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T05:00:00+00:00",
    "fontes": [
     {
@@ -5928,6 +6195,7 @@
    "resumo": "Quanto custa a corrupção para a economia? Não há um cálculo preciso de quanto custa a corrupção. O prejuízo vai além do dinheiro desviado e inclui recursos que deixam de chegar a…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T05:00:00+00:00",
    "fontes": [
     {
@@ -5944,6 +6212,7 @@
    "resumo": "Some democracies seem caught in a trap: Spend more and risk market panic, or cut benefits and empower the far right.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T04:45:28+00:00",
    "fontes": [
     {
@@ -5960,6 +6229,7 @@
    "resumo": "Smoke from the blazes, blamed on destructive agricultural practices, has sickened hundreds of thousands and blanketed neighboring countries.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T04:22:51+00:00",
    "fontes": [
     {
@@ -5976,6 +6246,7 @@
    "resumo": "The two sides turn to proxy groups after eight months of a conflict that has taken a heavy toll on civilians.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T04:10:29+00:00",
    "fontes": [
     {
@@ -5992,6 +6263,7 @@
    "resumo": "Starbucks says it is improving customers' in-store experience as it competes with homegrown rivals.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T04:02:29+00:00",
    "fontes": [
     {
@@ -6008,6 +6280,7 @@
    "resumo": "Officials in France are pressing online platforms like eBay and Vinted to remove items that were stolen during public disturbances over the weekend.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T04:00:07+00:00",
    "fontes": [
     {
@@ -6024,6 +6297,7 @@
    "resumo": "A cúpula da CNBB (Conferência Nacional dos Bispos do Brasil) formulou nesta quarta (21) uma mensagem ao povo brasileiro que começa clamando por proteção ao meio ambiente e aos…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T04:00:00-03:00",
    "fontes": [
     {
@@ -6040,6 +6314,7 @@
    "resumo": "A maioria dos candidatos LGBTQIA+ que concorreram à Câmara dos Deputados por partidos de direita, centro-direita e centro tiveram votações inexpressivas. Fora da esquerda, nenhum…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T04:00:00-03:00",
    "fontes": [
     {
@@ -6056,6 +6331,7 @@
    "resumo": "Após o TSE ( Tribunal Superior Eleitoral ) impor regras que restringem a recomendação de perfis de políticos durante as eleições, a expectativa era que posts de candidatos nas…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T04:00:00-03:00",
    "fontes": [
     {
@@ -6072,6 +6348,7 @@
    "resumo": "Os eleitores depositaram no primeiro turno desta eleição 1,8 milhão de votos em candidatos que chegaram às urnas com seus registros indeferidos pelos TREs (Tribunais Regionais…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T04:00:00-03:00",
    "fontes": [
     {
@@ -6088,6 +6365,7 @@
    "resumo": "Aliados do presidente dos Estados Unidos , Donald Trump , têm defendido a adoção de medidas extraordinárias, incluindo um decreto de lei marcial, caso considerem fraudulentas as…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T04:00:00-03:00",
    "fontes": [
     {
@@ -6104,6 +6382,7 @@
    "resumo": "Na última segunda-feira (19), a sede da Organização das Nações Unidas foi palco de um evento questionável. Os protegidos do governo dos Estados Unidos e dos setores anticubanos da…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T04:00:00-03:00",
    "fontes": [
     {
@@ -6120,6 +6399,7 @@
    "resumo": "Saiu nesta quarta-feira (21) a segunda pesquisa Quaest para o 2º turno da eleição presidencial. O resultado aponta empate técnico, com vantagem de Flávio Bolsonaro (PL), 45%, em…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 5,
    "mais_recente": "2026-10-22T03:30:00+00:00",
    "fontes": [
     {
@@ -6136,6 +6416,7 @@
    "resumo": "Struggling against each other on the battlefield, the sides in Sudan’s civil war are relying on drones to strike across vast distances, inflicting huge tolls on civilians in the…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T03:26:58+00:00",
    "fontes": [
     {
@@ -6152,6 +6433,7 @@
    "resumo": "Os cinco últimos presidentes do Brasil. Palácio do Planalto/Divulgação O presidente da República é o chefe do Poder Executivo federal e a principal autoridade do país. Ele é…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T03:00:01+00:00",
    "fontes": [
     {
@@ -6168,6 +6450,7 @@
    "resumo": "Flávio Bolsonaro (PL) e Luiz Inácio Lula da Silva (PT) Reprodução/Divulgação das campanhas O Datafolha divulga, no início da noite desta quinta-feira (22), a penúltima pesquisa de…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-22T03:00:00+00:00",
    "fontes": [
     {
@@ -6184,6 +6467,7 @@
    "resumo": "Est debate da Globo Jornal Nacional/ Reprodução A TV Globo e emissoras afiliadas promovem nesta quinta-feira (22) debates com candidatos que avançaram para o segundo turno das…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T03:00:00+00:00",
    "fontes": [
     {
@@ -6200,6 +6484,7 @@
    "resumo": "Eleição presidencial bate recorde de ações judiciais Na reta final do segundo turno, o Tribunal Superior Eleitoral (TSE) lida com um volume recorde de processos e decisões…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T03:00:00+00:00",
    "fontes": [
     {
@@ -6216,6 +6501,7 @@
    "resumo": "An Austrian woman and a Swiss woman kidnapped in Niger have been freed after 18 months in captivity, local reports say.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T02:54:00+00:00",
    "fontes": [
     {
@@ -6232,6 +6518,7 @@
    "resumo": "Argentina has slim chances of persuading the International Tribunal for the Law of the Sea to halt the Sea Lion oil project north of the Falklands by invoking its sovereign…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T02:24:00+00:00",
    "fontes": [
     {
@@ -6248,6 +6535,7 @@
    "resumo": "Governments and companies in several countries temporarily took websites offline this week over two critical vulnerabilities in PHP, the programming language that powers much of…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T02:14:00+00:00",
    "fontes": [
     {
@@ -6264,6 +6552,7 @@
    "resumo": "EEvery Googlebook laptop we've tested so far has great hardware. The problem is the software. While Googlebook OS has exciting ideas for how a laptop and phone can work together…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T01:56:13-04:00",
    "fontes": [
     {
@@ -6280,6 +6569,7 @@
    "resumo": "Ferrugem vai cantar músicas como 'Além da cama' (2001) na gravação do álbum 'Legado – Ferrugem canta Alcione' Divulgação ♫ NOTÍCIA ♬ Voz do pagode do século XXI, Ferrugem vai…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T01:53:30+00:00",
    "fontes": [
     {
@@ -6296,6 +6586,7 @@
    "resumo": "A Procuradoria-Geral Eleitoral (PGE) avalia que a empresa Meta (dona do Facebook, WhatsApp e Instagram) deixou de cumprir parte das determinações do Tribunal Superior Eleitoral…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T01:51:33+00:00",
    "fontes": [
     {
@@ -6312,6 +6603,7 @@
    "resumo": "Ney Matogrosso na Praça da Apoteose, cartão-postal do Carnaval carioca, no take inicial do filme 'Ney por trás das máscaras', de Esmir Filho Divulgação O cantor Ney Matogrosso…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-22T01:22:27+00:00",
    "fontes": [
     {
@@ -6328,6 +6620,7 @@
    "resumo": "The billionaire told Meta’s board that he planned to list his Silicon Valley home for sale. The company remade its stock structure to help him pay the tax if voters pass it.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-22T01:21:13+00:00",
    "fontes": [
     {
@@ -6344,6 +6637,7 @@
    "resumo": "A campanha do presidente Luiz Inácio Lula da Silva (PT) entrou com uma ação no Tribunal Superior Eleitoral (TSE) para pedir a cassação do registro da chapa de Flávio Bolsonaro…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 5,
    "mais_recente": "2026-10-22T00:21:17+00:00",
    "fontes": [
     {
@@ -6360,6 +6654,7 @@
    "resumo": "Argentine President Javier Milei said in Madrid on Wednesday that he is confident of recovering the Falklands through diplomacy and repeated three times that his government “does…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T00:07:00+00:00",
    "fontes": [
     {
@@ -6376,6 +6671,7 @@
    "resumo": "O candidato à Presidência Flávio Bolsonaro ( PL ) fez um aceno ao público LGBTQIA+ durante um ato de campanha em Fortaleza nesta quarta-feira (21). O senador pediu apoio de…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-22T00:02:00-03:00",
    "fontes": [
     {
@@ -6392,6 +6688,7 @@
    "resumo": "O jornal O Estado de S. Paulo afirmou ter ingressado no TSE (Tribunal Superior Eleitoral) com uma ação para impedir que a Meta exclua ou bloqueie conteúdos jornalísticos…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T23:53:00-03:00",
    "fontes": [
     {
@@ -6408,6 +6705,7 @@
    "resumo": "Montagem de fotos com o atacante Richarlison e Flávio Bolsonaro. Instagram e Wilton Junior/AE O jogador brasileiro Richarlison de Andrade, atacante do Tottenham, publicou um vídeo…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T23:36:47+00:00",
    "fontes": [
     {
@@ -6424,6 +6722,7 @@
    "resumo": "USDA says screwworm found in elk in Texas, and warns hunters and ranchers to be vigilant to help stop spread The US Department of Agriculture (USDA) said on Wednesday it had…",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T23:36:31+00:00",
    "fontes": [
     {
@@ -6440,6 +6739,7 @@
    "resumo": "For the first time, the Treasury calculates how much the UK could have raised by investing North Sea proceeds.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T23:27:05+00:00",
    "fontes": [
     {
@@ -6456,6 +6756,7 @@
    "resumo": "Documentos, biometria e inteligência de dispositivos são alguns dos recursos usados na prevenção à fraude digital. Divulgação Para os consumidores, abrir uma conta, contratar um…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T23:19:52+00:00",
    "fontes": [
     {
@@ -6472,6 +6773,7 @@
    "resumo": "O senador e candidato à Presidência da República Flávio Bolsonaro ( PL ) teria participado de uma festa em uma lancha em Brasília com lobistas e prostitutas em julho de 2020…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T23:16:00-03:00",
    "fontes": [
     {
@@ -6483,11 +6785,29 @@
    ]
   },
   {
+   "id": "s2c4362",
+   "titulo": "El Salvador’s President Issues Harsh Warning to Haitian Gangs After 4 Soldiers Are Abducted",
+   "resumo": "Four members of El Salvador’s military were abducted Sunday in Haiti, and their president wants them back.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-10-21T23:13:39+00:00",
+   "fontes": [
+    {
+     "veiculo": "NYT World",
+     "titulo": "El Salvador’s President Issues Harsh Warning to Haitian Gangs After 4 Soldiers Are Abducted",
+     "url": "https://www.nytimes.com/2026/10/21/world/americas/el-salvador-military-haiti-gangs.html",
+     "data": "2026-10-21T23:13:39+00:00"
+    }
+   ]
+  },
+  {
    "id": "sb2e6ea",
    "titulo": "The grads ditching the UK for a fresh start abroad",
    "resumo": "With graduate jobs hard to come by, more young adults are reported to be considering emigrating.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T23:12:06+00:00",
    "fontes": [
     {
@@ -6504,6 +6824,7 @@
    "resumo": "With immigration curbs and tech firms cutting foreign hiring, US residency is becoming a distant dream for many Indians.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T23:06:37+00:00",
    "fontes": [
     {
@@ -6520,6 +6841,7 @@
    "resumo": "Meta recebeu mais de R$ 290 milhões de campanhas Entre julho e setembro de 2026, a Meta registrou lucro líquido de US$ 9,86 bilhões (R$ 49,3 bilhões), alta de 264% em relação ao…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T23:05:43+00:00",
    "fontes": [
     {
@@ -6536,6 +6858,7 @@
    "resumo": "A campanha de Flávio Bolsonaro ( PL ) transformou os bloquinhos eleitorais impulsionados pelo deputado federal Nikolas Ferreira (PL-MG) em uma das principais apostas para…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T23:00:00-03:00",
    "fontes": [
     {
@@ -6552,6 +6875,7 @@
    "resumo": "Os americanos têm uma nova oportunidade de escolher seu oligarca tech mais detestado. Uma série de lançamentos deve reforçar o que pesquisas de opinião já refletem. Os americanos…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T23:00:00-03:00",
    "fontes": [
     {
@@ -6568,6 +6892,7 @@
    "resumo": "The penalty, one of the largest levied against a tech giant, stemmed from a lawsuit by New Mexico claiming the social media company had misled users about their data privacy.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T22:57:53+00:00",
    "fontes": [
     {
@@ -6584,6 +6909,7 @@
    "resumo": "O Senado do Peru aprovou nesta quarta-feira (21) um projeto de lei que permitirá à presidente de direita Keiko Fujimori legislar contra o crime organizado sem passar pelo…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T22:56:00-03:00",
    "fontes": [
     {
@@ -6600,6 +6926,7 @@
    "resumo": "The updated policy will apply to all reservations booked on the accommodation site on or after 20 November.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T22:54:58+00:00",
    "fontes": [
     {
@@ -6611,11 +6938,29 @@
    ]
   },
   {
+   "id": "saeaa46",
+   "titulo": "Projeto cria Rede de Desenvolvimento do Esporte",
+   "resumo": "A Câmara dos Deputados analisa a proposta",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-21T22:47:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Projeto cria Rede de Desenvolvimento do Esporte",
+     "url": "https://www.camara.leg.br/noticias/1312672-projeto-cria-rede-de-desenvolvimento-do-esporte",
+     "data": "2026-10-21T22:47:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "s72d8cf",
    "titulo": "Anthropic Joins the A.I. Agent Race With Claude Duet",
    "resumo": "The tool, which is not yet widely available, will compete with OpenAI’s dots and Meta’s Muse. It is built for work and not personal errands.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T22:45:12+00:00",
    "fontes": [
     {
@@ -6632,6 +6977,7 @@
    "resumo": "Os candidatos a presidente cumpriram agenda de campanha nesta quarta-feira (21) em Belo Horizonte, Fortaleza e São Paulo. >> Veja como foi o dia dos candidatos Flávio Bolsonaro O…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-21T22:45:00-03:00",
    "fontes": [
     {
@@ -6648,6 +6994,7 @@
    "resumo": "The spending has hurt the Silicon Valley giant’s cash flow, which turned negative. Meta said it would issue a new class of stock to help it raise more money.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T22:42:39+00:00",
    "fontes": [
     {
@@ -6664,6 +7011,7 @@
    "resumo": "Test results after the operation showed that the cancer was localized.",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T22:18:16+00:00",
    "fontes": [
     {
@@ -6680,6 +7028,7 @@
    "resumo": "Ex-FCC chairs say Brendan Carr aims to scare broadcasters into self-censorship.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T22:17:50+00:00",
    "fontes": [
     {
@@ -6696,6 +7045,7 @@
    "resumo": "Time-based a la carte charges come on top of the purchase price for the games themselves.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T22:06:07+00:00",
    "fontes": [
     {
@@ -6712,6 +7062,7 @@
    "resumo": "O governo de Donald Trump solicitou, nesta quarta-feira (21), à Suprema Corte que autorize o prosseguimento da construção de um muro na fronteira ao longo de centenas de…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 4,
    "mais_recente": "2026-10-21T22:06:00-03:00",
    "fontes": [
     {
@@ -6728,6 +7079,7 @@
    "resumo": "The BBC's Liza Tambunan is in central Kalimantan, to explain what peat is and why Indonesia is facing its worst wildfire season in a decade.",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T22:02:18+00:00",
    "fontes": [
     {
@@ -6744,6 +7096,7 @@
    "resumo": "The fine is the largest to date against Facebook's owner, larger than an $18bn deal with California.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T21:49:07+00:00",
    "fontes": [
     {
@@ -6760,6 +7113,7 @@
    "resumo": "Survey of 2,018 IT heads at big firms points to a lack of leverage.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T21:48:52+00:00",
    "fontes": [
     {
@@ -6776,6 +7130,7 @@
    "resumo": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, determinou nesta quarta-feira (21) a suspensão de 20 postagens ilegais nas redes sociais contra o…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T21:39:00-03:00",
    "fontes": [
     {
@@ -6792,6 +7147,7 @@
    "resumo": "O Dia do Arquivista, celebrado em 20 de outubro, chama a atenção para o trabalho dos profissionais responsáveis pela organização, preservação e disponibilização de documentos. No…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T21:36:36+00:00",
    "fontes": [
     {
@@ -6808,6 +7164,7 @@
    "resumo": "Tesla’s once-booming energy storage business also shrunk in Q3 2026.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T21:35:07+00:00",
    "fontes": [
     {
@@ -6819,11 +7176,29 @@
    ]
   },
   {
+   "id": "s94cf03",
+   "titulo": "Projeto cria programa nacional para fortalecer a pesca artesanal continental",
+   "resumo": "Texto está em análise na Câmara dos Deputados",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-21T21:21:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Projeto cria programa nacional para fortalecer a pesca artesanal continental",
+     "url": "https://www.camara.leg.br/noticias/1309865-projeto-cria-programa-nacional-para-fortalecer-a-pesca-artesanal-continental",
+     "data": "2026-10-21T21:21:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "s936b57",
    "titulo": "Áudio: Projeto cria Frente Parlamentar de Enfrentamento ao Câncer Infantojuvenil",
    "resumo": "A senadora Dra. Eudócia (PSDB-AL) apresentou um projeto de resolução que cria a Frente Parlamentar de Enfrentamento ao Câncer Infantojuvenil. O projeto (PRS 49/2026) está em…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T21:18:20+00:00",
    "fontes": [
     {
@@ -6840,6 +7215,7 @@
    "resumo": "Antes das eleições de meio de mandato, Trump se vangloriou do desempenho da economia americana. A BBC analisa a inflação, o emprego e o crescimento econômico do país.",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-21T21:15:38+00:00",
    "fontes": [
     {
@@ -6856,6 +7232,7 @@
    "resumo": "",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T21:08:40+00:00",
    "fontes": [
     {
@@ -6872,6 +7249,7 @@
    "resumo": "O ministro da Fazenda, Dario Durigan, afirmou que o governo federal publicará na quinta-feira (21) uma chamada para instituições financeiras interessadas em vender carteiras de…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T21:05:22+00:00",
    "fontes": [
     {
@@ -6888,6 +7266,7 @@
    "resumo": "A Suprema Corte dos Estados Unidos impediu, nesta quarta-feira (21), que o governo Trump suspendesse de imediato determinados tratamentos médicos de transição de gênero para…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T20:59:00-03:00",
    "fontes": [
     {
@@ -6904,6 +7283,7 @@
    "resumo": "Mulheres compartilham suas experiências com o líquen escleroso, uma condição pouco conhecida entre muitas pessoas.",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T20:54:19+00:00",
    "fontes": [
     {
@@ -6920,6 +7300,7 @@
    "resumo": "Cada fase do processo de registro de um medicamento para doença rara terá que ser divulgada na internet pela Anvisa, segundo projeto (PL 5.201/2026) apresentado nesta quinta-feira…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T20:48:11+00:00",
    "fontes": [
     {
@@ -6936,6 +7317,7 @@
    "resumo": "Using an AI agent to shop for you is a strange experience. Tech companies have marketed them as personal assistants - the democratizing of labor that ordinarily would only be…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T20:46:40-04:00",
    "fontes": [
     {
@@ -6952,6 +7334,7 @@
    "resumo": "Uma menina de 3 anos foi resgatada por seus vizinhos após quase cair do 12º andar do prédio onde mora em Zhangping, na China . Leia mais (10/21/2026 - 20h38)",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T20:38:00-03:00",
    "fontes": [
     {
@@ -6968,6 +7351,7 @@
    "resumo": "The research facility in Penrith will also help train the next generation of environmental scientists.",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T20:36:12+00:00",
    "fontes": [
     {
@@ -6979,11 +7363,29 @@
    ]
   },
   {
+   "id": "s3eaea2",
+   "titulo": "Projeto atualiza lei do crime de perseguição para detalhar condutas digitais",
+   "resumo": "Para virar lei, o texto precisa ser aprovado pela Câmara e pelo Senado",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-21T20:35:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Projeto atualiza lei do crime de perseguição para detalhar condutas digitais",
+     "url": "https://www.camara.leg.br/noticias/1307688-projeto-atualiza-lei-do-crime-de-perseguicao-para-detalhar-condutas-digitais",
+     "data": "2026-10-21T20:35:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "sc3295f",
    "titulo": "Sites em vários países são desativados após IA detectar falhas graves de segurança",
    "resumo": "Uma falha na linguagem de programação PHP, que é amplamente utilizada na internet, foi descrita como uma das mais graves já descobertas pela inteligência artificial.",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T20:34:50+00:00",
    "fontes": [
     {
@@ -7000,6 +7402,7 @@
    "resumo": "Grelo promove a edição integral do álbum 'Breguíssimo' com a faixa 'Baby, cadê você?' Divulgação ♫ NOTÍCIA ♬ Dois anos após ter ganhado projeção nacional com o estouro das músicas…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T20:34:30+00:00",
    "fontes": [
     {
@@ -7011,11 +7414,29 @@
    ]
   },
   {
+   "id": "sba742c",
+   "titulo": "Projeto estabelece regras de saúde e ergonomia para trabalhadores do setor têxtil",
+   "resumo": "Texto está em análise na Câmara dos Deputados",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-21T20:19:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Projeto estabelece regras de saúde e ergonomia para trabalhadores do setor têxtil",
+     "url": "https://www.camara.leg.br/noticias/1312650-projeto-estabelece-regras-de-saude-e-ergonomia-para-trabalhadores-do-setor-textil",
+     "data": "2026-10-21T20:19:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "sbbb915",
    "titulo": "J.K. Rowling diz que sofreu ameaças de morte, estupro e tortura, após escrever textos transfóbicos",
    "resumo": "J.K. Rowling durante a pré-estreia de 'Animais Fantásticos, em 2018, em Londres Joel C Ryan/Invision/AP J.K. Rowling fez um novo texto sobre suas posições políticas, seis anos…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T20:16:54+00:00",
    "fontes": [
     {
@@ -7032,6 +7453,7 @@
    "resumo": "As instituições financeiras poderão apresentar até R$ 90 bilhões em dívidas antigas a serem renegociadas na primeira etapa do Desenrola 3.0, disse nesta quarta-feira (21) o…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T20:07:00-03:00",
    "fontes": [
     {
@@ -7048,6 +7470,7 @@
    "resumo": "The looting of stores belonging to brands like Dior, Celine and Hermès has exposed a crack in the glossy facade.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T20:03:25+00:00",
    "fontes": [
     {
@@ -7064,6 +7487,7 @@
    "resumo": "Uma funcionária diplomática de alto escalão dos Emirados Árabes Unidos entrou na corrida para assumir a Secretaria-Geral da ONU , agitando a disputa pela sucessão em meio a um…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T19:58:00-03:00",
    "fontes": [
     {
@@ -7080,6 +7504,7 @@
    "resumo": "The vulnerabilities with PHP, a programming language widely used across the internet, have been described as the most significant ever found by AI.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T19:54:57+00:00",
    "fontes": [
     {
@@ -7096,6 +7521,7 @@
    "resumo": "Está pronto para votação na Comissão de Assuntos Sociais (CAS) um projeto que reduz a dívida do Fies (Fundo de Financiamento Estudantil) para médicos que trabalham na rede pública…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T19:53:02+00:00",
    "fontes": [
     {
@@ -7112,6 +7538,7 @@
    "resumo": "The Trump administration will release 315,000 barrels of heating oil, but analysts say the amount is too small to make much of a difference.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T19:50:08+00:00",
    "fontes": [
     {
@@ -7123,11 +7550,29 @@
    ]
   },
   {
+   "id": "s3684a5",
+   "titulo": "Projeto estende regras da Lei Maria da Penha para agressões praticadas por ex-namorados",
+   "resumo": "O texto está em análise na Câmara dos Deputados",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-21T19:48:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Projeto estende regras da Lei Maria da Penha para agressões praticadas por ex-namorados",
+     "url": "https://www.camara.leg.br/noticias/1310401-projeto-estende-regras-da-lei-maria-da-penha-para-agressoes-praticadas-por-ex-namorados",
+     "data": "2026-10-21T19:48:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "s264c46",
    "titulo": "Lula aceita proposta de Flávio para quebra de sigilo bancário",
    "resumo": "A coordenação da campanha de Luiz Inácio Lula da Silva à reeleição afirmou que o candidato do PT aceitou as condições de seu adversário, Flávio Bolsonaro (PL), para quebra do…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T19:45:00-03:00",
    "fontes": [
     {
@@ -7144,6 +7589,7 @@
    "resumo": "Opinion: In a world of AI slop, showing the human hands making things helps.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T19:44:40+00:00",
    "fontes": [
     {
@@ -7160,6 +7606,7 @@
    "resumo": "O Senado promoveu nesta quarta-feira (21) uma homenagem tripla à aviação nacional: em sessão especial, a Casa comemorou os 120 anos do primeiro voo do 14-Bis, o Dia do Aviador e o…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-21T19:41:38+00:00",
    "fontes": [
     {
@@ -7182,6 +7629,7 @@
    "resumo": "Our reporters share a compendium of debuts, discoveries and (sometimes overdue) appearances in the paper.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T19:41:25+00:00",
    "fontes": [
     {
@@ -7198,6 +7646,7 @@
    "resumo": "Com acordo extrajudicial, GPA garante que lojas continuem funcionando O plano de recuperação extrajudicial do GPA, dono da rede de supermercados Pão de Açúcar, entrou em vigor…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T19:31:07+00:00",
    "fontes": [
     {
@@ -7209,11 +7658,29 @@
    ]
   },
   {
+   "id": "s26f41f",
+   "titulo": "Medida provisória abre crédito extra de R$ 300 milhões para combate a incêndios na Amazônia",
+   "resumo": "Recursos vão ser utilizados em ações da Defesa Civil",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-10-21T19:24:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Medida provisória abre crédito extra de R$ 300 milhões para combate a incêndios na Amazônia",
+     "url": "https://www.camara.leg.br/noticias/1312761-medida-provisoria-abre-credito-extra-de-r-300-milhoes-para-combate-a-incendios-na-amazonia",
+     "data": "2026-10-21T19:24:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "sfee879",
    "titulo": "O que J.R.R. Tolkien dizia sobre 'o momento mais trágico' de 'O Senhor dos Anéis'",
    "resumo": "O escritor J.R.R. Tolkien Hulton Archive via Getty Images/Via BBC \"O Hobbit\", de J.R.R. Tolkien, começa com Gandalf visitando o hobbit do título, Bilbo. Durante a visita, o mago o…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T19:14:03+00:00",
    "fontes": [
     {
@@ -7230,6 +7697,7 @@
    "resumo": "Paraguayan President Santiago Peña travelled to Washington on Wednesday for a brief visit that includes a meeting with US Central Intelligence Agency (CIA) Director John Ratcliffe…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T19:14:00+00:00",
    "fontes": [
     {
@@ -7246,6 +7714,7 @@
    "resumo": "Next Mass Effect project canceled as parent company lays off 400.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T19:12:16+00:00",
    "fontes": [
     {
@@ -7262,6 +7731,7 @@
    "resumo": "'Mass Effect: Legendary Edition' Divulgação A Electronic Arts (EA) vai encerrar o funcionamento de um de seus estúdios mais celebrados, a BioWare, e acabar com o desenvolvimento…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T19:10:54+00:00",
    "fontes": [
     {
@@ -7278,6 +7748,7 @@
    "resumo": "Golpe do QR Code adulterado afeta compras por Pix; veja orientação do Procon A popularização dos pagamentos por QR Code também tem atraído a atenção de criminosos, que usam…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T19:04:45+00:00",
    "fontes": [
     {
@@ -7294,6 +7765,7 @@
    "resumo": "DHS publishes July order excluding and removing DeepSeek AI products from federal civilian agency IT systems. The post Just the Docs: DHS Discloses July Order Stripping DeepSeek…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T19:01:52+00:00",
    "fontes": [
     {
@@ -7305,11 +7777,29 @@
    ]
   },
   {
+   "id": "s3abdc0",
+   "titulo": "Medida provisória destina mais R$ 6,5 bilhões para setores afetados por tarifaço dos EUA",
+   "resumo": "Depositphotos Crédito extraordinário faz parte do Plano Brasil Soberano, que financia setores afetados pelo tarifaço O Congresso Nacional analisa a Medida Provisória 1397/26, que…",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-10-21T18:59:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Medida provisória destina mais R$ 6,5 bilhões para setores afetados por tarifaço dos EUA",
+     "url": "https://www.camara.leg.br/noticias/1312754-medida-provisoria-destina-mais-r-65-bilhoes-para-setores-afetados-por-tarifaco-dos-eua",
+     "data": "2026-10-21T18:59:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "s53db5c",
    "titulo": "OpenAI's latest AI models are coming to Google Cloud and Antigravity",
    "resumo": "Google Cloud will have GPT 6.1 Astra, Sol, and Luna in the coming weeks.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-21T18:51:42+00:00",
    "fontes": [
     {
@@ -7326,6 +7816,7 @@
    "resumo": "Climate campaigners have condemned the UK government’s decision to allow the drilling of the Jackdaw gasfield. Critics argue the move will put climate targets at risk, while…",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T18:51:39+00:00",
    "fontes": [
     {
@@ -7337,27 +7828,12 @@
    ]
   },
   {
-   "id": "s9efc1e",
-   "titulo": "Nova lei amplia limite de faturamento do MEI e prevê perdão de dívidas",
-   "resumo": "Entrou em vigor a lei que amplia o limite de faturamento anual do microempreendedor individual (MEI), prevê o perdão de dívidas com a União e permite a contratação de até dois…",
-   "secao": "B",
-   "n_veiculos": 1,
-   "mais_recente": "2026-10-21T18:50:47+00:00",
-   "fontes": [
-    {
-     "veiculo": "Agência Senado",
-     "titulo": "Nova lei amplia limite de faturamento do MEI e prevê perdão de dívidas",
-     "url": "https://www12.senado.leg.br/noticias/materias/2026/10/21/nova-lei-amplia-limite-de-faturamento-do-mei-e-preve-perdao-de-dividas",
-     "data": "2026-10-21T18:50:47+00:00"
-    }
-   ]
-  },
-  {
    "id": "scb5868",
    "titulo": "Guantanamo Dispatches: Pentagon Reducing Rank of Top Military Commission Lawyers",
    "resumo": "An order from Secretary Hegseth will lower the ranks of the top two Guantanamo military commission lawyers starting in January. The post Guantanamo Dispatches: Pentagon Reducing…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T18:49:58+00:00",
    "fontes": [
     {
@@ -7374,6 +7850,7 @@
    "resumo": "A forensic psychiatrist testified this week that the USS Cole bombing suspect is unfit for trial as a result of his torture by the CIA. The post Guantanamo Dispatches: Ahead of…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T18:44:05+00:00",
    "fontes": [
     {
@@ -7390,6 +7867,7 @@
    "resumo": "Musk and Trump both denied ordering Starlink slowdown. WSJ reports it was Musk.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T18:35:38+00:00",
    "fontes": [
     {
@@ -7406,6 +7884,7 @@
    "resumo": "Logo da Meta. Daniel Cole/Reuters Um juiz do Novo México ordenou nesta quarta-feira (21) que a Meta pague US$ 25 bilhões (R$ 125,7 bilhões) após um júri concluir que a empresa…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T18:34:46+00:00",
    "fontes": [
     {
@@ -7422,6 +7901,7 @@
    "resumo": "É #FAKE vídeo de Brizola associando Jair Bolsonaro às milícias; material foi adulterado com IA Reprodução Circula nas redes sociais um vídeo que supostamente mostra Leonel Brizola…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T18:30:20+00:00",
    "fontes": [
     {
@@ -7438,6 +7918,7 @@
    "resumo": "General Motors is seeking help from artificial intelligence to keep up with Chinese companies that introduce vehicles very quickly.",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T18:23:52+00:00",
    "fontes": [
     {
@@ -7454,6 +7935,7 @@
    "resumo": "Trump’s EPA can't unilaterally dismiss SpaceXAI pollution lawsuit, court rules.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T18:20:40+00:00",
    "fontes": [
     {
@@ -7470,6 +7952,7 @@
    "resumo": "Milhares de estudantes e professores foram às ruas na Grécia , nesta quarta-feira (21), exigindo mais verbas públicas para a educação , melhores instalações e salas de aula menos…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T18:19:00-03:00",
    "fontes": [
     {
@@ -7481,11 +7964,29 @@
    ]
   },
   {
+   "id": "s722021",
+   "titulo": "Projeto regulamenta transporte turístico terrestre em veículos de pequeno porte",
+   "resumo": "O texto está em análise na Câmara dos Deputados",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-21T18:18:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Projeto regulamenta transporte turístico terrestre em veículos de pequeno porte",
+     "url": "https://www.camara.leg.br/noticias/1310149-projeto-regulamenta-transporte-turistico-terrestre-em-veiculos-de-pequeno-porte",
+     "data": "2026-10-21T18:18:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "see84ee",
    "titulo": "Perdão de dívidas e novo teto do MEI: entenda o que muda",
    "resumo": "Sancionada nesta quarta-feira (21) pelo presidente Luiz Inácio Lula da Silva, a Lei Complementar 238/2026 , que estabelece novas regras para os microempreendedores individuais…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T18:17:00-03:00",
    "fontes": [
     {
@@ -7502,6 +8003,7 @@
    "resumo": "Uma leitura equivocada dos dados levou a Justiça Eleitoral a informar, no último sábado (17), que 4.352 seções eleitorais teriam mudado de local entre o primeiro e o segundo turno…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T18:16:00-03:00",
    "fontes": [
     {
@@ -7518,6 +8020,7 @@
    "resumo": "Birdbuddy is finally launching the new smart bird feeders it originally announced at CES 2026 earlier this year, but with new names. The Birdbuddy 2 Mini is now called the…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T18:10:57-04:00",
    "fontes": [
     {
@@ -7534,6 +8037,7 @@
    "resumo": "OS operators throwing out that data is \"unlikely,\" research author tells Ars.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T18:00:37+00:00",
    "fontes": [
     {
@@ -7550,6 +8054,7 @@
    "resumo": "O candidato à Presidência da República Flávio Bolsonaro (PL) informou nesta quarta-feira (21) ao Tribunal Superior Eleitoral (TSE) que autoriza o levantamento de seus sigilos…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T17:52:00-03:00",
    "fontes": [
     {
@@ -7561,11 +8066,29 @@
    ]
   },
   {
+   "id": "s9e04bf",
+   "titulo": "Empresários e advogados são maioria entre os deputados eleitos para a nova legislatura",
+   "resumo": "Considerando as áreas de atuação, saúde e educação têm o maior destaque",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-10-21T17:51:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Empresários e advogados são maioria entre os deputados eleitos para a nova legislatura",
+     "url": "https://www.camara.leg.br/noticias/1312742-empresarios-e-advogados-sao-maioria-entre-os-deputados-eleitos-para-a-nova-legislatura",
+     "data": "2026-10-21T17:51:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "s577059",
    "titulo": "Governos e empresas tiram sites do ar após descoberta de falhas que facilitam ataques hackers",
    "resumo": "Agências governamentais e empresas em diferentes países tiraram sites do ar nesta quarta-feira (21) após a descoberta de duas falhas críticas relacionadas ao PHP, linguagem de…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T17:49:26+00:00",
    "fontes": [
     {
@@ -7582,6 +8105,7 @@
    "resumo": "Quem é a esposa que virou parte da estratégia de Flávio para combater rejeição do bolsonarismo entre as mulheres.",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T17:41:02+00:00",
    "fontes": [
     {
@@ -7598,6 +8122,7 @@
    "resumo": "Following the launch of its wireless Mic Pro system last May featuring built-in color E Ink screens for custom branding and an array of three microphones to emulate different…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T17:38:46-04:00",
    "fontes": [
     {
@@ -7614,6 +8139,7 @@
    "resumo": "This foolish decision undermines hopes that this government will take the necessary steps the climate crisis demands When the news broke that the UK government had approved the…",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T17:14:42+00:00",
    "fontes": [
     {
@@ -7630,6 +8156,7 @@
    "resumo": "A spokesperson said it was removing inaccurate AI images and pausing the rollout of the tool.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T17:04:13+00:00",
    "fontes": [
     {
@@ -7646,6 +8173,7 @@
    "resumo": "Continue reading...",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T16:50:29+00:00",
    "fontes": [
     {
@@ -7662,6 +8190,7 @@
    "resumo": "Noodles, guitarrista da banda The Offspring, durante apresentação no Rock in Rio 2017 Fábio Tito/G1 O guitarrista Noodles, integrante da banda de punk rock The Offspring, anunciou…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T16:50:06+00:00",
    "fontes": [
     {
@@ -7678,6 +8207,7 @@
    "resumo": "Especialistas das Organizações das Nações Unidas (ONU) assinaram uma carta em que apontam restrições à liberdade de expressão em plataformas como Instagram, Facebook e WhatsApp…",
    "secao": "B",
    "n_veiculos": 1,
+   "relevancia": 4,
    "mais_recente": "2026-10-21T16:47:00-03:00",
    "fontes": [
     {
@@ -7694,6 +8224,7 @@
    "resumo": "\"We have had significant constructive engagement with the FAA.\"",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T16:46:19+00:00",
    "fontes": [
     {
@@ -7710,6 +8241,7 @@
    "resumo": "TSE pede parecer do MP Eleitoral sobre medidas adotadas pela Meta Especialistas independentes da ONU cobraram nesta quarta-feira (21) que a Meta (dona do Facebook, WhatsApp e…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 4,
    "mais_recente": "2026-10-21T16:22:55+00:00",
    "fontes": [
     {
@@ -7726,6 +8258,7 @@
    "resumo": "Resultados de novos exames mostram que o câncer diagnosticado no papa Leão 14 era localizado e, retirado com cirurgia, não exige tratamentos adicionais, afirmou boletim médico…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T16:17:00-03:00",
    "fontes": [
     {
@@ -7742,6 +8275,7 @@
    "resumo": "Durante uma das últimas reuniões com Karoline Leavitt , então secretária de imprensa da Casa Branca, o presidente Donald Trump lhe apresentou uma ideia. Disse a ela que retirasse…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T16:08:00-03:00",
    "fontes": [
     {
@@ -7758,6 +8292,7 @@
    "resumo": "iPhone Duo Reprodução A Apple começa a vender o iPhone Duo, seu primeiro celular dobrável, na próxima sexta (23) em todo o mundo, incluindo o Brasil. O aparelho é o mais caro da…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T15:57:39+00:00",
    "fontes": [
     {
@@ -7774,6 +8309,7 @@
    "resumo": "DHS and ICE have failed to adhere to even the minimal transparency standards set by the Trump administration on AI use. The post DHS’s AI Inventory Reveals the Limits of Federal…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T15:22:38+00:00",
    "fontes": [
     {
@@ -7790,6 +8326,7 @@
    "resumo": "OpenEvidence is booming despite questions about accuracy and ads.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T15:14:07+00:00",
    "fontes": [
     {
@@ -7806,6 +8343,7 @@
    "resumo": "Scientists monitoring the southern right whale population at Península Valdés, in Argentina’s Chubut province, have recorded since July an unusual number of deaths among calves…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T14:44:00+00:00",
    "fontes": [
     {
@@ -7822,6 +8360,7 @@
    "resumo": "O Ministério da Fazenda anunciou nesta quarta-feira (21) medidas para assegurar a aplicação da imunidade tributária prevista na Constituição nas importações para projetos de…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T14:41:00-03:00",
    "fontes": [
     {
@@ -7838,6 +8377,7 @@
    "resumo": "Argentine President Javier Milei on Wednesday called Spanish Prime Minister Pedro Sánchez an “unpresentable dictator”, “corrupt” and “authoritarian”, and urged Spaniards to “kick…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T14:31:00+00:00",
    "fontes": [
     {
@@ -7854,6 +8394,7 @@
    "resumo": "Some 20 million Brazilian families begin receiving this week a 15% increase in the Bolsa Família social programme, the centrepiece of a broad package of aid, subsidies and tax…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T14:21:00+00:00",
    "fontes": [
     {
@@ -7870,6 +8411,7 @@
    "resumo": "As preocupações que levaram a OpenAI, do ChatGPT, a abandonar lançamento de novo sistema de IA Andrej Ivanov/AFP via Getty Images A OpenAI informou que dois de seus agentes de…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 2,
    "mais_recente": "2026-10-21T14:09:41+00:00",
    "fontes": [
     {
@@ -7886,6 +8428,7 @@
    "resumo": "O Procon Paulistano, órgão vinculado à Secretaria de Justiça da prefeitura de São Paulo, multou a concessionária de energia Enel em R$ 11,4 milhões por problemas no fornecimento…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T13:43:00-03:00",
    "fontes": [
     {
@@ -7902,6 +8445,7 @@
    "resumo": "Foi sancionado nesta quarta-feira (21) o Projeto de Lei Complementar (PLP) nº 186/2026, que prevê o perdão de dívidas de microempreendedores individuais (MEIs) com a União e…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T13:33:00-03:00",
    "fontes": [
     {
@@ -7918,6 +8462,7 @@
    "resumo": "Musk, Spacex e Tesla REUTERS/Evan Vucci e REUTERS/Dado Ruvic/Ilustração Elon Musk afirmou, na terça-feira (20), que uma possível fusão entre a SpaceX e a Tesla seria “uma boa…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T13:30:23+00:00",
    "fontes": [
     {
@@ -7934,6 +8479,7 @@
    "resumo": "Satellites detected 9,045 fire hotspots in the Brazilian Amazon in the first half of October, 62% more than in the same period last year, amid a drought aggravated by El Niño. The…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T13:29:00+00:00",
    "fontes": [
     {
@@ -7950,6 +8496,7 @@
    "resumo": "The Conservative leader, Kemi Badenoch, thanked the prime minister for backing Jackdaw after the Tories approved it in 2022. But Burnham said he made a decision on something the…",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T13:27:41+00:00",
    "fontes": [
     {
@@ -7966,6 +8513,7 @@
    "resumo": "A Times reporter and editors discuss the challenges of sifting through what’s real and what’s not in pursuit of the news.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T13:21:54+00:00",
    "fontes": [
     {
@@ -7982,6 +8530,7 @@
    "resumo": "Yield on 10-year government bonds passes 5% amid failure to pass budget and fallout from violent street protests France’s borrowing costs have climbed above 5% for the first time…",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T13:17:32+00:00",
    "fontes": [
     {
@@ -7998,6 +8547,7 @@
    "resumo": "The ruling upholding the conviction of a Russian mercenary leader opens new avenues for the prosecution of Russian irregular forces. The post Finland’s Prosecution of Russian…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-21T13:02:15+00:00",
    "fontes": [
     {
@@ -8014,6 +8564,7 @@
    "resumo": "The Copernicus Atmosphere Monitoring Service (CAMS) (*) has found that the 2026 Antarctic ozone hole reached a significant size threshold slightly earlier than average, aligned…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T13:01:00+00:00",
    "fontes": [
     {
@@ -8030,6 +8581,7 @@
    "resumo": "Elenco da série musical ‘Glee’, que ganhará uma nova versão no Disney+ e no Hulu. Reprodução/Redes sociais A série Glee ganhará um reboot no Disney+ e no Hulu, segundo a revista…",
    "secao": "I",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T12:59:44+00:00",
    "fontes": [
     {
@@ -8046,6 +8598,7 @@
    "resumo": "Há dois anos, Megan sofre com dores intensas e não consegue ficar com o corpo ereto por causa do uso de cetamina.",
    "secao": "X",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T12:33:30+00:00",
    "fontes": [
     {
@@ -8062,6 +8615,7 @@
    "resumo": "O presidente dos EUA, Donald Trump, e o fundador e CEO da SpaceX e da xAI, Elon Musk, falam com jornalistas na entrada da Casa Branca após um almoço com líderes do setor de…",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T12:05:37+00:00",
    "fontes": [
     {
@@ -8078,6 +8632,7 @@
    "resumo": "Mike Flanagan's re-imagining of Stephen King's classic is well worth watching.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T11:19:12+00:00",
    "fontes": [
     {
@@ -8094,6 +8649,7 @@
    "resumo": "Prime Minister Andy Burnham announced a campaign against listening to music or videos without headphones on public transportation. We asked London commuters to weigh in.",
    "secao": "F",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T11:01:21+00:00",
    "fontes": [
     {
@@ -8110,6 +8666,7 @@
    "resumo": "O governo federal abriu crédito extraordinário no valor de R$ 6,49 bilhões para financiar pessoas físicas e empresas exportadoras de bens e serviços que fazem parte do Plano…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 1,
    "mais_recente": "2026-10-21T10:36:00-03:00",
    "fontes": [
     {
@@ -8126,6 +8683,7 @@
    "resumo": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN’s Special Political and Decolonization Fourth Committee. \"The United Kingdom has no…",
    "secao": "D",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T10:15:00+00:00",
    "fontes": [
     {
@@ -8142,6 +8700,7 @@
    "resumo": "Lorenzo Salgado Araujo was a house framer before he was killed by ICE agents. Countless other Latino builders in Texas live in fear of a similar fate Every morning long before…",
    "secao": "E",
    "n_veiculos": 1,
+   "relevancia": 3,
    "mais_recente": "2026-10-21T10:00:02+00:00",
    "fontes": [
     {
@@ -8158,6 +8717,7 @@
    "resumo": "At a gathering in Texas, near where floods killed 136 people last year, survivors are united on the need for urgent action It may be a club none of its members actually want to be…",
    "secao": "H",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T10:00:02+00:00",
    "fontes": [
     {
@@ -8174,6 +8734,7 @@
    "resumo": "A Caixa Econômica Federal paga nesta quarta-feira (20) a parcela de outubro do Bolsa Família aos beneficiários com Número de Inscrição Social (NIS) de final 3 a 0. Neste mês, 19,3…",
    "secao": "C",
    "n_veiculos": 1,
+   "relevancia": 0,
    "mais_recente": "2026-10-21T07:28:00-03:00",
    "fontes": [
     {
