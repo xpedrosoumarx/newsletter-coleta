@@ -5,6 +5,10 @@ on:
     # 08:30 UTC = 05:30 em Brasília. A rotina do Claude lê o resultado às 06:20.
     - cron: "30 8 * * *"
   workflow_dispatch: {}
+  # Roda também quando o coletor ou a lista de feeds mudam (serve de teste).
+  push:
+    branches: [main]
+    paths: ["coletar.py", "feeds.json", ".github/workflows/coleta.yml"]
 
 permissions:
   contents: write
