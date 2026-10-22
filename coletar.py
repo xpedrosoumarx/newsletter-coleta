@@ -151,6 +151,16 @@ def tokens(titulo):
     return {w for w in re.findall(r"[a-z0-9]+", s) if len(w) >= 3 and w not in STOP}
 
 
+def norm(txt):
+    s = unicodedata.normalize("NFKD", " " + txt.lower() + " ")
+    return "".join(ch for ch in s if not unicodedata.combining(ch))
+
+
+def relevancia(titulo, destaques):
+    t = norm(titulo)
+    return sum(1 for d in destaques if d in t)
+
+
 def similar(a, b):
     if not a or not b:
         return False
@@ -222,7 +232,7 @@ def hora(d):
 
 
 def fmt_num(v):
-    s = f"{v:,.2f}" if abs(v) >= 100 else f"{v:,.4f}"
+    s = f"{v:,.4f}" if abs(v) < 10 else f"{v:,.2f}"
     return s.replace(",", "X").replace(".", ",").replace("X", ".")
 
 
@@ -236,6 +246,8 @@ def main():
     corte_vistos = (t0.astimezone(TZ).date() - dt.timedelta(days=DIAS_VISTOS)).isoformat()
     vistos = {u: d for u, d in vistos.items() if d >= corte_vistos}
 
+    destaques = [norm(x).strip(" ") if not x.startswith(" ") and not x.endswith(" ") else norm(x)[1:-1] for x in cfg.get("destaques", [])]
+    ignorar = [norm(x).strip() for x in cfg.get("ignorar", [])]
     status, brutos = [], []
     with cf.ThreadPoolExecutor(max_workers=12) as ex:
         for f, itens, erro in ex.map(coletar_feed, cfg["feeds"]):
@@ -246,6 +258,8 @@ def main():
                 if i["u"] in vistos and vistos[i["u"]] != hoje:
                     continue
                 if not i["d"] and i["u"] in vistos:
+                    continue
+                if any(x in norm(i["t"]) for x in ignorar):
                     continue
                 brutos.append({**i, "src": f["src"], "org": org_de(f["src"]), "sec": f["sec"]})
                 novos += 1
@@ -285,6 +299,7 @@ def main():
             "resumo": limpar(principal["r"], 260 if len(orgs) > 1 else 180),
             "secao": sec,
             "n_veiculos": len(orgs),
+            "relevancia": relevancia(" ".join(x["t"] for x in its), destaques),
             "mais_recente": max(datas).isoformat() if datas else None,
             "fontes": [{"veiculo": x["src"], "titulo": x["t"], "url": x["u"],
                         "data": x["d"].isoformat() if x["d"] else None} for x in its],
@@ -332,8 +347,17 @@ def main():
     for chave, nome in SECOES.items():
         multi = [g for g in saida if g["secao"] == chave and g["n_veiculos"] > 1]
         unicas = [g for g in saida if g["secao"] == chave and g["n_veiculos"] == 1]
-        unicas.sort(key=lambda g: g["mais_recente"] or "", reverse=True)
-        grupo = multi + unicas[:MAX_UNICAS_POR_SECAO]
+        unicas.sort(key=lambda g: (g["relevancia"] > 0, g["relevancia"], g["mais_recente"] or ""), reverse=True)
+        por_veiculo, escolhidas = {}, []
+        for g in unicas:
+            v = g["fontes"][0]["veiculo"]
+            if por_veiculo.get(v, 0) >= 6:
+                continue
+            por_veiculo[v] = por_veiculo.get(v, 0) + 1
+            escolhidas.append(g)
+            if len(escolhidas) >= MAX_UNICAS_POR_SECAO:
+                break
+        grupo = multi + escolhidas
         if not grupo:
             continue
         L.append(f"## {chave} · {nome}")
