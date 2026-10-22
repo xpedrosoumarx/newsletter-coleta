@@ -1,60 +1,285 @@
 {
-  "_sobre": "Lista de feeds lidos pelo coletor. sec = editoria sugerida (B política, C economia BR, D geopolítica, E mercados globais, F tecnologia, G esportes, H ciência/saúde/ambiente, I cultura, X geral). max = itens por feed.",
-  "feeds": [
-    {"src": "Agência Brasil", "sec": "X", "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"},
-    {"src": "Agência Brasil Política", "sec": "B", "url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml"},
-    {"src": "Agência Brasil Economia", "sec": "C", "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"},
-    {"src": "G1", "sec": "X", "url": "https://g1.globo.com/rss/g1/"},
-    {"src": "G1 Política", "sec": "B", "url": "https://g1.globo.com/rss/g1/politica/"},
-    {"src": "G1 Economia", "sec": "C", "url": "https://g1.globo.com/rss/g1/economia/"},
-    {"src": "G1 Mundo", "sec": "D", "url": "https://g1.globo.com/rss/g1/mundo/"},
-    {"src": "G1 Tecnologia", "sec": "F", "url": "https://g1.globo.com/rss/g1/tecnologia/"},
-    {"src": "G1 Ciência e Saúde", "sec": "H", "url": "https://g1.globo.com/rss/g1/ciencia-e-saude/"},
-    {"src": "G1 Pop & Arte", "sec": "I", "url": "https://g1.globo.com/rss/g1/pop-arte/"},
-    {"src": "ge", "sec": "G", "url": "https://ge.globo.com/rss/ge/"},
-    {"src": "BBC News Brasil", "sec": "X", "url": "https://feeds.bbci.co.uk/portuguese/rss.xml"},
-    {"src": "Folha Em cima da hora", "sec": "X", "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"},
-    {"src": "Folha Poder", "sec": "B", "url": "https://feeds.folha.uol.com.br/poder/rss091.xml"},
-    {"src": "Folha Mercado", "sec": "C", "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml"},
-    {"src": "Folha Mundo", "sec": "D", "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml"},
-    {"src": "Poder360", "sec": "B", "url": "https://www.poder360.com.br/feed/"},
-    {"src": "CNN Brasil", "sec": "X", "url": "https://www.cnnbrasil.com.br/feed/"},
-    {"src": "InfoMoney", "sec": "C", "url": "https://www.infomoney.com.br/feed/"},
-    {"src": "Agência Senado", "sec": "B", "url": "https://www12.senado.leg.br/noticias/rss"},
-    {"src": "Agência Câmara", "sec": "B", "url": "https://www.camara.leg.br/noticias/rss/ultimas-noticias"},
-    {"src": "Conjur", "sec": "B", "url": "https://www.conjur.com.br/rss.xml"},
-    {"src": "BBC World", "sec": "D", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
-    {"src": "BBC Business", "sec": "E", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
-    {"src": "BBC Technology", "sec": "F", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
-    {"src": "BBC Science", "sec": "H", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
-    {"src": "The Guardian World", "sec": "D", "url": "https://www.theguardian.com/world/rss"},
-    {"src": "The Guardian Business", "sec": "E", "url": "https://www.theguardian.com/business/rss"},
-    {"src": "The Guardian Environment", "sec": "H", "url": "https://www.theguardian.com/environment/rss"},
-    {"src": "NYT World", "sec": "D", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"},
-    {"src": "NYT Business", "sec": "E", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"},
-    {"src": "NYT Technology", "sec": "F", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"},
-    {"src": "Al Jazeera", "sec": "D", "url": "https://www.aljazeera.com/xml/rss/all.xml"},
-    {"src": "France 24", "sec": "D", "url": "https://www.france24.com/en/rss"},
-    {"src": "DW", "sec": "D", "url": "https://rss.dw.com/rdf/rss-en-all"},
-    {"src": "Just Security", "sec": "D", "url": "https://www.justsecurity.org/feed/"},
-    {"src": "MercoPress", "sec": "D", "url": "https://en.mercopress.com/rss"},
-    {"src": "AllAfrica", "sec": "D", "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"},
-    {"src": "South China Morning Post", "sec": "D", "url": "https://www.scmp.com/rss/91/feed"},
-    {"src": "CNBC", "sec": "E", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"},
-    {"src": "The Verge", "sec": "F", "url": "https://www.theverge.com/rss/index.xml"},
-    {"src": "Ars Technica", "sec": "F", "url": "https://feeds.arstechnica.com/arstechnica/index"},
-    {"src": "Nature", "sec": "H", "url": "https://www.nature.com/nature.rss"},
-    {"src": "ESPN Futebol", "sec": "G", "url": "https://www.espn.com/espn/rss/soccer/news"},
-    {"src": "Fórmula 1", "sec": "G", "url": "https://www.formula1.com/en/latest/all.xml"}
-  ],
-  "mercado": [
-    {"nome": "Dólar PTAX (venda)", "tipo": "bcb", "serie": 1, "fonte": "Banco Central (SGS)"},
-    {"nome": "Selic meta (% a.a.)", "tipo": "bcb", "serie": 432, "fonte": "Banco Central (SGS)"},
-    {"nome": "Ibovespa", "tipo": "yahoo", "simbolo": "^BVSP", "fonte": "Yahoo Finance (não oficial)"},
-    {"nome": "S&P 500", "tipo": "yahoo", "simbolo": "^GSPC", "fonte": "Yahoo Finance (não oficial)"},
-    {"nome": "Nasdaq", "tipo": "yahoo", "simbolo": "^IXIC", "fonte": "Yahoo Finance (não oficial)"},
-    {"nome": "Petróleo Brent (US$)", "tipo": "yahoo", "simbolo": "BZ=F", "fonte": "Yahoo Finance (não oficial)"},
-    {"nome": "Ouro (US$/oz)", "tipo": "yahoo", "simbolo": "GC=F", "fonte": "Yahoo Finance (não oficial)"},
-    {"nome": "Dólar/Real (mercado)", "tipo": "yahoo", "simbolo": "BRL=X", "fonte": "Yahoo Finance (não oficial)"}
-  ]
+ "_sobre": "Lista de feeds lidos pelo coletor. sec = editoria sugerida (B política, C economia BR, D geopolítica, E mercados globais, F tecnologia, G esportes, H ciência/saúde/ambiente, I cultura, X geral). max = itens por feed.",
+ "feeds": [
+  {
+   "src": "Agência Brasil",
+   "sec": "X",
+   "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"
+  },
+  {
+   "src": "Agência Brasil Política",
+   "sec": "B",
+   "url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml"
+  },
+  {
+   "src": "Agência Brasil Economia",
+   "sec": "C",
+   "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+  },
+  {
+   "src": "G1",
+   "sec": "X",
+   "url": "https://g1.globo.com/rss/g1/"
+  },
+  {
+   "src": "G1 Política",
+   "sec": "B",
+   "url": "https://g1.globo.com/rss/g1/politica/"
+  },
+  {
+   "src": "G1 Economia",
+   "sec": "C",
+   "url": "https://g1.globo.com/rss/g1/economia/"
+  },
+  {
+   "src": "G1 Mundo",
+   "sec": "D",
+   "url": "https://g1.globo.com/rss/g1/mundo/"
+  },
+  {
+   "src": "G1 Tecnologia",
+   "sec": "F",
+   "url": "https://g1.globo.com/rss/g1/tecnologia/"
+  },
+  {
+   "src": "G1 Ciência e Saúde",
+   "sec": "H",
+   "url": "https://g1.globo.com/rss/g1/ciencia-e-saude/"
+  },
+  {
+   "src": "G1 Pop & Arte",
+   "sec": "I",
+   "url": "https://g1.globo.com/rss/g1/pop-arte/"
+  },
+  {
+   "src": "ge",
+   "sec": "G",
+   "url": "https://ge.globo.com/rss/ge/"
+  },
+  {
+   "src": "BBC News Brasil",
+   "sec": "X",
+   "url": "https://feeds.bbci.co.uk/portuguese/rss.xml"
+  },
+  {
+   "src": "Folha Em cima da hora",
+   "sec": "X",
+   "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"
+  },
+  {
+   "src": "Folha Poder",
+   "sec": "B",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml"
+  },
+  {
+   "src": "Folha Mercado",
+   "sec": "C",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml"
+  },
+  {
+   "src": "Folha Mundo",
+   "sec": "D",
+   "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml"
+  },
+  {
+   "src": "Poder360",
+   "sec": "B",
+   "url": "https://www.poder360.com.br/feed/"
+  },
+  {
+   "src": "CNN Brasil",
+   "sec": "X",
+   "url": "https://www.cnnbrasil.com.br/feed/"
+  },
+  {
+   "src": "InfoMoney",
+   "sec": "C",
+   "url": "https://www.infomoney.com.br/feed/"
+  },
+  {
+   "src": "Agência Senado",
+   "sec": "B",
+   "url": "https://www12.senado.leg.br/noticias/rss"
+  },
+  {
+   "src": "Agência Câmara",
+   "sec": "B",
+   "url": "https://www.camara.leg.br/noticias/rss/ultimas-noticias"
+  },
+  {
+   "src": "Conjur",
+   "sec": "B",
+   "url": "https://www.conjur.com.br/rss.xml"
+  },
+  {
+   "src": "BBC World",
+   "sec": "D",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+   "src": "BBC Business",
+   "sec": "E",
+   "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+  },
+  {
+   "src": "BBC Technology",
+   "sec": "F",
+   "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+  },
+  {
+   "src": "BBC Science",
+   "sec": "H",
+   "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+  },
+  {
+   "src": "The Guardian World",
+   "sec": "D",
+   "url": "https://www.theguardian.com/world/rss"
+  },
+  {
+   "src": "The Guardian Business",
+   "sec": "E",
+   "url": "https://www.theguardian.com/business/rss"
+  },
+  {
+   "src": "The Guardian Environment",
+   "sec": "H",
+   "url": "https://www.theguardian.com/environment/rss"
+  },
+  {
+   "src": "NYT World",
+   "sec": "D",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+  },
+  {
+   "src": "NYT Business",
+   "sec": "E",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+  },
+  {
+   "src": "NYT Technology",
+   "sec": "F",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+  },
+  {
+   "src": "Al Jazeera",
+   "sec": "D",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+   "src": "France 24",
+   "sec": "D",
+   "url": "https://www.france24.com/en/rss"
+  },
+  {
+   "src": "DW",
+   "sec": "D",
+   "url": "https://rss.dw.com/rdf/rss-en-all"
+  },
+  {
+   "src": "Just Security",
+   "sec": "D",
+   "url": "https://www.justsecurity.org/feed/"
+  },
+  {
+   "src": "MercoPress",
+   "sec": "D",
+   "url": "https://en.mercopress.com/rss"
+  },
+  {
+   "src": "AllAfrica",
+   "sec": "D",
+   "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
+  },
+  {
+   "src": "South China Morning Post",
+   "sec": "D",
+   "url": "https://www.scmp.com/rss/91/feed"
+  },
+  {
+   "src": "CNBC",
+   "sec": "E",
+   "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+  },
+  {
+   "src": "The Verge",
+   "sec": "F",
+   "url": "https://www.theverge.com/rss/index.xml"
+  },
+  {
+   "src": "Ars Technica",
+   "sec": "F",
+   "url": "https://feeds.arstechnica.com/arstechnica/index"
+  },
+  {
+   "src": "Nature",
+   "sec": "H",
+   "url": "https://www.nature.com/nature.rss"
+  },
+  {
+   "src": "Fórmula 1",
+   "sec": "G",
+   "url": "https://www.formula1.com/en/latest/all.xml"
+  },
+  {
+   "src": "Lance",
+   "sec": "G",
+   "url": "https://www.lance.com.br/feed"
+  },
+  {
+   "src": "Gazeta Esportiva",
+   "sec": "G",
+   "url": "https://www.gazetaesportiva.com/feed/"
+  }
+ ],
+ "mercado": [
+  {
+   "nome": "Dólar PTAX (venda)",
+   "tipo": "bcb",
+   "serie": 1,
+   "fonte": "Banco Central (SGS)"
+  },
+  {
+   "nome": "Selic meta (% a.a.)",
+   "tipo": "bcb",
+   "serie": 432,
+   "fonte": "Banco Central (SGS)"
+  },
+  {
+   "nome": "Ibovespa",
+   "tipo": "yahoo",
+   "simbolo": "^BVSP",
+   "fonte": "Yahoo Finance (não oficial)"
+  },
+  {
+   "nome": "S&P 500",
+   "tipo": "yahoo",
+   "simbolo": "^GSPC",
+   "fonte": "Yahoo Finance (não oficial)"
+  },
+  {
+   "nome": "Nasdaq",
+   "tipo": "yahoo",
+   "simbolo": "^IXIC",
+   "fonte": "Yahoo Finance (não oficial)"
+  },
+  {
+   "nome": "Petróleo Brent (US$)",
+   "tipo": "yahoo",
+   "simbolo": "BZ=F",
+   "fonte": "Yahoo Finance (não oficial)"
+  },
+  {
+   "nome": "Ouro (US$/oz)",
+   "tipo": "yahoo",
+   "simbolo": "GC=F",
+   "fonte": "Yahoo Finance (não oficial)"
+  },
+  {
+   "nome": "Dólar/Real (mercado)",
+   "tipo": "yahoo",
+   "simbolo": "BRL=X",
+   "fonte": "Yahoo Finance (não oficial)"
+  }
+ ]
 }

@@ -11,6 +11,7 @@ Só usa a biblioteca padrão do Python. Não usa inteligência artificial.
 import concurrent.futures as cf
 import datetime as dt
 import email.utils
+import hashlib
 import html
 import json
 import os
@@ -26,8 +27,8 @@ DATA = os.path.join(BASE, "data")
 STATE = os.path.join(BASE, "state")
 TZ = ZoneInfo("America/Sao_Paulo")
 JANELA_HORAS = int(os.environ.get("JANELA_HORAS", "30"))
-MAX_POR_FEED = int(os.environ.get("MAX_POR_FEED", "25"))
-MAX_POR_SECAO = int(os.environ.get("MAX_POR_SECAO", "45"))
+MAX_POR_FEED = int(os.environ.get("MAX_POR_FEED", "15"))
+MAX_UNICAS_POR_SECAO = int(os.environ.get("MAX_UNICAS_POR_SECAO", "22"))
 DIAS_DADOS = 30
 DIAS_VISTOS = 10
 UA = "Mozilla/5.0 (compatible; newsletter-coleta/1.0; +https://github.com/)"
@@ -49,6 +50,7 @@ a o os as um uma uns umas de do da dos das no na nos nas em por para pra com sem
 seu sua seus suas mais menos ja nao sim apos ate entre como quando onde diz dizem afirma sera foi sao esta
 estao ser ter tem vai vao ha the of to in on for and or a an is are was were be by with from at as its it
 this that after over amid says said new will has have not but into than out up about more
+hoje vivo nesta neste dia ano anos live news
 """.split())
 
 
@@ -154,7 +156,7 @@ def similar(a, b):
         return False
     inter = len(a & b)
     jac = inter / len(a | b)
-    return jac >= 0.5 or (inter >= 4 and jac >= 0.3)
+    return jac >= 0.45 or (inter >= 3 and jac >= 0.28)
 
 
 def coletar_feed(f):
@@ -167,8 +169,10 @@ def coletar_feed(f):
 
 
 def bcb(serie):
-    url = f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{serie}/dados/ultimos/5?formato=json"
-    rows = json.loads(baixar(url))
+    url = f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{serie}/dados/ultimos/20?formato=json"
+    hoje = dt.datetime.now(TZ).date()
+    rows = [r for r in json.loads(baixar(url))
+            if dt.datetime.strptime(r["data"], "%d/%m/%Y").date() <= hoje]
     ult, ant = rows[-1], (rows[-2] if len(rows) > 1 else None)
     v = float(ult["valor"])
     va = float(ant["valor"]) if ant else None
@@ -276,6 +280,7 @@ def main():
         principal = max(its, key=lambda x: len(limpar(x["r"])))
         datas = [x["d"] for x in its if x["d"]]
         saida.append({
+            "id": "s" + hashlib.sha1(its[0]["u"].encode()).hexdigest()[:6],
             "titulo": its[0]["t"],
             "resumo": limpar(principal["r"], 260 if len(orgs) > 1 else 180),
             "secao": sec,
@@ -303,16 +308,18 @@ def main():
     gravar(os.path.join(DATA, "latest.json"), completo)
     gravar(os.path.join(STATE, "vistos.json"), vistos)
 
-    # Resumo compacto para a rotina do Claude (texto é mais econômico que JSON).
+    # Resumo compacto para a rotina do Claude. Texto custa menos tokens que JSON,
+    # e os links ficam em links.tsv, consultados só para as histórias escolhidas.
     L = [f"# Coleta {meta['gerado_em_brt']} (BRT) · data {hoje}",
          f"Janela: últimas {JANELA_HORAS}h · feeds {ok}/{len(status)} · {len(brutos)} itens · {len(saida)} histórias.",
-         "Formato: [nº de veículos] título (horário BRT) | resumo | veículo: link. Itens já coletados em dias anteriores foram removidos.",
+         "Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).",
+         "Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.",
          ""]
     falhas = [s["src"] for s in status if not s["ok"]]
     if falhas:
         L.append("Feeds com falha hoje: " + ", ".join(falhas))
         L.append("")
-    L.append("## Mercado (último fechamento disponível)")
+    L.append("## Mercado (último valor disponível no momento da coleta)")
     for m in mercado:
         if "erro" in m:
             L.append(f"- {m['nome']}: indisponível ({m['fonte']})")
@@ -320,19 +327,32 @@ def main():
             var = f", {m['var_pct']:+.2f}% vs {m['data_anterior']}".replace(".", ",") if "var_pct" in m else ""
             L.append(f"- {m['nome']}: {fmt_num(m['valor'])} em {m['data']}{var} ({m['fonte']})")
     L.append("")
+    links = ["id\tveiculo\turl"]
+    incluidas = 0
     for chave, nome in SECOES.items():
-        grupo = [g for g in saida if g["secao"] == chave][:MAX_POR_SECAO]
+        multi = [g for g in saida if g["secao"] == chave and g["n_veiculos"] > 1]
+        unicas = [g for g in saida if g["secao"] == chave and g["n_veiculos"] == 1]
+        unicas.sort(key=lambda g: g["mais_recente"] or "", reverse=True)
+        grupo = multi + unicas[:MAX_UNICAS_POR_SECAO]
         if not grupo:
             continue
         L.append(f"## {chave} · {nome}")
         for g in grupo:
             quando = hora(dt.datetime.fromisoformat(g["mais_recente"])) if g["mais_recente"] else "sem data"
-            fontes = " ; ".join(f"{f['veiculo']}: {f['url']}" for f in g["fontes"][:4])
-            resumo = f" | {g['resumo']}" if g["resumo"] and g["resumo"] != g["titulo"] else ""
-            L.append(f"- [{g['n_veiculos']}] {g['titulo']} ({quando}){resumo} | {fontes}")
+            veics = ", ".join(dict.fromkeys(f["veiculo"] for f in g["fontes"]))
+            if g["n_veiculos"] > 1 and g["resumo"] and g["resumo"] != g["titulo"]:
+                L.append(f"- {g['id']} [{g['n_veiculos']}] {g['titulo']} ({quando}) | {g['resumo']} | {veics}")
+            else:
+                L.append(f"- {g['id']} [{g['n_veiculos']}] {g['titulo']} ({quando}) | {veics}")
+            for f in g["fontes"][:5]:
+                links.append(f"{g['id']}\t{f['veiculo']}\t{f['url']}")
+            incluidas += 1
         L.append("")
+    L.append(f"({incluidas} de {len(saida)} histórias listadas; as demais estão em data/latest.json.)")
     with open(os.path.join(DATA, "latest.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(L))
+    with open(os.path.join(DATA, "links.tsv"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(links) + "\n")
 
     # Limpa coletas antigas.
     corte = (t0.astimezone(TZ).date() - dt.timedelta(days=DIAS_DADOS)).isoformat()
