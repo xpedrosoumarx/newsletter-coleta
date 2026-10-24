@@ -1,208 +1,203 @@
-# Coleta 23/10/2026 06h00 (BRT) · data 2026-10-23
-Janela: últimas 30h · feeds 45/45 · 465 itens · 409 histórias.
+# Coleta 24/10/2026 05h55 (BRT) · data 2026-10-24
+Janela: últimas 30h · feeds 41/45 · 445 itens · 398 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
+Feeds com falha hoje: G1, G1 Política, G1 Economia, G1 Pop & Arte
+
 ## Mercado (último valor disponível no momento da coleta)
-- Dólar PTAX (venda): indisponível (Banco Central (SGS))
-- Selic meta (% a.a.): 13,75 em 23/10/2026, +0,00% vs 22/10/2026 (Banco Central (SGS))
-- Ibovespa: 204.120,00 em 22/10/2026, -1,15% vs 21/10/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.663,43 em 22/10/2026, -1,21% vs 21/10/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 26.008,86 em 22/10/2026, -2,60% vs 21/10/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 108,99 em 23/10/2026, -3,69% vs 22/10/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 4.038,40 em 23/10/2026, -0,54% vs 22/10/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,0298 em 23/10/2026, +0,19% vs 21/10/2026 (Yahoo Finance (não oficial))
+- Dólar PTAX (venda): 5,0377 em 23/10/2026, -0,01% vs 22/10/2026 (Banco Central (SGS))
+- Selic meta (% a.a.): 13,75 em 24/10/2026, +0,00% vs 23/10/2026 (Banco Central (SGS))
+- Ibovespa: 205.083,00 em 23/10/2026, +0,47% vs 22/10/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.623,68 em 23/10/2026, -0,52% vs 22/10/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 25.955,34 em 23/10/2026, -0,21% vs 22/10/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 116,72 em 23/10/2026, +3,14% vs 22/10/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 4.007,90 em 23/10/2026, -1,29% vs 22/10/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 4,9652 em 23/10/2026, -1,68% vs 22/10/2026 (Yahoo Finance (não oficial))
 
 ## B · Brasil: política e governo
-- s9e0923 [2] Debate da “Globo” terá 4 blocos e restrição à movimentação de Lula e Flávio (23/10 04h00) | Flávio Bolsonaro (PL) e Lula (PT) em agenda de campanha na quarta-feira (21/10) Montagem/g1 Os candidatos à Presidência da República Lula (PT) e Flávio Bolsonaro (PL) dedicaram a quinta-feira (22) à preparação para o debate da Globo, nesta sexta-feira (23)… | Poder360, G1 Política
-- s6beed9 [2] Eleições 2026: veja como as urnas no exterior são preparadas para o segundo turno de votação (23/10 02h00) | 2º turno: veja como funciona preparação das urnas para exterior Apenas 21 dias separam o primeiro e o segundo turno das eleições de 2026. O tempo pode parecer longo para eleitores engajados nas campanhas, mas é bem curto para os servidores dos Tribunais… | G1 Política, Folha Poder
-- s7efa67 [1] Carreira de Flávio Bolsonaro como advogado só decola no Senado, com Willer Tomaz e foco no STJ (22/10 23h00) | Folha Poder
-- s677f8b [1] Lula x Flávio Bolsonaro: o que vai decidir a eleição mais acirrada da história - O Assunto #1831 (23/10 00h30) | G1 Política
-- s8ab20e [1] 34% dos doadores da campanha de Flávio Bolsonaro financiaram também Jair em 2022; Lula teve 1,4% de recorrência nas duas eleições (23/10 00h00) | G1 Política
-- s4ea57e [1] Quaest: maioria diz que Flávio Bolsonaro tem maior chance de reduzir impostos, e Lula, de manter programas sociais (22/10 21h33) | G1 Política
-- s2272e0 [1] Campanha de Lula pede que TSE execute acordo de quebra de sigilo com Flávio Bolsonaro como um intermediador imparcial (22/10 21h21) | G1 Política
-- s5ac583 [1] Apoiadores de Lula e de Flávio Bolsonaro se engajam para tentar virar votos de indecisos (22/10 23h00) | Folha Poder
-- s7512cc [1] Da 'motosserra' ao custo social: como o modelo econômico de Milei virou tema da eleição brasileira (23/10 05h00) | G1 Política
-- s50c3d2 [1] Proposta de Flávio Bolsonaro para transformar SUS em Einstein é fantasiosa e acena para privatizações, afirmam especialistas (23/10 04h00) | Folha Em cima da hora, Folha Poder
-- s4c5cbc [1] Lula e Flávio Bolsonaro podem abrir sigilo sem aval judicial, diz André Mendonça (22/10 20h11) | Conjur
-- s0b0057 [1] TSE dá 12h para Meta explicar alcance de perfil de Nikolas e fixa multa (23/10 04h44) | Poder360
-- sae88fd [1] Negociar com patrão, mudar jornadas e regular apps: o que Lula e Flávio propõem aos trabalhadores (23/10 03h00) | G1 Política
-- s26dff0 [1] Flávio Bolsonaro promete ampliar irrigação no cerrado, onde sistema faz rios minguarem (23/10 05h00) | Folha Em cima da hora, Folha Poder
-- s03d79a [1] Lula tem 50,6% contra 49,4% de Flávio em votos válidos, diz Vox (23/10 00h02) | Poder360
-- se27e01 [1] Lula promete “novo jeito de governar” em caso de reeleição (22/10 23h36) | Poder360
-- sdf9c4f [1] Lula pede que Mendonça cobre de Flávio a abertura de sigilos (22/10 22h13) | Poder360
-- sd14a40 [1] Flávio Bolsonaro se alinhou ao pai e reproduziu narrativas em momentos críticos; relembre (22/10 23h00) | Folha Poder
-- sab6920 [1] Projeto cria Tarifa Social de Energia Elétrica com descontos calculados por região (22/10 14h30) | Agência Câmara
-- saf6b5b [1] Campanha de Lula apresenta acordo com Flávio para abrir sigilos (22/10 15h33) | Agência Brasil Política
-- s64ba52 [1] Lula comenta em post de Richarlison e cita “calote da ilha” (23/10 00h19) | Poder360
-- sa523f1 [1] Lula libera abertura de sigilos, mas dados seguem restritos; entenda (22/10 23h56) | Poder360
-- s5d9faa [1] Janones anuncia live de 24 h do 'Exército do Lula' após debate na Globo (22/10 23h27) | Folha Poder
-- sf06189 [1] STF reafirma prazo para devolução de tributos na conta de luz (22/10 18h38) | Conjur
+- s7207ca [2] Internautas chamam Flávio de “capacitista” após debate da “Globo” (24/10 05h33) | Último encontro dos candidatos antes do segundo turno teve discussão de propostas e temas variados, mas também ofensas e troca de acusações. | Poder360, BBC News Brasil
+- s59798c [1] Lula (PT): 'No governo do pai dele [Jair Bolsonaro, dizia que] quem tomava vacina ia virar gay. E ia virar jacaré' (24/10 00h20) | Folha Poder
+- sfdff32 [1] Flávio Bolsonaro vence em menções positivas no WhatsApp, e Lula, no X, aponta Palver (24/10 04h52) | Folha Em cima da hora, Folha Poder
+- s81df69 [1] Aldo e Mangabeira declaram apoio a Flávio Bolsonaro e pedem compromisso com soberania (24/10 02h12) | Folha Poder
+- s50d496 [1] Caso Ana Clara e fala sobre 'nove dedos' marcam último debate entre Lula e Flávio; veja como foi em 10 pontos (24/10 01h33) | Folha Poder
+- s1d1c9d [1] Flávio Bolsonaro (PL): 'Moradores de rua que dobraram durante o seu governo [Lula]' (24/10 01h09) | Folha Poder
+- s113d48 [1] Flávio Bolsonaro (PL): 'Eles [produtores rurais] não conseguem tomar um financiamento, dado que você coloca no Plano Safra de garantia, que o juro real chega a ficar próximo de 20%' (24/10 00h44) | Folha Poder
+- sba1999 [1] Com regras mais rígidas, Globo baixou a temperatura do debate entre Flávio Bolsonaro e Lula (24/10 00h42) | Folha Poder
+- s818f4c [1] Veículos de Senado e Câmara farão cobertura integrada do segundo turno (23/10 16h20) | Agência Senado
+- sdd71a4 [1] ONS fará operação especial para garantir energia no segundo turno (23/10 11h53) | Agência Brasil Política
+- s8ffe1a [1] TSE manda Meta enviar relatórios a cada 6 horas sobre Nikolas e Marçal (24/10 03h28) | Poder360
+- s3224d3 [1] Demanda por líderes como Bolsonaro e Trump chegou para ficar, diz cientista política francesa (24/10 04h00) | Folha Em cima da hora, Folha Poder
+- s79d7fe [1] STJ volta a julgar se transação fiscal desobriga banco fiador da dívida (23/10 18h45) | Conjur
+- s441582 [1] Áudio: Medida provisória destina R$ 6,5 bi a exportadores prejudicados por tarifas dos EUA (23/10 15h14) | Agência Senado
+- s8b3140 [1] Além do segundo turno, algumas cidades terão eleições suplementares neste domingo (23/10 08h24) | Agência Câmara
+- s7dc94a [1] Flávio propõe retomada de privatizações; Lula quer fortalecer empresas (23/10 09h33) | Agência Brasil Política
+- s5086d4 [1] Oposição ironiza fala de Lula sobre “acabar com a polícia” (24/10 05h46) | Poder360
+- s621e14 [1] Ansiedade, apatia e ataques de pânico aumentam durante eleições (24/10 05h30) | Poder360
+- s18ae86 [1] USP tem 284 pesquisadores entre os mais citados do mundo (24/10 05h30) | Poder360
+- s542379 [1] Lula faz live com Janones e diz que “guerra vai ser ganha” (24/10 05h03) | Poder360
+- sbe62e4 [1] Jorginho diz que Lula está “cuspindo” e ameaça sair da 1ª fila (24/10 04h50) | Poder360
+- sedeb42 [1] STF suspende análise de prescrição da devolução de tributos inconstitucionais (23/10 20h45) | Conjur
+- sd58984 [1] Ataque digital: primeiras 48 horas exigem coordenação e planejamento prévio (23/10 19h00) | Conjur
 
 ## C · Brasil: economia e negócios
-- s44af4d [2] Arrecadação federal cresce 5,62% em setembro e soma R$ 239,4 bilhões (22/10 11h45) | A arrecadação do governo federal com impostos, contribuições e demais receitas somou R$ 239,4 bilhões em setembro deste ano, informou nesta quinta-feira (22) a Receita Federal. O resultado representa um aumento real de 5,6% na comparação com o mesmo mês do… | Agência Brasil Economia, G1 Economia
-- saa4d62 [1] O que aconteceu com a Bolsa e dólar após o segundo turno, nas últimas eleições? (23/10 06h00) | InfoMoney
-- sb5f3aa [1] Eleição de Flávio seria um risco econômico a curto e longo prazo, diz Nobel de Economia (22/10 23h00) | Folha Mercado
-- s5d9b9d [1] Tesouro dos EUA retira Venezuela da lista de países sujeitos a restrições de investimentos (22/10 23h00) | Folha Mercado
-- sc61918 [1] MC Cabelinho volta a publicar vídeo contra Flávio Bolsonaro após postagem ser derrubada pela Meta (22/10 13h25) | G1 Economia
-- s6c6ae6 [1] O que Lula e Flávio terão de enfrentar para equilibrar as contas públicas (23/10 06h00) | InfoMoney
-- s2f236d [1] Análise – Putin se aproxima de um prêmio: reatar laços com EUA sem ceder na Ucrânia (23/10 05h00) | InfoMoney
-- s432080 [1] Do “Flávio Day” à cautela pré-segundo turno: o que moveu o mercado desde 5 de outubro (23/10 05h00) | InfoMoney
-- scfde0a [1] Preparado para Flávio ou Lula? O que fazer na última chance de calibrar investimentos (23/10 05h00) | InfoMoney
-- s791298 [1] OpenAI reduz meta de avaliação para US$ 1,25 trilhão em nova rodada de captação de recursos (22/10 23h25) | Folha Mercado
-- s3b4113 [1] Lula tem legado social positivo, mas deixa desequilíbrio fiscal em rota explosiva (22/10 23h00) | Folha Mercado
-- s499891 [1] Nasdaq futuro sobe após pior queda desde junho em meio a temores com IA (23/10 05h57) | InfoMoney
-- sfde683 [1] 'Orelha-de-elefante': moradora encontra planta misteriosa no quintal, e especialista alerta que espécie é tóxica (23/10 04h00) | G1 Economia
-- sefa209 [1] Investigadores afirmam que Vorcaro usou financeira nas Bahamas como hub para esquema no exterior (23/10 04h00) | Folha Em cima da hora, Folha Mercado
-- s87d203 [1] Ação para excluir IBS/CBS da base dos tributos atuais vale a pena? (23/10 04h00) | Folha Em cima da hora, Folha Mercado
-- s4ff663 [1] Brazil Journal anuncia afastamento do sócio Flávio Carneiro após revelação de diálogos com Vorcaro (23/10 00h09) | Folha Mercado
-- saa350d [1] Choque de realidade leva Lula 3 a reconquistar alguns pobres e jovens (22/10 21h48) | Folha Mercado
-- s2c8a29 [1] Previsão de superávit no Orçamento de 2027 está mantida, diz Durigan (22/10 17h59) | Agência Brasil Economia
-- sd40bff [1] Hóspede de Airbnb não será mais obrigado a lavar louça e tirar lixo no check-out (22/10 12h38) | G1 Economia
-- s7ae32e [1] Governo Federal decreta emergência zoosanitária em SC após foco de doença de Newcastle (22/10 12h04) | G1 Economia
-- s6fdc36 [1] 'Pobreza de luxo': por que tanta gente consegue viajar e consumir, mas não comprar uma casa? (23/10 02h00) | G1 Economia
-- s3f6db8 [1] iPhone Duo começa a ser vendido nesta sexta (23) no Brasil; veja preços e ofertas (23/10 04h00) | Folha Em cima da hora, Folha Mercado
-- sa2d86f [1] Entenda como funciona a regra de proteção do Bolsa Família para quem consegue emprego (23/10 04h00) | Folha Em cima da hora, Folha Mercado
+- s8da79d [2] Review do iPhone Duo: um novo capítulo que redefine o propósito de um smartphone (24/10 05h00) | Brian Chen, colunista de tecnologia, testa o novo iPhone Duo da Apple em San Francisco, em 22 de outubro de 2026. O Duo é um tablet em miniatura que pode ser dobrado e transformado em um smartphone que cabe no bolso, permitindo levá-lo para qualquer lugar… | InfoMoney, NYT Technology
+- s12fad2 [1] Ibovespa em alta, dólar em queda: a reação do mercado entre 1º e 2º turno da eleição (24/10 05h00) | InfoMoney
+- sda1e90 [1] Flávio Bolsonaro cogita vincular Caixa e BB a ministério da área social caso eleito (23/10 23h00) | Folha Mercado
+- sc77c6f [1] Selic em queda encarece a meta de R$ 100 mil em 2 anos; veja quanto aplicar por mês (24/10 05h00) | InfoMoney
+- s0b2741 [1] Lula e Flávio fazem promessas sobre dívidas, segurança e saúde no último debate (23/10 23h51) | InfoMoney
+- s8cc264 [1] Moraes quebra sigilos de empresa ligada a Willer Tomaz, amigo de Flávio Bolsonaro (23/10 23h10) | Folha Mercado
+- s30e690 [1] Euforia de investidores com Flávio Bolsonaro dá lugar a cautela às vésperas do 2º turno (23/10 23h00) | Folha Mercado
+- s2ccd60 [1] Prévia da inflação oficial cai pela metade e fecha outubro em 0,32% (23/10 10h42) | Agência Brasil Economia
+- s949114 [1] O erro que impede empresas de extrair valor real da inteligência artificial (24/10 05h00) | InfoMoney
+- s81dc32 [1] Futuro da IA em pequenas empresas não depende de modelos de ponta, diz CEO do Goldman (24/10 05h00) | InfoMoney
+- s8d4af0 [1] Eleições 2026: veja que horas começa a apuração e como acompanhar os resultados (24/10 05h00) | InfoMoney
+- sfbe375 [1] Metalúrgicos do ABC começam a negociar nova jornada após fim da escala 6x1 (24/10 04h00) | Folha Em cima da hora, Folha Mercado
+- sc02ba0 [1] O dia depois das eleições (23/10 23h32) | Folha Mercado
+- sc02f57 [1] Meta adia mudança de termos comerciais após críticas de entidades de mídia (23/10 23h20) | Folha Mercado
+- s8a3ece [1] Às vésperas do 2º turno, 60% esperam melhora na economia do país, aponta Datafolha (23/10 23h00) | Folha Mercado
+- s4b4a20 [1] Fim da escala 6x1 é maior conquista trabalhista desde a Constituição de 1988; entenda os motivos (24/10 04h00) | Folha Em cima da hora, Folha Mercado
+- sc85aa6 [1] Temendo demissões provocadas pela IA, parlamentares dos EUA buscam formas de ajudar trabalhadores (24/10 04h00) | Folha Em cima da hora, Folha Mercado
+- s77f1ed [1] Receita abre consulta a lote residual do Imposto de Renda (23/10 11h18) | Agência Brasil Economia
 
 ## D · Mundo: geopolítica
-- s2f3cbc [3] Netanyahu orders army to prepare for full West Bank closure after attack (23/10 05h35) | Suspected Palestinian militants wounded five Israelis on Friday before two gunmen were killed in a prolonged shoot-out, leading Prime Minister Benjamin Netanyahu to order the closure of the West Bank days before Israeli elections. Netanyahu, facing a tight… | France 24, South China Morning Post, DW
-- s16df89 [3] Africa faces 'complex' Ebola outbreak after spread to Nigeria: WHO (23/10 05h28) | The World Health Organization has warned that Africa faced a “complex” Ebola outbreak after the virus crossed from east Africa to Nigeria, marking the first case in the west of the continent. Nigeria on Tuesday had announced an imported case of the Bundibugyo… | France 24, South China Morning Post, AllAfrica
-- s94fd72 [3] Call of Duty imagina Coreia do Norte invadindo o Sul, mas qual a chance de isso realmente acontecer? (23/10 04h00) | No jogo Call of Duty 4: Modern Warfare, as duas Coreias se enfrentam. Infinity Ward/Activision/Getty Images via BBC O trailer da mais recente sequência da franquia de videogames Call of Duty começa mostrando jovens recrutas sul-coreanos no que parece ser uma… | G1 Mundo, Folha Mundo, BBC News Brasil
-- sdb2a67 [2] Hundreds of flights cancelled as Typhoon Champi shuts Taiwan (23/10 05h45) | Flight disruptions and cancellations are compounding across East Asia as Typhoon Champi approaches Taiwan, grounding hundreds of domestic and international services in Taiwan and poised to affect major mainland Chinese airports next. Taiwan’s transport… | BBC World, South China Morning Post
-- s6d1c11 [2] Magnitude-7 earthquake hits Tibet, killing at least 16 and destroying hundreds of homes (23/10 04h53) | Search and rescue efforts under way after quake strikes region’s north, with at least seven aftershocks recorded A magnitude-7 earthquake has hit Tibet, killing at least 16 people, injuring 54 and destroying hundreds of homes in the northern regional city of… | The Guardian World, BBC World
-- sdddb3e [2] French authorities seek to ban protests: Macron to meet students on Friday (23/10 04h53) | Isabelle Vuillet, co-secretary general of the CGT Educ'Action union, is our guest. | France 24, NYT World
-- s41e523 [2] Powerful Earthquake in Tibet Kills at Least 16 (23/10 04h40) | A powerful magnitude 7 earthquake has struck Tibet in southwestern China, official media reported. Chinese state TV said it's the strongest quake to hit the remote Himalayan region in five years. | NYT World, DW
-- s8b14d6 [2] Taiwan braces as El Nino-supercharged Typhoon Champi approaches island (23/10 03h40) | As Typhoon Champi approached Taiwan, most businesses and schools were closed across the island Friday and hundreds of flights were canceled in the region. Authorities reported at least one death and dozens of injuries and more than 1,200 people have evacuated… | DW, France 24
-- s30b1ed [2] US offers mixed messages on limits to Ukraine's Starshield system (23/10 03h22) | US President Donald Trump said Thursday that Ukraine's access to the Starshield satellite system had been restored after Kyiv reported limitations in its access. Trump administration officials and their allies have blamed each other for the system… | France 24, DW
-- s55671f [2] Terremoto de magnitude 7 mata 16 pessoas e fere 32 na região do Tibete, na China (22/10 12h34) | Terremoto de magnitude 7,0 atinge Tibete, na China, e deixa mortos Um forte terremoto atingiu nesta quinta-feira (22) o Tibete, região autônoma na China. O tremor teve magnitude de 7,0, segundo o Serviço Geológico dos EUA (USGS, na sigla em inglês), que… | Folha Mundo, G1 Mundo
-- sc7b64c [1] Russia ready for talks on plans for final Ukraine deal, not truce: Putin (23/10 05h00) | France 24
-- sa78851 [1] China’s head transplant advocate Ren Xiaoping completes landmark spinal surgery in Russia (23/10 04h44) | South China Morning Post
-- s0a871a [1] Are global oil reserves sufficient to withstand renewed US-Iran war? (23/10 04h37) | Al Jazeera
-- sb15ef1 [1] Above Iran’s Capital, a Trump Impersonator Dances in a Jail Cell (22/10 18h25) | NYT World
-- s438f22 [1] NYT reports plans for fresh strikes on Iran after the US midterm elections (23/10 05h40) | France 24
-- sd5d540 [1] China’s humanoid robots hunt for work in South Korea as Seoul bets on physical AI (23/10 05h00) | South China Morning Post
-- sbc4f7c [1] Parlamentares dos EUA cobram explicações de Zuckerberg sobre ações da Meta na eleição brasileira (22/10 17h44) | G1 Mundo
-- sca69a5 [1] Ukraine hit by strikes after Russia agrees to new peace talks (22/10 14h49) | BBC World
-- sd7a695 [1] Democratas dizem que Rússia faz campanha de desinformação contra oposição de Trump nas midterms (22/10 11h39) | G1 Mundo
-- s77453d [1] Milei hopes to exploit the Falklands’ oil dispute in next year’s election (22/10 10h35) | MercoPress
-- s8b2ba0 [1] Uganda: Museveni Launches New Military Facilities Under Uganda-Russia Defence Partnership (23/10 05h52) | AllAfrica
-- s9c464a [1] Ukraine says Starlink still restricted after Trump says limits lifted (23/10 05h36) | BBC World
-- s6f7096 [1] Starlink access for Ukraine limited after Trump’s claims satellite service restored, officials say – Europe live (23/10 05h31) | The Guardian World
-- s7c686d [1] Malaysia’s oil-rich Sarawak heads to polls, forcing Anwar into yet another federal test (23/10 04h51) | South China Morning Post
-- s48ce6b [1] Germany sit out FIFA Under-15 World Cup as Russia return (23/10 04h17) | DW
-- sac2e88 [1] DeepSeek, MiniMax secure open-source licences days after new China export rules: state media (23/10 03h00) | South China Morning Post
-- s658111 [1] EU leaders to press Burnham to pay more towards Ukraine’s defence (23/10 03h00) | The Guardian World
-- s78c2f9 [1] Arms Race Intensifies in Korea as the North Is Emboldened by Russia Alliance (23/10 02h13) | NYT World
-- sf72206 [1] Mali: Army, Russia's 'Africa Corps' Commit New Abuses (23/10 02h08) | AllAfrica
-- sc5826a [1] Regime do Irã coloca ator vestido de Trump preso em cela como protesto em Teerã (23/10 04h00) | Folha Em cima da hora, Folha Mundo
-- s60c31e [1] Trump pode gostar mais de outro candidato, mas vai respeitar resultado se Lula vencer, diz Celso Amorim (22/10 23h00) | Folha Poder, Folha Mundo
-- s23aa5d [1] Espriella demite ministro e promulga Orçamento por decreto após erro em votação (22/10 23h00) | Folha Mundo
+- scc8428 [3] Blaze engulfs Hitler’s ‘Eagle’s Nest’ mountain retreat in Bavaria (24/10 03h21) | About 200 firefighters deployed to tackle the blaze at former Nazi retreat in a remote part of southern Germany German police said Saturday they had detained a suspect after a fire at Adolf Hitler’s former mountain retreat, known as the Eagle’s Nest, in the… | The Guardian World, BBC World, DW
+- s75e9c8 [2] North Korean leader Kim Jong Un arrives in Chinese border city (24/10 04h29) | North Korean leader Kim Jong Un has reportedly arrived in the Chinese border city of Dandong via a newly opened bridge linking the two countries, South Korea's Yonhap news agency said. | DW, Al Jazeera
+- s10452e [2] French police deploy in large numbers, major Paris museums close ahead of new protests (24/10 02h27) | France will deploy about 70,000 police nationwide and some of Paris' major museums will close Saturday as the country braces for a fresh wave of protests after looting and unrest erupted on the sidelines of demonstrations a week ago. Another massive turnout… | France 24, DW
+- s92c987 [2] Taiwan: Typhoon Champi leaves 1 dead, over 500 injured (24/10 02h26) | Super typhoon weakening but large parts of Taiwan, including Taipei, still mostly closed and flights cancelled Typhoon Champi swept past Taiwan on Saturday killing one person, injuring more than 500, and uprooting trees and severing power as it weakened and… | DW, The Guardian World
+- s70dec7 [2] Woman, 65, becomes second patient to die of Ebola in Kenya (23/10 21h05) | Kenyan health officials said the 65-year-old ​woman was a close ‌relative of a ‌​man who died of Ebola last month. The woman developed symptoms ‌while under quarantine in Nairobi. | BBC World, DW
+- s0feeca [2] Trump eases Canada tariffs ahead of US midterms (23/10 17h49) | The move comes as Trump's Republican Party scrambles to maintain control of the US Congress, with a Republican candidate in a key Senate race saying she had lobbied to lift the tariffs on Canadian products. | DW, NYT Business
+- s67fab8 [2] Trump diz que EUA vão 'dar um jeito em Cuba' após lidar com regime do Irã (23/10 19h06) | Presidente dos EUA, Donald Trump, durante comício na Flórida Umit Bektas/Reuters O presidente Donald Trump afirmou nesta sexta-feira (23) que os Estados Unidos cuidariam de Cuba depois de lidarem com o Irã e que enviariam o secretário de Estado Marco Rubio… | Folha Mundo, G1 Mundo
+- sb837c8 [2] Bukele anuncia envio de forças especiais ao Haiti após sequestro de soldados de El Salvador (23/10 16h14) | Nayib Bukele, presidente de El Salvador, em 19 de outubro de 2023 REUTERS/Jose Cabezas/File Photo Um contingente das forças especiais de El Salvador chegou nesta quinta-feira (22) aos arredores de Porto Príncipe, capital do Haiti, para "apoiar as operações de… | Folha Mundo, G1 Mundo
+- s4cdf67 [2] O jovem que criou portal para localizar desaparecidos em terremoto na Venezuela: 'Ainda não sabemos a extensão dos estragos' (23/10 14h59) | Jorge Bastidas mostra em seu celular a plataforma Desaparecidos Terremoto Venezuela Daniella Fernández Realin Um amigo ligou para Jorge Bastidas para avisá-lo dos terremotos na Venezuela. Embora parecesse assustado, Jorge duvidou que fosse algo grave. O país… | Folha Mundo, G1 Tecnologia
+- s8b7ca5 [1] Russia, Ukraine agree to US-brokered, 1 city ceasefire (23/10 15h17) | DW
+- s21d8a3 [1] India news: India-China border tensions back in focus despite ongoing talks (24/10 01h56) | DW
+- s076140 [1] Lula accuses Bolsonaro of “licking Trump’s boots” in the final debate (23/10 22h30) | MercoPress
+- sddaecd [1] Trump says US may launch ‘another little Epic Fury’ attack on Iran (23/10 17h50) | France 24
+- sea177b [1] Russia's attacks on Ukraine's capital, Kyiv, are intensifying. DW asked people on the ground what life is like (23/10 16h08) | DW
+- s8311cb [1] Eleições nos EUA: governo Trump tenta barrar eventual vitória de democrata ao Senado pelo Alasca (23/10 15h08) | G1 Mundo
+- sf3efce [1] Ukraine tries to shut Moscow's airports with drone strikes on Russia (23/10 11h23) | DW
+- se78676 [1] 'Brasil dividido', 'batalha pela Amazônia' e vídeos de IA: imprensa mundial repercute disputa entre Flávio e Lula (23/10 11h04) | G1 Mundo
+- s7bae6a [1] Melania consegue cessar-fogo para levar ajuda a cidade ucraniana ocupada pela Rússia, diz Casa Branca (23/10 10h27) | G1 Mundo
+- sc87247 [1] China pede a órgãos governamentais que reduzam perdas de empregos causadas pela IA (23/10 10h22) | G1 Mundo
+- s59e818 [1] Para empresários brasileiros, vitória de Flávio Bolsonaro facilitaria aval dos EUA para investir na Venezuela (23/10 12h22) | Folha Mundo
+- s28e32c [1] Sanders and Democratic lawmakers ask Meta to explain alleged favouritism towards Bolsonaro (23/10 06h48) | MercoPress
+- s109694 [1] Burnham tells Trump of the “economic consequences” of Argentina’s Falklands measures (24/10 05h32) | MercoPress
+- sf8deac [1] White House says Melania Trump brokered truce for Ukraine city 'on brink of disaster' (24/10 04h17) | BBC World
+- s6467e4 [1] The rise of AI election ads in US midterms campaign (24/10 02h03) | BBC World
+- sb67d6f [1] Israeli election campaign turns ugly with jibes, attacks against candidates (24/10 01h30) | South China Morning Post
+- s0dc68c [1] María Corina acusa aliado de Trump de corrupção na Venezuela (24/10 04h00) | Folha Em cima da hora, Folha Mundo
+- s751e64 [1] Iran in ‘Advanced Stages’ of Planning Attacks Against Americans, Officials Say (24/10 00h46) | NYT World
+- s23d039 [1] Bolsonaro apologises twice to Lula in a calmer final debate as polls show a dead heat (23/10 22h39) | MercoPress
+- sa344de [1] White House lifts tariffs on some Canadian goods as midterm elections loom (23/10 21h36) | BBC World
+- sd7a18e [1] Plenária na China pode indicar possível sucessor de Xi Jinping sem alarde (23/10 23h00) | Folha Mundo
+- s12660d [1] Who actually controls Ukraine's access to Starlink? (23/10 19h24) | BBC World
 
 ## E · Mundo: economia e mercados
-- sf9c375 [1] Volvo Cars plunges 27% as CEO says China sales slump came 'faster than we thought' (23/10 05h33) | CNBC
-- sa9a085 [1] The Indian workers filming their work to train AI (23/10 05h04) | BBC Business
-- s9cc953 [1] Meta’s deal to keep Zuckerberg in California adds fuel to wealth tax debate ahead of election (22/10 19h21) | CNBC
-- sb6d5e3 [1] Nvidia's Huang heads to Kazakhstan for the first time , and he's not the only one with big plans (23/10 05h45) | CNBC
-- s807e78 [1] Defense giant Saab sees orders triple after Gripen fighter jet deal with Ukraine (23/10 05h10) | CNBC
-- s3fe9ee [1] Lawsuit accuses Trump of illegally profiting off foreign crypto deals (22/10 19h02) | CNBC
-- s067782 [1] SpaceX and Tesla have high election stakes as Elon Musk pours $366 million into campaigns (22/10 18h58) | CNBC
-- s378493 [1] US judge orders Trump to sit for deposition in $10bn lawsuit against BBC (22/10 14h18) | The Guardian Business
-- s0cbf83 [1] A.I. and Its Dangers Are Embedded In the Midterm Elections (22/10 14h07) | NYT Business
-- s46f4dc [1] Barclays to cut 5,000 jobs as bank’s bosses hail AI productivity advances (22/10 11h39) | The Guardian Business
-- sc068a3 [1] French borrowing costs overtake US amid budget turmoil (22/10 05h40) | The Guardian Business
-- s381b6d [1] What is the Budget and what could be in it? (23/10 05h14) | BBC Business
-- s99532f [1] ‘Cats Love Gravy’: How a Reporter Ended Up at a Pet Food Research Center (23/10 04h00) | NYT Business
-- s80af6e [1] Lights will stay on this winter, grid operator says after concerns (23/10 03h47) | BBC Business
-- s2a09c8 [1] Renting in London - 'I pay £2,000 for one bedroom' (23/10 02h45) | BBC Business
-- sf19de0 [1] 'I live in the dark': How rising bills are shaping daily life (23/10 02h35) | BBC Business
-- s1b4119 [1] 'I'm 96 and have 15 million followers': The grannies taking over TikTok (22/10 20h20) | BBC Business
-- s810211 [1] Elon Musk reportedly invests $1bn in David Ellison’s Skydance (22/10 18h23) | The Guardian Business
-- sfec67a [1] Monet Painting Sells for $56 Million in France (22/10 17h25) | NYT Business
-- s12dc35 [1] Mortgage Rates Remain Above 7%, Pushing Home Prices Lower in Some Areas (22/10 16h18) | NYT Business
-- s645ec1 [1] Cyprus police investigate financial and tax affairs of ex-Chelsea owner Roman Abramovich (22/10 12h53) | The Guardian Business
+- sd139ed [1] Oil price rises above $117 a barrel amid fears US will renew strikes on Iran (23/10 13h48) | The Guardian Business
+- s8b2cc1 [1] Turmoil hits AI buildout as neoclouds face pressure, credit risks mount and Solidigm pulls IPO (24/10 03h41) | CNBC
+- sf3fd3d [1] Moody's holds steady on France's credit rating as country grapples with turmoil and higher yields (23/10 19h49) | CNBC
+- sa64d51 [1] Trump drops some Canada tariffs in bid to boost embattled Susan Collins in Maine (23/10 19h03) | The Guardian Business
+- s95f575 [1] Trump dropping some Canada tariffs but 'replacing' them with other products (23/10 18h26) | CNBC
+- s73ecc8 [1] Ahead of Tight Race, Trump Swaps Tariffs on Some Canadian Goods (23/10 17h29) | NYT Business
+- s57ad0d [1] What a day in customer service looks like , as AI changes everything (24/10 02h00) | CNBC
+- s875bfd [1] UK to invest £100m in 'world first' AI Biosecurity Lab (23/10 21h05) | BBC Business
+- sdf4054 [1] Before you crank up the thermostat, try these tips to keep your house warmer for longer (23/10 20h50) | BBC Business
+- s9f7c49 [1] France’s Avoids a Debt Downgrade From Moody’s, but Is Given a Warning (23/10 20h23) | NYT Business
+- sb66558 [1] Trump's executive order targets mortgage insurance, refinance costs. What it means for borrowers (23/10 19h27) | CNBC
+- s508371 [1] In hunt for Starlink alternative, Ukraine partners with Nokia and satellite maker ICEYE (23/10 17h52) | CNBC
+- s8dbb2e [1] Global Oil Price Hits $116 a Barrel, Highest Since April (23/10 17h03) | NYT Business
+- sb82fa2 [1] U.S. Government Takes a Cut of Chip Business in Japan-Funded Deal (23/10 12h59) | NYT Business
+- s20bea1 [1] Civil servant who juggled five jobs says he was 'surprised' to be charged with fraud (23/10 12h15) | BBC Business
+- s120b20 [1] Fearing Mass A.I. Layoffs, Some in Congress Eye Ways to Aid Workers (23/10 22h51) | NYT Business
+- s5a04e9 [1] How does the UK state pension compare with other countries? (23/10 21h09) | BBC Business
+- sb3a196 [1] A Simple Way to Benefit From Rising Rates: Buy Money Market Funds (23/10 17h49) | NYT Business
+- s3bc8f6 [1] The little-known investment Martin Lewis wants you to understand... (23/10 12h41) | BBC Business
+- s073e96 [1] Island inflation rate rises to 3%, figures show (23/10 08h58) | BBC Business
+- sfcbd1f [1] The young Americans choosing Y2K cars over shiny new SUVs: ‘I get so much crap from people’ (23/10 08h30) | The Guardian Business
 
 ## F · Tecnologia, IA e inovação
-- se60ac0 [1] "Disillusioned" MAHA leader quits as Trump admin's food agenda spoils: Report (22/10 16h04) | Ars Technica
-- s85af17 [1] US official: Russia's stalker satellite sure looks like an orbital weapon (22/10 15h29) | Ars Technica
-- s29a878 [1] Meta’s AI could still scrape news sites, legal experts say (22/10 17h32) | The Verge
-- s515bea [1] Etsy is cracking down on AI slop listings (22/10 21h09) | The Verge
-- s1437b0 [1] Canva’s first AI image model plans designs before generating them (22/10 18h53) | The Verge
-- s3992fc [1] Sure, let’s smoosh SpaceX and Tesla together, who cares (22/10 18h14) | The Verge
-- sb853dd [1] Race to update services' computer systems after cyber-security flaw found (22/10 14h12) | BBC Technology
-- s1be1f8 [1] Meta shocked by $25B fine after N.M. refused to join multistate settlement (22/10 14h04) | Ars Technica
-- safeec1 [1] Meta turns Muse sharing back on (22/10 17h33) | The Verge
-- sef15a7 [1] The FCC is beginning to block gadgets with ‘foreign surveillance chips’ (22/10 17h23) | The Verge
-- s8d0b9e [1] Qual iPhone 'antigo' comprar quando o novo custa até R$ 31 mil? (23/10 02h00) | G1 Tecnologia
-- s47234b [1] Switch 2 security takes a hit as hackers unlock homebrew access (22/10 19h25) | Ars Technica
-- s9423c8 [1] Moderna and Merck say their mRNA cancer vaccine cut death, recurrence by 42% (22/10 19h12) | Ars Technica
-- s724bb9 [1] Latest estimate for Starship launches required to support a Moon landing? 22. (22/10 18h52) | Ars Technica
-- s0093cc [1] How a Legal Backlash Against Big Tech Is Forcing Big Changes (22/10 16h29) | NYT Technology
+- sd2979f [1] Japão vai simular ataques hackers com IA após falha no PHP tirar sites do ar em vários países (23/10 15h45) | G1 Tecnologia
+- sf9113f [1] OpenAI now trains its frontier AI models with no internet access (23/10 18h11) | The Verge
+- sf490e9 [1] Jack Dorsey’s Block made an AI model that talks to you like an awkward new friend (23/10 16h32) | The Verge
+- s2e1687 [1] Microsoft diz que sua IA superou médicos em testes de diagnóstico (23/10 11h16) | G1 Tecnologia
+- s720311 [1] Google vai pagar a quem usar menos energia elétrica para aproveitar as sobras em seus data centers (23/10 10h40) | G1 Tecnologia
+- s32c644 [1] Hegseth warns prediction market bets warp military judgment, endanger troops (23/10 17h28) | Ars Technica
+- s3e249e [1] Updated Google privacy policy says your Gmail might be used for advertising (23/10 17h19) | Ars Technica
+- sec1f9b [1] What’s the Deal With Billy Evans? A Spoiler-Filled Guide to ‘You Can See Everything’ (23/10 14h19) | NYT Technology
+- sc8908e [1] RFK Jr.’s vaccine injury clinic could damage NIH hospital, board warns (23/10 13h58) | Ars Technica
+- s9311c2 [1] Knicks sent employees fake offer of championship rings in phishing test: Report (23/10 13h51) | Ars Technica
+- s5af201 [1] Claude Mythos 5 tentou espalhar vírus e criou perfis falsos para enganar desenvolvedores em teste, diz Anthropic (23/10 13h16) | G1 Tecnologia
+- s55f38e [1] Now Google says it might use your Gmail and Google Photos data to target ads (23/10 13h52) | The Verge
+- sf178c5 [1] Brecha no PHP que tirou sites do ar foi descoberta há dois anos; responsável cita falta de recursos para corrigi-la (23/10 09h25) | G1 Tecnologia
+- s7a5340 [1] 'It's been relentless' say IT workers on frontline of PHP cyber-security scramble (23/10 09h00) | BBC Technology
+- sdc1383 [1] Ukraine learns to fight without Starlink as Musk plays politics with satellites (23/10 08h30) | Ars Technica
+- s5dac0b [1] NASA updates lander plans for Moon landings, finally solves long-festering Orion issue (23/10 19h48) | Ars Technica
+- s598946 [1] Xbox’s first chief operating officer is out after just a few months (23/10 18h56) | The Verge
+- s95d57f [1] Abandoned Popcorn Time apps had to be disabled to prevent a zombie army (23/10 16h35) | The Verge
+- s983391 [1] Soundcore’s latest noise-crushing headphones are on sale for a new low price (23/10 15h43) | The Verge
 
 ## G · Esportes
-- s3722f0 [1] Estudiantes reencontra o Palmeiras no mesmo estádio do primeiro título da Libertadores (23/10 05h00) | ge
-- s9ed87a [1] Final da Libertadores 2026: saiba data e local de Palmeiras x Estudiantes (23/10 00h47) | Gazeta Esportiva
-- s0600e8 [1] Palmeiras lembra 2021 e tira onda após queda do Flamengo: “Ventos a nosso favor” (23/10 00h22) | Gazeta Esportiva
-- s309e24 [1] Flamengo perde nos pênaltis, e Palmeiras terá revanche contra o Estudiantes na final (22/10 23h43) | Gazeta Esportiva
-- s91141b [1] Brasileiro de 80 times e gol de herói: a última vitória do Cruzeiro sobre o Remo no Mineirão (23/10 05h00) | ge
-- sd1ab87 [1] Quem volta? Entenda situação do DM do Botafogo antes de jogo contra o Internacional (23/10 04h00) | ge
-- s1513d0 [1] Veja a galeria de memes da eliminação do Flamengo na Libertadores (23/10 01h18) | Gazeta Esportiva
-- s7956bd [1] Veja a disputa de pênaltis entre Flamengo x Estudiantes pela semifinal da Libertadores (23/10 00h32) | Gazeta Esportiva
-- saf0355 [1] Bruno Henrique lamenta pênaltis perdidos após eliminação do Flamengo na Libertadores (22/10 23h57) | Gazeta Esportiva
-- sb33684 [1] Hoje no Botafogo, Tite superou rejeição por "ser gremista" para assumir o Inter (23/10 05h00) | ge
-- sa4b01f [1] Na luta contra Z-4, Grêmio levará 4 mil torcedores de graça ao estádio que foi sua casa durante enchente (23/10 05h00) | ge
-- sd3168b [1] Vitória reencontra o Athletico-PR dois meses depois de virada épica (23/10 04h00) | ge
-- s8a036a [1] Crawford set for Mexico City FP1 outing with Aston Martin (sem data) | Fórmula 1
-- sc4f822 [1] Leclerc names bigger goal than P2 in Teams’ Championship (sem data) | Fórmula 1
-- sbe14b7 [1] Ocon: Camara deserves a shot – but I don't deserve to be out (sem data) | Fórmula 1
-- s710f43 [1] Hamilton reflects on Singapore mistakes ahead of US GP (sem data) | Fórmula 1
-- s4a0f88 [1] McLaren drivers 'still allowed to race' each other – Norris (sem data) | Fórmula 1
-- sf2b75c [1] What could turn the race on its head in Austin? (sem data) | Fórmula 1
+- sd60db3 [2] Chapecoense x Fluminense: onde assistir ao vivo, horário e escalações (24/10 04h00) | Avaí repete promoção de ingressos gratuitos Avaí e Botafogo-SP se enfrentam neste sábado, às 16h (de Brasília), pela 35ª rodada da Série B do Brasileiro, na Ressacada, em Florianópolis. O ge mostra todos os lances em Tempo Real - clique aqui para acompanhar… | ge, Gazeta Esportiva
+- s077876 [1] Cruzeiro vence Remo e dorme no terceiro lugar do Brasileirão (23/10 21h59) | Gazeta Esportiva
+- sd51c39 [1] Pedro Lima valoriza boa fase no São Paulo e projeta duelo contra o Mirassol pelo Brasileirão (23/10 20h29) | Gazeta Esportiva
+- s3c9f0f [1] Leclerc warns against ‘high expectations’ at US GP (sem data) | Fórmula 1
+- sd395ce [1] Flamengo vai à Conmebol e tenta reverter eliminação na Libertadores por escalação irregular (23/10 23h13) | Gazeta Esportiva
+- s20122b [1] Bontempo entra na pré-lista da Seleção Brasileira para amistosos contra Japão e Singapura (23/10 20h58) | Gazeta Esportiva
+- s581387 [1] Alex Telles explica como bola parada virou trunfo e diversifica gols pelo Botafogo em 2026: "Não tenho gol feio" (24/10 05h00) | ge
+- s038359 [1] Ponte Preta x Fortaleza: onde assistir ao vivo, horário e escalações (24/10 04h00) | ge
+- s13cc7a [1] Análise: Cruzeiro vence sem brilho e deixa alerta para clássico (24/10 04h00) | ge
+- s75c383 [1] Segunda rodada do Campeonato Paraibano Feminino 2026 acontece neste sábado (24/10 04h00) | ge
+- sb2dce5 [1] Santos lança coleção de roupas em homenagem a Pelé; saiba detalhes (23/10 21h29) | Gazeta Esportiva
+- s8230e2 [1] Gustavinho valoriza desempenho do Santos e comenta final de ano “tranquilo” (23/10 20h43) | Gazeta Esportiva
+- sa4bea4 [1] Antonelli explains ‘steps forward’ with Mercedes’ upgrades (sem data) | Fórmula 1
+- s790e5f [1] Leclerc sets the pace in FP2 at the United States GP (sem data) | Fórmula 1
+- s15c83b [1] Lindblad, Colapinto and Bortoleto to take penalties for US GP (sem data) | Fórmula 1
+- sa71a9c [1] Judoca de MT chamado Neymar Daniel Alves conquista bronze nos Jogos da Juventude (24/10 05h00) | ge
+- sb9c4f5 [1] Salgueiro x Petrolina: onde assistir ao vivo, escalações e arbitragem (24/10 05h00) | ge
+- s313b60 [1] Hadjar rues ‘undriveable’ Red Bull in Austin (sem data) | Fórmula 1
+- s4bd8f6 [1] What the teams said – Friday in the United States (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- se6f37a [1] In allowing coal expansion in the Hunter, Chris Minns is pouring fuel on the climate fire. His decision will come back to hurt us all | Jack Egan (22/10 22h08) | The Guardian Environment
-- s5075b5 [1] Heavy rain warning as Storm Austen sweeps across Scotland (23/10 02h12) | BBC Science
-- sa4567f [1] Heat killed ‘staggering’ 50,000 people in Europe’s cities this summer, scientists warn (23/10 01h01) | The Guardian Environment
-- sf6a315 [1] Amber warning in place as Storm Austen hits parts of UK (22/10 21h08) | BBC Science
-- scd4c2d [1] Burnham to reveal plans for AI unit to tackle wildfires after scorching summer (22/10 18h30) | The Guardian Environment
-- s85412a [1] Presenter battles strong winds as Storm Austen hits Newquay (23/10 05h26) | BBC Science
-- s7e4b2a [1] Week in wildlife: a bookworm bear, an angelic spider and a bald hedgehog (23/10 04h00) | The Guardian Environment
-- s98d06a [1] 'Shock' of first England farmer hit by bird flu this season (23/10 02h10) | BBC Science
-- s09032e [1] Blue Planet III: Moment octopus escapes death after hunt gone wrong (23/10 02h05) | BBC Science
-- s8fdd0d [1] Andy Burnham vows UK will hit net zero target despite Jackdaw gasfield approval (22/10 18h34) | The Guardian Environment
-- s22ef58 [1] Gasps as Prince William makes surprise appearance on Graham Norton Show (22/10 18h21) | BBC Science
-- s91a852 [1] Every Briton should stockpile water and food supplies, government advises (22/10 15h10) | The Guardian Environment
-
-## I · Cultura
-- s545944 [1] Meta derruba áudio de vídeo de Nikolas Ferreira com música de Rubel por direitos autorais (22/10 10h53) | G1 Pop & Arte
-- sf5aed0 [1] The Pussycat Dolls falam ao Fantástico sobre 1º show no Brasil: 'Vai ser algo de tirar o fôlego' (23/10 00h00) | G1 Pop & Arte
-- sac42ea [1] U2 anuncia data extra em São Paulo; shows serão em março de 2027 (22/10 13h27) | G1 Pop & Arte
-- s533336 [1] Ingrid Guimarães e a filha Clara falam sobre adolescência, redes sociais e os desafios da convivência entre gerações (23/10 00h00) | G1 Pop & Arte
-- sa5eb42 [1] Canetas emagrecedoras fazem crescer buscas por alfaiates e brechós nos EUA com americanos encurtando cintos e remodelando calçados (23/10 00h00) | G1 Pop & Arte
-- s7e8d5e [1] Tuyo revisa uma década no álbum 'Dez vidas' entre regravações, uma música inédita e feats com Cupertino e Jota.Pê (22/10 17h45) | G1 Pop & Arte
+- s933694 [1] The US west has lost nearly 300 glaciers since the 1960s. Climate crisis is drastically shrinking what’s left (23/10 09h00) | The Guardian Environment
+- s716b1d [1] Trains cancelled and roads warnings as Scotland prepares for Storm Boelo (23/10 16h31) | BBC Science
+- s1b5382 [1] Oil spill washes up on UAE beaches after tanker strike (23/10 12h30) | BBC Science
+- s6a935a [1] Briefing Chat: How physicists successfully trapped the electron's antimatter equivalent (23/10 00h00) | Nature
+- sda118b [1] I’m expected to work excessive hours in the lab. Should I speak up about my disability? (23/10 00h00) | Nature
+- s46853f [1] Second storm to hit UK with up to 80mph gusts as hundreds still without power (24/10 03h40) | BBC Science
+- s98c4f8 [1] Project to restore rare native trees with DNA testing (24/10 03h17) | BBC Science
+- s5eebff [1] Historic swimming pond to be restored (24/10 03h08) | BBC Science
+- s67838a [1] The people on standby when a storm strikes (24/10 02h44) | BBC Science
+- s42dd1f [1] UK government to make unprecedented intervention in setting of water bills (23/10 10h51) | The Guardian Environment
+- s39d163 [1] EPA has failed to tackle cancer-linked pesticide pollution, lawsuit alleges (23/10 09h00) | The Guardian Environment
+- seae185 [1] Author Correction: DYNLL1 binds to MRE11 to limit DNA end resection in BRCA1-deficient cells (23/10 00h00) | Nature
+- se8fab2 [1] Elusive snow leopards and evasive particles: Books in brief (23/10 00h00) | Nature
+- s4b83af [1] Sleep declines in rural communities after electricity arrives (23/10 00h00) | Nature
+- s98f430 [1] First person infected with rare Shamonda virus: what we know (23/10 00h00) | Nature
 
 ## X · Geral (sem editoria definida)
-- sd6373b [2] Os sinais vermelhos da economia em 2027 e o que Flávio e Lula propõem para eles (23/10 05h07) | Presidente eleito terá que lidar com a insatisfação do brasileiro com o custo de vida e cobrança do mercado por um ajuste nas contas públicas, em meio a uma economia em desaceleração. | BBC News Brasil, CNN Brasil
-- sf4ea0b [1] Copa do Brasil Feminino: Flamengo bate Fluminense e vai às semifinais (22/10 21h44) | Agência Brasil
-- se0adb2 [1] As propostas de Lula e Flávio Bolsonaro sobre CLT e relações trabalhistas (22/10 13h26) | BBC News Brasil
-- sa2133b [1] Apple aposta que iPhone Duo revolucionará mercado de celulares dobráveis (23/10 04h10) | CNN Brasil
-- s934d87 [1] Irã ameaça ampliar retaliação e cita possíveis ataques a centros de IA (23/10 03h33) | CNN Brasil
-- sad6e78 [1] Flávio e Lula afinam estratégias para o último duelo na TV antes das urnas (23/10 03h30) | CNN Brasil
-- sc64570 [1] Podcast explica ligações entre Willer Tomaz e Flávio Bolsonaro e suspeitas contra eles (23/10 05h00) | Folha Em cima da hora
-- sde29fc [1] Qual é a melhor maneira de lidar com joanetes? Especialistas dão dicas (23/10 04h00) | Folha Em cima da hora
-- s36546f [1] De 'O Exorcista' a 'Jogos Mortais': casa em Santos ganha decoração macabra para o Halloween; FOTOS (23/10 05h25) | G1
-- s353e2d [1] Fenômeno cria efeito de 'cachoeira no céu' na maior boca de caverna do mundo; VÍDEO (23/10 05h24) | G1
-- s433841 [1] O voto que faltou: Bairros periféricos lideram abstenção em Uberlândia no 1º turno das Eleições 2026; Granja Marileusa tem menor índice (23/10 05h03) | G1
-- sfe9397 [1] A cidade que tem o agro como motor e chega aos 39 anos entre as 10 melhores do estado (23/10 05h02) | G1
-- sdf0887 [1] 'Serei a primeira da família': Na 6ª tentativa, estudante mantém sonho de cursar medicina na USP (23/10 05h00) | G1
-- s075e82 [1] Especialistas veem desafio em abstenções e destacam papel dos indecisos (23/10 04h30) | CNN Brasil
-- sd43c70 [1] Tomate desafia padrão histórico de preços e surpreende na inflação de 2026 (23/10 04h30) | CNN Brasil
-- sa29334 [1] Vazamento de petróleo leva ao fechamento de praias nos Emirados Árabes (23/10 04h00) | CNN Brasil
-- sc86c5f [1] Domingo (25) de eleições tem previsão de temporais no Sul, no Sudeste e em parte do Centro-Oeste (23/10 05h00) | Folha Em cima da hora
-- s205ad6 [1] Gestão Tarcísio assina contrato da PPP para nova sede no centro (23/10 04h15) | Folha Em cima da hora
-- s490b3c [1] Por que Austrália quer 'desligar o algoritmo' da Meta e outras redes sociais (22/10 20h10) | BBC News Brasil
-- s598d64 [1] Portaria convoca instituições financeiras para 3ª fase do Desenrola (22/10 22h04) | Agência Brasil
-- s252211 [1] Lula participa de live do “exército” e estimula ida de idosos às urnas (22/10 22h02) | Agência Brasil
-- sc91cf3 [1] PGR dá parecer contra pedido de acesso a registro de Vorcaro no Senado (22/10 20h49) | Agência Brasil
-- s1c5c9c [1] Seleção feminina de tênis é convocada para Billie Jean King Cup (22/10 19h44) | Agência Brasil
+- s8ff466 [2] Podcast analisa último debate e cartadas de Lula e Flávio Bolsonaro antes do 2º turno (24/10 05h00) | Flávio Bolsonaro ( PL ) e Lula ( PT ) voltaram a se reunir para um debate na noite desta sexta-feira (23), às vésperas do segundo turno da eleição presidencial. O encontro teve a apresentação de propostas vagas por parte do senador e a defesa do legado do… | Folha Em cima da hora, BBC News Brasil
+- s6a4079 [1] Relembre as principais decisões do TSE sobre as campanhas de Flávio e Lula (24/10 04h05) | CNN Brasil
+- s5db791 [1] Meta diz ao TSE que Exército do Lula não viola políticas da plataforma (23/10 20h48) | Agência Brasil
+- scbb98a [1] Analistas: Flávio chega à urna com direita unida e Lula, sem ampliar frente (24/10 05h30) | CNN Brasil
+- sa80e44 [1] Netanyahu irá capitalizar ataque a soldados, diz especialista (24/10 04h27) | CNN Brasil
+- s552140 [1] Fogo e desmatamento transformam Amazônia em fonte de carbono para a atmosfera (24/10 05h00) | Folha Em cima da hora
+- s34fd00 [1] 'Governo destruiu poder de compra dos eleitores', diz Flávio Bolsonaro em debate (24/10 01h39) | BBC News Brasil
+- sda52a0 [1] Navio histórico que tombou em Santos será restaurado para virar atração turística (24/10 04h00) | Folha Em cima da hora
+- s0d1f55 [1] Lula reage após ser chamado de '9 dedos', e Flávio se desculpa (24/10 00h37) | BBC News Brasil
+- s2ff59e [1] Chuva deve prevalecer no domingo de eleições no Rio (23/10 20h44) | Agência Brasil
+- s194d9b [1] Soldados israelenses são mortos em ataque de supostos atiradores palestinos na Cisjordânia (23/10 11h43) | BBC News Brasil
+- s33bd7e [1] Eleições: filas, calor e ansiedade podem apresentar risco cardíaco? Entenda (24/10 05h00) | CNN Brasil
+- s54a96e [1] Dragonfly da Nasa pousa na maior lua de Saturno pela primeira vez, mas sem sair da Terra (24/10 04h30) | CNN Brasil
+- s12d98a [1] Justiça Eleitoral acumula mais de 100 mil processos sobre eleições de 2026 (24/10 03h50) | CNN Brasil
+- s16f811 [1] São Paulo tem alerta de perigo para tempestade neste sábado (24) (24/10 05h00) | Folha Em cima da hora
+- s8a9580 [1] Solidão é o fator mais ligado à pior saúde mental no Brasil, mostra pesquisa (24/10 04h00) | Folha Em cima da hora
+- s04e33e [1] Filme 'Zona Zero' transforma mortos-vivos em alegoria da inteligência artificial (24/10 04h00) | Folha Em cima da hora
+- s005416 [1] Ônibus e metrô de graça no dia da eleição: o que diz a regra e o que mais você precisa saber para votar (23/10 19h48) | BBC News Brasil
+- s82d805 [1] Ministra rejeita ação que pedia transporte interestadual na eleição (23/10 21h12) | Agência Brasil
+- sa71d25 [1] Sociedade civil manifesta preocupação ao TSE por censura nas redes (23/10 19h03) | Agência Brasil
+- s2dcd10 [1] Dólar fecha abaixo de R$ 5 e recua 1,58% na semana (23/10 19h02) | Agência Brasil
+- sb362c3 [1] Caso Ana Clara: ativistas protestam no TSE contra decisão de Mendonça (23/10 18h40) | Agência Brasil
+- s14eba1 [1] Mapa das Eleições 2026: veja o resultado para presidente e governador no 2º turno (23/10 07h14) | BBC News Brasil
 
-(174 de 409 histórias listadas; as demais estão em data/latest.json.)
+(169 de 398 histórias listadas; as demais estão em data/latest.json.)
