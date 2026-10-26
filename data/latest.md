@@ -1,179 +1,190 @@
-# Coleta 25/10/2026 05h55 (BRT) · data 2026-10-25
-Janela: últimas 30h · feeds 41/45 · 357 itens · 309 histórias.
+# Coleta 26/10/2026 06h09 (BRT) · data 2026-10-26
+Janela: últimas 30h · feeds 40/45 · 395 itens · 336 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
-Feeds com falha hoje: G1 Tecnologia, G1 Ciência e Saúde, G1 Pop & Arte, Conjur
+Feeds com falha hoje: G1 Política, G1 Tecnologia, G1 Ciência e Saúde, G1 Pop & Arte, Conjur
 
 ## Mercado (último valor disponível no momento da coleta)
 - Dólar PTAX (venda): 5,0377 em 23/10/2026, -0,01% vs 22/10/2026 (Banco Central (SGS))
-- Selic meta (% a.a.): 13,75 em 25/10/2026, +0,00% vs 24/10/2026 (Banco Central (SGS))
+- Selic meta (% a.a.): 13,75 em 26/10/2026, +0,00% vs 25/10/2026 (Banco Central (SGS))
 - Ibovespa: 205.083,00 em 23/10/2026, +0,47% vs 22/10/2026 (Yahoo Finance (não oficial))
 - S&P 500: 7.623,68 em 23/10/2026, -0,52% vs 22/10/2026 (Yahoo Finance (não oficial))
 - Nasdaq: 25.955,34 em 23/10/2026, -0,21% vs 22/10/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 111,70 em 23/10/2026, -1,30% vs 22/10/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 4.007,90 em 23/10/2026, -1,29% vs 22/10/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 4,9964 em 24/10/2026, -1,06% vs 22/10/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 109,84 em 26/10/2026, -5,89% vs 23/10/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 4.030,70 em 26/10/2026, +0,57% vs 23/10/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 4,9931 em 26/10/2026, -1,12% vs 22/10/2026 (Yahoo Finance (não oficial))
 
 ## B · Brasil: política e governo
-- s5b6bcc [2] Eleições 2026: saiba até que horas você pode votar no 2º turno (25/10 05h50) | Urna eletrônica TSE Os brasileiros vão às urnas neste domingo (25) para escolher o próximo presidente da República. A disputa entre Luiz Inácio Lula da Silva (PT) e Flávio Bolsonaro (PL) marca o segundo turno das Eleições 2026. Mas, afinal, que horas sai o… | Poder360, G1 Política
-- sd5fe52 [1] Eleições 2026: qual é a ordem de votação no segundo turno? (25/10 00h00) | G1 Política
-- scb6b90 [1] Disputa judicial entre Lula e Flávio Bolsonaro vai se arrastar para depois das eleições; entenda (25/10 00h00) | G1 Política
-- s37238b [1] Eleição mais acirrada desde a redemocratização opõe Flávio Bolsonaro a Lula com 158 milhões aptos a votar (25/10 00h02) | Folha Em cima da hora, Folha Poder
-- s87e0c2 [1] Lula tenta virada inédita após prometer benesses e acirrar discurso contra Flávio Bolsonaro (24/10 23h00) | Folha Poder
-- saf2249 [1] Investimento em ativos fixos na China cai 7,2% com crise imobiliária (25/10 05h32) | Poder360
-- s9443a2 [1] Votação no exterior: Lula vence Flávio Bolsonaro na Nova Zelândia e na Coreia do Sul; acompanhe (25/10 00h00) | G1 Política
-- s714174 [1] Eleições 2026: Roupa, celular, números dos candidatos – o que pode e o que não pode no dia da eleição (25/10 00h00) | G1 Política
-- s342470 [1] Flávio faz live com Gusttavo Lima e Rodolffo na véspera da eleição (25/10 05h30) | Poder360
-- s5dbfbd [1] Tracking mostra Lula com 50,6% e Flávio com 49,4%, diz Fonteles (25/10 05h18) | Poder360
-- s536b2f [1] Ao menos 19 cidades do Brasil tiveram atos pró-Flávio no sábado (25/10 05h13) | Poder360
-- s64da1f [1] Leia o que se sabe sobre a proposta de Flávio para dívidas (25/10 05h00) | Poder360
-- sc7d7ec [1] Lei Seca nas Eleições 2026: quais estados proíbem a venda de bebidas alcoólicas no segundo turno? (25/10 00h00) | G1 Política
-- sd643ec [1] Flávio Bolsonaro tenta driblar suspeitas para chegar ao Planalto e livrar o pai (24/10 23h00) | Folha Poder
-- s9d5a96 [1] Economia, STF, Congresso e ruas: conheça os desafios do próximo presidente (24/10 23h00) | Folha Poder
-- s077c72 [1] Redução de ministérios tem como foco gestão e não reduzir despesa, diz assessor econômico de Flávio (24/10 23h00) | Folha Poder
-- sc41917 [1] Confira quais locais de votação foram alterados neste 2º turno no estado de SP (25/10 00h00) | G1 Política
-- sa3f520 [1] Lula fala a apoiadores em frente a sua casa em SP: 'Vocês são mais do que os partidos políticos' (24/10 23h44) | Folha Em cima da hora, Folha Poder
-- sac726b [1] Disputas estaduais têm direita ancorada em Flávio e lulistas buscando centro no 2º turno (24/10 23h00) | Folha Poder
-- s678165 [1] Brasil que dá certo une formação e pesquisa científica (24/10 23h00) | Folha Poder
-- s9c0baf [1] Trabalhador tem direito de sair do serviço para votar; confira a lei (24/10 14h30) | Agência Brasil Política
-- sdb09c1 [1] Eleições 2026: saiba o que caracteriza o crime de boca de urna (24/10 12h28) | Agência Brasil Política
-- s8ce1f7 [1] Confira a agenda dos presidenciáveis neste sábado (24) (24/10 10h42) | Agência Brasil Política
+- sd77ffb [2] Veja os planos do presidente Lula para infraestrutura em seu quarto mandato (26/10 04h30) | O presidente Luiz Inácio Lula da Silva (PT) venceu o segundo turno das eleições, disputado neste domingo (25), e foi reeleito para o quarto mandato à frente do Palácio do Planalto. A posse será no dia 5 de janeiro de 2027. Lula foi considerado reeleito pelo… | CNN Brasil, Agência Senado
+- s81960c [2] Veja as principais promessas de campanha de Lula (PT), reeleito presidente (26/10 04h00) | Luiz Inácio Lula da Silva, 80 anos, foi reeleito neste domingo (25) para seu quarto mandato à Presidência da República pelo Partido dos Trabalhadores (PT). Com mais de 98,2% das urnas apuradas, Lula obteve 51,75% dos votos válidos, o equivalente a 64.060.863… | Folha Em cima da hora, Folha Poder, Agência Brasil Política, Folha Mercado
+- s539f73 [2] Presidente do TSE confirma reeleição de Lula e faz balanço do pleito (25/10 23h31) | O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, confirmou na noite deste domingo (25) a reeleição do presidente Luiz Inácio Lula da Silva para o mandato de 2027 a 2030. Em entrevista na sede do TSE, ele registrou que ligou… | Agência Senado, Agência Brasil
+- sdd4986 [1] Podcast: a vitória de Lula em virada inédita e outros ineditismos desta eleição (26/10 05h00) | Folha Em cima da hora, Folha Poder
+- sbb4e2e [1] Lula avança sobre Flávio em 97% dos municípios brasileiros e vira em 211 (26/10 04h02) | Folha Em cima da hora, Folha Poder
+- s602993 [1] TSE desmente Flávio Bolsonaro e diz que não retirou fiscais do PL de sala-cofre (26/10 02h01) | Folha Poder
+- s7f2f63 [1] Vitória de Lula é afirmação contra tentações autocráticas, diz Celso de Mello, ex-ministro do STF (26/10 01h12) | Folha Poder
+- s9da37e [1] Áudio: No TSE, presidentes de Senado e Câmara reconhecem papel da Justiça Eleitoral (25/10 17h01) | Agência Senado
+- scbf581 [1] Compare os desempenhos de Lula e Flávio/Jair em 2022 e 2026 (26/10 05h05) | Poder360
+- s186dda [1] Tarcísio fez projeção errada do resultado da eleição; veja vídeo (26/10 04h52) | Poder360
+- sebe98b [1] Joice Hasselmann ironiza Flávio por querer anular eleição (26/10 04h50) | Poder360
+- sebf1b8 [1] Lula vence em 13 Estados no 2º turno; Flávio, nos outros 13 e no DF (26/10 04h15) | Poder360
+- sb6798e [1] Filho de Trump compartilha post que chama Lula de “próximo Maduro” (26/10 04h12) | Poder360
+- s0629e8 [1] "O povo é soberano e fez a sua escolha", diz Motta ao parabenizar Lula pela reeleição (26/10 00h07) | Agência Câmara
+- s8db8e9 [1] Passadas as eleições, Congresso atuará pela pacificação, afirma Davi Alcolumbre (25/10 23h15) | Agência Senado
+- s22c425 [1] Quarto mandato de Lula deve manter ministros e resgatar aliados (26/10 01h55) | Folha Poder
+- s0affba [1] Ricardo Nunes diz ser difícil entender reviravolta na vitória de Lula (26/10 01h06) | Folha Poder
+- s2c5039 [1] Tarcísio vira nome natural da direita, e governadores do Nordeste despontam no PT para 2030 (26/10 00h50) | Folha Poder
+- s7cc0eb [1] Lula vence em 13 estados, com virada histórica em Minas e avanço no Rio de Janeiro (26/10 00h40) | Folha Poder
+- sa236cd [1] Maioria de oposição no Congresso será desafio para governo Lula, dizem analistas (25/10 21h27) | Agência Câmara
+- s749057 [1] Confira os eleitos no segundo turno para governador em cinco estados e no Distrito Federal (25/10 21h17) | Agência Câmara
+- s924005 [1] Fim da eleição define composição do Senado em 2027, com 13 partidos (25/10 21h15) | Agência Senado
+- sf7ca72 [1] Presidente do TSE afirma que a decisão de prorrogar a votação exigiu medidas extraordinárias (25/10 22h42) | Agência Câmara
+- sb00033 [1] Motta defende o diálogo e diz que Lula tem a oportunidade de conciliar o país (25/10 22h30) | Agência Câmara
+- sdfff31 [1] Definidos governadores em 5 estados e no DF; eleito no AM, Omar deixa Senado (25/10 22h04) | Agência Senado
 
 ## C · Brasil: economia e negócios
-- s0ef77b [2] Ações no TSE devem prolongar disputa entre Lula e Flávio Bolsonaro com ares de 'terceiro turno' (24/10 23h00) | (Foto: Ricardo Stuckert / PR e Adriano Machado / Reuters) " data-large-file="https://www.infomoney.com.br/wp-content/uploads/2026/08/eleicoes2026-pesquisa-lula-flavio-01.jpg?fit=1120%2C720&quality=70&strip=all" />Senador venceu o primeiro turno por 2,2… | Folha Poder, InfoMoney
-- s6c7f20 [2] Votar no 2º turno das eleições vale como prova de vida do INSS; entenda (24/10 15h09) | Voto nas eleições de 2026 vale como prova de vida automática para o INSS Ir às urnas no segundo turno das eleições, no domingo (25), pode servir como prova de vida para aposentados, pensionistas e beneficiários de programas assistenciais do Instituto Nacional… | Folha Mercado, G1 Economia
-- s760169 [1] Foco de Lula e Flávio Bolsonaro nas eleições, MEI exigirá ajustes para afastar bomba para a Previdência (24/10 23h00) | Folha Mercado
-- sf44924 [1] Executivos brasileiros trocam o Vale do Silício pela China atrás de inovação (24/10 23h00) | Folha Mercado
-- sbb62bc [1] Promessas de Lula e Flávio às vésperas do 2º turno ampliam risco de colapso fiscal do Brasil (24/10 23h00) | Folha Mercado
-- s9e35a7 [1] Lula e Flávio Bolsonaro escolherão chefe da Fazenda sob cenário de desconfiança (24/10 23h00) | Folha Mercado
-- s05217d [1] Donald Trump reduzirá tarifas sobre produtos canadenses após pressão de republicanos (24/10 18h02) | Folha Mercado
-- s941843 [1] Quem paga a conta? Economistas analisam promessas de Lula e Flávio diante de Orçamento apertado (24/10 06h50) | G1 Economia
-- s2a1e80 [1] As propostas de Lula e Flávio Bolsonaro sobre CLT e relações trabalhistas (24/10 02h00) | G1 Economia
-- s1d2d43 [1] Quanto gastaram Lula e Flávio na campanha até o 2º turno? (24/10 21h30) | InfoMoney
-- s708891 [1] Quem vence o 1º turno sempre ganha o 2º? O histórico que desafia Lula e Flávio (24/10 21h30) | InfoMoney
-- sad4f31 [1] Pesquisas de 2022 apontavam vitória mais ampla de Lula; veja o resultado nas urnas (24/10 21h30) | InfoMoney
-- sc46666 [1] São Paulo empata com Mirassol e mantém jejum como visitante (24/10 18h39) | Folha Mercado
-- s473cf1 [1] Para entender como a IA vai transformar o trabalho, olhe para o passado (25/10 05h00) | InfoMoney
-- s6ab477 [1] +Milionária hoje, concurso 401: confira o resultado sorteado neste sábado (24) (24/10 22h00) | InfoMoney
-- sd9f01a [1] Eleições 2026: veja como estão as disputas pelos governos no 2º turno (24/10 21h30) | InfoMoney
-- sff82cb [1] Mercado de voos 'low cost' encolhe ainda mais no Brasil após saída da Flybondi (24/10 23h00) | Folha Em cima da hora, Folha Mercado
-- s30eb94 [1] O ajuste ainda é uma escolha (24/10 23h00) | Folha Poder, Folha Mercado
+- s949ca0 [1] Real cai 10% no mercado futuro ante dólar após reeleição de Lula (26/10 05h51) | InfoMoney
+- s369374 [1] PIB cresceu, desemprego caiu, mas juros e dívidas pesaram: veja o balanço da economia de Lula 3 (26/10 00h00) | G1 Economia
+- s7c2a6d [1] Após reeleição de Lula, fundo de ações brasileiras despenca 19% nos EUA e antecipa reação do mercado (25/10 21h43) | G1 Economia
+- sbc763e [1] ETF do Brasil no exterior EWZ cai 26% no pre-market com reeleição de Lula (26/10 05h39) | InfoMoney
+- s1fecfb [1] Tesouro Direto se prepara para forte alta nas taxas e suspensões após vitória de Lula (26/10 05h12) | InfoMoney
+- s2401f3 [1] Do ajuste fiscal à desaceleração da atividade, Lula enfrentará desafios na economia (26/10 06h00) | Folha Em cima da hora, Folha Mercado
+- s4b685a [1] Fim da eleição destrava agenda da reforma tributária, e alíquota será conhecida nesta semana (26/10 04h00) | Folha Mercado
+- s1f9ae9 [1] Em discurso de vitória, Lula agradece à juventude e critica big techs e Flávio (25/10 23h09) | InfoMoney
+- sb20a08 [1] Eleições 2026: Lula é eleito presidente do Brasil; veja o resultado nos estados (25/10 23h08) | InfoMoney
+- s73875a [1] Economistas, CEOs e líderes setoriais cobram ajuste fiscal e previsibilidade no 4º mandato de Lula (25/10 23h23) | Folha Mercado
+- s5eb119 [1] Dez ações concentram mais da metade do Ibovespa; veja o que isso significa para o investidor (25/10 23h00) | Folha Mercado
+- sd45d07 [1] Conta da 'babaquice' fiscal terá de ser paga pelo próprio Lula (25/10 21h49) | Folha Mercado
+- se81d3a [1] Febraban cumprimenta Lula pela reeleição (25/10 21h29) | Folha Mercado
+- s130c7c [1] Dow Jones Futuro sobe em semana de balanços de big techs e decisões de juros (26/10 05h37) | InfoMoney
+- s560424 [1] O que Lula pode mudar nas leis trabalhistas em seu quarto governo? (26/10 04h00) | Folha Em cima da hora, Folha Mercado
+- s546ba2 [1] O que Lula promete para o seu bolso? Veja as propostas para trabalhadores, aposentados e empresários (26/10 00h00) | G1 Economia
+- s49c5fe [1] Veja como investir em empresas como SpaceX e Nvidia a partir de R$ 50 (25/10 23h00) | Folha Mercado
+- s527abc [1] Eleições 2026: Anac diz não ter identificado anormalidades na programação de voos comerciais (25/10 17h58) | G1 Economia
+- s0899c4 [1] INSS inicia pagamento de benefícios de outubro; veja calendário (26/10 00h00) | G1 Economia
 
 ## D · Mundo: geopolítica
-- s39d858 [3] Israel to close occupied West Bank crossings as Hebron lockdown continues (25/10 04h20) | Israel said on Sunday all land crossings with the West Bank will be closed on the day of next week’s election, as it pledged a harder line on militancy after Palestinian gunmen killed two soldiers in the territory. The announcement came a day after Israeli… | Al Jazeera, South China Morning Post, BBC World
-- s1c3110 [3] Trump hails tariffs for new US$4.2 billion Audi plant in Georgia (25/10 01h44) | President Donald Trump defended his decision to wield tariffs during a campaign rally in Georgia, saying they have made the US richer, as he announced that Volkswagen agreed to build a new US$4.2 billion Audi plant in the state. “Think of that. 200,000 cars a… | South China Morning Post, DW, NYT Business
-- s17bbb9 [2] Brazilians vote in presidential election runoff pitting leftist Lula against far-right Bolsonaro (25/10 05h00) | Incumbent president lost in first round to senator and son of convicted ex-president Brazilians are going to the polls on Sunday in a highly unpredictable runoff in which the leftist president, Luiz Inácio Lula da Silva , is attempting an unprecedented… | The Guardian World, France 24
-- se086d7 [2] Photos: Clashes erupt in France during protests over rising living costs (25/10 04h28) | 🇫🇷 The Ministry of the Interior estimates at least 410,000 people rallied across France for Saturday’s protests against the high cost of living, including 110,000 in Paris. Meanwhile, reported nearly 800,000 demonstrators and 250,000 in the capital. The… | Al Jazeera, France 24
-- s71f214 [2] Serbia holds parliamentary election as populist leader Vucic faces student movement (25/10 04h14) | Serbia votes on Sunday in what is set to be its most contested parliamentary election in more than 14 years, as a student-led movement seeks to oust the party of populist leader Aleksandar Vucic. The vote comes after nearly two years of student-led protests… | France 24, DW
-- sa03f62 [2] Brazil chooses between Lula and Bolsonaro in its tightest runoff in recent history (25/10 04h02) | Nearly 160 million Brazilians are called to vote on Sunday in the presidential runoff, in which President Luiz Inácio Lula da Silva, 80, seeks a fourth term against Senator Flávio Bolsonaro, 45, son of former president Jair Bolsonaro. The two arrive level… | MercoPress, BBC World
-- s7e5515 [2] New York Archdiocese agrees to pay $800m to 1,300 sexual abuse survivors (25/10 00h57) | Around 1,300 survivors agreed to the $800 million payout from the Catholic Church, marking one of the largest clergy abuse settlements in the US. | Al Jazeera, DW
-- sfe55c7 [2] Quase mil pessoas são presas após confrontos em mais um dia de protestos em massa na França (24/10 21h20) | Principais cidades da França têm mais um dia de protestos O governo da França anunciou que prendeu quase mil pessoas pessoas em todo o país até o início da tarde deste sábado (24), em meio a uma grande operação para conter a violência nos protestos que foram… | BBC News Brasil, G1 Mundo
-- sbed4b0 [2] Como a imprensa internacional repercutiu o último debate entre Flávio Bolsonaro e Lula (24/10 11h47) | Flávio Bolsonaro e Lula no estúdio do debate desta sexta-feira (23) Globo/Manoella Mello O último debate antes do segundo turno das eleições presidenciais do Brasil, entre o senador Flávio Bolsonaro (PL) e o presidente Luiz Inácio Lula da Silva (PT)… | G1 Mundo, BBC News Brasil
-- s271d0a [1] Bulgaria holds presidential elections amid divisions over Ukraine war (25/10 04h19) | DW
-- s952299 [1] ‘Gaza’s suffering has become campaign fodder’: Palestinians fear the worst from Israel election (25/10 03h00) | The Guardian World
-- s564b78 [1] Bots, deepfakes and surveillance: Israel’s election goes to war online (25/10 02h27) | Al Jazeera
-- s6f3808 [1] Iranians Face Anxious Wait as Threat of Attack Looms (25/10 02h14) | NYT World
-- s7be494 [1] Ucrânia ataca fábrica petroquímica um dia após ofensiva com míssil matar três no centro da Rússia (24/10 09h37) | Folha Mundo
-- sa6444a [1] Filipinos split on Marcos’ South China Sea handling amid row over Jing Quan’s remarks (25/10 05h00) | South China Morning Post
-- s1954a2 [1] Israeli elections: What are the possible outcomes? (25/10 04h10) | Al Jazeera
-- s5141ff [1] Elections cannot produce change in Israel (25/10 03h54) | Al Jazeera
-- sc6bb48 [1] Who Israel elects matters, and not just for Israelis (25/10 03h41) | Al Jazeera
-- s0ba8d9 [1] What’s next for Hong Kong developers in mainland China? (25/10 03h00) | South China Morning Post
-- sf1c692 [1] Election posters, mass tourism and property: Israel’s footprint in Cyprus (25/10 02h33) | Al Jazeera
-- s04a182 [1] Will China’s 4 peace principles for tackling African conflicts work? (25/10 01h00) | South China Morning Post
-- s462bd9 [1] As Brazil Prepares for Election Runoff, a Town Offers Clues to Bolsonaro’s Rise (24/10 23h46) | NYT World
-- scc88b6 [1] Obama attacks Trump as he campaigns for Democrats ahead of midterm elections (24/10 23h27) | BBC World
-- sd6ed41 [1] Kim Jong-un Makes First Visit to China in Over a Year (24/10 22h14) | NYT World
-- sd63c44 [1] Kim Jong-un encerra visita à China em gesto de aproximação com Pequim (24/10 20h40) | G1 Mundo
-- sb3bfe3 [1] From Russian cages to Irish sanctuary: The five-year rescue journey of Bu and Tyapa (24/10 20h02) | BBC World
-- s5c1b93 [1] Who are the candidates in Brazil's presidential election? (24/10 19h08) | BBC World
-- sac100b [1] Irã tem planos avançados para atacar americanos, dizem autoridades do governo de Donald Trump (24/10 13h34) | Folha Mundo
-- sdcb5c4 [1] Argentina é o país mais alinhado aos EUA, diz enviado de Trump (24/10 06h00) | Folha Mundo
-- s0882f9 [1] Trump não para de elogiar corpos masculinos em campanha para as eleições (24/10 06h00) | Folha Mundo
-- s39ad73 [1] Why Russia's arrest of Japanese journalist is the latest sign of deteriorating ties between the countries. (24/10 02h29) | DW
+- s582066 [5] Venezuela: Opposition leader Machado returns from exile, received by thousands of supporters in Caracas (26/10 06h08) | Nobel peace prize winner’s return after almost a year in exile is unlikely to please interim president Delcy Rodríguez The Venezuelan opposition leader, María Corina Machado, has announced she has returned to Venezuela almost a year after she left the country… | DW, The Guardian World, BBC World, NYT World, France 24
+- s137c71 [4] Como a imprensa internacional reagiu à reeleição de Lula (25/10 23h05) | A vitória histórica do presidente Luiz Inácio Lula da Silva (PT), reeleito neste domingo (25) para um quarto mandato , estampou a página digital de alguns dos principais jornais do planeta. Na página do jornal americano The New York Times na internet , a… | InfoMoney, Agência Brasil, BBC News Brasil, Folha Mundo
+- s81bc7b [2] Celebrations in Serbia after veteran ruler Vučić loses election to student-led protest movement (26/10 06h04) | In a seismic political shift, Serbia's longtime strongman leader Aleksandar Vucic has conceded defeat to a student-led opposition movement in the country's parliamentary elections. | BBC World, DW
+- s0c47f3 [2] Aleksandar Vucic Concedes Defeat in Serbian Election (26/10 05h51) | “It is clear that we have lost these elections,” Aleksandar Vucic said in a surprisingly early speech congratulating his opponents. | NYT World, Al Jazeera
+- s7a695e [2] Brazil runoff live updates: world leaders congratulate Lula on historic election win as Bolsonaro refuses to concede (26/10 05h40) | Leftist president Luiz Inácio Lula da Silva defeated the far-right senator and was elected president of Brazil for a fourth non-consecutive term Full report: Lula wins fourth term as Brazil’s president over Flávio Bolsonaro Live second round results The local… | The Guardian World, CNBC
+- s52961f [2] Trump makes explicit remarks about Nicki Minaj at Michigan midterm rally (26/10 05h23) | The Super Bass singer is the latest big name to campaign in Michigan, where a tight Senate race is playing out ahead of the 3 November midterms. | Al Jazeera, BBC World
+- s43a04b [2] Uganda imposes 21-day quarantine on citizens returning from DR Congo (26/10 05h18) | [Capital FM] Kampala, Uganda -- Uganda has ordered citizens returning from the Democratic Republic of the Congo (DRC) to undergo a mandatory 21-day quarantine as authorities strengthen measures to prevent the spread of Ebola amid concerns over infections… | BBC World, AllAfrica
+- sdb652c [2] China's big political meeting could see Xi 'tighten discipline' in Party (26/10 04h40) | The four-day meeting is being watched closely for clues as to the country's direction and future leadership. | BBC World, Al Jazeera
+- s4f26ed [2] What to Know About Brazil’s Election as Bolsonaro Faces Off With Lula (26/10 04h07) | Brazilian President Luiz Inacio Lula da Silva, nearly 81 years old, clinched a fourth term in a tight runoff against Flavio Bolsonaro on Sunday. The leftist leader won 51.7% of the vote, compared to 48.2% for the son of former president Jair Bolsonaro… | NYT World, France 24
+- sf8f4cd [2] Bolsonaro refuses to recognise Lula’s victory and says he will seek to annul the election (26/10 01h26) | Senator Flávio Bolsonaro announced on Sunday night that he does not recognise President Luiz Inácio Lula da Silva’s victory in Brazil’s presidential runoff and will seek to have it annulled, arguing that the extension of voting hours ordered by a Supreme… | MercoPress, France 24
+- saed458 [2] Brazilian leftist President Lula wins reelection against conservative challenger Flavio Bolsonaro (26/10 00h45) | Leftist incumbent Lula says unprecedented comeback was a ‘defeat for denialism’ as Bolsonaro refuses to accept election result Lula wins election in stunning comeback – live updates Luiz Inácio Lula da Silva , the Brazilian president, has staged a dramatic… | DW, The Guardian World
+- sa4a2a6 [2] Peru, Chile, Equador, Bolívia, Paraguai: líderes da direita parabenizam Lula, que contrariou a 'onda azul' na América Latina (26/10 00h36) | Lula é reeleito presidente do Brasil Presidentes de direita da América Latina parabenizaram neste domingo (25) Luiz Inácio Lula da Silva (PT) pela reeleição à Presidência do Brasil. Entre eles estão os presidentes do Chile, José Antonio Kast, do Paraguai… | G1 Mundo, Folha Mundo
+- s565e29 [2] Voto no exterior: veja os resultados por país e a apuração de Lula x Flávio no 2º turno das eleições 2026 (25/10 15h17) | Flávio Bolsonaro venceu Lula no Japão, nos Emirados Árabes Unidos e em Hong Kong, entre outros. Já o petista saiu na frente em países como China, Austrália e Nova Zelândia. | BBC News Brasil, Folha Mundo
+- se8bed9 [2] María Corina Machado returns to Venezuela after ten months abroad and seven failed attempts (25/10 14h08) | A líder opositora María Corina Machado voltou à Venezuela neste domingo (25), após quase um ano fora do país. Vencedora do Prêmio Nobel da Paz de 2025, ela tenta retomar o protagonismo político em meio às negociações sobre a transição política no país… | MercoPress, Folha Mundo
+- sbcda5d [1] Do Palestinians in Gaza expect anything to change after Israel’s election? (26/10 05h43) | Al Jazeera
+- sedb5e8 [1] AI chip surge lifts South Korea to record surplus, behind only China (26/10 05h39) | South China Morning Post
+- sa46dd8 [1] Lula Wins Re-election as Bolsonaro Rejects Result (26/10 04h07) | NYT World
+- s1bed74 [1] South Korea urged to guard chip profitability as China’s CXMT and YMTC gain market share (26/10 04h00) | South China Morning Post
+- sc38640 [1] Israeli Jews Across the Spectrum Face an Election of Fears (26/10 02h56) | NYT World
+- sf82239 [1] Governo da China parabeniza Lula pela vitória e fala em parceria (26/10 05h06) | Folha Em cima da hora, Folha Mundo
+- sacac6e [1] Who Is Netanyahu’s Main Opponent in Israel’s Elections? (26/10 01h14) | NYT World
+- s63cfd6 [1] Watch: How President Lula turned it around to beat Flávio Bolsonaro (25/10 23h53) | BBC World
+- sf08db9 [1] Lula reeleito: imprensa internacional repercute resultado do 2º turno da eleição no Brasil (25/10 21h20) | G1 Mundo
+- s150369 [1] Lula terá Trump como principal desafio externo e apostará em diálogo após embates na eleição (25/10 21h16) | Folha Mundo
+- s6a1047 [1] Votação no exterior: quem ganhou na Europa no 2º turno das eleições 2026? (25/10 17h22) | G1 Mundo
+- sb2e7f7 [1] Brasil pode ser próximo em 'onda MAGA' e última chance de Lula 'gigante da esquerda': como a imprensa internacional vê a eleição (25/10 15h14) | Folha Mundo
+- sc85cd8 [1] Russia to host first Olympic federation world event since Ukraine invasion (25/10 11h34) | BBC World
+- sa4dc77 [1] Brazil votes in tight runoff between leftist Lula and right-wing Flavio Bolsonaro (25/10 08h16) | DW
+- sfcb508 [1] China may well be the next big competitor for Asian migrant labour (26/10 05h30) | South China Morning Post
+- s5e3b6c [1] Kimi Antonelli wins US Grand Prix, closes in on F1 championship (26/10 05h26) | Al Jazeera
+- s42e077 [1] Could new US investment curbs complicate China’s biotech licensing surge? (26/10 05h00) | South China Morning Post
+- s4e4d6f [1] Chinese video AI models beat US rivals in visual quality, but lag on safeguards: HKU study (26/10 05h00) | South China Morning Post
+- s7e069d [1] Officials from Mecca pact states to hold talks in Iran amid regional tensions (26/10 04h33) | Al Jazeera
+- sd94dc9 [1] Israel’s election: The main issues in the words of the leading candidates (26/10 04h03) | Al Jazeera
+- s2a82dc [1] Former Japanese prime minister Yasuo Fukuda, known for seeking China ties, dies at 90 (26/10 03h37) | South China Morning Post
+- sbe4621 [1] Israel’s election: Five key things to know (26/10 02h16) | Al Jazeera
 
 ## E · Mundo: economia e mercados
-- saaae88 [2] Elon Musk Says Ukraine Violated Starlink’s Rules (25/10 05h54) | The comments came after the disruption in the country’s satellite service. Earlier, Ukraine said drones using Starshield, the Pentagon-funded service, were back to normal speeds. | NYT Technology, CNBC
-- se5663a [1] American embassies tighten security as Iran threat warnings intensify ahead of U.S. midterm elections (24/10 18h07) | CNBC
-- s72bbfd [1] Trump is pushing a massive AI buildout. His own voters are wary of what comes with it (24/10 07h59) | CNBC
-- s1241b2 [1] Nvidia's role as AI financier faces first big test as neoclouds take market hit (24/10 08h00) | CNBC
-- sfd7d15 [1] America by the numbers: How voters feel about the economy, inflation, AI and Trump (24/10 07h58) | CNBC
-- s78b224 [1] Rosebank: Life on the oil field at the centre of a political storm (25/10 04h15) | BBC Business
-- sde2ae2 [1] Heating oil costs 'more than double' ahead of winter (25/10 04h12) | BBC Business
-- s070fc8 [1] How Trump Gave the Worst Polluters a Free Pass (24/10 22h12) | NYT Business
-- sb5477f [1] Democrats, voting-rights groups challenge Trump's bid to block Alaska Senate certification (24/10 16h57) | CNBC
-- sd7bfe1 [1] AI funding fears rattle Wall Street. Here's how we're adjusting our portfolio (24/10 13h14) | CNBC
-- s0566fc [1] 5 Takeaways From Our Investigation of Trump’s Waivers for Polluters (24/10 09h50) | NYT Business
-- s2e2dd3 [1] How families are cutting the cost of Halloween as spending grows (25/10 04h09) | BBC Business
-- sf4ee74 [1] Firms 'holding back' on new jobs ahead of Budget (25/10 04h06) | BBC Business
-- s564d5b [1] Budget 2026: No more fat to trim for 'squeezed middle' (25/10 03h21) | BBC Business
-- s5eacf1 [1] Four ways Labour could raise money in the Budget without hiking income tax (25/10 03h00) | BBC Business
-- sd80e9f [1] Noah Adams, Longtime Host of ‘All Things Considered,’ Has Died at 84 (24/10 20h18) | NYT Business
-- s9cb264 [1] Six Flags to Add Seatbelts on Roller Coasters After Rider’s Death (24/10 18h45) | NYT Business
-- sf3be18 [1] Attention, Passengers: High Airfares May Be Here to Stay (24/10 09h54) | NYT Business
-- sae1a5a [1] C.E.O.s Say the A.I. Rollout Is Going Well. Employees Feel Differently. (24/10 09h00) | NYT Business
+- sdd38ab [1] SpaceX closes $40 billion debt deal for AI chips, Elon Musk says (25/10 21h37) | CNBC
+- s11d805 [1] Blanche defends Trump-ordered lawsuit over Alaska Senate election certification (25/10 17h28) | CNBC
+- sbfabd4 [1] Saudi Arabia says it intercepted missiles and drones from Iran-backed Houthis (25/10 10h41) | CNBC
+- se80885 [1] What’s Riding on Anthropic Going Public? Nearly Everything. (26/10 06h02) | NYT Business
+- s490687 [1] Defense tech investment boom sparks bubble warning as private equity pours in (26/10 03h00) | CNBC
+- s5902f6 [1] Oil slides over 2% as traders weigh Saudi attack risks, demand destruction (26/10 02h18) | CNBC
+- s7dbce6 [1] Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations (25/10 15h18) | CNBC
+- s997c02 [1] 5 Hotels That Celebrate Music (26/10 06h01) | NYT Business
+- s845e03 [1] Why Some People Are Paying to Make Friends (26/10 06h00) | NYT Business
+- sacae8c [1] Salon owners urge Budget VAT cut as staffing pressures grow (26/10 03h14) | BBC Business
+- sab46ce [1] Caryle Murphy Has Died. She Earned a Pulitzer for Reporting in Kuwait. (25/10 22h08) | NYT Business
+- seb14d1 [1] Healey's Budget needs to sustain the stronger economy through gathering clouds (25/10 21h26) | BBC Business
+- se02f10 [1] ‘You Can See Everything’ Gives ‘Clayface’ a Run for Its Money at the Box Office (25/10 14h16) | NYT Business
+- se8af29 [1] How to Straddle the MAGA Divide (25/10 14h00) | NYT Business
+- sa4dafb [1] Volkswagen to build $4bn Audi SUV factory in US despite job cuts at home (25/10 10h43) | The Guardian Business
+- s082b47 [1] Will a new code end 'rip-off parking charges'? (25/10 04h05) | BBC Business
 
 ## F · Tecnologia, IA e inovação
-- s75a4fa [1] What to expect from Apple’s ‘Pro and tell’ event (24/10 11h13) | The Verge
-- s0509c8 [1] Blue Planet III is keeping the rough edges in the age of AI (24/10 18h29) | The Verge
-- s1b7d23 [1] I hope Apple’s touchscreen MacBook takes some lessons from this Lenovo laptop (24/10 11h39) | The Verge
-- s09a5dd [1] Pennsylvania will require labels on AI-generated ads (24/10 15h32) | The Verge
-- s7e7984 [1] A 1,000-mile cloud on Mars may reveal physics never seen in nature (24/10 08h50) | Ars Technica
-- s6ca78a [1] Ice sheet expansion may have started 2,000 years ago, but we canceled that (24/10 08h00) | Ars Technica
-- s6ad3f4 [1] Lee Chang Dong ponders the ethics of the camera (24/10 09h14) | The Verge
+- s6cc3d7 [1] Now you can watch Instagram Reels on your Apple TV (25/10 13h20) | The Verge
+- s55ef4b [1] Darline Graham Gets Help From the Data Center Industry in South Carolina Senate Race (26/10 06h03) | NYT Technology
+- sda114e [1] iFixit’s look inside the iPhone Duo may explain those broken screens and hinges (25/10 18h40) | The Verge
+- s727ad3 [1] Scott Walker’s The Drift will get under your skin (25/10 18h08) | The Verge
+- sb77e72 [1] A YouTuber dissected an iPhone Duo and thinks he found the cause of crackgate (25/10 17h16) | The Verge
+- s35542f [1] Zen Browser is the Arc replacement I was looking for (25/10 17h03) | The Verge
+- sb366ba [1] r/opensource just banned AI, non-English speakers, and more (25/10 10h52) | The Verge
+- s864d01 [1] Put Your A.I. Agents to Work with These 5 Killer Tasks (25/10 06h01) | NYT Technology
 
 ## G · Esportes
-- s75ffd5 [1] Análise: Fluminense sente ressaca pós-eliminação na Libertadores e liga alerta no Brasileirão (25/10 04h00) | ge
-- sd5e7c7 [1] Abel evita polêmica do Flamengo na Libertadores, mas alfineta: “O Palmeiras está na final, sem asterisco” (24/10 22h10) | Gazeta Esportiva
-- sf612e0 [1] Artilheiro do Atlético-MG, Reinier revê Flamengo no Maracanã pela primeira vez após venda ao Real (25/10 04h00) | ge
-- s1ff045 [1] Abel exalta esforço de jogadores do Palmeiras e vê “equipe mais leve” em vitória no Brasileirão (24/10 23h04) | Gazeta Esportiva
-- sdd7211 [1] Neymar é expulso por cobrir a boca e desfalca Santos contra o Palmeiras (24/10 22h22) | Gazeta Esportiva
-- sdda5ef [1] Atuações: Rafael e Pedro Lima salvam São Paulo de derrota para o Mirassol (25/10 05h00) | Gazeta Esportiva
-- s2a2689 [1] Atuações do Palmeiras: Mauricio e Giay garantem vitória sobre o Bragantino (25/10 05h00) | Gazeta Esportiva
-- s1fa852 [1] Grêmio repete pior jejum da temporada e desafia retrospectos negativos contra o Coritiba (25/10 05h00) | ge
-- s9d08ea [1] Análise: defesa do Palmeiras é sólida mais uma vez, e time passa o fim de semana como líder (25/10 04h00) | ge
-- s18c8ac [1] Análise: Fortaleza tropeça na lanterna Ponte Preta e joga fora pontos cruciais pelo G-2 (25/10 04h00) | ge
-- se1775e [1] Leila detona tentativa do Flamengo de reverter resultado da semifinal da Libertadores: “Ridículo” (24/10 22h43) | Gazeta Esportiva
-- sef3f61 [1] Análise: Eduardo Baptista cumpre promessa, comanda melhor atuação do ano e tira Inter do Z-4 (25/10 05h00) | ge
-- s4ea545 [1] Bemused Wolff celebrates Antonelli’s ‘miracle lap’ in the US (sem data) | Fórmula 1
-- sf2c0fe [1] How Lawson helped Lindblad by sacrificing his Q3 run (sem data) | Fórmula 1
-- s082b6f [1] ‘We can’t fix core problems' – Albon on Williams' Qualifying (sem data) | Fórmula 1
-- sb9455f [1] Palmowski crowned 2026 champion as Larsen takes maiden victory (sem data) | Fórmula 1
-- sb8d5c9 [1] What are the tyre strategy options for the United States GP? (sem data) | Fórmula 1
-- sa385d2 [1] Hamilton explains Ferrari’s Qualifying deficit in Austin (sem data) | Fórmula 1
+- sd12c92 [2] Flamengo x Atlético-MG: horário e onde assistir ao jogo do Brasileirão (26/10 04h00) | Coritiba e Grêmio se enfrentam nesta segunda-feira, às 19h30 (de Brasília), no Couto Pereira, pela 32ª rodada do Campeonato Brasileiro. O confronto reúne duas equipes que buscam se afastar da zona de rebaixamento. Enquanto o Coxa tenta encerrar uma sequência… | CNN Brasil, Gazeta Esportiva
+- sdf682c [1] Como o Flamengo reagiu no Brasileirão após as últimas eliminações na Libertadores? Veja (26/10 06h00) | ge
+- sf2ac47 [1] São Paulo x Palmeiras: saiba onde assistir ao jogo de ida das quartas do Paulista sub-20 (25/10 20h00) | Gazeta Esportiva
+- s15d055 [1] Alerrandro vira um dos símbolos do Inter de Eduardo Baptista em reação no Brasileirão; entenda (26/10 05h00) | ge
+- s2497a2 [1] Análise: vitória em Austin mostra porque Kimi Antonelli merece o título de campeão da F1 (26/10 06h00) | ge
+- s0e5fdf [1] Grêmio entra em campo mais afundado no Z-4; entenda motivos para decisão contra o Coritiba (26/10 05h00) | ge
+- sa6fee6 [1] Não é só na Vila: gramado do CT também incomoda jogadores e comissão técnica do Santos (26/10 04h00) | ge
+- s56b5e4 [1] Entenda como Tite pode corrigir problemas defensivos e melhorar rendimento no Botafogo (26/10 04h00) | ge
+- s7870cc [1] PSG x Lyon: veja onde assistir e prováveis escalações do jogo pelo Campeonato Francês (25/10 20h00) | Gazeta Esportiva
+- se655bd [1] Kimi Antonelli vence GP dos Estados Unidos, mas adia título; Bortoleto é 13º (25/10 19h42) | Gazeta Esportiva
+- s408e98 [1] Sporting perde para Acadêmico Viseu e se distancia de rivais no Português (25/10 19h34) | Gazeta Esportiva
+- s27a4bf [1] Milan bate a Udinese, volta ao G4 e segue invicto no Campeonato Italiano (25/10 18h36) | Gazeta Esportiva
+- s49023c [1] Hamilton singles out his ‘biggest issue’ in US GP (sem data) | Fórmula 1
+- sca8ccc [1] How ‘everything went wrong’ for Red Bull in United States GP (sem data) | Fórmula 1
+- sf748b3 [1] Russell at a loss to explain United States GP struggles (sem data) | Fórmula 1
+- s71e037 [1] Antonelli hoping to win title ‘very soon’ after ‘perfect’ US GP (sem data) | Fórmula 1
+- s405dce [1] Leclerc your US GP Driver of the Day after fighting drive to P2 (sem data) | Fórmula 1
+- s8564ad [1] Antonelli surges to dominant victory in United States GP (sem data) | Fórmula 1
+- s8654e5 [1] Mbappé marca duas vezes, Real Madrid vence o Barcelona e acaba com 100% do rival no Espanhol (25/10 19h01) | Gazeta Esportiva
 
 ## H · Ciência, saúde e meio ambiente
-- s09dc2f [1] Thousands without electricity as Storm Boelo hits (25/10 05h53) | BBC Science
-- s8c3c0d [1] New Trump rule allows hunters to bait bears in Alaska with doughnuts, bacon and more (24/10 08h00) | The Guardian Environment
-- s0356ef [1] Seabirds and sewage among UNESCO status challenges (25/10 04h22) | BBC Science
-- s430573 [1] ctDNA clearance and outcomes for resectable lung cancer from NeoCOAST-2 (25/10 00h00) | Nature
-- s65d785 [1] Storm Boelo: Travel disrupted and events cancelled as UK hit by wind and rain (24/10 19h40) | The Guardian Environment
-- sc8555b [1] The BoM’s temperature record keeping is under attack – again. What’s going on? | Temperature Check (24/10 16h00) | The Guardian Environment
-- s58e470 [1] Storm Boelo to bring 80mph gusts and heavy rain to parts of UK (24/10 10h28) | The Guardian Environment
+- s2f9c69 [1] Weary driver creates AI 'litter-tracking dashcam' (26/10 03h18) | BBC Science
+- s9c09cd [1] Cabinet split emerges over controversial Rosebank oilfield decision (25/10 17h29) | The Guardian Environment
+- sd8fb3e [1] Clean-up under way as Storm Boelo leaves thousands without power (26/10 05h27) | BBC Science
+- s6772b3 [1] Storm Boelo clears but more wind and rain bears down on UK (26/10 05h09) | BBC Science
+- sd0704c [1] Plans to create a wildflower meadow take shape (26/10 03h33) | BBC Science
+- sd98db3 [1] The dump detectives on the trail of the fly-tippers (26/10 03h09) | BBC Science
+- sb457cb [1] What do we still need to know about the Tyne nurdle spill? (26/10 03h07) | BBC Science
+- s287df8 [1] US south-west braces for more storms after enduring days of rain and flooding (25/10 16h02) | The Guardian Environment
+- s602deb [1] The Guardian view on Oxford Street’s pedestrianisation: cities should be designed around people, not cars | Editorial (25/10 14h25) | The Guardian Environment
+- s637663 [1] Lights out: the island that goes dark to save young seabirds – in pictures (25/10 08h00) | The Guardian Environment
 
 ## X · Geral (sem editoria definida)
-- sf76e99 [1] Flávio Bolsonaro x Lula após Datafolha e Quaest: o que mostra o Agregador de Pesquisas da BBC? (25/10 04h28) | BBC News Brasil
-- s25d857 [1] Por que duelo entre Lula e Flávio é crucial para a América Latina , e para Trump (24/10 12h59) | BBC News Brasil
-- s0edaa4 [1] Se vencer, Flávio será 3º presidente mais jovem; Lula, o mais velho (25/10 05h15) | CNN Brasil
-- s9a882e [1] Quebras de sigilos, Bolsa Família e Meta pautaram reta final das eleições (25/10 04h15) | CNN Brasil
-- s74f651 [1] Brasil dividido vai às urnas hoje para escolher entre Flávio e Lula (25/10 04h00) | CNN Brasil
-- s711952 [1] Eleitor poderá baixar e-Título no dia da eleição; confira o passo a passo (25/10 04h00) | CNN Brasil
-- s6ebb68 [1] Flávio e Lula mudaram discursos sobre Bolsa Família, 6×1 e maioridade penal (25/10 03h50) | CNN Brasil
-- s4ffb63 [1] 2º turno: Flávio visita todas as regiões do país; Lula deixa Norte de fora (25/10 03h30) | CNN Brasil
-- s331f2d [1] Corinthians goleia e avança à semifinal da Libertadores feminina em busca de sétimo título (24/10 23h23) | Folha Em cima da hora
-- s9de5e3 [1] Em Brasília, atos por Lula e Flávio ficam a 2 km de distância (24/10 20h52) | Agência Brasil
-- s88066c [1] Eleições: saiba como consultar locais de votação para o segundo turno (24/10 18h39) | Agência Brasil
-- s074411 [1] Flávio gasta 6 vezes o valor de Lula em anúncios na última semana de campanha (24/10 15h29) | BBC News Brasil
-- s0aa3d7 [1] Como Alfredo Gaspar, candidato a vice de Flávio, usou ligações com Collor e Calheiros para crescer no Congresso (24/10 10h22) | BBC News Brasil
-- se2d46a [1] Eleições 2026: Acreanos vão escolher governador e presidente neste domingo (25) (25/10 05h00) | G1
-- sf83e35 [1] Quase 7 milhões de eleitores estão aptos a votar no 2º turno da eleição para presidente no Ceará (25/10 05h00) | G1
-- s00ebfd [1] Eleições 2026: veja como consultar filas antes de sair para votar no PI (25/10 05h00) | G1
-- s5e6689 [1] Maioria das eleições para governador no DF teve 2° turno; veja como foi cada disputa (25/10 04h00) | G1
-- se2029f [1] Eleições 2026 no Paraná: mudanças nos locais de votação, justificativas e tudo o que você precisa saber para votar neste domingo (25) (25/10 03h00) | G1
-- s7f2205 [1] Eleições 2026: Santana do Itararé, no Norte Pioneiro do Paraná, também terá votação para prefeito neste domingo (25/10 02h00) | G1
-- s0ce763 [1] Vacinação global contra sarampo caiu após Covid, com aumento de casos e mortalidade em 2023 (25/10 04h00) | Folha Em cima da hora
-- s936306 [1] Termina estado de atenção para alagamentos em São Paulo (25/10 03h47) | Folha Em cima da hora
-- s92f1ef [1] As pesquisas para presidente na véspera do 2º turno , o que diziam em 2018, 2022 e o que mostram agora (24/10 19h23) | BBC News Brasil
+- s1e319a [2] Os primeiros líderes mundiais a parabenizarem Lula pela vitória (25/10 23h17) | Momentos após a confirmação oficial da vitória de Luiz Inácio Lula da Silva nas eleições presidenciais do Brasil, líderes de países vizinhos foram às redes sociais cumprimentar o presidente reeleito. Um deles foi o presidente do Uruguai, Yamandu Orsi, que… | BBC News Brasil, Agência Brasil
+- s599e6c [1] Eduardo Bolsonaro posta vídeo em inglês questionando virada de Lula (26/10 04h04) | CNN Brasil
+- s8255c1 [1] Desequilíbrio fiscal, juros e endividamento: desafios econômicos de Lula 4 (26/10 04h00) | CNN Brasil
+- sf447b8 [1] Os argumentos de Flávio para pedir anulação da eleição , e o que dizem especialistas (26/10 01h22) | BBC News Brasil
+- s683e2e [1] Derrota de Flávio enfraquece os Bolsonaro, mas não ofusca nova força da direita com eleições (25/10 22h58) | BBC News Brasil
+- s065073 [1] Unidade Integrada Francisco Alves Ferreira, 25ª zona eleitoral: resultado da votação em Buriti (MA) no 2º turno (26/10 05h57) | G1
+- sead648 [1] Lula reeleito terá de remanejar R$ 20 bi do Orçamento para pagar “bondades” (26/10 04h30) | CNN Brasil
+- seaaf92 [1] De terras raras ao tarifaço: os desafios de Lula na política externa (26/10 04h00) | CNN Brasil
+- sb7da48 [1] Lula 4 terá Congresso mais à direita e desafio na articulação política (26/10 03h45) | CNN Brasil
+- se85c0c [1] Chances de anulação ou 'terceiro turno' a pedido de Flávio são remotas, veem especialistas (26/10 01h51) | BBC News Brasil
+- sae543d [1] Lula conquista a 1ª vitória da esquerda na América Latina desde que Trump voltou ao poder; veja mapa (26/10 01h13) | BBC News Brasil
+- sd78e2c [1] Lula conquista virada inédita e terá quarto mandato como presidente do Brasil: 'Vamos ter que regular as plataformas digitais' (26/10 00h54) | BBC News Brasil
+- sdb6b89 [1] Os números que mostram de onde vieram os 10 milhões de votos que deram virada histórica a Lula (25/10 23h12) | BBC News Brasil
+- s9d6236 [1] Flávio não reconhece vitória de Lula e tentará anulação do pleito (25/10 23h39) | Agência Brasil
+- s393f72 [1] Motta e Alcolumbre, líderes do Congresso Nacional, parabenizam Lula (25/10 23h31) | Agência Brasil
+- sff6360 [1] Reciclagem no agro amplia recuperação de resíduos e se torna referência (26/10 06h00) | CNN Brasil
+- s36c3df [1] Escola Municipal Joao Botelho Filho, 22ª zona eleitoral: resultado da votação em Balsas (MA) no 2º turno (26/10 05h57) | G1
+- s52a466 [1] Terra e Marte podem ter se formado de maneiras diferentes (26/10 06h00) | Folha Em cima da hora
+- s6e5a46 [1] Operação Contenção, a mais letal do país, impulsionou eleição de chefes da segurança no RJ um ano depois (26/10 06h00) | Folha Em cima da hora
+- sce653e [1] Copa feminina: Luís Roberto e Renata Silveira serão principais narradores na Globo (26/10 06h00) | Folha Em cima da hora
+- sc582c1 [1] São Paulo pode ter volta do sol nesta segunda (26), mas máxima deve ficar em 20°C (26/10 05h00) | Folha Em cima da hora
+- s37e3ac [1] Lula agradece votos e diz que teve de vencer intromissão vinda de fora (25/10 23h49) | Agência Brasil
+- s49455e [1] “Vamos mudar o jeito de governar este país”, diz Lula (25/10 23h35) | Agência Brasil
 
-(145 de 309 histórias listadas; as demais estão em data/latest.json.)
+(156 de 336 histórias listadas; as demais estão em data/latest.json.)
