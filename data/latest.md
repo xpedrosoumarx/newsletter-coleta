@@ -1,203 +1,218 @@
-# Coleta 28/10/2026 06h14 (BRT) · data 2026-10-28
-Janela: últimas 30h · feeds 43/45 · 464 itens · 414 histórias.
+# Coleta 29/10/2026 06h15 (BRT) · data 2026-10-29
+Janela: últimas 30h · feeds 45/45 · 505 itens · 442 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
-Feeds com falha hoje: G1 Política, G1 Pop & Arte
-
 ## Mercado (último valor disponível no momento da coleta)
-- Dólar PTAX (venda): 5,3346 em 27/10/2026, -3,02% vs 26/10/2026 (Banco Central (SGS))
-- Selic meta (% a.a.): 13,75 em 28/10/2026, +0,00% vs 27/10/2026 (Banco Central (SGS))
-- Ibovespa: 175.710,00 em 27/10/2026, -0,51% vs 26/10/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.722,60 em 27/10/2026, +0,60% vs 26/10/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 26.477,81 em 27/10/2026, +1,18% vs 26/10/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 111,10 em 28/10/2026, -2,44% vs 27/10/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 4.066,70 em 28/10/2026, -0,19% vs 27/10/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,3403 em 27/10/2026, -0,60% vs 26/10/2026 (Yahoo Finance (não oficial))
+- Dólar PTAX (venda): 5,3420 em 28/10/2026, +0,14% vs 27/10/2026 (Banco Central (SGS))
+- Selic meta (% a.a.): 13,75 em 29/10/2026, +0,00% vs 28/10/2026 (Banco Central (SGS))
+- Ibovespa: 171.006,00 em 28/10/2026, -2,68% vs 27/10/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.743,98 em 28/10/2026, +0,28% vs 27/10/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 26.549,85 em 28/10/2026, +0,27% vs 27/10/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 109,96 em 29/10/2026, -4,65% vs 28/10/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 4.037,20 em 29/10/2026, -0,36% vs 28/10/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,3503 em 28/10/2026, +0,00% vs 27/10/2026 (Yahoo Finance (não oficial))
 
 ## B · Brasil: política e governo
-- sa23d5a [2] Bancada do Nordeste na Câmara salva MP do governo e emplaca R$ 270 mi em subvenção de cana-de-açúcar (27/10 22h36) | Bruno Spada/Câmara dos Deputados Sessão do Plenário desta terça-feira O presidente da Câmara dos Deputados, Hugo Motta, afirmou que o Plenário votará nesta noite o Projeto de Lei 5649/26, que autoriza a concessão de apoio financeiro aos produtores… | Folha Mercado, Agência Câmara
-- s79be51 [2] Por que Flávio Bolsonaro foi intimado a entregar os passaportes? (27/10 13h37) | A Polícia Federal (PF) cancelou os passaportes do senador Flávio Bolsonaro (PL-RJ), uma vez que ele não cumpriu a decisão judicial de entrega dos documentos . Não há, até o momento, registro formal de saída do senador do país. Diante da situação, a PF vai… | BBC News Brasil, Agência Brasil Política
-- s6a2d6e [1] Avião que levaria Flávio Bolsonaro e família chega ao Equador após senador deixar o Brasil pela Argentina (28/10 02h38) | Folha Poder
-- s22cd34 [1] Flávio cruzou a fronteira e pegou avião para o Equador, diz Migração argentina (28/10 03h07) | Poder360
-- s91d090 [1] Entenda inquérito que mira ligação entre Flávio Bolsonaro e Willer Tomaz (28/10 04h00) | Folha Poder
-- s9a73be [1] Trump diz que aprovaria visto de Flávio, mas que não sabe o paradeiro do senador (28/10 02h32) | Folha Poder
-- s490901 [1] Aliado de Trump diz que Flávio Bolsonaro chegou aos Estados Unidos (27/10 20h36) | Conjur
-- sbedcdb [1] Flávio Bolsonaro desembarca nos EUA após fugir do Brasil, diz jornal (28/10 02h06) | Folha Poder
-- sbfea8f [1] Câmara aprova MP que amplia alcance de indenização para servidores em áreas estratégicas de fronteira (27/10 21h53) | Agência Câmara
-- s2ab1d9 [1] Ministro do Trabalho rebate campanha por demissão de eleitores de Lula (27/10 23h00) | Folha Poder
-- s1d3f0d [1] Lula ganhou a eleição e agora precisa reconquistar a classe C (27/10 23h00) | Folha Poder
-- sca5516 [1] Federação PT-PCdoB-PV anuncia apoio à reeleição de Motta para presidente da Câmara (27/10 19h23) | Agência Câmara
-- s58c1e2 [1] TSE contabiliza 34,3 mil votos após as 17h no 2º turno das eleições (27/10 17h13) | Agência Brasil Política
-- s0d84b8 [1] Áudio: Reforma tributária: alíquota da CBS será definida pelo Senado (27/10 12h46) | Agência Senado
-- sdf58b9 [1] Lula poderá reformular 100% das reguladoras até o fim do novo mandato (28/10 06h00) | Poder360
-- s88acf1 [1] Saiba quais indicadores e balanços saem nesta 4ª feira (28/10 06h00) | Poder360
-- sca6f67 [1] Alcolumbre planeja articular indulto ou anistia a Bolsonaro em busca de votos da direita para se reeleger (28/10 04h00) | Folha Em cima da hora, Folha Poder
-- sf8baee [1] Após memes com Mao Tsé-Tung, marcas chinesas rompem com Mbappé (28/10 00h20) | Poder360
-- s742b94 [1] Comboio deixou casa de Flávio na noite anterior à sua saída do Brasil (27/10 23h29) | Poder360
-- sc4c1bf [1] Empresários dizem que vão demitir funcionários que votaram em Lula (27/10 23h28) | Poder360
-- s53df44 [1] Câmara aprova consultas no SUS para orientação sobre saúde reprodutiva de meninas e meninos (27/10 22h23) | Agência Câmara
-- sc39f5f [1] STF mantém decisão que negou redução de pena por roubo com arma de fogo (27/10 21h52) | Conjur
-- s11d4fa [1] Canal da Câmara no YouTube completa dez anos com quase 1,5 milhão de inscritos (27/10 16h41) | Agência Câmara
-- sac6c3b [1] Projeto restringe participação em seleções brasileiras de futebol a atletas que atuam no país (27/10 15h15) | Agência Câmara
+- s480104 [2] Tarcísio diz que aconselhou Flávio Bolsonaro a não sair do Brasil (29/10 03h44) | A Polícia Federal (PF) informou, nesta quarta-feira (28), que está investigando as circunstâncias da fuga do senador Flávio Bolsonaro do Brasil . O senador desobedeceu decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), que o proibiu… | Poder360, Agência Brasil Política
+- s1da8b3 [2] Flávio Bolsonaro: veja o que pode acontecer com o mandato de senador após fuga para os EUA (29/10 00h00) | A fuga do senador e candidato derrotado Flávio Bolsonaro (PL-RJ) para os Estados Unidos levantou dúvidas sobre o futuro de seu mandato parlamentar. De acordo com as regras previstas na Constituição Federal e no Regimento Interno do Senado, a saída ou… | G1 Política, G1 Mundo, Folha Poder
+- s9965fe [2] Flávio Bolsonaro enfrenta isolamento após carta golpista e operação despiste com fuga para os EUA (28/10 23h00) | Após fugir do Brasil para os Estados Unidos, o candidato derrotado na eleição presidencial, Flávio Bolsonaro (PL), divulgou uma carta em que agradece aos presidentes da Argentina, Javier Milei, e dos Estados Unidos, Donald Trump, pelo apoio recebido para sair… | Folha Poder, Agência Brasil Política
+- s6e46c2 [2] Presidente do TSE diz que eleições ocorreram dentro da normalidade (28/10 19h41) | Carta de Flávio causa mal-estar; oposição pede respeito a resultado O ministro Kassio Nunes Marques, presidente do Tribunal Superior Eleitoral (TSE), afirmou nesta quarta-feira (28) que a Justiça Eleitoral entregou o pleito deste ano com segurança e que as… | Agência Brasil, G1 Política
+- se010bf [1] Auxílio de Milei para fuga de Flávio Bolsonaro agrava deterioração da relação do Brasil com a Argentina (29/10 04h00) | Folha Poder
+- s6f9945 [1] Reeleição de Lula e viagem de Flávio Bolsonaro aos EUA repercutem no Plenário (28/10 18h57) | Agência Câmara
+- sed6850 [1] Avião com Flávio Bolsonaro e família segue para Miami (28/10 09h03) | Agência Brasil Política
+- s2215b8 [1] Governo Lula: leia a agenda de ministros do governo nesta 5ª feira (29/10 06h15) | Poder360
+- sd12968 [1] Pastor de Flávio Bolsonaro diz que não tem 'terceiro turno' e que as eleições terminaram (29/10 00h19) | Folha Poder
+- s5eee4f [1] Ex-presidente do STF reage à carta de Flávio Bolsonaro: 'legitimidade não nasce da convicção pessoal de um candidato vencido' (28/10 21h15) | G1 Política
+- s16db45 [1] Sem registro em Foz, rota de Flávio Bolsonaro até Argentina motiva teorias e pressiona PF (29/10 00h00) | Folha Poder
+- s60660d [1] What are the investigations into Flávio Bolsonaro, the defeated presidential candidate who fled Brazil for the US? (28/10 20h40) | G1 Política
+- s2c46c8 [1] STF e a construção de um regime jurídico para sucessão de prestadores no saneamento (28/10 20h21) | Conjur
+- sff2cc6 [1] Petistas veem Flávio tentar sabotar relação Lula-Trump e se enfraquecer ao se proclamar presidente (28/10 23h00) | Folha Poder
+- s4a5d8b [1] Fuga de Flávio precipita ascensão de Tarcísio, e direita aposta em nomes do Senado para liderar oposição (28/10 23h00) | Folha Poder
+- s99b2a5 [1] 'Entendo indignação, mas caminho é seguir em frente', diz Tarcísio após Flávio Bolsonaro divulgar carta em que se declara 'líder do Brasil' (28/10 19h15) | G1 Política
+- s7ccee3 [1] Nunes não comenta carta golpista de Flávio e diz que oposição deve fiscalizar Lula (28/10 21h19) | Folha Poder
+- s191f31 [1] STF nega ter ordenado buscas em endereços de Flávio Bolsonaro (28/10 09h08) | Agência Brasil Política
+- s672538 [1] Plenário do STF: saiba quais ações estão na pauta desta 5ª feira (29/10 06h15) | Poder360
+- sd467af [1] Mulheres pressionam Lula por indicação inédita de ministra negra ao STF (29/10 04h00) | Folha Em cima da hora, Folha Poder
+- sebfb13 [1] Análise de dados, abstenções e estratégia nas redes: como campanha de Lula mudou rota no 2º turno e conseguiu virada inédita (29/10 00h00) | G1 Política
+- s557655 [1] Olavo Alves Ferreira é convidado para Câmara FGV de Arbitragem (28/10 21h37) | Conjur
+- sc17b99 [1] Após carta de Flávio, Ricardo Nunes diz que TSE já definiu o presidente e é preciso 'serenidade' (28/10 20h50) | G1 Política
+- s13db74 [1] Senadores reafirmam resultado das eleições (28/10 19h45) | Agência Senado
+- s301072 [1] Senado fará sessão especial em homenagem a atletas brasileiros (28/10 19h43) | Agência Senado
+- se78060 [1] Flávio Bolsonaro recebeu autorização para ficar 1 ano nos EUA (28/10 19h17) | G1 Política, G1 Mundo
 
 ## C · Brasil: economia e negócios
-- se61599 [2] Governo buscará cumprir meta fiscal com diálogo, diz Durigan (27/10 13h04) | Ministro da Fazenda fala sobre reação do mercado O ministro da Fazenda, Dario Durigan, anunciou nesta terça-feira (27) que o governo federal enviará ao Congresso Nacional um projeto de lei para estabelecer expressamente o compromisso de atingir o centro da… | Agência Brasil Economia, G1 Economia
-- sdacb72 [1] Ibovespa fecha em queda após eleições e à espera do Fed; dólar recua a R$ 5,35 (27/10 09h00) | G1 Economia
-- s9039e1 [1] Decisão do Fed, produção da Petrobras, balanços de Microsoft e Alphabet e mais (28/10 06h06) | InfoMoney
-- se26b59 [1] Pandemia, Joesley Day, eleição: relembre os maiores sustos do Tesouro Direto (28/10 06h00) | InfoMoney
-- s2724aa [1] Bradesco sobe juros do crédito imobiliário: por quê? E os outros bancos? (28/10 06h00) | InfoMoney
-- sd8acce [1] Dow Jones Futuro cai à espera de decisão de juros do Fed e balanços de big techs (28/10 05h49) | InfoMoney
-- s9d38dd [1] Super El Niño: JPMorgan vê risco climático subestimado e cita vencedores e perdedores (28/10 05h00) | InfoMoney
-- s7fd784 [1] Terras raras: o que o Brasil tem a ganhar ou perder na disputa bilionária entre China e EUA? (28/10 02h00) | G1 Economia
-- s4adab2 [1] Setor de energia renovável cobra implementação de políticas em Lula 4 (28/10 04h00) | Folha Em cima da hora, Folha Mercado
-- sba1487 [1] Câmara aprova ampliação de adicional de fronteira e eleva gasto do governo (27/10 23h12) | Folha Mercado
-- s82b734 [1] Bolsonaristas divulgam listas de boicote a empresas e falam em demitir petistas após reeleição de Lula (27/10 23h00) | Folha Mercado
-- sa1045e [1] Dólar cai quase 1%, e Ibovespa recua após tombo eleitoral (27/10 18h51) | Agência Brasil Economia
-- s1c7f1a [1] El Niño pode provocar perdas de R$ 33 bilhões na safra de soja do Brasil; entenda os riscos (27/10 12h57) | G1 Economia
-- s10ebc9 [1] 'Imposto do pecado': governo deve enviar regras ao Congresso nesta semana, diz Durigan (27/10 10h29) | G1 Economia
-- s2a167d [1] Banco Central diz que estabilidade financeira não está em risco (27/10 11h28) | Agência Brasil Economia
-- sc64b90 [1] Mutirão de negociação de dívidas e orientação financeira dos bancos começa no domingo (28/10 06h00) | InfoMoney
-- sb18219 [1] Governo renova subsídio ao diesel; por que o agro é tão vulnerável à alta do combustível? (28/10 05h00) | G1 Economia
-- s4545c4 [1] Celebração de Lula em carro chinês é novo retrato da indústria automotiva nacional (28/10 06h00) | Folha Em cima da hora, Folha Mercado
-- s2bc71b [1] Políticos e influenciadores incentivam demissão e boicote a quem votou em Lula; MPT aponta violações (28/10 03h00) | G1 Economia
-- s5771a5 [1] MPF arquiva denúncia de Nikolas Ferreira contra redator da lei das bets (27/10 23h34) | Folha Mercado
-- s0224f2 [1] Mercado cobra rapidez de Lula em nome para Fazenda, mas petistas rejeitam pressão em 'ressaca eleitoral' (27/10 23h00) | Folha Mercado
-- sad5b95 [1] Correios obtêm garantia do Tesouro para novo empréstimo de R$ 7 bi (27/10 23h00) | Folha Mercado
-- s15261f [1] Seca na amazônia força donos de navios a reduzir carga, e demanda aérea aumenta (27/10 23h00) | Folha Mercado
+- s28ed6b [2] Vale do Silício enfrenta enxurrada de falhas descobertas por IA (29/10 05h00) | Ariel Davis/The New York Times " data-large-file="https://www.infomoney.com.br/wp-content/uploads/2026/10/SOFTWARE-FLAWS-DELUGE-1.jpg?fit=819%2C1024&quality=70&strip=all" />A inteligência artificial tem descoberto uma série de falhas de software, e… | InfoMoney, Folha Em cima da hora, Folha Mercado
+- scde6a1 [2] MPT pede R$ 3 milhões à Azul por denúncias de assédio moral organizacional (29/10 04h00) | Embraer E1 Azul Linhas Aéreas Azul/Divulgação O Ministério Público do Trabalho (MPT) entrou com uma ação civil pública contra a Azul Linhas Aéreas e pede que a companhia pague R$ 3 milhões por danos morais coletivos, em razão de denúncias de assédio moral no… | Folha Mercado, G1 Economia
+- s96bab1 [2] Reforma tributária: TCU calcula alíquota da CBS em 11,3% para 2027 (28/10 17h57) | O Tribunal de Contas da União (TCU) aprovou nesta quarta-feira (28) o cálculo da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) , tributo federal criado pela reforma tributária para substituir contribuições que atualmente são cobradas… | Agência Senado, Agência Brasil Economia
+- se89537 [2] Snapchat vai a julgamento nos EUA por vício de jovens em redes sociais (28/10 20h40) | Snapchat é julgado nos EUA pela primeira vez Richard Drew/AP Foto A plataforma de mensagens Snapchat terá que se defender, pela primeira vez, diante de um júri contra acusações de vício em redes sociais entre os jovens, ao lado do Instagram (Meta), em um novo… | Folha Mercado, G1 Tecnologia
+- s0b1cb3 [1] Eleições nos EUA: carne bovina vira símbolo de inflação e guerra cultural na disputa pelo Congresso (29/10 05h00) | G1 Economia
+- se191a9 [1] “Torre Eiffel” da Rússia corre risco de ser desmontada; especialistas apelam a Putin (29/10 05h00) | InfoMoney
+- seb6ff9 [1] Inflação e PIB nos EUA, Caged, BCE, balanço da Vale e mais destaques desta quinta (29/10 06h07) | InfoMoney
+- s28423e [1] Nasdaq Futuro cai mais de 1% após balanço do Google abalar confiança no setor de IA (29/10 05h54) | InfoMoney
+- sb3fc7e [1] MGI prevê novo CNU em 2027 e aguarda aval do Orçamento no Congresso (29/10 04h00) | Folha Mercado
+- s714cb0 [1] Empresários de cidade mineira reagem a lista que pede boicote a eleitores de Lula (28/10 23h00) | Folha Mercado
+- scec6e0 [1] Lula quer criar Ministério do Idoso (28/10 18h34) | G1 Economia
+- s8a20f8 [1] Ibovespa cai 2,68%, e dólar fecha em leve baixa a R$ 5,34 (28/10 19h28) | Agência Brasil Economia
+- sac934c [1] “Vai ser diferente”: como investir durante o Lula 4, segundo a XP (29/10 05h00) | InfoMoney
+- sf98d0a [1] Vale (VALE3) divulga seu balanço do 3º trimestre nesta 5ª: o que esperar? (29/10 05h00) | InfoMoney
+- s238aca [1] Para CEO da OpenAI, geração Z está focada no que era “legal há cinco anos” (29/10 05h00) | InfoMoney
+- sf26bc9 [1] Pix e bancarização impulsionam inclusão financeira, aponta estudo da Fin (29/10 04h00) | Folha Em cima da hora, Folha Mercado
+- sf01083 [1] Bancos devem destinar R$ 16 mi a educação financeira no âmbito do Desenrola 2.0 (29/10 04h00) | Folha Mercado
+- s1a2ed8 [1] Como o PIX mudou o caminho do dinheiro no Brasil e por que isso incomoda Donald Trump? (29/10 00h00) | G1 Economia
+- s6c460a [1] Raízen fecha acordo de R$ 22,4 bilhões com a União e abate R$ 8,5 bilhões em multas e juros (28/10 18h06) | G1 Economia
+- sf67069 [1] Delcy Rodríguez exige que Banco da Inglaterra devolva ouro da Venezuela (28/10 20h50) | Folha Mercado
+- s03f91c [1] Petrobras bate recorde de produção de diesel no terceiro trimestre (28/10 20h35) | Folha Mercado
+- s30b6cb [1] CNI reduz previsão de crescimento do PIB para 1,6% em 2026 (28/10 16h33) | Agência Brasil Economia
+- s439ca3 [1] Economia melhora, mas população empobrece: por que reformas geram insatisfação em países emergentes? (29/10 05h00) | G1 Economia
+- s75c421 [1] 34 cidades do ES têm mais bois e vacas do que habitantes; veja os números por município (29/10 04h00) | G1 Economia
+- s38c9ce [1] Veja funcionamento de bancos, do INSS e de outros serviços nesta sexta e no feriado de Finados (29/10 04h00) | Folha Mercado
+- s5a4c85 [1] União libera R$ 950 milhões para instalar Comitê do IBS (28/10 19h28) | Agência Brasil Economia
 
 ## D · Mundo: geopolítica
-- sd6554a [3] Trump aprova ida de Flávio aos EUA e diz que senador estava na Argentina (28/10 05h24) | Donald Trump na base aérea Andrews. Kevin Lamarque/Reuters O presidente dos Estados Unidos, Donald Trump, afirmou nesta quarta-feira (28) que aprova a ida do senador Flávio Bolsonaro (PL) aos Estados Unidos. Questionado por jornalistas sobre o assunto, Trump… | CNN Brasil, G1 Mundo, Agência Brasil Política
-- sec9d4f [3] Flávio Bolsonaro flees Brazil after presidential election loss, reports say (28/10 03h36) | Far-right senator and his family boarded private plane to Ecuador after crossing border to Argentina, Argentina’s government confirms The far-right senator Flávio Bolsonaro has reportedly fled Brazil and is on his way to the United States after losing… | The Guardian World, DW, France 24
-- s034f20 [3] Fuga do Brasil dá base para prisão preventiva de Flávio Bolsonaro, dizem especialistas (27/10 23h00) | PF apura se Flávio Bolsonaro deixou o Brasil pela fronteira com a Argentina A imprensa internacional está repercutindo, nesta terça-feira (27), a suspeita de fuga do senador Flávio Bolsonaro (PL), derrotado nas eleições de domingo (25). Veículos de grande… | Folha Poder, Agência Brasil Política, Folha Mundo, G1 Mundo
-- s64494e [2] Israel election results live: vote count continues as exit polls suggest no clear winner (28/10 05h47) | Opposition bloc and Netanyahu’s coalition predicted to fall short of 61 seats needed to form a government, while Palestinian parties set for big gains Full report: Coalition talks loom as Israel exit polls suggest Netanyahu and Eisenkot blocs tied Analysis… | The Guardian World, France 24
-- sb93e52 [2] Bloco de Netanyahu lidera apuração em Israel, mas sem maioria (28/10 04h52) | Os israelenses compareceram em massa às urnas nesta terça-feira (27), em participação recorde, e, segundo pesquisas de boca de urna, o partido do atual primeiro-ministro Binyamin Netanyahu deve conquistar o maior número de cadeiras no Parlamento de Israel … | Poder360, Folha Mundo
-- s9a55f2 [2] “Por mim, tudo bem”, diz Trump sobre Flávio Bolsonaro nos EUA (28/10 04h40) | EUA vão emitir visto e permitir entrada de Flávio O senador Flávio Bolsonaro chegou aos Estados Unidos nesta terça-feira (27), segundo a rede britânica BBC. O veículo afirma, com base em fontes ouvidas sob condição de anonimato, que o candidato derrotado… | Poder360, G1 Mundo
-- s1c652c [2] Congo-Kinshasa: Cases Top 10,000 in DR Congo Ebola Outbreak (28/10 03h21) | [DW] DR Congo has reported more than 10,000 Ebola cases and nearly 4,900 deaths. The outbreak involves a virus for which there is no approved vaccine or specific treatment, complicating efforts to contain its spread. | AllAfrica, DW
-- sb48db0 [2] Egypt: CPJ Outraged By Egypt Court Conviction of Journalist Lina Attalah, Order of Mada Masr's Closure (28/10 01h46) | [CPJ] The Committee to Protect Journalists condemns the conviction of Lina Attalah, editor-in-chief of the independent Egyptian news outlet Mada Masr, on charges of running an unlicensed website, and calls on Egyptian authorities to reverse the ruling… | AllAfrica, BBC World
-- se66cda [1] Argentina: opposition asks Milei to clarify whether Bolsonaro left Brazil through the country (28/10 00h20) | MercoPress
-- s6bc26a [1] Governo Trump dará visto para Flávio Bolsonaro e permitirá entrada dele nos EUA (27/10 18h03) | G1 Mundo
-- seaf6f6 [1] What we know about Ukraine-Russia truce in Oleshky, brokered by Melania Trump (27/10 17h42) | BBC World
-- s7bc1de [1] Will elections in Israel change its Iran approach? (27/10 10h31) | DW
-- sbe0ba2 [1] Might The Gambia v. Myanmar Help Establish Genocidal Intent in Russia’s War on Ukraine? (27/10 09h49) | Just Security
-- s1bb5ef [1] China seeks India’s help in defusing border tensions (28/10 06h13) | South China Morning Post
-- s1aa3ba [1] Rare Wartime Dissent in Moscow Over Plans to Dismantle Russia’s ‘Eiffel Tower’ (28/10 06h04) | NYT World
-- sb894e4 [1] How Lao Gan Ma, China’s iconic chilli brand, got caught in an AI storm (28/10 05h00) | South China Morning Post
-- s936005 [1] Gulf states working on multipart peace deal to avert renewal of US-Iran war (28/10 02h00) | The Guardian World
-- s837fca [1] Inspirados no ‘Exército do Lula’ de Janones, ativistas criam canais na França, Espanha e Argentina (28/10 02h00) | G1 Mundo
-- sea2c1e [1] Eleições em Israel: urnas são fechadas, e pesquisas de boca de urna indicam impasse (27/10 17h02) | G1 Mundo
-- s03d1b5 [1] Trump volta a dizer, sem provas, que eleições brasileiras foram fraudadas (27/10 18h39) | Folha Mundo
-- s89d56f [1] Flávio Bolsonaro leaves Brazil despite a court ban and the US will grant him a visa (28/10 06h17) | MercoPress
-- s921cd1 [1] Israel: Netanyahu and Eisenkot both pledge to form government (28/10 06h06) | France 24
-- sc5196c [1] The Ocean ‘Was the Color of Chocolate.’ Mexico Declares War on Seaweed (28/10 06h05) | NYT World
-- s3c632d [1] China says it takes Mbappe’s apology ‘seriously’ after Mao dictator comment (28/10 05h57) | Al Jazeera
-- s645128 [1] Rivals in Israel Election Strike Tone of Triumph, but Outcome Is Far From Clear (28/10 05h49) | NYT World
-- s2049ea [1] Israel election: Netanyahu-led bloc in slight lead with more than half of votes counted (28/10 05h30) | DW
-- s996f57 [1] Why China’s ties with Serbia face scrutiny, not severance, after historic Vucic loss (28/10 05h00) | South China Morning Post
-- sdca410 [1] Before the election, Netanyahu offered a grim economic forecast for Israel. (28/10 04h41) | NYT World
-- sb002d5 [1] Elderly women and children survive Russian attack on Kharkiv (28/10 04h35) | Al Jazeera
-- s082007 [1] China’s hybrid car exports to EU up 200%; response to Tesla’s ‘flying car’: 7 EV reads (28/10 04h30) | South China Morning Post
+- se35987 [4] Spain begins 3 days of mourning after high-speed train disaster (29/10 05h31) | Emergency services combed through the wreckage overnight as Civil Guard sets up clinics for relatives to provide DNA samples and help identify victims Spain has begun three days of mourning after a high-speed rail collision – its second this year – killed 68… | South China Morning Post, DW, France 24, The Guardian World
+- s3030a3 [4] Flávio Bolsonaro Lands in Miami After Fleeing Brazil (29/10 03h01) | Brazil's defeated right-wing presidential candidate Flavio Bolsonaro insisted Wednesday he is his country's rightful leader after arriving in the United States to start a self-imposed exile. Bolsonaro's defiance on fleeing to Florida signaled continued… | NYT World, BBC World, DW, France 24
+- s869c21 [3] North Korea fires missiles as row over landmine blast intensifies (29/10 04h24) | North Korea fired around a dozen short-range ballistic missiles off its east coast on Thursday, Seoul's defence ministry said. The North Korean capital Pyongyang has stepped up weapons tests in recent weeks despite South Korea's offer of military talks. | Al Jazeera, France 24, DW
+- s2675c9 [3] Tragédia na Espanha: o que se sabe sobre colisão de trens que deixou 68 mortos e chocou o país (29/10 00h00) | ACIDENTE NA ESPANHA A colisão entre dois trens em alta velocidade na Espanha na última quarta-feira (28) provocou a reação de líderes mundiais e gerou comoção ao redor do mundo. O premiê do país, Pedro Sánchez, prometeu esclarecer as causas do acidente que… | G1 Mundo, BBC News Brasil, Folha Mundo
+- s4429b6 [2] How could Israel break election deadlock? Here are four scenarios (29/10 06h06) | Neither Benjamin Netanyahu nor Gadi Eisenkot won a majority in Israel’s Parliament, leaving both with a chance to form a government. Our Jerusalem bureau chief, David M. Halbfinger, explains the possible coalitions and the obstacles to an opposition alliance… | BBC World, NYT World
+- s6e8e48 [2] Qual o futuro do bolsonarismo após Flávio Bolsonaro deixar o Brasil e se declarar 'o verdadeiro presidente do Brasil'? (29/10 05h41) | Trump diz que ‘não vai se envolver’ e evita comentar carta de Flávio O presidente dos Estados Unidos, Donald Trump, evitou comentar nesta quarta-feira (28) a declaração do senador Flávio Bolsonaro de que é o "verdadeiro presidente" do Brasil. ✅ Siga o canal… | BBC News Brasil, G1 Mundo
+- s94e443 [2] Hello Kitty company cuts ties with Japanese spy show after China outcry (29/10 05h03) | Sanrio ends association with TV drama Vivant after China says portrayal of ruthless Chinese agents is ‘deliberate smear’ The company behind the successful Hello Kitty franchise has apologised and ended its commercial tie-up with a Japanese TV drama after… | The Guardian World, BBC World
+- s9c1437 [2] El Salvador pledges more than 2,000 soldiers as Haiti delays elections (29/10 04h36) | The troops are trying to recover four military personnel who went missing in an ambush on the outskirts of the Haitian capital Port-au-Prince. | Al Jazeera, BBC World
+- sc481df [2] How Flavio Bolsonaro pulled off a clandestine escape to the US (29/10 03h14) | Flavio Bolsonaro’s clandestine escape to the United States bewildered Brazil and triggered a frantic search for his whereabouts. The Supreme Court had ordered the son of jailed ex-leader Jair Bolsonaro to forfeit his passports after his electoral loss on… | South China Morning Post, France 24
+- s4faa1e [2] Canada and EU drop associate membership plan in bid to deepen ties (28/10 21h56) | Canada and the European Union will pursue closer ties but have dropped a proposal for associate EU membership, according to a joint declaration ahead of Thursday’s summit in Montreal. Prime Minister Mark Carney is seeking to reduce Canada’s reliance on the… | France 24, DW
+- sb8335a [2] Morre aos 92 anos juiz que conduzia caso de Maduro em NY (28/10 16h17) | Neste desenho feito durante uma audiência, o juiz Alvin K. Hellerstein, à direita, preside a sessão, enquanto a secretária judicial Brigitte Jones fica sentada abaixo do estrado, durante uma audiência preliminar do processo por tráfico de drogas contra o… | Folha Mundo, G1 Mundo
+- s633f58 [1] Ukraine's Zelenskyy irked by US-Russia-China summit (28/10 12h49) | DW
+- s66899e [1] Shell profits double to $10.8bn as Iran war pushes up profit margin on oil (29/10 05h00) | The Guardian World
+- s225685 [1] How to stop the US-Israel war on Iran (29/10 04h54) | Al Jazeera
+- sd3253a [1] Bolsonaro’s exit via Argentina further strains relations between Milei and Lula (28/10 22h30) | MercoPress
+- s8d11b9 [1] Trump Officials Discussing Sanctions Relief for Russian Fund, Russia Acknowledges (28/10 20h37) | NYT World
+- s59cb1f [1] China vê vitória de Lula como revés para influência de Trump na América Latina (28/10 18h43) | Folha Mundo
+- sacdb3d [1] Ethiopia acquires Russian fighter jets and air defence systems amid war in Tigray (29/10 05h23) | BBC World
+- sb6d8cb [1] Germany does not want China decoupling but must defend its interests, president warns (29/10 04h48) | South China Morning Post
+- sb7d153 [1] Deputados argentinos acusam Milei de facilitar fuga de Flávio e pedem reconhecimento da vitória de Lula (28/10 21h43) | G1 Mundo
+- s4fa8a8 [1] Ex-ministra de Milei reconhece eleição de Lula em meio a silêncio do argentino (28/10 16h19) | Folha Mundo
+- sbb9fee [1] Is Iran headed to war or peace after Mecca alliance meeting? (28/10 11h20) | DW
+- scad668 [1] China Is Not Happy About Fan-made A.I. Videos of Sun Wukong and Lin Daiyu (29/10 06h09) | NYT World
+- s072611 [1] South Africa: Election Results Centre Opens As 2.6 Million Prepare for Special Voting (29/10 06h06) | AllAfrica
+- se7180b [1] Africa: Nigeria Sends Low-Level Delegation to Russia-Africa Summit (29/10 06h06) | AllAfrica
+- s8c766d [1] Israel election results live: count of absentee ballots under way as coalition talks set to begin (29/10 06h03) | The Guardian World
+- s2a2d60 [1] China’s currency goes global (29/10 05h22) | South China Morning Post
+- s0da36d [1] ‘Economic incentives are limited’: What does Russia really offer Africa? (29/10 05h14) | Al Jazeera
+- s47c54c [1] Africa: Russia-Africa Summit to Test Moscow's Ambitions for Broader Influence (29/10 05h03) | AllAfrica
+- sb1f764 [1] India news: 'Cockroaches' back Gandhi's rally against election chief (29/10 04h22) | DW
+- s0dc593 [1] Israel election: Netanyahu-led bloc holds lead with nearly 90% of votes counted (29/10 03h36) | DW
+- sc1be4f [1] Cuauhtémoc Cárdenas, Who Helped End One-Party Rule in Mexico, Dies at 92 (29/10 02h58) | NYT World
+- s5029e4 [1] What to Make of Israel’s Ambiguous Election (29/10 02h04) | NYT World
 
 ## E · Mundo: economia e mercados
-- sfd752c [1] Trump says Iran war will end 'when I want it to' as costs reportedly balloon to $47 billion (28/10 00h02) | CNBC
-- s49a399 [1] Kylian Mbappé faces China backlash as sponsors cut ties over viral meme (28/10 00h33) | CNBC
-- scdf1df [1] Indian investors rush to Nvidia, SpaceX, Apple as local trading apps roll out access to U.S. stocks (27/10 21h14) | CNBC
-- sa28809 [1] Israeli bonds, shekel fall as election leaves Netanyahu and others far short of majorities (28/10 06h12) | CNBC
-- s76e750 [1] Meta- and Google-backed Jio Platforms’ shares soar over 21% on trading debut after record IPO (28/10 04h48) | CNBC
-- s4bbbda [1] Trump jokes $5,000 would buy 'a hamburger and maybe a small dessert' at Mar-a-Lago as cost of living looms over midterms (28/10 01h29) | CNBC
-- s3f741a [1] Who Stands to Gain From an Anthropic I.P.O. (27/10 16h17) | NYT Business
-- s146430 [1] China Steps In to Rescue Stocks, But the Market Continues to Fall (27/10 11h15) | NYT Business
-- s91ae5c [1] The Federal Reserve Will Release Its Interest Rate Decision Today. Here’s What to Watch. (28/10 06h05) | NYT Business
-- s87db6c [1] AI Is Finding a Flood of Bugs, and Silicon Valley Is Rushing to Fix Them (28/10 06h04) | NYT Business
-- sce68da [1] Landline switchover could cut people off in emergency, minister warned (27/10 17h54) | BBC Business
-- s1bba76 [1] Four takeaways from Anthropic’s potentially record-breaking stock market filing (27/10 02h00) | The Guardian Business
-- s411a5a [1] ‘One Job Away’ Tries to Help Actors Keep Their Health Insurance (28/10 06h06) | NYT Business
-- s0c1ffc [1] How to Tax and Spend in a ‘Turbulent Time?’ U.K. Tries a Balancing Act. (28/10 06h05) | NYT Business
-- sc1abf4 [1] Octopus Energy boss on standing charges (28/10 05h36) | BBC Business
-- sb3bbe8 [1] What is in the iconic red box? (28/10 04h41) | BBC Business
-- s15d04f [1] Free haircuts project aims to inspire other stylists (28/10 03h14) | BBC Business
-- s5dac20 [1] Parents turn to costume swap to cut Halloween costs (28/10 03h14) | BBC Business
-- sa3496a [1] 'Tone deaf at best' - advice to stock up on essentials worries experts and low-income families (28/10 03h09) | BBC Business
-- sa95145 [1] The survival of American democracy depends on taxing billionaires (27/10 08h00) | The Guardian Business
+- sb329fe [2] Putin praises Elon Musk as a ‘real genius’ as Russia develops Starlink alternative (29/10 06h06) | Russia is trying to develop is own version of the satellite constellation Starlink: Rassvet. | CNBC, BBC Business
+- s43ef63 [2] Over 41,000 U.S. Homeland Security officials' details apparently exposed after massive data breach (29/10 01h29) | The leaked information reportedly includes names, phone numbers and email addresses of personnel across several US security agencies. This follows recent data breaches involving the FBI and the Defense Department. | CNBC, DW
+- s2c58fb [2] Fed Holds Rates Steady Despite Lack of Progress on Inflation (28/10 18h27) | Fed chair Kevin Warsh said politics played no role in pause of interest rate hikes, despite inflation remaining above 3% The US Federal Reserve left interest rates unchanged on Wednesday during its last board meeting before the midterm elections, keeping… | NYT Business, The Guardian Business
+- s4c2d28 [1] Trump’s Push to Fire Fed Governor Lisa Cook Looms Over Warsh (28/10 15h14) | NYT Business
+- s8bae61 [1] Hegseth reportedly fires U.S. top military planner as Trump downplays Iran peace talks (29/10 04h35) | CNBC
+- see44dc [1] Tencent, Visa deepen payments push in China after regulatory green light (29/10 04h01) | CNBC
+- sda7643 [1] China’s tech darlings are losing their shine. Here’s what’s behind the sell-off (28/10 23h14) | CNBC
+- s60a457 [1] CoreWeave and other neocloud stocks drop after Microsoft capex comes in below expectations (28/10 21h16) | CNBC
+- sd3c1aa [1] In Moving Gradually, Fed Risks Having to Play Catch-Up to Quell Inflation (29/10 06h03) | NYT Business
+- sab3d3a [1] Microsoft stock jumps 4% as cloud growth drives earnings and revenue beat (29/10 03h03) | CNBC
+- s3f4c9a [1] Billionaire Ambani cries tears of joy as Jio Platforms becomes the second most valued Indian firm (29/10 01h55) | CNBC
+- s875601 [1] Microsoft profits soar days after announcing thousands of layoffs (28/10 22h27) | BBC Business
+- s823ec8 [1] CNN, MS Now and Politico Update Lawsuit Against Trump Over White House Access (28/10 17h47) | NYT Business
+- sc49474 [1] Fed Will Hold Fewer Rate-Setting Meetings Starting Next Year (28/10 17h02) | NYT Business
+- sa17e2f [1] Takeaways from Warsh’s news conference. (28/10 16h43) | NYT Business
+- sb6f2fc [1] Hit the Road This Season With These Useful New Map Features (29/10 06h02) | NYT Business
+- sb52f2e [1] Chancellor says government has 'moral duty' to help young people out of work (29/10 03h56) | BBC Business
+- s7e7761 [1] 'We need help for small businesses, not punishment' (29/10 03h27) | BBC Business
+- sb3fd09 [1] Haulier blames fuel prices for diesel theft (29/10 03h17) | BBC Business
+- s52192f [1] Embattled CBS leader Bari Weiss downplays concerns about weak 60 Minutes ratings (28/10 19h22) | The Guardian Business
+- s955372 [1] Restaurants sceptical over 'garlic and gherkins' plan (28/10 17h31) | BBC Business
+- s71577b [1] What we now know about the UK economy in four charts (28/10 17h08) | BBC Business
 
 ## F · Tecnologia, IA e inovação
-- s78aca7 [1] Anthropic IPO warns its AI could blackmail people, become sentient, end humanity (27/10 18h31) | Ars Technica
-- s5b2f53 [1] Apple refreshes the iMac, entry-level MacBook Pro with the M6 chip (27/10 19h37) | Ars Technica
-- sc0a45b [1] China's top-secret spaceplane can't hide in low-Earth orbit (27/10 19h04) | Ars Technica
-- s6849d3 [1] "No human at the helm": Delaware plan would let AI agents run entire businesses (27/10 18h50) | Ars Technica
-- s50e7bb [1] Trump diz que vai proibir o termo 'inteligência artificial' (27/10 13h26) | G1 Tecnologia
-- s71d9cb [1] Code-execution flaw in UEFI firmware affects most servers on planet Earth (27/10 17h25) | Ars Technica
-- sd5ef55 [1] Google begins certifying Registered App Stores for Android, but not in the US (27/10 16h32) | Ars Technica
-- sd4dc3d [1] Elon Musk says Ukraine’s military violated Starlink’s terms of service (27/10 18h36) | The Verge
-- sba3cec [1] Researchers are getting tired of OpenAI gatekeeping its breakthroughs (27/10 17h51) | The Verge
-- s5d1ff1 [1] Trump is making it easier for fossil fuel companies to leak methane (27/10 15h25) | The Verge
-- sd8c87d [1] VisionQuest is what happens when AI really goes rogue (27/10 14h31) | The Verge
-- s5d9174 [1] Anthropic’s elaborate plan to keep Wall Street at bay (27/10 14h04) | The Verge
-- sfe16a3 [1] Meta’s $25 billion legal loss just put blood in the water (27/10 13h44) | The Verge
-- s42206a [1] Tech Life (27/10 17h30) | BBC Technology
-- sbf6902 [1] Autenticação digital sem fricção: como validar identidades sem complicar a jornada (27/10 16h26) | G1 Tecnologia
-- s4bfc94 [1] Wanted: Robot-Dog Walkers. $20/Hour. (27/10 15h20) | NYT Technology
-- sa9bc7a [1] How Billionaires Are Fighting the Prop 40 California Wealth Tax (27/10 11h55) | NYT Technology
+- s0043d3 [2] Apple charges $14,549 for a fully specced touchscreen MacBook Pro (28/10 17h12) | With an OLED display and touchscreen capabilities, it's no surprise that the new MacBook Pro Apple announced today is more expensive than the MBP announced earlier this year. But upgrading the base models that start at $2,899 for the 14-inch, and $3,399 for… | The Verge, Ars Technica
+- s0676de [1] Google AI gets cagey when asked who won the 2020 elections (28/10 14h46) | Ars Technica
+- sbfd6ac [1] Google announces Gemini 4 Carbon, its latest frontier AI model that you can't use (28/10 15h47) | Ars Technica
+- s4c4418 [1] Google says its investments in AI are driving more searches (28/10 18h50) | The Verge
+- sfc7d1d [1] Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity (28/10 17h03) | The Verge
+- sa08575 [1] China’s snooping around Pacific undersea cables raises risks for Big Tech (28/10 08h00) | Ars Technica
+- s7d1751 [1] Número de super-ricos na China atinge maior nível com ascensão de empresários de tecnologia (28/10 07h47) | G1 Tecnologia
+- sf3c32a [1] Anduril now says its BlueChip laptop will meet Buy American standards at launch (29/10 03h38) | The Verge
+- s2c39cb [1] Microsoft’s Profit Jumps 32% Despite Big Increase in Spending (28/10 19h54) | NYT Technology
+- sd175d4 [1] Trump admin sues Utah to save Kalshi from the state's total ban on gambling (28/10 16h30) | Ars Technica
+- s09f762 [1] Adam Mosseri says negativity around AI is ‘going to get worse’ (28/10 20h05) | The Verge
+- s4b4e69 [1] Anatel vai exigir prova de vida para validar linhas de celular; veja como vai funcionar (28/10 15h50) | G1 Tecnologia
+- s3905ca [1] Microsoft reveals strong cloud growth amid financial reporting overhaul (28/10 19h47) | The Verge
+- s1ea763 [1] Apple Unveils Its First Touch-Screen MacBook Pro (28/10 15h30) | NYT Technology
+- sdc6189 [1] Apple lança seu primeiro notebook com tela sensível ao toque; versão mais cara custa R$ 180 mil (28/10 14h13) | G1 Tecnologia
+- sf12639 [1] Bodacious A.I. Bots Are Stealing Jokes From Young Female Comedians (29/10 06h02) | NYT Technology
+- s222581 [1] Ofcom outlines ways social media can verify ages of users (29/10 02h57) | BBC Technology
+- s8a2e29 [1] Alphabet’s Revenue Rises 25% as Profit Falls (28/10 22h47) | NYT Technology
+- sf10322 [1] ULA's Vulcan rocket is set to return to flight on Friday the 13th (28/10 19h51) | Ars Technica
+- s47ebb1 [1] As US ties fray, Europe plans first undersea cable link to Greenland (28/10 19h35) | Ars Technica
+- sd7e14d [1] A hacker stole more than 40,000 DHS employee records (28/10 19h01) | The Verge
+- sdb758c [1] Amazon corta até 250 empregos após lançar novos produtos, diz agência; veja quais áreas foram afetadas (28/10 15h00) | G1 Tecnologia
+- s730a8f [1] Dropbox anuncia demissões em todo o mundo; diretor de tecnologia também deixará a empresa (28/10 11h55) | G1 Tecnologia
 
 ## G · Esportes
-- s627194 [2] Adroaldo Guerra Filho, o Guerrinha, morre aos 70 anos, em Porto Alegre (28/10 05h33) | Morre o comentarista esportivo Adroaldo Guerra Filho, o Guerrinha O jornalismo esportivo gaúcho perdeu um grande personagem. Adroaldo Guerra Filho morreu nesta quarta-feira, aos 70 anos, em Porto Alegre, vítima de infecção pulmonar que evoluiu para um quadro… | G1, ge
-- sf4f8ef [2] Corinthians x Santa Fe: horário e onde assistir à Libertadores Feminina (28/10 05h15) | Corinthians 5 x 0 Dragonas | Melhores momentos | Quartas | Libertadores Feminina 2026 O Corinthians entra em campo pela semifinal da Taça Libertadores Feminina 2026 nesta quarta-feira (28), às 17h (de Brasília), contra o Santa Fe (COL), no Estádio Rodrigo Paz… | CNN Brasil, ge
-- s6998f3 [2] Santos x Palmeiras: horário e onde assistir ao jogo do Brasileirão (28/10 04h00) | Santos x Palmeiras: informações e palpite para o jogo Santos e Palmeiras se enfrentam nesta quarta-feira, às 19h30 (de Brasília), na Vila Belmiro, em partida válida pela 33ª rodada do Campeonato Brasileiro. O jogo terá transmissão do Premiere, e o ge… | CNN Brasil, ge
-- se2393d [1] Desafio é manter: os cinco acertos do Grêmio na busca por reação no Brasileirão (28/10 05h00) | ge
-- sa58d70 [1] Santos pronto para clássico com o Palmeiras na Vila Belmiro (27/10 21h09) | Gazeta Esportiva
-- sa71f9a [1] Com saída de Seabra, Brasileirão já tem 20 técnicos demitidos; veja lista (28/10 06h00) | Gazeta Esportiva
-- s36d248 [1] “Não corremos risco”, diz presidente do Estudiantes sobre pleito do Flamengo na Libertadores (27/10 23h12) | Gazeta Esportiva
-- s12f4f1 [1] Barboza reforça foco do Palmeiras em decisões e mira retomada da ponta do Brasileiro: “Vamos com tudo” (27/10 22h12) | Gazeta Esportiva
-- s6606e5 [1] Morre Émerson Leal, ex-volante do Grêmio e campeão da Copa do Brasil, aos 46 anos (27/10 21h51) | Gazeta Esportiva
-- s74a879 [1] FMF detalha novo formato do Campeonato Mineiro para 2027; confira (27/10 21h42) | Gazeta Esportiva
-- s4f59d5 [1] What time is the 2026 Mexico City GP and how can I watch it? (sem data) | Fórmula 1
-- sfaffd6 [1] São José encara Unifacisa na primeira partida em casa pelo NBB (28/10 06h00) | ge
-- s1d06c7 [1] Alas ganham protagonismo no Inter, e Aguirre renasce após retorno frustrado à Argentina (28/10 05h00) | ge
-- sde4ec1 [1] Sebastián Gómez pede perdão à torcida do Coritiba após derrota para o Grêmio; veja o desabafo (28/10 04h00) | ge
-- sfc22a3 [1] Rafael Borges celebra título do Cruzeiro-PB na Segundona e deixa futuro em aberto (28/10 04h00) | ge
-- s1db6a1 [1] SAF do Botafogo-PB pretende anunciar novos investidores em coletiva no dia 5 de novembro (28/10 04h00) | ge
-- s13965a [1] The 5 drivers most likely to win in Mexico (sem data) | Fórmula 1
-- s564829 [1] Who impressed our Power Rankings judges in Austin? (sem data) | Fórmula 1
-- s7a8ccb [1] Bearman and Gasly reflect on US GP collision (sem data) | Fórmula 1
-- s0c21a6 [1] Mexico City Grand Prix betting guide and latest odds (sem data) | Fórmula 1
-- sf2c570 [1] PALMER: Was Antonelli’s Austin victory his most dominant win yet? (sem data) | Fórmula 1
+- s53089a [2] Corinthians x Mirassol: saiba onde assistir ao jogo pelo Brasileirão (29/10 06h00) | Corinthians recebe o Mirassol na Neo Química Arena pela 33ª rodada do Brasileirão. Veja onde assistir, horário, arbitragem e situação das equipes. O post Corinthians x Mirassol: saiba onde assistir ao jogo pelo Brasileirão apareceu primeiro em Gazeta… | Gazeta Esportiva, CNN Brasil
+- s5f341a [1] Análise: novo tropeço em casa deixa "missão Libertadores" mais distante para o Santos (29/10 04h00) | ge
+- se42914 [1] Melhores momentos: Remo 2 x 1 Botafogo pelo Brasileirão (29/10 00h04) | Gazeta Esportiva
+- s5b2620 [1] Análise: Palmeiras não consegue matar o jogo e pode ver saldo de empate contra o Santos sair mais caro (29/10 06h00) | Gazeta Esportiva
+- s677377 [1] Atuações do Santos: Diógenes brilha contra o Palmeiras, mas Gabigol desperdiça chances (29/10 06h00) | Gazeta Esportiva
+- s749a45 [1] Análise: Santos mostra organização diante do Palmeiras, mas esbarra na falta de eficiência (29/10 05h00) | Gazeta Esportiva
+- sfbea2b [1] Defesa do Botafogo-SP vive melhor fase da temporada (29/10 06h00) | ge
+- s997b2d [1] Rossi entra no Top 10 dos goleiros que mais defenderam o Flamengo e é amuleto no clássico com Vasco (29/10 06h00) | ge
+- s5d3331 [1] Atuações do Palmeiras: Vitor Roque perde chance de decidir em retorno, e Carlos Miguel salva empate (29/10 05h00) | Gazeta Esportiva
+- s8edec6 [1] Análise: Palmeiras abusa da falta de eficácia, e empate amargo pode complicar luta por título brasileiro (29/10 04h00) | ge
+- s582be9 [1] Internacional protesta contra arbitragem após derrota para o Fluminense e promete reclamação à CBF (28/10 23h57) | Gazeta Esportiva
+- sc1b517 [1] Our early Bet Builder picks for the Mexico City GP (sem data) | Fórmula 1
+- sd6dcdd [1] 5 storylines we're excited about ahead of the Mexico City GP (sem data) | Fórmula 1
+- s9e683b [1] How F1 drivers and strategists tackle the Mexico City Grand Prix (sem data) | Fórmula 1
+- sb99df2 [1] Com nova SAF, Vasco começa a planejar elenco para 2027; veja quais posições terão reforços (29/10 06h00) | ge
+- sdfdd36 [1] Análise: erros do São Paulo em derrota para o Bahia resumem o que tem sido a temporada (29/10 04h00) | ge
+- s99b818 [1] What tyres will the teams have for the Mexico City GP? (sem data) | Fórmula 1
+- s340c76 [1] Formula 1 publishes first sport-wide Social Impact Report (sem data) | Fórmula 1
+- s18d9df [1] Think you're Fan1? Win a VIP trip to Las Vegas (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- s59a53a [1] Trump’s cuts have exposed US to ‘cascade’ of El Niño dangers, experts warn (27/10 18h34) | The Guardian Environment
-- sa1fdd3 [1] The climate crisis will destroy our economies – we learned this 20 years ago. When will we act? | Fiona Harvey (28/10 05h00) | The Guardian Environment
-- s420a53 [1] Sea of crimson: vivid ‘red beach’ transforms China’s wetlands and marshes – in pictures (28/10 03h00) | The Guardian Environment
-- s350cd3 [1] Trump says government to ‘terminate’ Biden-era methane emissions rules (27/10 22h45) | The Guardian Environment
-- scd0efe [1] Rosebank oilfield would not breach UK emission targets, say government insiders (27/10 16h17) | The Guardian Environment
-- s04c154 [1] Are seed oils unhealthy? Why are so many influencers speaking out against them? | Gideon Meyerowitz-Katz (27/10 11h00) | The Guardian Environment
-- s02753e [1] Will a new strategy help protect Northern Ireland's nature? (27/10 14h51) | BBC Science
-- se96681 [1] Nanotyrannus skeleton sells for $47.3m in New York auction (27/10 14h10) | BBC Science
-- se89858 [1] Scotland's recycling rates at five-year low. How is your area doing? (27/10 12h32) | BBC Science
-- s85148b [1] What's happening to our rubbish? (27/10 12h30) | BBC Science
-- sebab94 [1] Wildlife appeal closes in on £30m target (27/10 10h26) | BBC Science
-- sb9015c [1] Regular spaceplane flights planned in project (27/10 10h11) | BBC Science
+- s7746d9 [1] Will it be AI or the climate crisis that ends humanity? We can make it neither | Adam McKay and Philip Eubanks (28/10 09h00) | The Guardian Environment
+- sb1e545 [1] Menindee Lakes water levels drop to lowest in five years as experts warn of mass fish deaths (28/10 20h15) | The Guardian Environment
+- s0f9a12 [1] RAF base chemical contamination worst in UK, report says (29/10 03h13) | BBC Science
+- saad42b [1] Angry Labour MPs urge leadership not to overrule energy secretary on Rosebank (29/10 03h00) | The Guardian Environment
+- se7365d [1] Record-breaking high tides spark chaos – and kayak commutes – across California (28/10 19h22) | The Guardian Environment
+- sf21ae4 [1] ‘Worldwide legacy’: almost $20m raised to protect majestic tract of land in far north Queensland (28/10 18h06) | The Guardian Environment
+- s2e558e [1] Mark Carney is celebrated abroad – while consolidating power at home | Shiri Pasternak (28/10 10h00) | The Guardian Environment
+
+## I · Cultura
+- sc019c8 [1] Show do BTS em SP mostra força coletiva do grupo e tem gritos a favor de Lula e contra Flávio (28/10 21h53) | G1 Pop & Arte
+- se7ee93 [1] BTS em São Paulo: procura por hotéis sobe 50% para shows no Morumbi (28/10 11h52) | G1 Pop & Arte
+- s413893 [1] Justiça do RJ determina que Asmar e Pavanato retirem do ar vídeo em que chamam Caetano Veloso de 'vagabundo' (28/10 09h18) | G1 Pop & Arte
+- s25cb88 [1] '100 dias' é retrato correto de aventura histórica de Amyr Klink, mas pouco emocionante; g1 já viu (29/10 04h00) | G1 Pop & Arte
+- s1f6820 [1] Pop? Rock? Sertanejo? O que ouvir durante a atividade física e como a música interfere na performance? (29/10 03h00) | G1 Pop & Arte
+- s377247 [1] Rodrigo Santoro não se interessou de cara por vilão de 'Três Horas para Viver': 'Protocolar, tradicional' (29/10 03h00) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- s8c4cca [1] Dominado por Flávio Bolsonaro, apenas 10 cidades do Centro-Oeste de MG deram vitória a Lula no 2º turno; veja quais são (28/10 05h30) | G1
-- s57bb9d [1] Flávio Bolsonaro sai do Brasil após derrota nas eleições: o que acontece agora? (28/10 05h04) | BBC News Brasil
-- sd129cd [1] “Ato vergonhoso”, diz Lula sobre fuga de Flávio Bolsonaro (27/10 19h50) | Agência Brasil
-- s12b544 [1] Pesquisas erraram resultado da eleição? O que elas podem não ter captado, segundo especialistas (27/10 12h16) | BBC News Brasil
-- s2341b5 [1] A eleição de 2026 em gráficos: de onde veio a virada de Lula (27/10 06h05) | BBC News Brasil
-- sde1e59 [1] Lula amplia presença no Triângulo e Alto Paranaíba, mas continua minoria; veja cidades onde houve virada de votos no 2º turno (28/10 05h30) | G1
-- sfbcb37 [1] Relação entre Trump e Lula pode azedar mais? (28/10 05h30) | BBC News Brasil
-- s52020a [1] Brasileirão pode ter primeiro rebaixado confirmado nesta quarta (28); veja (28/10 05h00) | CNN Brasil
-- sa8e496 [1] Echoenergia mira hidrelétricas para diversificar negócios e defende leilões (28/10 04h30) | CNN Brasil
-- s699260 [1] Copa feminina e Brasileirão fazem Globo tentar arrecadar R$ 5 bi com futebol em 2027 (28/10 06h00) | Folha Em cima da hora
-- s26145c [1] Podcast discute reações e impactos iniciais da fuga de Flávio Bolsonaro (28/10 05h00) | Folha Em cima da hora
-- s975b16 [1] Lula critica Flávio, e aliados falam em 'perseguição' (27/10 23h44) | BBC News Brasil
-- s551844 [1] Observadores internacionais elogiam eleições brasileiras, e Carter Center pede respeito ao resultado (27/10 18h23) | BBC News Brasil
-- s86632d [1] Rio teve apenas 7 dias sem chuva em setembro e outubro; El Niño pode influenciar o tempo (28/10 06h00) | G1
-- sc32470 [1] Câncer de mama: Especialista do AC explica sinais e cuidados para identificar a doença (28/10 06h00) | G1
-- s9c6690 [1] Policial mata homem com faca em frente à embaixada de Israel na Sérvia (28/10 05h49) | CNN Brasil
-- s6af216 [1] Funcionário do IML é condenado após usar celular de morto para fazer Pix de R$ 7 mil (28/10 05h16) | G1
-- sb6b3ab [1] Secretário-adjunto de Guarujá pede exoneração após posts contra a contratação de eleitores de Lula (28/10 05h16) | G1
-- s21211f [1] Inter Ring ou Inter Wristband: qual vale mais a pena como wearable? (28/10 05h00) | CNN Brasil
-- s66a62c [1] Quem controla a IA? A Anthropic tem um plano a longo prazo (28/10 04h10) | CNN Brasil
-- s830f39 [1] Lula e eleitores idosos se emocionam em “festa de aniversário” (27/10 21h41) | Agência Brasil
-- s20a7ce [1] Coordenador de campanha se diz surpreso com fuga de Flávio (27/10 20h55) | Agência Brasil
+- s98280c [1] Brasileirão: Palmeiras fica no zero com o Santos e Flamengo agradece (28/10 22h19) | Agência Brasil
+- sb478e9 [1] TSE e aliados defendem eleição após carta com teor golpista de Flávio (29/10 04h50) | CNN Brasil
+- s91c33a [1] Vasco x Flamengo: horário e onde assistir ao Campeonato Brasileiro Série A (29/10 04h09) | CNN Brasil
+- s71d9ad [1] Renato Albani, Walkyria Santos e Festival Forrozar: veja agenda cultural do fim de semana em Natal (29/10 06h00) | G1
+- sc16468 [1] Ameaça de envenenamento a indígenas após a reeleição de Lula: perguntas e respostas sobre investigação em MS (29/10 06h00) | G1
+- s7f7537 [1] Jovem mineira morta por pecuarista em SP tentava terminar relação e relatou agressões, segundo testemunhas (29/10 06h00) | G1
+- sb8a355 [1] Eleição em Israel: Como acontecem as negociações para formação de governo? (29/10 06h00) | CNN Brasil
+- s717811 [1] São Paulo e Minas Gerais têm alerta de perigo para tempestade nesta quinta-feira (29) (29/10 05h00) | Folha Em cima da hora
+- s5e7538 [1] Podcast trata de golpismo de Flávio Bolsonaro e analisa risco diplomático após fuga (29/10 05h00) | Folha Em cima da hora
+- s967ae9 [1] Morre Irene Santos, fotógrafa e pesquisadora da memória negra (28/10 20h55) | Agência Brasil
+- s87dfc5 [1] Netanyahu lidera eleição de Israel, mas não obtém maioria: como próximo governo será formado? (28/10 13h44) | BBC News Brasil
+- sd26c01 [1] Segredo de engenharia dos anos 60 que fez um minúsculo carrinho atingir o equivalente a 320 km/h (29/10 06h03) | CNN Brasil
+- s2bd9f5 [1] SAF da Inter de Limeira: Ronaldo e Roberto Carlos investem milhões em CT (29/10 06h00) | CNN Brasil
+- sf9b563 [1] Inscrições para colégios dos Bombeiros e da Polícia Militar do Ceará encerram nesta quinta-feira (29) (29/10 06h00) | G1
+- sa671b6 [1] As propostas do presidente Lula para o seu quarto mandato (29/10 05h58) | BBC News Brasil
+- s0d85e5 [1] Monobloco, Jão, Carlinhos Brown com Orquestra Ouro Preto, peça Boca de Ouro: o que fazer no Rio (29/10 05h53) | G1
+- sc5c024 [1] Distribuidoras podem receber até 32,3% menos energia de Itaipu em 2027 (29/10 04h30) | CNN Brasil
+- s3c0dfd [1] Lula promete mais ensino de matemática, área considerada a mais crítica da educação no Brasil (29/10 06h00) | Folha Em cima da hora
+- s9eb104 [1] Rover da Nasa detecta partículas de poeira ultrafinas em Marte (29/10 06h00) | Folha Em cima da hora
+- s624157 [1] Futuro secretário de Meio Ambiente do Pará recebeu multa de R$ 3,4 milhões por desmatamento (29/10 05h00) | Folha Em cima da hora
+- s04e164 [1] Polícia de SP mata uma pessoa a cada 12 horas sob a gestão Tarcísio (29/10 04h15) | Folha Em cima da hora
+- s836b9d [1] Santos: Polícia apreende dois menores suspeitos da morte de engenheiro (28/10 20h10) | Agência Brasil
 
-(169 de 414 histórias listadas; as demais estão em data/latest.json.)
+(184 de 442 histórias listadas; as demais estão em data/latest.json.)
