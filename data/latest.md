@@ -1,191 +1,210 @@
-# Coleta 02/11/2026 06h29 (BRT) · data 2026-11-02
-Janela: últimas 30h · feeds 44/45 · 371 itens · 332 histórias.
+# Coleta 03/11/2026 06h14 (BRT) · data 2026-11-03
+Janela: últimas 30h · feeds 45/45 · 439 itens · 381 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
-Feeds com falha hoje: Nature
-
 ## Mercado (último valor disponível no momento da coleta)
 - Dólar PTAX (venda): 5,4212 em 30/10/2026, +0,87% vs 29/10/2026 (Banco Central (SGS))
-- Selic meta (% a.a.): 13,75 em 02/11/2026, +0,00% vs 01/11/2026 (Banco Central (SGS))
+- Selic meta (% a.a.): 13,75 em 03/11/2026, +0,00% vs 02/11/2026 (Banco Central (SGS))
 - Ibovespa: 167.922,00 em 30/10/2026, -0,75% vs 29/10/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.580,07 em 30/10/2026, -1,82% vs 29/10/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 25.437,00 em 30/10/2026, -2,86% vs 29/10/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 108,59 em 02/11/2026, -7,69% vs 30/10/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 3.909,40 em 02/11/2026, +0,27% vs 30/10/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,4406 em 02/11/2026, +1,04% vs 29/10/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.541,40 em 02/11/2026, -0,51% vs 30/10/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 25.164,31 em 02/11/2026, -1,07% vs 30/10/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 106,89 em 03/11/2026, +2,02% vs 02/11/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 3.906,70 em 03/11/2026, -1,58% vs 02/11/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,4366 em 02/11/2026, +0,03% vs 01/11/2026 (Yahoo Finance (não oficial))
 
 ## B · Brasil: política e governo
-- s28378a [1] Governo prioriza tarifa zero, segurança, bets e orçamento no Congresso (02/11 06h00) | Poder360
-- sa1c26f [1] Lula pode ter 7 dos 11 ministros do STF indicados por ele até 2031 (02/11 06h00) | Poder360
-- sef29e5 [1] André Janones diz que não será ministro de Lula e que continuará na Câmara (02/11 00h36) | Folha Poder
-- s2e9e9f [1] Aliados avisaram Flávio Bolsonaro sobre risco de prisão e de ele virar novo Jair (01/11 17h36) | Folha Poder
-- sbc9803 [1] Atos estudantis têm críticas a Flávio Bolsonaro e atuação dos EUA nas eleições (01/11 16h42) | Folha Poder
-- s16db75 [1] A conta mudou para o PL: o partido quer tirar Moraes, mas não quer que Lula escolha o substituto (02/11 02h59) | Folha Poder
-- s28076a [1] Eleição evidenciou a força do voto dos mais velhos, mas há um longo caminho contra o etarismo, diz especialista (01/11 23h00) | Folha Poder
-- s1fbd05 [1] Flávio Bolsonaro critica Moraes ao falar de 'juiz que acordou com vontade de fazer o mal' (01/11 20h07) | Folha Poder
-- sd59bc2 [1] Em ação, advogados pedem suspensão de salário de Flávio Bolsonaro (01/11 14h30) | Conjur
-- sa1662a [1] Realidade virtual e IA aprimoram detecção de declínio cognitivo (02/11 06h20) | Poder360
-- s259b97 [1] STJ reúne precedentes sobre concorrência parasitária na internet (02/11 06h02) | Conjur
-- sa39bce [1] Pequenas empresas não estão prontas para reforma tributária, diz Fenacon (02/11 06h00) | Poder360
-- sc88e27 [1] Calor mata mais por doenças respiratórias do que frio, indica estudo (02/11 05h40) | Poder360
-- sbd30e6 [1] Cientistas articulam campanha para indicar presidente da SBPC ao Ministério da Ciência (02/11 06h00) | Folha Em cima da hora, Folha Poder
-- s4f11da [1] Ida de Flávio aos EUA estende a disputa eleitoral nos grupos de WhatsApp (02/11 04h00) | Folha Em cima da hora, Folha Poder
-- s08981a [1] Presidência do Senado: PL deve ter candidato próprio, mesmo com aproximação de Alcolumbre (02/11 00h00) | G1 Política
-- s383b83 [1] Reforma tributária e contratos administrativos: previsibilidade e reequilíbrio (01/11 17h23) | Conjur
-- s7e502e [1] Temas 1.442 e 1.448: o que estará em jogo quando o STJ julgar as astreintes (01/11 15h22) | Conjur
-- sf73e85 [1] Importação por encomenda e os limites da fiscalização paulista (01/11 13h21) | Conjur
-- sdd1be8 [1] Redução de multa fiscal retroage para atos anteriores a lei complementar (01/11 12h30) | Conjur
-- s5b64b0 [1] Ferramenta on-line facilita a análise de dados genéticos complexos (02/11 06h10) | Poder360
+- s8b298e [1] Marina Silva irá à COP31 em missão da Câmara, mas pode integrar comitiva de Lula (03/11 06h00) | Folha Em cima da hora, Folha Poder
+- sbdbb13 [1] Esposa acompanha Flávio nos EUA após ser peça-chave para vender moderação nas eleições (02/11 23h00) | Folha Poder
+- s71068a [1] Fuga de Flávio Bolsonaro aos EUA após derrota leva militares a abraçarem Tarcísio (02/11 15h39) | Folha Poder
+- sa00b25 [1] Ex-agente do governo israelense ajudou Flávio Bolsonaro a fugir para os EUA, indica investigação (02/11 14h18) | Folha Poder
+- sa831fc [1] STF faz audiência pública sobre bets nesta 3ª feira (03/11 06h02) | Poder360
+- saf7183 [1] Impeachment de ministros do STF enfraquece democracia, diz PT (03/11 06h00) | Poder360
+- s981063 [1] EUA: Trump em xeque nas eleições de meio de mandato - O Assunto #1837 (03/11 00h30) | G1 Política, G1 Mundo
+- s35d27e [1] Senado deve votar nesta terça PEC da Segurança Pública (03/11 00h00) | G1 Política
+- s433706 [1] Douglas Ruas monta Governo do RJ tentando sair da sombra de Flávio Bolsonaro (02/11 23h00) | Folha Poder
+- s725034 [1] Flávio Bolsonaro recorre contra apreensão de passaportes; defesa pede que Moraes seja declarado impedido em investigação (02/11 16h20) | G1 Política
+- sddc0c4 [1] Janones se reúne com Cristina Kirchner na Argentina para discutir estratégias contra Milei (02/11 16h21) | Folha Poder
+- s1b9e08 [1] Flávio Covarde Bolsonaro, um homem sem qualidades (02/11 12h44) | Folha Poder
+- s5d05ab [1] Consumação não é tempo: da aplicação da Lei 12.234/10 pelo STJ aos crimes tributários (03/11 06h01) | Conjur
+- s4264e3 [1] Corte dos juros proposto por Lara Resende não foi debatido no PT (03/11 06h00) | Poder360
+- s92196c [1] Apreensão de passaporte de Flávio foi “inoportuna”, diz Edinho Silva (03/11 06h00) | Poder360
+- s0a363d [1] Contra “inspiração fascista”, PT apoia Motta e deve apoiar Alcolumbre (03/11 06h00) | Poder360
+- seb5339 [1] STJ julga se pensão por morte reabre prazo para rever ato administrativo (02/11 19h30) | Conjur
+- s0aef0e [1] 'Propostas como tabelar os juros ou queimar reservas cambiais não estão em avaliação', diz Durigan (02/11 16h31) | G1 Política
+- s18710e [1] STJ reforça exigência de decisão fundamentada na não homologação de compensações tributárias (02/11 15h21) | Conjur
+- sb6d371 [1] Empresas devem oferecer atendimento humano para o consumidor a partir desta segunda-feira (02/11 07h22) | G1 Política
+- s77857f [1] Saiba quais indicadores e balanços saem nesta semana (03/11 06h05) | Poder360
+- sd905cf [1] Antes de ser deputado, Janones foi cobrador de ônibus e estudou Direito com bolsa (03/11 05h00) | G1 Política
 
 ## C · Brasil: economia e negócios
-- s4b2ae4 [2] Cinco fatores que podem definir as eleições de meio de mandato nos EUA (02/11 05h00) | Trump diz que vai respeitar resultado das midterms nos EUA 'se votação for honesta' Cerca de 250 milhões de americanos devem ir às urnas em 3 de novembro para definir a composição do Congresso nas eleições de meio de mandato dos Estados Unidos. ✅ Siga o canal… | InfoMoney, G1 Mundo
-- s5eddaf [2] Como a falta de perspectiva de futuro alimenta protestos de jovens na Europa (01/11 16h08) | Manifestantes buscam proteção atrás de uma barricada enquanto a tropa de choque francesa utiliza canhões de água em meio a confrontos durante uma manifestação na Place de la République, em Paris Reuters De Milão a Marselha, passando por Madri e muitas outras… | G1 Economia, BBC News Brasil
-- s77e81f [2] Por que Trump enfrenta o mesmo problema econômico que derrubou Biden (01/11 12h08) | O presidente dos Estados Unidos, Donald Trump, e seu antecessor, Joe Biden. Getty Images via BBC A Casa Branca enfrenta um dilema conhecido. Os indicadores econômicos não são necessariamente ruins, mas a opinião pública nos Estados Unidos é negativa. ✅ Siga o… | G1 Economia, BBC News Brasil
-- s3a0d0f [2] Petrobras aumenta preço do querosene de aviação em 7,2% em novembro (01/11 12h42) | Petrobras Foto Divulgação A Petrobras anunciou um novo aumento no preço de venda do querosene de aviação (QAV) para as distribuidoras a partir deste domingo (1º). O reajuste será de 7,2%, o equivalente a R$ 0,45 por litro em relação ao mês anterior. Este é… | Folha Mercado, G1 Economia
-- s0c3cf8 [1] Midterms nos EUA: eleições podem mudar planos de Trump e mexer com dólar e juros no Brasil (02/11 02h00) | G1 Economia
-- sa0a90e [1] Tabelamento de juros não está na mesa de Lula, diz ministro da Fazenda (01/11 19h47) | Folha Mercado
-- sef6380 [1] Trabalhadores 40+ já são quase metade das vagas com carteira assinada (01/11 23h00) | Folha Mercado
-- saf0395 [1] Acordo Mercosul-UE completa 6 meses com alta de 14,8% nas exportações do agro (01/11 15h14) | G1 Economia
-- se2c49a [1] O país improvável que virou um polo da corrida global da IA (02/11 05h00) | InfoMoney
-- s189dd4 [1] Petrobras, Santander e Localiza pagam dividendos em novembro; veja a agenda (02/11 05h00) | InfoMoney
-- sed8d51 [1] Quais estados podem definir o controle do Congresso dos EUA nas “Midterms” (02/11 05h00) | InfoMoney
-- sc16fe1 [1] Assustado com o dólar? Gestores explicam o que fazer com o investimento lá fora (02/11 05h00) | InfoMoney
-- s3aec86 [1] Ministério da Gestão lança calculadora de cotas em concursos públicos; veja como funciona (02/11 04h00) | Folha Em cima da hora, Folha Mercado
-- sc53928 [1] Recebimento de vales-alimentação e refeição muda a partir do dia 7 (02/11 04h00) | Folha Em cima da hora, Folha Mercado
-- s252bc0 [1] Volatilidade pós-eleições impulsiona busca por ativos de proteção (01/11 23h00) | Folha Mercado
-- s1c3d95 [1] Corrida pelo urânio brasileiro atrai grupos estrangeiros e ex-integrantes do governo Bolsonaro (01/11 23h00) | Folha Mercado
-- s5cb3ed [1] Lula precisa encontrar dupla como Palocci e Meirelles e empoderar, aponta Kassab (01/11 19h41) | InfoMoney
-- s5a4d6a [1] Opep+ mantém metas de produção de petróleo para dezembro, antes de decisão sobre 2027 (01/11 20h52) | Folha Mercado
-- s9ca2aa [1] Lula afirma que nenhum programa social será extinto em seu quarto mandato (01/11 18h59) | Folha Mercado
-- s2a5bcd [1] “Só arrume um trabalho”: Mark Cuban aconselha jovens a esquecer o “emprego perfeito” (02/11 05h00) | InfoMoney
-- s569c85 [1] Vai viajar com crianças? Saiba como usar o Isofix e evitar erros na instalação da cadeirinha (02/11 04h00) | G1 Economia
-- s457a26 [1] Mulheres têm mais medo de errar no trabalho quando homens são maioria, aponta estudo (02/11 03h00) | G1 Economia
-- s2034c6 [1] Beneficiada por liminar, Vertex planeja iniciar produção de gasolina em 2027 (02/11 04h00) | Folha Em cima da hora, Folha Mercado
-- sd0c2b0 [1] Binance retoma saques de bitcoin e ether após roubo de US$ 6,3 bilhões (01/11 06h50) | G1 Economia
+- s27e61e [1] O que está em jogo na primeira decisão do Copom após a reeleição de Lula (03/11 05h00) | InfoMoney
+- s7778dc [1] Vendas da Apple superam estimativas, mas China segue como ponto fraco (02/11 19h41) | InfoMoney
+- s91d84f [1] Ibovespa e dólar voltam à prova: quais níveis podem definir a reabertura do mercado? (03/11 05h15) | InfoMoney
+- s2dff5a [1] Piora na percepção de risco pós-eleição pressiona BC a interromper ciclo de cortes de juros (02/11 23h00) | Folha Mercado
+- sb8e70f [1] Lula indicará seis diretores do Banco Central até o fim de 2027, e mercado teme mudança de perfil (02/11 23h00) | Folha Mercado
+- saeee43 [1] Parlamentares governistas aumentam críticas a juros altos antes de reunião do Copom (02/11 19h15) | InfoMoney
+- sa4484f [1] 'Viva o equilíbrio fiscal', publica governador do PI cotado para Fazenda na gestão Lula 4 (02/11 20h55) | Folha Mercado
+- s291c25 [1] Economista ligado a Lula vê quadro fiscal menos dramático no Brasil e elogia proposta de Lara Resende (02/11 19h55) | Folha Mercado
+- s4fee91 [1] Apple divulga receita acima do esperado, mas alerta para alta dos preços de chips (02/11 18h49) | Folha Mercado
+- sea1f3d [1] Compras agrícolas da China nos EUA vão ao menor nível em 7 anos apesar de acordo comercial (02/11 10h47) | G1 Economia
+- s98b79c [1] BBAS3, ITUB4, PETR4 e VALE3: o que esperar após semana de perdas históricas? (03/11 05h30) | InfoMoney
+- s0bb371 [1] Primeira parcela do 13º é paga até dia 30; veja datas e quem recebe (03/11 04h00) | Folha Em cima da hora, Folha Mercado
+- s5535e7 [1] Gás do Povo libera vales na próxima terça (10); veja como receber (03/11 04h00) | Folha Mercado
+- sf48f81 [1] IA consegue criar vírus que se espalha por conta própria em eletrodomésticos (02/11 13h00) | G1 Economia
+- sd1d91b [1] Investidores retiram US$ 3,6 bilhões da Binance após ataque hacker (02/11 06h41) | G1 Economia
+- sf77628 [1] Midterms, emprego nos EUA, balanço do Itaú e Focus: veja os destaques desta terça (03/11 06h11) | InfoMoney
+- sd80f3f [1] PF vê pagamentos de 'folha paralela' a todos os conselheiros do Tribunal de Contas do MT (03/11 04h00) | Folha Em cima da hora, Folha Mercado
+- sb6f959 [1] Simples Nacional: prazo para cancelar opções de IBS e CBS começa nesta terça (03/11 00h00) | G1 Economia
+- s1f06d4 [1] Quais são os próximos feriados de 2026? Veja os três que restam (03/11 00h00) | G1 Economia
+- sbb853a [1] ICMS sobre os combustíveis: veja quanto será o aumento na gasolina, gás de cozinha e diesel a partir de 1° de fevereiro de 2027 em SP (02/11 14h06) | G1 Economia
 
 ## D · Mundo: geopolítica
-- s27c8c1 [3] Nine killed as small jet crashes on Florida street (02/11 06h10) | A business jet plunged into a South Florida neighbourhood on Sunday, killing all nine people aboard and exploding into a fireball near homes and a busy road. The pilot had reported icing, precipitation and severe turbulence before the Learjet entered a steep… | BBC World, DW, France 24
-- s0cd9da [3] Nove pessoas morrem em acidente de avião na Flórida; veja o que se sabe (02/11 05h37) | Um jato particular caiu em um bairro da Flórida neste domingo (1/11), matando as nove pessoas a bordo, informou o secretário de Transportes dos Estados Unidos. Imagens da área mostram grandes pedaços do asfalto arrancados e lançados para o alto no local em… | BBC News Brasil, G1 Mundo, InfoMoney
-- s2d5568 [3] A Ilha de Coiba, a brutal prisão a céu aberto que se tornou um paraíso natural e para onde o Panamá está enviando prisioneiros novamente (02/11 04h00) | Imagem composta que retrata prisioneiros algemados e vendados, tendo a ilha de Coiba ao fundo. Daniel Arce/BBC Mundo Centenas de caranguejos fogem quando pisamos na praia. Ao descarregarmos o barco, ouvimos apenas as ondas na areia branca e o farfalhar da… | G1 Mundo, Folha Mundo, BBC News Brasil
-- se37e08 [2] Trump makes controversial claims at final Republican campaign rallies (02/11 05h55) | The US president rallied in states that Republicans previously won - showcasing how tight Tuesday's elections could be in determining control of Congress. | Al Jazeera, BBC World
-- s398f93 [2] Sydney deploys heavily armed police unit after Bondi attack (02/11 05h44) | The new police unit is a security measure in response to last year's deadly shooting attack at a Hanukkah festival. | Al Jazeera, BBC World
-- sc938dd [2] Popular Australian children's author jailed over child exploitation offences (02/11 05h03) | Jasper Jones writer sent multiple messages about his sexual desire for young boys, Western Australian district court hears Warning: This article contains graphic content Get our breaking news email , free app or daily news podcast The award‑winning author… | BBC World, The Guardian World
-- s22472c [2] Os eleitores hispânicos ajudaram a eleger Trump. Isso pode estar mudando agora no Texas? (02/11 03h00) | O padre Roy Snipes é conhecido localmente como o Padre Cowboy – ele resistiu aos planos de desapropriação do terreno da capela para a construção do muro de Trump na fronteira. BBC Era pouco antes do amanhecer no Vale do Rio Grande, no Texas, e os fiéis… | G1 Mundo, BBC News Brasil
-- s61f290 [2] Iran warns new war with US could last longer as Trump threatens ‘the hammer’ (02/11 02h58) | Iran warned on Sunday that any renewed war with the United States could last longer than the previous round of fighting, after US President Donald Trump said he still had to “take care” of more targets. Diplomatic efforts to end the Middle East war have been… | South China Morning Post, France 24
-- s3c183e [2] 'Esqueci segredos de Estado em um trem: sou a prova de que é possível se recuperar do maior erro da sua vida' (02/11 02h00) | O ex-funcionário público britânico Richard Jackson foi notícia em 2008, quando esqueceu arquivos ultrassecretos em um trem de passageiros Maddie Birch-Jackson Importante: esta reportagem contém uma referência a suicídio. Em uma terça-feira como outra… | G1 Mundo, BBC News Brasil
-- sd97469 [2] Ukraine, Russia report hacking attacks on emergency alert apps (01/11 23h48) | Russia and Ukraine accused each other of hacking their emergency alert applications after a local ceasefire in the war's eastern Kherson region expired on Sunday. The cyberattacks came as both sides warned of renewed fighting and Kyiv signalled it could halt… | DW, France 24
-- s3fe4ed [2] A crise de identidade que ameaça ambição dos democratas em eleição crucial para Trump (01/11 10h55) | Seja qual for o resultado das eleições de meio de mandato nos Estados Unidos, o Partido Democrata enfrenta sérias questões sobre o seu papel na política americana. | Folha Mundo, BBC News Brasil
-- scc0d6d [1] Ukraine and Russia say emergency air-raid warning systems hit by cyber-hacks – Europe live (02/11 05h59) | The Guardian World
-- s876d15 [1] Live: Russia and Ukraine trade blame for cyber attacks as fragile ceasefire ends (02/11 03h19) | France 24
-- sd43299 [1] China touts AI milestone: models generate more tokens than used in training (02/11 04h00) | South China Morning Post
-- sf3c921 [1] China’s fifth plenum: everything you need to know from the war on corruption to promotions (02/11 03h52) | South China Morning Post
-- s1cfc10 [1] Eleições nos EUA: veja os 8 estados-chave na disputa do Senado e as chances de virada (02/11 02h00) | G1 Mundo
-- s4d24d8 [1] Três registros de entrada na Argentina em 40 minutos: os bastidores da fuga de Flávio Bolsonaro do Brasil (01/11 22h03) | G1 Mundo
-- s623b6b [1] Apoio a Trump entre latinos cai às vésperas da eleição para Congresso dos EUA (01/11 23h00) | Folha Mundo
-- s9877ef [1] Russia's giant new radar in Kaliningrad raises alarm in NATO (01/11 17h34) | DW
-- sce2b2b [1] 'Lulazo' é aula para derrotar Milei em 2027, diz oposição na Argentina (01/11 16h10) | Folha Mundo
-- s9234a6 [1] China and Oman unite in Mideast peace call on sultan’s ‘historic’ Beijing visit (02/11 06h20) | South China Morning Post
-- s669775 [1] Beijing launches US$15b asset swap to support China’s markets after sell-off (02/11 06h15) | South China Morning Post
-- sab665a [1] For US Democrats, climate policy is now about energy bills (02/11 05h59) | DW
-- s1c1ebe [1] As BYD and Geely hit sales highs, pressure mounts on China’s smaller carmakers (02/11 05h00) | South China Morning Post
-- sb716de [1] Minns warns expected RBA rate rise will see ‘shops close that don’t reopen’ as pressure mounts on PM (02/11 03h08) | The Guardian World
-- sf3f6c3 [1] Iran killed her teenage daughter - now she is facing up to the regime (02/11 03h00) | BBC World
-- se8945d [1] Most Israelis think settlements policy should change to avoid more sanctions, poll finds (02/11 03h00) | The Guardian World
-- s75befc [1] China’s Message to Its Rivals: You Need What We Make (02/11 02h00) | NYT World
-- sb36112 [1] Como as listas de eleitores não cidadãos de Trump podem afetar eleições nos EUA (02/11 01h33) | G1 Mundo
-- s7ae425 [1] Trump impulsiona campanha com ataques pessoais e difamações em disputa pelo Senado (02/11 04h00) | Folha Em cima da hora, Folha Mundo
-- s0ce37b [1] China state broadcaster pulls La Liga matches following Mbappé joke (02/11 00h58) | BBC World
-- s6032bd [1] Argentina’s Sea Lion case could founder on Falklands sovereignty, a legal expert warns (01/11 21h57) | MercoPress
-- sfc94fa [1] Senador democrata sofre AVC a dias das eleições legislativas nos EUA (01/11 18h25) | Folha Mundo
+- sfde93f [3] North Korea denies being behind record $6.3bn Binance hack (03/11 05h33) | Kim Yo Jong dismissed FBI claims that North Korean hackers stole more than $6 billion from Binance, as the exchange began reopening withdrawals on more networks. | BBC World, CNBC, DW
+- s0310c8 [3] South Africa: Trump Trade Axe Hangs Over South African Exporters (03/11 05h21) | [Scrolla] US President Donald Trump has given notice that he intends to remove South Africa from AGOA from 1 January 2027. Trade Minister Parks Tau says Pretoria will keep negotiating, while government assesses the possible impact on exporters, workers and… | AllAfrica, BBC World, NYT World
+- s155bce [3] Major test for Australia's social media ban begins in High Court (03/11 04h53) | Reddit challenges ban on grounds it impinges implied freedom of political communications for teens Get our breaking news email , free app or daily news podcast The Australian government’s rush to pass the under-16s social media ban legislation in 2024 led to… | BBC World, Al Jazeera, The Guardian World
+- s8597eb [3] Supreme Court rejects Trump's request to stop California counting disputed votes (03/11 00h32) | The Department of Justice's request to the Supreme Court in the California case came as it appeals dismissal of a lawsuit over Alaska's Senate election. | BBC World, CNBC, DW
+- s9f8e9a [2] US midterm elections 2026 live: Americans go to the polls in referendum on Trump’s agenda (03/11 05h49) | Polls open across the US where key Senate and House races will decide which party controls Congress for remainder of Donald Trump’s second term Sign up for the Breaking News US email What are the races to watch and why do they matter? It’s Tuesday 3 November… | The Guardian World, BBC World
+- s861c5b [2] Zelenskyy to make unexpected visit to Berlin for talks with Merz – Europe live (03/11 05h47) | Merz said the German push to increase defence spending was triggered by Zelenskyy and Trump’s meeting last year Ukraine’s president Volodymyr Zelenskyy is set to make an unexpected visit to Berlin for talks with German chancellor Friedrich Merz ahead of next… | The Guardian World, DW
+- s4a3e41 [2] U.S. strikes Iran’s Qeshm Island as Vance hopes for ‘negotiated settlement’ with Tehran (03/11 05h27) | Strikes on eve of US midterms reportedly target surface-to-air missiles being used against US assets The ⁠US launched limited strikes on ​Iran’s Qeshm Island late on Monday, hours after the vice-president, JD Vance, said he was optimistic that diplomatic… | CNBC, The Guardian World
+- sbdf23e [2] Trump perder o Congresso pode aliviar a pressão dos EUA sobre o Brasil? (03/11 05h00) | Por que Trump está preocupado com as midterms? As eleições de meio de mandato dos Estados Unidos, nesta terça-feira (3), vão decidir qual partido terá o controle do Senado a partir de 2027. Agregadores de pesquisas norte-americanos indicam que a disputa entre… | InfoMoney, G1 Mundo
+- sbfad2b [2] Asian Cup postponed in wake of attacks on Saudi Arabia (03/11 04h15) | Start date for AFC Cup 2027 moved from January to December due to ongoing Houthi attacks on host nation Saudi Arabia. | BBC World, Al Jazeera
+- s1f4e7d [2] South Africa: U.S. to Drop South Africa, Rwanda from AGOA Duty-Free Trade Initiative (03/11 03h25) | [DW] The Trump administration has said South Africa and Rwanda are breaking the rules of the AGOA free trade initiative, a centerpiece of US economic engagement with sub-Saharan Africa. | AllAfrica, DW
+- s8b702e [2] Uganda: Uganda Begins Withdrawing Troops from Somalia After Two Decades (03/11 03h19) | In tonight's edition, Uganda starts drawing down troops just days after the UN ends its political mission in Somalia. Also, upcoming municipal elections in South Africa risk solidifying growing political fragmentation. And the drought gripping Chad could be… | AllAfrica, France 24
+- s6ebb60 [2] Russian strikes kill at least 26 in Ukraine after war's longest ceasefire ends (02/11 22h18) | Russia killed at least 26 people in strikes on a village in southern Ukraine on Monday, including civilians collecting humanitarian aid, emergency workers and police officers. The attack came hours after a rare ceasefire ended, extinguishing hopes of progress… | France 24, DW
+- s4811f6 [2] Suprema Corte rejeita tentativa do governo Trump de desconsiderar quase 20 mil votos da Califórnia (02/11 20h15) | Donald Trump Jacquelyn Martin / AP A Suprema Corte dos Estados Unidos rejeitou nesta segunda-feira (2) um pedido para que a Califórnia separasse milhares de votos enviados pelo correio por pessoas que, segundo o governo do presidente Donald Trump, não são… | G1 Mundo, Folha Mundo
+- s7cf106 [1] What might Trump have planned for Iran following the midterm election? (02/11 12h41) | DW
+- s1230a5 [1] Somalia: Indian Navy Frees Iranian Fishing Vessel Hijacked Off Somalia (03/11 06h00) | AllAfrica
+- s758462 [1] Russian bombing kills 29 people at Ukraine aid centre, Kyiv says (03/11 04h24) | BBC World
+- s7062a3 [1] US strikes Iran ahead of midterm elections (03/11 00h39) | BBC World
+- sf0ba0e [1] Eleições nos EUA: americanos vão às urnas em votação que pode redefinir o poder de Trump no Congresso (03/11 00h00) | G1 Mundo
+- s3d540e [1] Democratas podem agir contra Flávio Bolsonaro nos EUA? Entenda o que está em jogo nas eleições desta terça (03/11 00h00) | G1 Mundo
+- s0e6399 [1] US strikes Iran's Qeshm Island as Trump signals progress in talks (02/11 23h28) | France 24
+- s27a641 [1] Russian Strike on Ukraine Humanitarian Hub Kills Dozens (02/11 17h50) | NYT World
+- s551475 [1] Russia Senses Opportunity in Polish Political Turmoil (02/11 16h05) | NYT World
+- s81e0d1 [1] Quase 70% dos americanos acham que Trump lida mal com inflação, diz pesquisa (02/11 17h56) | Folha Mundo
+- sc62e7d [1] ‘At some point it’s going to be too much’: global financiers grapple with AI risks (03/11 06h00) | South China Morning Post
+- se82d83 [1] China’s historic first space docking in 2011 – SCMP archive (03/11 05h15) | South China Morning Post
+- s961ef8 [1] Hong Kong launches single check-in scheme for select mainland China flights (03/11 04h57) | South China Morning Post
+- s0b546e [1] Why a US-Russia showdown left Morocco celebrating (03/11 04h29) | BBC World
+- sdb47af [1] China moves to simplify forex settlements, ease cross-border business (03/11 04h00) | South China Morning Post
+- se71f2e [1] Palestine weekly: Election deadlock meets West Bank sieges, Gaza killings (03/11 03h46) | Al Jazeera
+- sdf84b7 [1] Favoritismo democrata nos EUA aproxima Hakeem Jeffries do comando da Câmara e de embate com Trump (03/11 06h00) | Folha Em cima da hora, Folha Mundo
+- s86d7ef [1] Israeli forces kill four in Gaza as fifth Palestinian dies of wounds (03/11 02h02) | Al Jazeera
+- s0817b1 [1] Eleições nos EUA: à espera de uma derrota, Trump ensaia o papel de 'Sr. Veto' (03/11 02h00) | G1 Mundo
+- sc65b06 [1] The Pope arrives in an Argentina where bishops are among Milei’s firmest critics (03/11 00h11) | MercoPress
+- s624728 [1] Por que as eleições nos EUA são sempre em uma terça-feira de novembro (03/11 00h00) | G1 Mundo
+- s0ac115 [1] Trump pode sofrer impeachment se perder o controle do Congresso? Entenda (03/11 00h00) | G1 Mundo
 
 ## E · Mundo: economia e mercados
-- sea228b [1] Rubio says Trump wants to end Iran war 'peacefully' even as both sides prepare for strikes (01/11 23h39) | CNBC
-- s325bf9 [1] The US-China trade war seems to have subsided – but the sense of calm is misleading (01/11 09h00) | The Guardian Business
-- sd1237c [1] Sam Altman makes surprise South Korea visit as OpenAI builds on chip partnerships (01/11 23h58) | CNBC
-- sf50869 [1] For JPMorgan, Amazon, fighting AI bots like Meta Muse may not be a winning long-term strategy (01/11 13h34) | CNBC
-- sde6191 [1] Ryanair CEO warns fares could rise by up to 20% in 2027 as fuel bill jumps by $2.2 billion (02/11 06h27) | CNBC
-- s0308d0 [1] South Korea targets 'world's highest performance' sovereign AI model in record new budget (02/11 03h02) | CNBC
-- s1cc0c6 [1] Canada-India $5.5 billion bank takeover attracts opposition from workers, politicians (02/11 01h09) | CNBC
-- sb3c6e7 [1] How a Little-Known Company Dominated the Persian Gulf Oil Trade (01/11 07h02) | NYT Business
-- sb220f2 [1] Cyril Hilsum, Who Helped Invent Flat-Panel Displays in TVs and iPhones, Has Died at 101 (01/11 07h00) | NYT Business
-- s3b7956 [1] Christmas donations gift demand up, charities say (02/11 03h22) | BBC Business
-- s48ded2 [1] Christmas shoebox appeal launches to help children (02/11 03h21) | BBC Business
-- sf114a8 [1] FIFA Quietly Paid Millions in Gianni Infantino’s Taxes (02/11 02h01) | NYT Business
-- s5af1e9 [1] After Tech Sell-Off, Investors Brace for More Market Volatility (01/11 22h37) | NYT Business
-- sa8062c [1] Don't get caught out by new Buy Now Pay Later rules (01/11 20h34) | BBC Business
-- s2ddf55 [1] Binance Reports $3.64 Billion in Outflows as It Resumes Normal Transactions (01/11 15h28) | NYT Business
-- s877653 [1] Virgin Media O2 set to cut thousands of jobs to reduce costs (01/11 13h57) | BBC Business
-- s568105 [1] As Political Ad Spending Skyrockets, Broadcast TV Remains King (01/11 12h04) | NYT Business
-- s43c024 [1] Affordability top of mind for voters in final sprint to midterms: ‘I have to pick between medicine or groceries’ (01/11 09h00) | The Guardian Business
+- sfe2bd4 [1] Oil price falls amid hope of a breakthrough to end Iran war (02/11 14h14) | The Guardian Business
+- sd43289 [1] William Nordhaus Has Died. Nobelist Influenced Climate Policy. (02/11 20h13) | NYT Business
+- s94f435 [1] Gulf Economies, Torn by War in Iran, Desperately Need a Return to Normal (02/11 20h12) | NYT Business
+- sae298a [1] CNBC's The China Connection newsletter: Nvidia's humanoid push relies on China-made robot hands (02/11 20h00) | CNBC
+- sc898d3 [1] Trump’s Tariffs Are On the Ballot in Michigan (02/11 17h05) | NYT Business
+- s993570 [1] Shop fridges and freezers across Europe hit by fresh suspected cyber-attack (02/11 13h39) | The Guardian Business
+- s876c23 [1] Brookfield targets $27 billion AI data center at power station. Energy firm Drax surges 8% (03/11 05h28) | CNBC
+- s5b071a [1] Apple unsure when more foldable iPhones will be available after selling out (03/11 04h03) | BBC Business
+- s8f9548 [1] Public venues offer tea and warm welcome in winter (03/11 03h10) | BBC Business
+- s5ce12f [1] OpenAI hires former U.S. Army Secretary Dan Driscoll for national security role (02/11 23h47) | CNBC
+- sae4db5 [1] Feeling isolated? Half of in-office workers describe their desk jobs as 'remote,' NY Fed survey finds (02/11 23h31) | CNBC
+- sc3cb96 [1] Jim Cramer says these six fashion stocks are buys beyond the AI trade (02/11 20h54) | CNBC
+- sdd668d [1] Stock market after midterm elections: What S&P 500 history shows (02/11 20h13) | CNBC
+- s0d7f17 [1] Trump Administration Said to Plan Rolling Back Pregnancy-Related Job Protections (02/11 20h10) | NYT Business
+- sa15e97 [1] Martha Stewart Apologizes for Homeless Halloween Costume (02/11 17h54) | NYT Business
+- sc5ba1d [1] Anthropic Reveals $17 Billion in Revenue as I.P.O. Approaches (02/11 15h55) | NYT Business
+- s2bbdae [1] Shop freezers in seven European countries hit by cyber-attack (02/11 14h38) | BBC Business
+- s0cb896 [1] Texas voters on high gas prices under Trump: ‘Probably made me go more Democrat’ (02/11 08h00) | The Guardian Business
+- sd903bf [1] ‘The content creator election’: digital streamers and TV networks face off for midterms coverage (02/11 08h00) | The Guardian Business
+- sa90103 [1] UK and EU agree draft deal to scrap Brexit red tape over food exports (03/11 06h14) | BBC Business
+- s62a557 [1] From scooters to shampoo - the people saving hundreds from dumpster diving (03/11 04h50) | BBC Business
+- s00e6f6 [1] Christmas 2026 stamps unveiled by Royal Mail (02/11 23h27) | BBC Business
 
 ## F · Tecnologia, IA e inovação
-- s08a98f [1] Apple’s HomeView could add security camera features (01/11 14h16) | The Verge
-- s5c5502 [1] Flock keeps ignoring requests to cancel its contracts (01/11 18h27) | The Verge
-- s3604bf [1] NASA hopes the commercial space industry can help save Hubble (01/11 18h09) | The Verge
-- s9bf587 [1] HomePod Mini 2 first look: Three things I love and one disappointment (01/11 13h52) | The Verge
-- scd3bd1 [1] Prop 45 in California could be hiding a loophole for data centers (01/11 13h31) | The Verge
-- sa53a40 [1] A fully playable version of Portal prequel F-Stop leaked (01/11 13h22) | The Verge
+- sdd7865 [1] Inside Anthropic’s Hunt for A.I. Computing Power (02/11 15h01) | NYT Technology
+- se3f3f6 [1] Anthropic clamps down on Claude’s AI video game clones (02/11 19h57) | The Verge
+- sed27b2 [1] China publicly discloses plan for a lunar landing within three years (02/11 14h09) | Ars Technica
+- s332707 [1] F1 in Mexico City: Yet another Ferrari fiasco, but that’s not all (02/11 12h57) | Ars Technica
+- s7d4af8 [1] Apple’s Profit Grows 12% Despite Component Price Worries (02/11 20h41) | NYT Technology
+- s951892 [1] Coming in 2027: Apple’s $1,000 home robot for FaceTime and switching on lights (02/11 15h32) | Ars Technica
+- se2a2fb [1] Apple is ‘not able to predict’ when it’ll have enough iPhone Duos to go around (02/11 20h27) | The Verge
+- s778dba [1] Claude’s new rules against game cloning won’t stop the AI copying boom (02/11 15h05) | Ars Technica
+- sb1dffe [1] Apple set an iPhone sales record even without a new standard iPhone (02/11 19h56) | The Verge
+- s6e1e33 [1] One of Google’s Android partners turned 1.3 million set-top boxes into a botnet (02/11 19h36) | The Verge
+- s3b5666 [1] The Apple Watch Ultra 4 is $100 off, matching its best price to date (02/11 19h30) | The Verge
+- sb47c84 [1] Meta will end Quest 2 OS updates in 2027 (02/11 18h04) | The Verge
+- s0dfcca [1] "At Home in Space" opens, caps Air and Space Museum renovation (02/11 20h30) | Ars Technica
+- s187838 [1] Why large dogs age faster than small ones, and other October research highlights (02/11 19h54) | Ars Technica
+- seb2802 [1] Driven by A.I. Boom, Marvell and Lumentum Announce $115 Billion Merger (02/11 15h48) | NYT Technology
+- sbcc881 [1] If hackers can take control of a supermarket freezer, how vulnerable is other tech? (02/11 15h25) | BBC Technology
+- s6371bd [1] Deportees Turn to TikTok to Document Life Starting Over (02/11 11h53) | NYT Technology
 
 ## G · Esportes
-- sfc0fae [1] Análise: Grêmio fecha sete dias impecáveis com vitória sobre o Atlético-MG, graças a Renato (02/11 05h00) | ge
-- s26b735 [1] Análise: Palmeiras mostra superioridade sobre o Vasco, mas não encaminha vaga (02/11 05h00) | Gazeta Esportiva
-- s50588f [1] Abel destaca domínio do Palmeiras sobre o Vasco e lamenta chances desperdiçadas (02/11 04h00) | Gazeta Esportiva
-- s9e3343 [1] Flamengo supera União Corinthians e vence a terceira seguida no NBB (01/11 22h23) | Gazeta Esportiva
-- s7b7566 [1] Melhores momentos: Grêmio 2 x 0 Atlético-MG pela Copa do Brasil (01/11 20h51) | Gazeta Esportiva
-- se12668 [1] Atuações do Palmeiras: Arias e Maurício se destacam, mas Flaco López decepciona (02/11 06h00) | Gazeta Esportiva
-- s629b99 [1] Em meio a primeiro gol pelo Bahia, Marcos Victor vive maior sequência como titular no Brasileirão (02/11 04h00) | ge
-- s23903c [1] Quais jogadores o Flamengo pode vender em 2027 para bater a meta de Bap? (02/11 04h00) | ge
-- sec1554 [1] Brasileirão 2026: veja onde assistir ao vivo aos jogos da 34ª rodada (02/11 04h00) | ge
-- sa8e826 [1] Palmeiras vence River Plate e conquista a segunda edição da Messi Cup (01/11 22h44) | Gazeta Esportiva
-- s8f08c0 [1] What the teams said – Race day in Mexico City (sem data) | Fórmula 1
-- s6cfc0a [1] Alpine duo stripped of Mexico City GP points after penalties (sem data) | Fórmula 1
-- sacfbbc [1] Boca Juniors é o 11º classificado para a Libertadores 2027; veja quem já garantiu vaga (02/11 06h00) | ge
-- sc18ae0 [1] São José recebe Basquete Cearense e luta pela primeira vitória no NBB (02/11 06h00) | ge
-- sdd3d2a [1] All the key moments from the 2026 Mexico City Grand Prix (sem data) | Fórmula 1
-- s17d7dd [1] 'Unbelievable' – The F1 grid praise new champion Antonelli (sem data) | Fórmula 1
-- s2e74a2 [1] Verstappen on the move that earned him ‘fantastic’ Mexico win (sem data) | Fórmula 1
-- sbba0bb [1] ‘People were doubters’ – Wolff on Antonelli’s ‘incredible’ journey (sem data) | Fórmula 1
+- sb866ac [2] São Paulo x Corinthians: veja onde assistir ao clássico pelo Brasileirão (03/11 06h00) | Corinthians 3 x 0 Cruzeiro | Melhores momentos | Jogo 1 da final | Brasileirão Sub-17 2026 Cruzeiro e Corinthians se enfrentam nesta terça-feira, às 21h30, pelo jogo de volta da final do Brasileirão Sub-17. O duelo na Arena Independência, em Belo Horizonte… | Gazeta Esportiva, ge
+- s1a1e5b [1] Athletico x Vasco tem tabu histórico na Arena da Baixada pelo Brasileirão; veja o retrospecto (03/11 04h00) | ge
+- s14304a [1] Veja os melhores momentos de Bragantino 2 x 1 Santos pelo Brasileirão (02/11 22h31) | Gazeta Esportiva
+- sba895a [1] Lucas Barbosa celebra vitória do Bragantino sobre o Santos e mira Libertadores (02/11 22h20) | Gazeta Esportiva
+- s71bb34 [1] Santos perde do Bragantino, é ultrapassado e cai para nono no Brasileirão (02/11 22h00) | Gazeta Esportiva
+- sf172dd [1] Sócios-torcedores do Palmeiras terão prioridade na compra de ingressos da final da Libertadores (02/11 21h36) | Gazeta Esportiva
+- sb24731 [1] Hirakawa assesses 'dream' F1 debut in Mexico City (sem data) | Fórmula 1
+- s4501ea [1] Cuca critica arbitragem após derrota do Santos e mantém “sonho” de vaga na Libertadores (03/11 06h00) | Gazeta Esportiva
+- se4f2b6 [1] Botafogo-SP deve evitar “loucuras financeiras” no elenco de 2027 (03/11 05h52) | ge
+- s790b65 [1] Como Renato recuperou atletas que não tinham espaço no Grêmio de Luís Castro (03/11 05h00) | ge
+- s88b01b [1] Botafogo quer manter fama de carrasco do Atlético-MG para não entrar de vez na briga contra Z-4 (03/11 05h00) | ge
+- s70276c [1] Flamengo x Operário-PR: onde assistir ao jogo de volta das quartas da Copa do Brasil Sub-20 (03/11 04h00) | ge
+- s596ace [1] Da Seleção ao banco de reservas, Fabrício Bruno tem nova chance de sequência no Cruzeiro (03/11 04h00) | ge
+- s499948 [1] Rodinei cita refletores, mas assume culpa por gol contra pelo Santos (03/11 05h00) | Gazeta Esportiva
+- scd85bd [1] Sao Paulo Grand Prix betting guide and latest odds (sem data) | Fórmula 1
+- s44b7cd [1] 5 betting lessons from Antonelli's Mexico title win (sem data) | Fórmula 1
+- s4c43e1 [1] 5 Winners and 5 Losers from Mexico City (sem data) | Fórmula 1
+- sc72297 [1] Antonelli's incredible journey to his maiden F1 title (sem data) | Fórmula 1
+- sef8b84 [1] Russell details ‘frustrating’ opening lap issue in Mexico (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- saf5ac1 [1] Woman who flew with swans warns of lead danger (02/11 03h22) | BBC Science
-- s6353ad [1] Google search has gone from being very handy to useless | First Dog on the Moon (02/11 02h54) | The Guardian Environment
-- s709048 [1] Cryosphere faces permanent damage when world overshoots 1.5C, scientists warn (01/11 21h01) | The Guardian Environment
-- sdc67c8 [1] Verdict delayed on controversial sea defences (02/11 03h16) | BBC Science
-- sa151df [1] ‘They have schedules to follow’: how fast ferries can threaten endangered whales in the Mediterranean (02/11 02h00) | The Guardian Environment
-- sd09e41 [1] Northern Territory water plan condemned as ‘blatant and shameless’ attack on nature (01/11 17h02) | The Guardian Environment
-- s99fc43 [1] Colorado community fights plan to use drones to spray weed killer (01/11 11h00) | The Guardian Environment
-- sbd09d1 [1] Aquarium shark that helped 'dispel myths' dies (01/11 09h13) | BBC Science
+- s2e93f2 [1] Major study into 'forever chemicals' in people's bodies launched in UK (03/11 04h19) | BBC Science
+- s4cf03a [1] Charity warns about damage of over-foraging fungi (03/11 03h37) | BBC Science
+- s3252f7 [1] AI data centres could undermine UK's emissions goals (03/11 03h27) | BBC Science
+- s2825c3 [1] Do the Shetland Isles need Cold War-style military protection? (03/11 03h07) | BBC Science
+- sedcd84 [1] UK ministers told not to engage formally with Indian mega-zoo after lobbying (03/11 03h00) | The Guardian Environment
+- s5f1ae2 [1] Rare ant nest stolen from last place in England where species survives (02/11 12h00) | The Guardian Environment
+- scd0c7f [1] Welsh public sector unlikely to meet net zero plans by 2030, say auditors (03/11 05h57) | BBC Science
+- s804a43 [1] Scientists detect signals at the smallest scale ever explored (03/11 03h01) | BBC Science
+- s6a0a5b [1] Chinese PhD students in clinical medicine can graduate without a thesis , more degrees to follow (03/11 00h00) | Nature
+- s35d950 [1] Red gold from purple flowers: saffron harvest in Kashmir – in pictures (02/11 20h37) | The Guardian Environment
+- s9ec5d1 [1] Control of Britain’s 39m smart meters passes to non-profit startup (02/11 15h13) | The Guardian Environment
+- sb421e5 [1] ‘It’s really, really unusual’: tender bond between male donkey and bull baffles scientists (02/11 13h53) | The Guardian Environment
+- s6b980d [1] A lackluster response to North Carolina flooding disasters is eroding Republican support in one county (02/11 09h00) | The Guardian Environment
 
 ## I · Cultura
-- s39c76b [1] Diretor Michael Mann é internado após atirar acidentalmente contra si mesmo em estande nos EUA (01/11 15h59) | G1 Pop & Arte
-- s43fc22 [1] Gabriel O Pensador lança álbum ao vivo gravado há um ano em show no Rio com Ben Jor, Jota.Pê, Mano Brown e Rael (01/11 20h23) | G1 Pop & Arte
-- s9a8d5f [1] Halloween 2026: Heidi Klum chama atenção com fantasia hiper-realista; FOTOS (01/11 16h58) | G1 Pop & Arte
-- s45b347 [1] Richarlison, o 'pai do bebê', anuncia que será pai novamente: 'Agora somos quatro' (01/11 16h42) | G1 Pop & Arte
-- s6876d2 [1] Anelis Assumpção mergulha no reggae em álbum com Alice Carvalho, Liniker, Tetê Espíndola e Thalma de Freitas (01/11 06h28) | G1 Pop & Arte
+- s6272af [1] Maria Bethânia reutiliza pintura do cenógrafo Flávio Império na capa do álbum ao vivo '60 anos de carreira' (02/11 21h22) | G1 Pop & Arte
+- sfd93dc [1] Cassandra Clare anuncia personagem brasileira e fala sobre fim dos 'Caçadores de Sombras' (03/11 04h00) | G1 Pop & Arte
+- s969422 [1] Romulo Fróes, Thiago França e Rodrigo Campos nublam o tempo do samba no passo torto do álbum '03 na ribanceira' (02/11 09h33) | G1 Pop & Arte
+- s801015 [1] Funk do 'petista disfarçado', hit da direita no Brasil, tem base popularizada na União Soviética; conheça história (03/11 02h00) | G1 Pop & Arte
+- sa9b4fa [1] Após celebrar Alcione, Ferrugem grava show 'Sentimento' em dezembro no Rio e anuncia tributo a Zeca Pagodinho (02/11 17h11) | G1 Pop & Arte
+- s220561 [1] DJ americano Juan Atkins, pioneiro do techno, morre aos 64 anos (02/11 11h27) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- se8c3bf [1] Eleições nos EUA: alvos do ICE e pressionados pela inflação, latinos se viram contra Trump e são trunfo dos democratas (02/11 06h00) | G1
-- s4357ca [1] Palmeiras sai na frente do Vasco na semifinal da Copa do Brasil: 1 a 0 (01/11 18h30) | Agência Brasil
-- s801c20 [1] Estudante de 12 anos vence campeonato australiano de poesia falada com poema inspirado no uso da inteligência artificial (02/11 05h56) | CNN Brasil
-- sd3e1cf [1] Mercado chega à semana do Copom com expectativa por fim do corte de juros (02/11 04h10) | CNN Brasil
-- sde881f [1] Governo Lula retoma articulação com o Congresso após eleições (02/11 04h01) | CNN Brasil
-- sa6dcba [1] Brasil vira sobre a China e alcança semi da Copa do Mundo Sub-17 (01/11 18h24) | Agência Brasil
-- s281071 [1] Eleição nos Estados Unidos define futuro de Trump nesta terça-feira (01/11 14h44) | Agência Brasil
-- s6286a4 [1] Vídeo mostra cirurgia de bugio César após fratura no fêmur; espécie está ameaçada de extinção (02/11 06h13) | G1
-- s35b677 [1] Cinema movido a energia solar terá sessões gratuitas em cidades do PI; veja onde (02/11 06h09) | G1
-- sdd7c97 [1] Mentora dá dicas para escolher uma carreira e se preparar para o mercado de trabalho (02/11 06h04) | G1
-- s713f83 [1] Ebola tem letalidade de 52% na República Democrática do Congo (02/11 06h02) | CNN Brasil
-- s9e6be2 [1] Para Mansueto, do BTG, incerteza fiscal é o maior problema de curto prazo (02/11 06h00) | CNN Brasil
-- se0f2dd [1] Fã de Senna e rival de brasileiro na base: conheça Antonelli, campeão da F1 (02/11 05h00) | CNN Brasil
-- s6d1aa8 [1] Dia de Finados tem previsão de chuva e possibilidade de alagamentos em São Paulo (02/11 05h00) | Folha Em cima da hora
-- s215743 [1] Vladimir Brichta desafia mito do pai-herói em peça que tensiona masculinidade (02/11 04h00) | Folha Em cima da hora
-- s75b650 [1] Demitida em abril, Carolina Ferraz tenta emplacar programa agro na Record em 2027 (02/11 04h00) | Folha Em cima da hora
-- s1c09c2 [1] Lula garante que programas sociais serão mantidos (01/11 18h48) | Agência Brasil
-- s362172 [1] Fux atende AGU e inclui ministérios e Abras em debate sobre bets (01/11 17h55) | Agência Brasil
-- s1c4d7b [1] Petrobras reajusta combustível de aviação em R$ 0,45 por litro (01/11 15h41) | Agência Brasil
-- s0c8061 [1] Vovó BTS de 86 anos realiza sonho de ver grupo sul-coreano em SP: 'Um dos melhores dias da vida' (02/11 06h12) | G1
-- s5dc963 [1] Médico assaltado durante plantão em UPA fica abalado: 'Experiência traumática', diz noivo (02/11 06h11) | G1
-- s0d64b6 [1] Serial killer na TV e nome fundamental no teatro brasileiro: Marieta Severo faz 80 anos (02/11 06h00) | Folha Em cima da hora
+- sd2852f [1] Vacinação contra o sarampo: 2ª dose está abaixo da meta no Vale; aumento de casos em SP acende alerta (03/11 06h00) | G1
+- se873e9 [1] Cruzeiro x Corinthians, final do Brasileiro Sub-17: horário e onde assistir (03/11 05h30) | CNN Brasil
+- s7ea129 [1] Humorista imita Neymar e viraliza ao fazer 'reservas' em restaurantes de Santos; VÍDEO (03/11 05h25) | G1
+- s1dba34 [1] Hytalo Santos vai ser solto? Tribunal de Justiça analisa recurso que pode tirar influenciador da cadeia na Paraíba (03/11 05h20) | G1
+- s582899 [1] Infraestrutura brasileira tem nota abaixo da média, aponta índice do Confea (03/11 05h00) | CNN Brasil
+- s8f9d3a [1] BC abre decisão sobre juros em meio à mudança das expectativas do mercado (03/11 04h06) | CNN Brasil
+- s4b13a3 [1] Midterms: Quando saem os resultados da eleição para o Congresso dos EUA? (03/11 04h00) | CNN Brasil
+- s0f1899 [1] M.I.A. improvisa e fala de Deus, Gaza e Lula em noite de culto a sua persona indomável (03/11 05h14) | Folha Em cima da hora
+- sdcc271 [1] São Paulo deve ter terça-feira (3) com temperatura acima de 30°C (03/11 05h00) | Folha Em cima da hora
+- s4c05f6 [1] Economista de Plano Real acusa BC de causar rombo fiscal via juros (02/11 14h09) | Agência Brasil
+- sd52df5 [1] Pesquisas indicam vantagem dos democratas nas eleições americanas, mas estão corretas? (02/11 09h12) | BBC News Brasil
+- s01fff6 [1] Palmas terá dois Dias D de Multivacinação neste mês; veja datas e locais (03/11 06h00) | G1
+- s77bc9b [1] Dia de Finados: Fiscalização identifica mais de 50 casos de trabalho infantil em cemitérios no Acre (03/11 06h00) | G1
+- saae1b6 [1] Ir ao shopping, conhecer Thiaguinho e ver jogo no estádio: idosos revelam sonhos e ação viraliza na web (03/11 05h30) | G1
+- s3cbe84 [1] Voto distrital misto empodera presidentes de partidos, diz especialista (03/11 05h00) | CNN Brasil
+- sbda6ac [1] Custo de vida, imigração e desgaste político pressionam Trump nas Midterms (03/11 05h00) | CNN Brasil
+- s2e591f [1] Oferta de transporte por ônibus caiu 23% na cidade de São Paulo em seis anos, aponta levantamento (03/11 06h00) | Folha Em cima da hora
+- s6f0c97 [1] Podcast discute o que eleições ensinaram sobre hackear algoritmos e soberania digital (03/11 05h00) | Folha Em cima da hora
+- se8a2b0 [1] EUA destoam entre países ricos ao desacelerar medidas para conter aquecimento global, diz ONU (03/11 05h00) | Folha Em cima da hora
+- sf2d144 [1] Sucesso da TV brasileira em décadas passadas, luta livre é alternativa de atividade física (03/11 04h00) | Folha Em cima da hora
+- s5ba9a1 [1] Como foi o El Niño histórico de 1877, quando passagem do fenômeno se tornou um desastre global (02/11 19h46) | BBC News Brasil
+- s1f8c0c [1] Netflix recria experimento controverso de Stanford: estudo abusivo pode virar reality show? (02/11 17h36) | BBC News Brasil
 
-(155 de 332 histórias listadas; as demais estão em data/latest.json.)
+(176 de 381 histórias listadas; as demais estão em data/latest.json.)
