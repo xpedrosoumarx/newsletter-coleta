@@ -1,207 +1,220 @@
-# Coleta 05/11/2026 06h26 (BRT) · data 2026-11-05
-Janela: últimas 30h · feeds 45/45 · 480 itens · 426 histórias.
+# Coleta 06/11/2026 06h19 (BRT) · data 2026-11-06
+Janela: últimas 30h · feeds 45/45 · 500 itens · 442 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
 ## Mercado (último valor disponível no momento da coleta)
-- Dólar PTAX (venda): 5,4778 em 04/11/2026, -0,29% vs 03/11/2026 (Banco Central (SGS))
+- Dólar PTAX (venda): 5,4621 em 05/11/2026, -0,29% vs 04/11/2026 (Banco Central (SGS))
 - Selic meta (% a.a.): indisponível (Banco Central (SGS))
-- Ibovespa: 167.564,00 em 04/11/2026, +1,23% vs 03/11/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.688,62 em 04/11/2026, +1,58% vs 03/11/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 25.736,51 em 04/11/2026, +1,44% vs 03/11/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 95,39 em 05/11/2026, +0,81% vs 04/11/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 4.138,70 em 05/11/2026, +1,61% vs 04/11/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,4627 em 04/11/2026, -0,44% vs 03/11/2026 (Yahoo Finance (não oficial))
+- Ibovespa: 166.192,00 em 05/11/2026, -0,82% vs 04/11/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.353,73 em 05/11/2026, -4,36% vs 04/11/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 24.315,00 em 05/11/2026, -5,52% vs 04/11/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 97,63 em 06/11/2026, -0,67% vs 05/11/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 4.087,60 em 06/11/2026, -0,63% vs 05/11/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,5037 em 05/11/2026, +0,82% vs 04/11/2026 (Yahoo Finance (não oficial))
 
 ## B · Brasil: política e governo
-- s51e96f [2] Congressistas pedem impeachment de presidente do Paraguai (05/11 06h04) | Membros da oposição acusam Santiago Peña de ser responsável pelas tensões após a intervenção no banco digital Ueno, que deixou milhares de clientes sem acesso às contas bancárias | Poder360, CNN Brasil
-- scc1bb4 [2] Alcolumbre retira maioridade penal da pauta e vai aguardar Câmara (04/11 20h54) | O presidente do Senado, Davi Alcolumbre (União-AP), disse nesta quarta-feira (4) que irá aguardar a Câmara dos Deputados votar a redução da maioridade penal para colocar o tema em votação no Senado Federal. "Eu falei que eu assumi um compromisso de que quando… | Agência Brasil, G1 Política
-- sea6ce6 [1] Governo Lula: leia a agenda de ministros do governo nesta 5ª feira (05/11 06h15) | Poder360
-- s692351 [1] Plenário do STF: saiba quais ações estão na pauta desta 5ª feira (05/11 06h15) | Poder360
-- s85f884 [1] Redução da maioridade penal: Senado aguardará votação de PEC da Câmara (04/11 19h03) | Agência Senado
-- sac3670 [1] Nos EUA, Flávio Bolsonaro vota remotamente a favor da PEC da Segurança (04/11 17h29) | Agência Brasil Política
-- sfd654b [1] Lula deve defender cuidado com contas públicas e agradecer por votos em 1º pronunciamento na TV após reeleição (04/11 17h04) | Folha Poder
-- s2df40f [1] Robôs humanoides trabalham por 24 horas em loja na China (05/11 06h01) | Poder360
-- s496189 [1] PT pede a partidos planos para ministérios e estimativa de votos para desenhar governo Lula 4 (05/11 04h01) | Folha Em cima da hora, Folha Poder
-- s6700fb [1] Alcolumbre diz que analisará situação de Flávio Bolsonaro, que votou em sessão estando nos EUA (04/11 23h36) | Folha Poder
-- s62332d [1] Davi vai analisar questões de Randolfe sobre situação de Flávio Bolsonaro (04/11 19h46) | Agência Senado
-- s2c112d [1] Câmara aprova regras para o uso de postes por empresas de energia e teles (04/11 17h35) | Agência Câmara
-- s9a1793 [1] Com avanço democrata, Trump terá dificuldade em seguir com política externa atual, avaliam integrantes do governo Lula (04/11 16h05) | G1 Política
-- s982e0e [1] Com Marinho na disputa à presidência do Senado, PL se divide sobre lançar nome para Câmara (04/11 15h41) | G1 Política
-- sc85f4c [1] Saiba quais indicadores e balanços saem nesta 5ª feira (05/11 06h15) | Poder360
-- sa1f740 [1] IBJR critica proibição de bets e pede segurança jurídica no STF (05/11 00h06) | Poder360
-- s8408fe [1] Trama golpista: STM deve julgar em 2027 perda de patente de Bolsonaro e generais; MP pediu há nove meses (05/11 00h00) | G1 Política
-- s0f2c25 [1] Áudio: Debate aponta precarização do emprego em contratos na saúde entre governo e organizações sociais (04/11 21h06) | Agência Senado
-- s94cab9 [1] Áudio: Projeto que proíbe obsolescência programada de produtos vai à Câmara (04/11 20h55) | Agência Senado
-- s3e3c9c [1] Áudio: Política de enfrentamento à violência contra a mulher avança no Senado (04/11 20h47) | Agência Senado
-- sa292fe [1] Tarcísio reorganiza secretariado de olho na sucessão na capital e em 2030 (04/11 23h00) | Folha Poder
-- s4e4d3e [1] PEC da Segurança busca abrir caminho, mas não garante integração efetiva do Susp (04/11 19h49) | Conjur
-- sa272cd [1] Áudio: Eduardo Braga propõe cronograma para votar Orçamento até 17 de dezembro (04/11 19h46) | Agência Senado
-- sad3cef [1] Instalada comissão que vai analisar linhas de crédito para empresas atingidas por tarifaço (04/11 19h20) | Agência Câmara
+- sdb5334 [2] TSE abre investigação contra chapa Lula/Alckmin por abuso de poder político (05/11 21h11) | Lula e Alckmin em cerimônia Ricardo Stuckert/PR O corregedor-geral do Tribunal Superior Eleitoral (TSE), ministro Ricardo Villas Bôas Cueva, considerou que a ação apresentada pelo Novo contra a chapa do presidente Luiz Inácio Lula da Silva (PT) e do… | Conjur, G1 Política
+- se63f6b [2] Fachin mantém prisão de cunhado de Vorcaro (05/11 21h43) | Daniel Vorcaro, ex-banqueiro do Master, em depoimento à PF no dia 15 de outubro de 2026 Reprodução O presidente do Supremo Tribunal Federal (STF), Edson Fachin, manteve nesta quinta-feira (5) a prisão de Fabiano Zettel, cunhado do ex-banqueiro Daniel Vorcaro… | Agência Brasil, G1 Política
+- s07281c [2] Mendonça concede prisão domiciliar a investigado por descontos no INSS (05/11 20h59) | O ministro André Mendonça, do Supremo Tribunal Federal (STF), determinou nesta quinta-feira (5) que a prisão preventiva do empresário Maurício Camisotti, investigado nas fraudes do INSS ao lado do "Careca do INSS", seja substituída por prisão domiciliar. A… | Agência Brasil, G1 Política
+- sf9235e [2] Governo define minerais críticos prioritários para investimentos (05/11 19h55) | O Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos se reuniu na tarde desta quinta-feira (5) para aprovar a lista de prioridades do governo federal para minerais críticos e estratégicos. São 27 minerais listados, em grupos de três… | Agência Brasil, G1 Política
+- s371887 [2] Lula quer “economia arrumada” para atrair investimentos (05/11 19h07) | Sob pressão, Lula fala de responsabilidade fiscal O presidente Luiz Inácio Lula da Silva (PT) disse nesta quinta-feira (5) que a economia do país precisa estar "arrumada" para atrair investimentos e que ninguém vai querer investir em "economia desordenada"… | Agência Brasil Política, G1 Política
+- sb83a88 [2] Bolsonaro pede a Moraes autorização para visita de candidatos da direita à presidência do Senado (05/11 18h32) | A defesa do ex-presidente Jair Bolsonaro pediu ao ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorização para receber visitas dos senadores Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS) na residência em que cumpre pena por tentativa… | Folha Poder, G1 Política
+- se377a5 [1] Governo Lula: leia a agenda do presidente nesta 6ª feira (06/11 06h15) | Poder360
+- s323f84 [1] 'Vitória para o mundo', diz Lula sobre resultados nas eleições no Brasil, em Israel e nos EUA (05/11 20h04) | G1 Política
+- s3e9fba [1] Comissão mista aprova terceira edição de plano para auxiliar exportadores atingidos pelo tarifaço norte-americano (05/11 16h18) | Agência Câmara
+- s5915f6 [1] Tarcísio conta com Ciro Nogueira para construção de projetos futuros, diz presidente estadual do PP (05/11 18h55) | Folha Poder
+- s5d58ed [1] Comissão aprova socorro fiscal e renegociação de dívidas para agroexportadores (05/11 14h07) | Agência Câmara
+- s5ab5d0 [1] Lula convoca ministro da Fazenda e economistas do PT para discutir medidas para economia após BC parar corte de juros (05/11 10h33) | G1 Política
+- s98747c [1] Saiba quais indicadores saem nesta 6ª feira (06/11 06h15) | Poder360
+- s5ba247 [1] Peña enfrenta julgamento no Senado paraguaio nesta 6ª feira (06/11 04h35) | Poder360
+- sf5ece8 [1] Flávio abandona Comissão de Segurança do Senado, que deve ser herdada por Mourão (06/11 06h00) | Folha Em cima da hora, Folha Poder
+- s393b67 [1] Lula faz reunião nesta sexta para discutir recriação do Ministério da Segurança Pública; pasta existiu no governo Temer (06/11 00h00) | G1 Política
+- s998e80 [1] Senadora do Paraguai pede prisão de Peña para evitar fuga e cita Flávio (05/11 23h26) | Poder360
+- sbbe426 [1] Tereza Cristina diz que pretende discutir disputa pela presidência do Senado com Jair Bolsonaro: 'explicar o que está acontecendo' (05/11 20h41) | G1 Política
+- sf7f388 [1] STF veta investigações sumárias e avocação de inquéritos pelo Ministério Público (05/11 18h45) | Conjur
+- secc806 [1] Lula diz ter mais medo do que no 1º mandato, cita revés de Trump e fala em 'lição para o mundo' (05/11 19h52) | Folha Poder
+- s7d7b90 [1] Debate sobre 2º turno no RJ mantém atuação do STF na política estadual por um ano (06/11 04h00) | Folha Poder
+- s99daf6 [1] Marinho viajará o país e aposta em pressão de bolsonaristas por votos para presidência do Senado (06/11 04h00) | Folha Poder
+- s6a0138 [1] Banco da Inglaterra eleva juros a 4,00% ao ano, 1º aumento desde 2023 (05/11 23h38) | Poder360
+- sc2a097 [1] STF mantém condenação de ex-prefeito de Duque de Caxias por crimes ambientais (05/11 20h07) | Conjur
+- sf8b484 [1] Áudio: Senado prepara a posse dos 54 parlamentares eleitos em outubro (05/11 19h05) | Agência Senado
+- s37f451 [1] Costa Tavares Paes Advogados promove encontro sobre Reforma Tributária (05/11 19h04) | Conjur
+- sbc60b3 [1] PT negocia apoio a aliado de Nunes para presidência da Câmara de SP (05/11 21h30) | Folha Poder
+- s6d27dd [1] Áudio: Sessão especial celebra criação da Frente Parlamentar pela Paz Mundial (05/11 18h07) | Agência Senado
 
 ## C · Brasil: economia e negócios
-- sb0dbd5 [2] Vitória democrata nos EUA não deve aliviar pressão de Trump sobre Brasil, avaliam analistas (05/11 05h33) | A vitória dos democratas nos midterms não afeta, no curto prazo, as tarifas impostas pelo presidente Donald Trump sobre o Brasil. Mas, no médio prazo, os democratas podem reduzir a autonomia de Trump na política comercial e pressionar por redução de tarifas… | BBC News Brasil, Folha Mercado
-- s8bf1a6 [2] Governo define alíquotas do 'imposto do pecado' para 2027 e propõe manutenção do IPI em janeiro (04/11 23h03) | O governo federal publicou nesta quarta-feira (4) a medida provisória (MP) do Imposto Seletivo, também conhecido como "imposto do pecado". A medida foi publicada em edição extra do Diário Oficial da União na noite desta quarta. A proposta prevê a manutenção… | Folha Mercado, G1 Economia
-- s49e370 [2] Brasil cria 121,3 mil postos de trabalho em setembro, aponta Caged (04/11 16h33) | Os dados do Cadastro Geral de Empregados e Desempregados (Caged), do Ministério do Trabalho e Emprego, divulgados nesta quarta-feira (4), apontam que 121,3 mil postos de trabalho com carteira assinada foram abertos em setembro. O indicador mede a diferença… | Agência Brasil Economia, G1 Economia
-- s779022 [1] Futuro da Selic depende do governo Lula após Copom manter taxa em 13,75%, dizem analistas (04/11 23h00) | Folha Mercado
-- s31aeb7 [1] Copom decide nesta quarta-feira se corta ou mantém a Taxa Selic (04/11 07h01) | Agência Brasil Economia
-- sa75156 [1] Reação ao Copom, indústria, balanços, BoE e mais destaques desta quinta-feira (05/11 06h06) | InfoMoney
-- sebfe95 [1] Selic fica em 13,75%, mas não deve baratear o financiamento imobiliário; entenda (05/11 06h00) | InfoMoney
-- s37dc5d [1] Selic em 13,75%: pausa era esperada, mas comunicado deve ditar Bolsa e dólar nesta 5ª (05/11 05h00) | InfoMoney
-- s7e2c87 [1] Embraer busca expansão na Índia com venda de avião comercial e produção de aeronave militar (04/11 23h00) | Folha Mercado
-- seb0650 [1] Ministério Público do Paraná mira fundos ligados à QI Tech em esquema de ICMS (04/11 22h50) | Folha Mercado
-- scef08b [1] Brasil amplia distância e segue com o maior juro real do mundo após Copom manter Selic; veja ranking (04/11 18h31) | G1 Economia
-- sc42d8b [1] Copom mantém taxa básica de juros da economia em 13,75% ao ano (04/11 18h31) | G1 Economia
-- sa70e8f [1] Banco Central surpreende e mantém juros básicos em 13,75% ao ano (04/11 18h33) | Agência Brasil Economia
-- sc51ce7 [1] Futuros de NY operam mistos após rali impulsionado pelas eleições de meio de mandato (05/11 05h45) | InfoMoney
-- s55f7d7 [1] Vale investir nos EUA após vitória democrata? Gestor vê cenário favorável (05/11 05h00) | InfoMoney
-- s6c8ac9 [1] “Midterms” não reduzirão custos de empréstimos. O que os CFOs podem fazer? (05/11 05h00) | InfoMoney
-- sd6f17b [1] Ajuste fiscal com justiça social (05/11 06h00) | Folha Em cima da hora, Folha Mercado
-- s6eed22 [1] Eleições nos EUA: votação popular proíbe foie gras em Washington; Brasil também vetou neste ano (05/11 03h00) | G1 Economia
-- s288b00 [1] Novo SAC e as habilidades que a inteligência artificial não substitui no atendimento (05/11 04h00) | Folha Mercado
-- s1818df [1] Escola de administração da FGV-SP faz busca nacional e internacional por novo diretor (05/11 04h00) | Folha Mercado
-- s3996b3 [1] CNI diz que alíquota de 11,3% da CBS aumenta carga tributária e cobra revisão do Senado (05/11 04h00) | Folha Mercado
-- s7eec9f [1] 'Imposto do pecado': o que é e como vai funcionar a tributação sobre produtos prejudiciais à saúde (05/11 00h00) | G1 Economia
-- s24f669 [1] Maior financiador republicano, Musk perde mais de R$ 200 bilhões após derrota eleitoral de aliados de Trump (04/11 17h14) | G1 Economia
-- sbccdf7 [1] Governo prevê decreto do fim da escala 6x1 para segunda-feira (04/11 17h21) | Agência Brasil Economia
-- sdf2228 [1] CEO da OpenAI muda nome para ‘Ram Altman’ no X após polêmica sobre memória de computadores (04/11 12h35) | G1 Economia
+- se5322f [3] 'Não falei com Lula nem tenho nada marcado. Isso foi plantado para queimar alguém que defendeu a proposta', diz economista André Lara Rezende (06/11 02h00) | Economista André Lara Resende Agência Senado via BBC O economista André Lara Resende não imaginava que um artigo que ele publicou em sua newsletter na plataforma Substack, na metade de setembro, propondo a criação de um novo órgão de manejo das políticas… | G1 Política, Folha Mercado, BBC News Brasil
+- s4ae83c [2] 'Quase todo meu dinheiro está preso no banco': brasileiros que foram para o Paraguai são afetados pela crise no país (06/11 00h00) | Renata tem uma lanchonete no Paraguai Acervo pessoal A brasileira Renata de Brito, de 44 anos, tomou um susto quando abriu o aplicativo do Ueno Bank, no Paraguai, e não conseguiu mais acessar sua conta, na terça-feira (3/11). Era no banco que ela guardava… | G1 Economia, BBC News Brasil
+- s6c0136 [2] 'Caso Master do Paraguai': entenda a crise de banco que pode derrubar o presidente Santiago Peña (05/11 23h16) | Presidente do Paraguai renuncia ao cargo; veja íntegra do comunicado O presidente do Paraguai, Santiago Peña, renunciou ao cargo nesta quinta-feira (5), em meio à crise bancária do país. O presidente paraguaio é acusado de ter sido conivente com a quebra do… | BBC News Brasil, G1 Economia
+- sbdefa9 [1] Comissão do Senado aprova projeto que facilita conserto de celular, TV e geladeira; entenda (06/11 04h00) | Folha Mercado
+- sb893b2 [1] Lula negocia ajuste fiscal e apoio político em meio à pressão do mercado (06/11 06h00) | InfoMoney
+- s22b978 [1] Small caps sob juros altos: as 9 ações preferidas dos analistas no Lula 4 (06/11 05h00) | InfoMoney
+- s81fad5 [1] Geladeiras no Brasil têm baixo risco de ataque hacker, dizem especialistas (06/11 06h00) | Folha Em cima da hora, Folha Mercado
+- s2dd0a6 [1] Durigan discutirá medidas fiscais com Lula após viagem à COP31 (05/11 17h40) | Agência Brasil Economia
+- s2bd16c [1] Parem o roubo? Netanyahu pega emprestada uma página do manual de Trump (06/11 05h00) | InfoMoney
+- s97a892 [1] BRB discute corte de cerca de 15% dos funcionários em PDV, e privatização volta ao radar pós-eleição (06/11 04h00) | Folha Em cima da hora, Folha Mercado
+- sb75e8c [1] Leilão do Banco Master tem disputa acirrada por cadeiras de luxo; veja os itens mais cobiçados (06/11 04h00) | Folha Mercado
+- s4b5b8c [1] Reação da população contra a IA ameaça boom trilionário de data centers, dizem líderes de tecnologia (06/11 04h00) | Folha Mercado
+- s879bf4 [1] Bolsa do Japão cai mais de 6% após tombo de ações de IA nos EUA (05/11 22h42) | G1 Economia
+- sbaf9d2 [1] Imposto Seletivo agrada setores e adia debate sobre tributação 'do pecado' (05/11 23h00) | Folha Mercado
+- safe600 [1] Desembargadora libera três bets e chama veto de Lula a apostas de 'verdadeiro confisco' (05/11 21h00) | Folha Mercado
+- sd95f44 [1] Heleno Torres defende CBS de até 10% e reforma tributária sem adiamento (05/11 20h26) | Folha Mercado
+- se46fb7 [1] Dólar volta a aproximar-se de R$ 5,49 em dia de instabilidade global (05/11 19h11) | Agência Brasil Economia
+- s512813 [1] Após reunião com Lula, Durigan diz que não há 'fórmula mágica' e fala em manter compromissos fiscais e da campanha (05/11 16h08) | G1 Economia
+- s12f1d2 [1] ‘Imposto do pecado’: governo define regras para taxar carros; veja o que pesa no cálculo (05/11 14h30) | G1 Economia
+- s30f668 [1] Imposto do pecado: entenda cobrança sobre cigarros, bebidas e veículos (05/11 17h10) | Agência Brasil Economia
+- s37a17c [1] Google derruba esquema que controlava 1 milhão de TV boxes infectados; Brasil é o 2º mais afetado (05/11 13h01) | G1 Economia
+- s0f8c5e [1] Durigan diz que é preciso dar condições para a queda dos juros (05/11 12h30) | Agência Brasil Economia
+- se83bbb [1] IBGE abre seleção para mais de 27 mil recenseadores temporários (05/11 12h04) | Agência Brasil Economia
+- s418d2d [1] Ministro diz que novos impostos não trazem aumento de carga tributária (05/11 11h17) | Agência Brasil Economia
+- sd780ea [1] NTS vai recorrer à Justiça para suspender decisão da ANP (06/11 06h17) | InfoMoney
 
 ## D · Mundo: geopolítica
-- s79e2af [6] Joshua Wong, face of Hong Kong's pro-democracy protests, jailed for 10 years (05/11 05h07) | Wong, 30, in prison since 2020, is only activist in Hong Kong prosecuted twice under national security law Exclusive: Joshua Wong laments city’s fate from inside maximum security prison The Hong Kong activist Joshua Wong has been sentenced to 10 years in… | BBC World, The Guardian World, Al Jazeera, NYT World, DW, France 24
-- sd96a81 [3] Dublin-Rome flight lands in France amid bomb threat (05/11 06h10) | French prime minister’s office says Aer Lingus flight from Dublin to Rome now heading to military base in Evreux The plane appears to have just touched down in Evreux, according to Flightradar24’s tracking service. We will no doubt hear more from authorities… | DW, France 24, The Guardian World
-- s098081 [2] France braces for fresh protests as unions strike over higher wages (05/11 06h19) | Hundreds of thousands of protesters are expected to march through French cities and public workers to strike on Thursday, in a fresh test for President Emmanuel Macron after weeks of ​unrest that have rattled ‌his government and dominated the agenda five… | DW, France 24
-- sa07041 [2] Champions League : Lens suffer historic 9-1 defeat against Como (05/11 05h45) | RC Lens suffered the heaviest defeat in the history of French football in European competition, losing 9-1 at home to Como in the Champions League. Having already been beaten by Club Brugge (3-0) and Sporting CP (2-0), Lens have now suffered three consecutive… | France 24, Al Jazeera
-- sa29904 [2] Aborto, direitos trans e taxação de bilionários dividem votações nos EUA (05/11 05h00) | Aborto, armas, direitos trans: eleições nos EUA tem referendos em 39 estados Eleitores de diferentes estados dos Estados Unidos aprovaram medidas para restringir a participação de mulheres e meninas trans em equipes esportivas femininas, enquanto rejeitaram… | CNN Brasil, G1 Mundo
-- s81cbad [2] Ativista Joshua Wong é condenado a mais 10 anos de prisão em Hong Kong (05/11 02h43) | O líder estudantil adolescente de Hong Kong, Joshua Wong, à esquerda, está em frente a guarda-chuvas amarelos do lado de fora de um tribunal de magistrados em Hong Kong, em 2 de setembro de 2015. Vincent Yu/AP O proeminente ativista de Hong Kong Joshua Wong… | Folha Mundo, G1 Mundo
-- s8fe19b [2] Pope Leo hosts Bob Dylan at official residence in Rome (04/11 23h09) | Pope Leo wore his usual white vestments. Bob Dylan visited the Vatican in a hooded sweatshirt and polka-dot tie. There was no singing. | BBC World, NYT World
-- se8db99 [1] Vance walks Trump tightrope with scathing election critique blaming Iran war (05/11 00h47) | BBC World
-- s916e5c [1] How Trump’s weakened grip on Congress complicates talks with China (05/11 05h30) | South China Morning Post
-- scd44bf [1] Melania Trump to host Ukrainian, Russian officials at White House (05/11 02h23) | France 24
-- s7bb899 [1] Ukraine says bodycam video shows deadly Russian double-tap bombing (04/11 19h48) | BBC World
-- s69a669 [1] Here’s Who Is Meeting Israel’s President to Recommend a Prime Minister (05/11 06h13) | NYT World
-- s6bf3c8 [1] Trump accepts midterm results as system holds up against election interference efforts (05/11 06h00) | The Guardian World
-- s78979c [1] Ten years of the Paris Agreement: Has the world kept its climate promises? (05/11 04h41) | Al Jazeera
-- s898264 [1] China’s fifth plenum resolution (05/11 04h29) | South China Morning Post
-- s498aa5 [1] Germany’s Merz expects Trump to keep ignoring Congress (05/11 04h25) | Al Jazeera
-- s5b5b5c [1] Unexpected White Flower Oil uses; how a Singaporean beat cancer: 7 Lifestyle highlights (05/11 04h15) | South China Morning Post
-- sc4e43b [1] Republicans look for culprits after defeat: Speaker of Congress steps aside and Vance points to Iran (05/11 04h05) | MercoPress
-- s1258fd [1] US asset manager Federated Hermes opens Hong Kong office to tap China’s tech rise (05/11 04h00) | South China Morning Post
-- s7cd546 [1] 'Explode': Vitória de Lula inspira mobilização de democratas nos EUA (05/11 06h00) | Folha Em cima da hora, Folha Mundo
-- s8ab7c2 [1] Podcast discute impacto da derrota de Trump em eleições de meio de mandato (05/11 05h00) | Folha Em cima da hora, Folha Mundo
-- s805daa [1] Malawi: UNICEF Warns of Strongest El Niño On Record As $5.54 Million Gap Threatens Malawi's Children (05/11 01h16) | AllAfrica
-- s4b9c4d [1] Trump perde o Congresso: o que muda para o Brasil e para os conflitos no mundo? (05/11 00h00) | G1 Mundo
-- s940bc3 [1] Com maioria no Congresso dos EUA, democratas podem fazer vida de Trump até 2028 um inferno (04/11 23h00) | Folha Mundo
-- s4752ae [1] Netanyahu claims 'serious concerns' of foreign spending to sway Israeli election (04/11 18h26) | France 24
-- sd4f668 [1] Uso de trauma familiar em campanha ajudou democratas a virar a eleição em Ohio (04/11 21h08) | Folha Mundo
-- sfabcd7 [1] Trump’s second-term playbook: Fake news, AI and attacks on his critics (04/11 17h44) | France 24
-- s0ffcaf [1] Eleição nos EUA com revés de Trump tem celebração de lulistas e crítica de Nikolas a Janja (04/11 20h05) | Folha Poder, Folha Mundo
-- sfdd10b [1] Fact check: Examining viral narratives after the US midterm elections (04/11 15h45) | DW
+- scd3e75 [4] Global stocks plunge amid AI slowdown fears after Democrats’ midterm triumph (06/11 05h58) | Sell-off on Wall Street followed by sharp fall in Asian and European markets, with FTSE down 1.5% Business live – latest updates European stock markets have fallen sharply as a rout in US tech stocks spread across the Atlantic, after the Democrats’ midterms… | The Guardian World, BBC Business, Al Jazeera, France 24
+- sa353d1 [3] US judge halts construction of Trump’s triumphal arch in Washington, DC (06/11 04h32) | Federal judge issues 14-day restraining order on any construction work on Washington monument, hours after it was approved by planning commission A federal judge has halted construction work on Donald Trump’s towering triumphal arch for 14 days, a major… | Al Jazeera, The Guardian World, DW
+- sa49f25 [3] California governor commutes sentences for state's 548 death row inmates (05/11 20h09) | California Governor Gavin Newsom on Thursday said he would commute all 548 death sentences in the state to life in prison without parole, marking a major step away from capital punishment as he prepares to leave office after eight years. | BBC World, DW, France 24
+- s72ce0a [2] European skies on high alert after hoax bomb threats this week – Europe live (06/11 06h03) | Hoax bomb threats targeted commercial flights this week leaving at least 35 planes searched or diverted Airlines and airports across Europe are on high alert after a wave of hoax bomb threats targeted commercial flights this week, leaving at least 35 planes… | The Guardian World, BBC World
+- s1e0a6d [2] Malaysia: Jailed ex-leader Najib to leave prison for house arrest (06/11 05h36) | Malaysia’s disgraced former prime minister Najib Razak left prison for house arrest after Umno on Friday paid a 50 million ringgit (US$12.3 million) fine required under the terms of his royal pardon. The clemency granted by King Sultan Ibrahim in September… | DW, South China Morning Post
+- s1fa742 [2] Macau jails pro-democracy campaigner in city's first national security case (06/11 03h46) | Pro-democracy former lawmaker Au Kam San was found guilty of "subversion against the political power of the State." He was handed a prison sentence of 12-and-a-half years. | BBC World, DW
+- sfa785f [2] Paraguay’s president quits after millions of people’s savings frozen in bank crisis (06/11 03h16) | Santiago Peña’s rightwing administration had authorised Ueno Bank to drastically expand operations before collapse Paraguay’s rightwing president, Santiago Peña, resigned on Thursday after a political and financial crisis collapsed the South American… | The Guardian World, NYT World
+- sf61717 [2] 12 Planes in 12 Days: Pope Begins Major Latin America Tour, Weeks After Surgery (06/11 02h01) | Pope Leo XIV’s tour of Uruguay, Argentina and Peru is his first major trip since an operation on his lung last month. | NYT World, BBC World
+- s33a59a [2] Ministro do Interior do Paraguai renuncia e volta ao Senado para julgar impeachment de Peña, diz imprensa paraguaia (06/11 01h51) | Santiago Peña e Enrique Riera durante cerimônia em Assunção, em dezembro de 2025. Daniel Duarte/AFP O ministro do Interior do Paraguai, Enrique Riera, renunciou ao cargo nesta quinta-feira (5), em meio à crise política que ameaça o mandato do presidente… | G1 Mundo, Folha Mundo
+- s605f0e [1] Why is Iran exempting India, China, Qatar, Iraq from Hormuz restrictions? (06/11 03h06) | Al Jazeera
+- s76d4fe [1] A Summit in China With Trump and Putin? That Might be Awkward for Xi. (06/11 02h01) | NYT World
+- s622fcd [1] Trump raises prospect of 'big, beautiful' Russia-Ukraine deal (05/11 20h32) | DW
+- s8c04ad [1] UK jailing of Indian sailor over Russia sanctions sets off ‘perfect storm’ (06/11 05h32) | Al Jazeera
+- s5a56f3 [1] Melania Trump calls for lasting Ukraine truce as she hosts Russian and Ukrainian officials (06/11 04h56) | BBC World
+- s76916b [1] Americans voted against Trump's Iran war. Gulf countries hope that means an end to the conflict (05/11 16h12) | DW
+- s61f0e8 [1] Indonesia doubles down on climate goals despite surging wildfire emissions (06/11 05h54) | South China Morning Post
+- se10300 [1] Democrats’ blue wave means rough waters ahead for US-China relations (06/11 05h42) | South China Morning Post
+- s3a7b00 [1] Major construction ongoing near Iran missile bases, satellite images suggest (06/11 04h33) | BBC World
+- s328d97 [1] EU’s Southeast Asia push hits funding crunch as China widens lead (06/11 03h30) | South China Morning Post
+- s462c62 [1] Trump signs order to preserve Oval Office as national monument (06/11 01h29) | BBC World
+- sdd191a [1] Lula sees his win as “a lesson for the world” after setbacks for Netanyahu and Trump (05/11 22h42) | MercoPress
+- sc6ffba [1] Paraguai ignora pedido de renúncia e dá continuidade a processo de impeachment contra Santiago Peña (05/11 21h05) | G1 Mundo
+- s2b2b5e [1] Three-quarters of world's displaced people face severe climate risks, UN says (05/11 20h34) | France 24
+- sd1dbf4 [1] Israel’s Election Ended With No Clear Winner. These Parties Are Trying to Form a Coalition. (05/11 20h18) | NYT World
+- s85500a [1] Após culpar guerra no Irã por 'onda azul', Trump diz que talvez tenha que destruir 'o resto do país' (05/11 18h37) | G1 Mundo
+- s159c8b [1] How Melania Trump Became a Dark-Horse Diplomat on Ukraine (05/11 18h07) | NYT World
+- sf6348a [1] Bolsonaro’s Escape From Brazil Was Aided by Milei Adviser at Argentine Airport (05/11 17h51) | NYT World
+- s0412fd [1] Does the Oleshky ceasefire signal progress to come in Ukraine? (05/11 15h55) | DW
+- se7f7ff [1] Críticos de Santiago Peña questionam paradeiro de presidente e o comparam a Flávio Bolsonaro (05/11 18h11) | Folha Mundo
+- s98b24a [1] Tech stock rout, driven by US AI fears, continues in Asian trading (06/11 05h41) | Al Jazeera
+- s24182c [1] Trump calls midterms 'crooked', demands Alaska votes go to Republican candidate (06/11 05h20) | France 24
 
 ## E · Mundo: economia e mercados
-- s13bd99 [2] White House panel delays hearing on Fed's Lisa Cook to Dec. 14 (04/11 22h11) | The administration pushed back a hearing for Lisa D. Cook, the Federal Reserve governor that President Trump has tried to fire, after her lawyers raised scheduling issues. | CNBC, NYT Business
-- s08215e [2] SpaceX and Tesla Stocks Tumble After Elon Musk-Backed Candidates Lose in Texas (04/11 18h19) | Shares of Tesla and SpaceX dropped after the Democratic party swept to power in America's midterm elections. Their founder, tech titan Elon Musk, poured over $440 million into Republican candidates and causes, the single biggest campaign donor in the election… | NYT Business, France 24
-- s2c648f [1] Russia, China may be more aggressive if they feel Trump is on 'his way out': Brookings (05/11 02h58) | CNBC
-- sb603a5 [1] What the Democratic midterms sweep changes for U.S.-China relations (05/11 03h54) | CNBC
-- s3d86b3 [1] Inside the chip talent war: Trade secrets and rising Chinese rivals (05/11 00h53) | CNBC
-- s51906e [1] Rheinmetall shares plunge 17% after outlook cut as military contracts stall (05/11 06h06) | CNBC
-- s6e0699 [1] Trump Administration Moves to Oust Arbitrators as Doctor Payouts Soar (05/11 00h51) | NYT Business
-- s18321e [1] How Trump’s Energy Policies Helped Trigger Midterm Rout (04/11 21h31) | NYT Business
-- s23e503 [1] Inside India newsletter: India weighs a tax cut to win over foreign investors. Will it work? (04/11 21h04) | CNBC
-- s127db0 [1] Interest rates expected to rise for first time in over three years (04/11 21h00) | BBC Business
-- s9f83ca [1] Trump Media’s Shares Fall to Record Low After Midterms (04/11 19h37) | NYT Business
-- sfaee1c [1] A Lawsuit Says the McRib Is Lacking Something You Might Expect It to Have (04/11 18h24) | NYT Business
-- s12a9b3 [1] Trump blamed Fox News for Republican losses even as network’s hosts went easy on him (04/11 09h30) | The Guardian Business
-- see4cb9 [1] Second buyer makes rescue bid for Poundland as retailer faces collapse (05/11 06h05) | BBC Business
-- s66fec0 [1] From tanks to drones: South Korea’s defense firms face a new battlefield test (05/11 05h07) | CNBC
-- se5f76f [1] Food, fuel and taxes – can the Democrats do anything to ease cost of living pressures? (05/11 03h01) | BBC Business
-- se74b41 [1] Why do sausage rolls and veterinary fees vary in price across London? (05/11 02h56) | BBC Business
-- s5f23d1 [1] Pound rises to its highest level since the Brexit referendum (05/11 01h21) | BBC Business
-- sa3854c [1] The New York Times Adds 420,000 Digital Subscribers (05/11 00h20) | NYT Business
-- s4fe031 [1] Australia's oldest department store David Jones folds after 188 years (04/11 21h59) | BBC Business
-- s78864a [1] CVS to Split Off Drugstore Business, Ending Its Bigger-Is-Better Era (04/11 18h20) | NYT Business
-- s9ab2af [1] US stocks rise, dollar slides as investors digest Democrats’ midterm victories (04/11 13h38) | The Guardian Business
-- s6950da [1] CVS Health to split pharmacy chain from health insurance (04/11 12h20) | The Guardian Business
+- sfae874 [2] The New York Times is in talks to buy Letterboxd for around $330 million (05/11 20h45) | The New York Times Company is in talks"exclusive negotations" to acquire Letterboxd, the social network for film lovers, for around $330 million, The New York Times reports. The Times Company, Sony Pictures Entertainment, and A24 were all recently rumored to… | The Verge, NYT Business
+- sd987cd [1] Oil prices rise as investors weigh renewed U.S.-Iran conflict risks after midterm elections (06/11 02h06) | CNBC
+- s6fa6a4 [1] Renewed U.S.-Iran tension could push oil past $100: Rapidan Energy (06/11 02h27) | CNBC
+- s9e0176 [1] UK found to be ‘dangerously’ reliant on China for critical minerals needed for defence and AI (05/11 02h00) | The Guardian Business
+- s940694 [1] India as an AI hedge? The country's stocks could see robust inflows as markets globally tank (06/11 03h02) | CNBC
+- sdcb771 [1] Nasdaq sees worst day in 19 months as investors bet on AI slowdown after Democrats’ election triumph (05/11 18h23) | The Guardian Business
+- sa82d14 [1] 'I've taken an extra job to pay for heating oil' (06/11 03h06) | BBC Business
+- s4fbe77 [1] Nasdaq sell-off batters Asian chip stocks as SK Hynix, Samsung, Softbank, TSMC tumble (05/11 23h40) | CNBC
+- s45e2f2 [1] Stocks Erase Post-Midterm Elections Rally, Dragged Down by Tech (05/11 21h48) | NYT Business
+- seb0fa5 [1] What Shaped Anthropic CEO Dario Amodei’s Thinking on A.I. (05/11 20h51) | NYT Business
+- s5f318c [1] Jim Cramer says the AI sell-off isn't over, but it isn't another dot-com crash (05/11 20h17) | CNBC
+- sb48ffd [1] Parents Sue Google Over A.I. Safety Risks on School Chromebooks (05/11 16h27) | NYT Business
+- s6e614a [1] Tanks or drones? Defense earnings reveal a more complicated rearmament boom (06/11 05h52) | CNBC
+- s473319 [1] Firms told to publish salaries in job adverts ahead of new law (06/11 04h36) | BBC Business
+- s4da0a6 [1] Bird Flu Death in Washington State Renews Concern Over the Virus (05/11 21h26) | NYT Business
+- sec3e64 [1] The engine parts that 'fight the laws of the universe' (05/11 21h06) | BBC Business
+- s8a113b [1] 'I was asked if I was a crier': Your worst job interviews revealed (05/11 21h02) | BBC Business
+- se27480 [1] Salon, a Pioneer of Digital Journalism, Shuts Down (05/11 20h29) | NYT Business
+- s4706fb [1] Steve Kornacki and NBC Drew Crowds as Midterms Got a Ratings Bump (05/11 19h47) | NYT Business
+- sef5fd6 [1] Drunk and dangerous e-bike riders face on-the-spot fines under crackdown (05/11 12h27) | BBC Business
+- sc6585b [1] Debt of poorest countries at record $9.4tn high, World Bank data shows (05/11 11h30) | The Guardian Business
+- s82174d [1] What does the raise in interest rates mean? (05/11 11h02) | BBC Business
+- s62d367 [1] Rural voters were feeling left behind before the midterms, poll shows (05/11 08h00) | The Guardian Business
 
 ## F · Tecnologia, IA e inovação
-- secaf92 [2] Democrats take House and Senate from Republicans in US midterm rout (04/11 20h04) | Democrats will control both chambers of Congress after flipping seats in Republican strongholds across the US in an election seen as a repudiation of President Donald Trump. | DW, Ars Technica
-- se63217 [2] Anatel publica novas regras para prevenir fraudes por meio de SMS (04/11 20h42) | Homem com celular na mão na região central de São Paulo Celso Tavares/g1 O governo federal publicou novas regras para combater golpes e fraudes por SMS. As medidas incluem a criação de um cadastro público para identificar as empresas responsáveis pelo envio… | Agência Brasil, G1 Tecnologia
-- se5cb2e [1] Big Tech claims voters’ AI backlash is “anti-Trump” not “anti-tech” (04/11 17h55) | Ars Technica
-- s1a2dbb [1] Google obriga escolas a escolher entre permitir uso de IA ou perder acesso a seu buscador (04/11 10h33) | G1 Tecnologia
-- sc2991d [1] Nintendo's biggest ROM chip supplier is bowing out of the business (04/11 19h47) | Ars Technica
-- s577ff2 [1] VMware releases vSphere Express for virtualization on up to 128 cores (04/11 18h38) | Ars Technica
-- sbe3cf9 [1] Sherrod Brown’s Win in Ohio Is a Rare Loss for Crypto Under Trump (04/11 15h12) | NYT Technology
-- s868b66 [1] Binance says hackers who stole billions in crypto spent months planning heist (04/11 13h06) | Ars Technica
-- s77f3fd [1] França investiga ataque cibernético contra câmaras frias de banco de sangue (04/11 12h53) | G1 Tecnologia
-- sbffe34 [1] The DEA banned a drug some opioid users called a miracle (04/11 12h08) | Ars Technica
-- sd0178f [1] Nothing teases a screen-free AI device ahead of launch next month (04/11 15h51) | The Verge
-- s9d10b7 [1] Canva anuncia demissão de 22% da equipe após primeira desaceleração em 10 anos (04/11 08h20) | G1 Tecnologia
-- sd63f94 [1] Google’s Pixel 11 phones are up to 27 percent off (04/11 12h59) | The Verge
-- sb668d8 [1] Hackers atacam banco francês e desviam cerca de R$ 615 milhões (05/11 01h49) | G1 Tecnologia
-- s5badca [1] Após ataque hacker, Binance libera saques de mais criptomoedas (05/11 01h06) | G1 Tecnologia
-- sbc594c [1] Hackers exploited iOS and Android flaws to infect phones (04/11 19h26) | Ars Technica
-- s289a3b [1] Voters Rejected A.I. in the Midterms. Now Comes an Era of Scrutiny. (04/11 16h53) | NYT Technology
-- s182ee8 [1] X says its updated web app is way faster (04/11 21h25) | The Verge
-- s48d8c1 [1] Qualcomm is betting big on data centers as smartphone sales sink (04/11 19h42) | The Verge
-- s4c9b76 [1] 17 better ways Elon Musk could have wasted $446 million (04/11 18h44) | The Verge
-- sf4fc5c [1] How I learned to love an obnoxious phone grip (04/11 18h20) | The Verge
+- sd9e465 [2] OpenAI Pledges to Give Locals More Say in Data Center Projects (05/11 22h54) | Following this week's midterms where voters resoundingly voiced their opposition to data center expansion, OpenAI today announced new commitments to communities where it is working on data center projects, including that it won't use non-disclosure agreements… | NYT Technology, The Verge
+- sbe9f50 [1] Google, Meta and TikTok Sue California Over Ban on Features for Kids (05/11 19h10) | NYT Technology
+- s8fdd6a [1] Google: Schools can keep search while skipping Gemini, but AI search is non-negotiable (05/11 18h40) | Ars Technica
+- sf955b0 [1] Motorola lança Signature 27, celular premium com chip inédito e 'superzoom' com IA; conheça (05/11 10h00) | G1 Tecnologia
+- sc538f6 [1] House G.O.P. Leaders Ask Nvidia’s Huang to Speak in Closed-Door Briefing (05/11 22h10) | NYT Technology
+- s18bb0a [1] Software squeezes more data out of Webb Telescope for imaging exoplanets (05/11 16h59) | Ars Technica
+- scc48f8 [1] Airbnb is working on an AI travel agent (05/11 21h06) | The Verge
+- s738698 [1] Gamers go to ridiculous lengths to "improve" GTA VI with Nvidia's DLSS 5 (05/11 14h40) | Ars Technica
+- s8e75ec [1] Perplexity launches its own take on AI agents for work (05/11 19h26) | The Verge
+- s542136 [1] Tech Billionaires Face Tricky Political Waters After Democratic Midterm Sweep (05/11 21h33) | NYT Technology
+- se024b4 [1] Blue Origin says it is building a higher-performing rocket engine at 1/4 the cost (05/11 21h17) | Ars Technica
+- s9ed3b4 [1] Meet *sshole, the vulnerability that lets hackers SSH into Linux devices (05/11 20h09) | Ars Technica
+- sa6dd24 [1] NASA unveils mysterious X-70 experimental aircraft using AI-generated image (05/11 19h49) | Ars Technica
+- sc798ae [1] T-Mobile owner on Elon Musk launching a wireless carrier: ‘Welcome to the party’ (05/11 20h17) | The Verge
+- sc6134d [1] Muse has a voice mode now (05/11 19h45) | The Verge
+- sd3137c [1] Salon is shutting down after 31 years (05/11 19h17) | The Verge
+- sbff786 [1] The midterms proved once and for all that X is not real life (05/11 18h54) | The Verge
+- sc72ba9 [1] Amazon Kindle Colorsoft Review: The Single-Task Gadget of Our Times (05/11 13h44) | NYT Technology
+- s15c0d3 [1] Binance e agora banco francês: como hackers desviaram tanto dinheiro? Entenda as diferenças entre os casos (05/11 10h07) | G1 Tecnologia
+- s8c54d2 [1] FGC sofre invasão que expõe nomes, CPFs e outros dados pessoais de clientes (05/11 08h56) | G1 Tecnologia
 
 ## G · Esportes
-- s76ac33 [1] Veja os melhores momentos de São Paulo 0 x 0 Corinthians pelo Brasileirão (04/11 23h43) | Gazeta Esportiva
-- sc1c9db [1] Recuperado, Everson analisa derrota do Atlético-MG e mira reação na Copa do Brasil (05/11 00h02) | Gazeta Esportiva
-- sa18d1f [1] Recuperados por Eduardo Baptista no Inter viram peças-chave em reação; veja quem (05/11 05h00) | ge
-- sc027e3 [1] Análise: Grêmio encara o óbvio e leva um baile do Flamengo no Maracanã (05/11 05h00) | ge
-- s4efb97 [1] Análise: Botafogo transforma sufoco em alívio e finalmente respira contra o Z-4 (05/11 04h00) | ge
-- s0a037d [1] Análise: reservas do Atlético-MG não evitam 5ª derrota seguida, e pressão aumenta para a Copa do Brasil (05/11 04h00) | ge
-- s0948d7 [1] Viralizou: Jogadaça de Carrascal, virada a jato do Vasco, gol contra bizarro de goleiro e fantasma da B (05/11 04h00) | ge
-- sb0a204 [1] Na briga por Libertadores, Bahia tenta quebrar 13 anos de jejum fora de casa contra o Cruzeiro (05/11 04h00) | ge
-- s900bbb [1] Corinthians perde Yuri Alberto e mais dois por suspensão para duelo contra o Botafogo (04/11 23h38) | Gazeta Esportiva
-- s5c6358 [1] São Paulo perde trio para jogo contra o Fluminense (04/11 23h31) | Gazeta Esportiva
-- s3dfe72 [1] Camara concedes ‘there is a lot to learn’ ahead of F1 debut (sem data) | Fórmula 1
-- s5f10f6 [1] Seedorf defende Yuri Alberto e planeja trabalho individual no Corinthians (05/11 06h00) | Gazeta Esportiva
-- s4be485 [1] Análise: São Paulo não afunda rival, decepciona torcida e ouve gritos de “time pipoqueiro” (05/11 06h00) | Gazeta Esportiva
-- s313657 [1] F1 champion Alan Jones passes away, aged 80 (sem data) | Fórmula 1
-- scbd6da [1] When could Mercedes win the 2026 Teams' Championship? (sem data) | Fórmula 1
-- s3a905c [1] QUIZ: How much do you know about Brazilian F1 drivers? (sem data) | Fórmula 1
-- sf6b71f [1] What tyres will the teams have for the Sao Paulo Grand Prix? (sem data) | Fórmula 1
-- s34e2a1 [1] Our early Bet Builder picks for Brazil (sem data) | Fórmula 1
+- sb65216 [2] Final da Libertadores: venda de ingressos para a torcida do Palmeiras começa nesta sexta (06/11 06h00) | Palmeiras e Estudiantes, da Argentina, vão decidir a Libertadores A venda de ingressos para a torcida do Palmeiras na final da Libertadores de 2026 começa às 10h desta sexta-feira. Haverá uma carga de 12 mil ingressos, segundo a Conmebol, com prioridade para… | ge, Gazeta Esportiva
+- s8684d0 [1] Chances Brasileirão: Flamengo chega a 87% de título; Grêmio tem 34% e Inter 57% de permanência (06/11 06h00) | ge
+- sd53851 [1] Carlos Vinicius e Weverton viram amuletos para o Grêmio na Copa do Brasil; entenda (06/11 05h00) | ge
+- sbe7ac6 [1] Abel celebra atuação do Palmeiras após goleada, mas diz que Flamengo “tem tudo para ganhar” o Brasileiro (05/11 22h54) | Gazeta Esportiva
+- sfd8fc8 [1] Melhores momentos: Palmeiras 6 x 1 Remo pelo Brasileirão (05/11 21h47) | Gazeta Esportiva
+- seb97c3 [1] Corinthians deve ter desfalque de até quatro titulares contra o Botafogo (06/11 06h00) | Gazeta Esportiva
+- s213d1c [1] Análise: time misto resolve contra o Remo, Palmeiras descansa titulares e segue na briga pelo Brasileiro (06/11 06h00) | Gazeta Esportiva
+- sdb751e [1] Ex-presidente do Palmeiras, Paulo Nobre apoia Cuiabá em cobranças por calotes: “O futebol profissionalizou” (06/11 06h00) | ge
+- sa0b141 [1] Atuações do Palmeiras: Khellven aproveita chance, e Jhon Arias brilha em goleada (06/11 05h00) | Gazeta Esportiva
+- s946c58 [1] Amigos de infância, Bortoleto e Rafa Câmara vivem reencontro na F1 em Interlagos (06/11 05h00) | Gazeta Esportiva
+- s96084e [1] Especialistas elegem melhor momento da história da F1 em Interlagos; veja ranking (06/11 04h00) | ge
+- s2d60f3 [1] Análise: Cruzeiro vence, encaminha Libertadores e tem decisões pela frente para 2027 (06/11 04h00) | ge
+- se69b2d [1] Norris wary of new McLaren upgrades in Sao Paulo (sem data) | Fórmula 1
+- s15c23a [1] Camara explains approach as he prepares for F1 debut (sem data) | Fórmula 1
+- sd1ef5b [1] Hamilton's incredible F1 records ahead of his 400th GP (sem data) | Fórmula 1
+- s8fd8d5 [1] Bortoleto avalia comparações com Schumacher, se inspira no alemão e projeta título com a Audi (06/11 06h00) | ge
+- s925a21 [1] All the stories that got the Sao Paulo paddock talking (sem data) | Fórmula 1
+- sa802e5 [1] Hamilton wants Ferrari talks in Brazil after Mexico battle (sem data) | Fórmula 1
+- s6286b6 [1] Bottas offers update on Cadillac F1 future (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- s42fc48 [1] William meets firefighters who tackled summer blazes (04/11 08h35) | BBC Science
-- sdf5dd8 [1] World’s wettest rainstorms are getting wetter, affecting flood and drought risk (05/11 03h00) | The Guardian Environment
-- s108aca [1] Endangered giant burrowing frog returns to wild after tadpoles rescued from ashes of black summer fires (04/11 11h01) | The Guardian Environment
-- sba81f5 [1] Firework noise limit should be drastically cut to protect wild animals, UK government told (04/11 08h47) | The Guardian Environment
-- s5f93bc [1] How a scientist went from hero to traitor in a US water crisis - video (04/11 07h47) | The Guardian Environment
+- sc7508a [1] Week in wildlife: an autumnal deer, golden jackals and an oily-kneed beetle (06/11 05h00) | The Guardian Environment
+- s8ebd09 [1] Delhi braces for ‘pollution season’ as smog shrouds India’s capital – in pictures (06/11 03h41) | The Guardian Environment
+- s50423e [1] 'Extra special' tamarin twins born at zoo (06/11 03h15) | BBC Science
+- s1be6b9 [1] Trump takes 500 actions to weaken cancer protections, new report says (05/11 09h00) | The Guardian Environment
+- s1e6ff8 [1] Google refused 54K-name petition, say campaigners (05/11 08h30) | BBC Science
+- s455474 [1] More than 40 pilot whales die after mass stranding in New Zealand’s North Island (06/11 01h45) | The Guardian Environment
+- s8ee71c [1] Peru airport officials discover 3,000 tarantulas smuggled inside dirty socks (05/11 22h22) | The Guardian Environment
+- s040689 [1] Could the earliest weakening of the polar vortex on record bring UK snow? (05/11 22h22) | BBC Science
+- s35d968 [1] BBC Inside Science (05/11 18h00) | BBC Science
+- s88511b [1] Over 1,000 tonnes of sewage seen at landfill site (05/11 17h01) | BBC Science
+- s3f0dda [1] How Democrats used the midterms to turn affordability concerns into ‘green populism’ (05/11 14h00) | The Guardian Environment
+- s6e6fc4 [1] Investigation into 'major fish kill' after pollution incident (05/11 11h51) | BBC Science
 
 ## I · Cultura
-- s6c3955 [1] Cinco anos após morte, Marília Mendonça se mantém no Top 5 das músicas mais ouvidas da história no Spotify (05/11 04h00) | G1 Pop & Arte
-- s85f5a9 [1] Em 'Cavalo selvagem nove', John Malkovich é favorito para ganhar seu 1º Oscar: 'É uma sacanagem' (05/11 04h00) | G1 Pop & Arte
-- s26571c [1] Jessé, grande cantor falecido há 33 anos em acidente de carro, é lembrado por Moisés Navarro no álbum 'Alguém cantando', mas falta foco ao repertório (04/11 19h09) | G1 Pop & Arte
-- s0d462e [1] Produção de séries sul-coreanas corre risco de colapso, alertam entidades do setor (04/11 15h35) | G1 Pop & Arte
-- sb3023d [1] Papa Leão XIV recebe Bob Dylan no Vaticano (04/11 15h24) | G1 Pop & Arte
-- sdb04eb [1] Fervo de Ludmilla em EP para o verão começa com o funk 'Bi festinha' ao lado de Puterrier e do produtor Hitmaker (04/11 15h05) | G1 Pop & Arte
+- sb27bd1 [1] Reality britânico 'Casamento à Primeira Vista' é cancelado após denúncias de estupro (05/11 11h13) | G1 Pop & Arte
+- s85a0ef [1] 'Cavalo selvagem nove' não queria ecoar os EUA atuais, mas 'a história se repete com estúpidos no poder' (06/11 03h00) | G1 Pop & Arte
+- s368752 [1] Turma do Pagode defende isenção política de artistas e comenta polêmica com Jorge e Mateus (06/11 03h00) | G1 Pop & Arte
+- sd938a5 [1] Turma do Pagode celebra relação com novos grupos de pagode: 'Quanto mais surgirem, melhor' (05/11 15h52) | G1 Pop & Arte
+- se58b65 [1] Paulinho da Viola e Marcos Valle abrem parceria com 'samba sofisticado' que gravarão juntos (05/11 15h16) | G1 Pop & Arte
+- s167f1c [1] Processo que acusa 'The Pitt' de ser cópia não autorizada de 'Plantão Médico' vai a julgamento nos EUA (05/11 13h25) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- se3542d [1] Dólar cai a R$ 5,45 após eleições nos EUA e antes do Copom (04/11 20h17) | Agência Brasil
-- s8cdc86 [1] Brasileiro eleito na Flórida critica abrigo a Flávio Bolsonaro e diz se espelhar em Erika Hilton (05/11 06h21) | BBC News Brasil
-- s3320ca [1] Operação mobiliza mil policiais por dia para reforçar segurança do GP de Fórmula 1 em SP (05/11 06h00) | G1
-- sa20488 [1] Republicanos criticarem Trump é teste da legenda, diz especialista (05/11 04h50) | CNN Brasil
-- s2a2ed0 [1] 5 razões para o desastre do partido de Trump nas eleições nos EUA (04/11 13h48) | BBC News Brasil
-- sdd21bc [1] Trump diz que vai reconhecer resultado da eleição, elogia democratas e critica republicanos (04/11 11h59) | BBC News Brasil
-- s32a76f [1] Nando Reis, Zezo e Festival Ribeira Boêmia: veja agenda cultural do fim de semana em Natal (05/11 06h00) | G1
-- s243c50 [1] Liderança Tupinambá e doutora pela UnB assume primeira coordenação regional da Funai no Baixo Tapajós (05/11 05h56) | G1
-- s6d2ee4 [1] Voo que ia a Roma faz pouso de emergência em base aérea francesa após ameaça de bomba (05/11 05h52) | G1
-- sde7781 [1] Israel continua negociações para formação de novo governo nesta quinta (05/11 05h30) | CNN Brasil
-- sc83023 [1] “Imposto do Pecado”: Destilados terão alíquota de até 66%; veja as taxas (05/11 05h25) | CNN Brasil
-- s92c635 [1] Gasly revela impacto de saída da Red Bull em sua carreira: “Foi injusto” (05/11 05h00) | CNN Brasil
-- sc8204e [1] Cinco maneiras que o aumento do nível do mar pode afetar o Reino Unido e outros lugares (05/11 05h00) | Folha Em cima da hora
-- sd008d3 [1] Defesa Civil alerta para risco de temporais em São Paulo desta quinta (5) até sábado (7) (05/11 05h00) | Folha Em cima da hora
-- s04281b [1] 'Cavalo Selvagem Nove' é uma espécie de faroeste que não se deixa filmar (05/11 04h00) | Folha Em cima da hora
-- s3eff80 [1] Quem são os grandes vencedores e perdedores das eleições americanas (04/11 20h24) | BBC News Brasil
-- secb7c8 [1] 'Minha filha de 13 anos sofreu ofensas racistas, sexuais e religiosas após resultado das eleições' (04/11 17h52) | BBC News Brasil
-- s6ad914 [1] SUS e Einstein desenvolvem IA para identificação de doenças de pele (04/11 20h47) | Agência Brasil
-- s762933 [1] Pará registra maior exploração madeireira dos últimos cinco anos (04/11 20h41) | Agência Brasil
-- sd71176 [1] Entidades da indústria e do comércio recorrem ao STF contra fim da 6x1 (04/11 20h23) | Agência Brasil
-- s26c9b0 [1] Setor produtivo critica manutenção da Selic em 13,75% ao ano (04/11 19h34) | Agência Brasil
-- s6bbe6a [1] Descoberta de segredo de cadeado encontrado em naufrágio desvenda mistério de 400 anos (04/11 11h09) | BBC News Brasil
+- s97c041 [1] Qual a tabela mais difícil? Veja os jogos finais de Flamengo e Palmeiras (06/11 05h00) | CNN Brasil
+- sa5cd04 [1] GP Brasil de F1 deve ser sob chuva e frio no autódromo de Interlagos, em São Paulo (06/11 05h00) | Folha Em cima da hora
+- s724060 [1] Governo Lula prepara nova negociação por investimento da China no Fundo de Florestas (06/11 05h00) | Folha Em cima da hora
+- sa599ff [1] Mercedes pode conquistar o Mundial de Construtores no GP de São Paulo (06/11 06h00) | CNN Brasil
+- s7d1536 [1] Relembre como foi a estreia de Bortoleto diante da torcida brasileira na F1 (06/11 04h30) | CNN Brasil
+- s1b52bd [1] Flávio Bolsonaro diz ao NY Times que 'vai levar para o túmulo' como saiu do Brasil; jornal aponta ajuda dos EUA (05/11 18h35) | BBC News Brasil
+- s57c02e [1] Equipe da Agência Brasil vence Seleção Petrobras de Jornalismo (05/11 21h30) | Agência Brasil
+- s06b50e [1] Lula vai criar Ministério da Segurança Pública com Medida Provisória (05/11 21h15) | Agência Brasil
+- s71cfe3 [1] Lá Vem o Enem: resolva questões sobre literatura afro-brasileira e decolonialidade (06/11 06h14) | G1
+- sc8ef31 [1] Papa Leão chega ao Uruguai nesta sexta-feira para agenda na América do Sul (06/11 06h00) | CNN Brasil
+- s675c18 [1] Festival gratuito no Pacaembu, IRA!, Zé Ramalho, Daniel e inauguração da árvore de Natal do Villa-Lobos: veja o que fazer em SP (06/11 06h00) | G1
+- sa87c62 [1] Às vésperas da despedida de 'Caju', Liniker fala da expectativa para o show em Belém e conta o que mais ama no Marajó (06/11 06h00) | G1
+- sf12f34 [1] Titãs, Belo e Festivale são atrações do fim de semana no Vale do Paraíba e região; veja agenda cultural (06/11 06h00) | G1
+- s55a428 [1] Não existe um debate de corte de gastos no governo Lula, diz Eurasia Group (06/11 04h42) | CNN Brasil
+- sbfb903 [1] Podcast explica o que muda com a PEC e analisa debate sobre segurança no Brasil (06/11 05h00) | Folha Em cima da hora
+- seea734 [1] Ovos de aves nativas avaliados em US$ 5 mil são apreendidos na tríplice fronteira (06/11 04h49) | Folha Em cima da hora
+- sf92e83 [1] PRF quer bases flutuantes em rios e vê necessidade de dobrar efetivo após PEC da Segurança (06/11 04h15) | Folha Em cima da hora
+- s643cfa [1] 4 dados que mostram o peso dos votos latinos na 'onda azul' das eleições nos EUA (05/11 17h28) | BBC News Brasil
+- s1017fb [1] Cristiano Ronaldo se aposenta da seleção de Portugal: veja os momentos mais icônicos do jogador (05/11 12h14) | BBC News Brasil
+- s8b3d1b [1] Festival oferece sessões gratuitas de cinema no MAC Bahia, em Salvador; veja programação (06/11 06h09) | G1
+- s49fdcf [1] “A Nobreza do Amor” tem salto de 100 anos no último capítulo; o que esperar (06/11 06h00) | CNN Brasil
+- sc78542 [1] Mãe que se acorrentou em hospital para cobrar cirurgia do filho também acompanha filha com leucemia (06/11 06h00) | G1
 
-(173 de 426 histórias listadas; as demais estão em data/latest.json.)
+(186 de 442 histórias listadas; as demais estão em data/latest.json.)
