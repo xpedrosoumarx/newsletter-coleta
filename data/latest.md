@@ -1,206 +1,228 @@
-# Coleta 09/11/2026 06h35 (BRT) · data 2026-11-09
-Janela: últimas 30h · feeds 44/45 · 395 itens · 333 histórias.
+# Coleta 10/11/2026 13h29 (BRT) · data 2026-11-10
+Janela: últimas 30h · feeds 44/45 · 530 itens · 444 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
 Feeds com falha hoje: Nature
 
 ## Mercado (último valor disponível no momento da coleta)
-- Dólar PTAX (venda): 5,5013 em 06/11/2026, +0,72% vs 05/11/2026 (Banco Central (SGS))
+- Dólar PTAX (venda): 5,5840 em 10/11/2026, +1,26% vs 09/11/2026 (Banco Central (SGS))
 - Selic meta (% a.a.): indisponível (Banco Central (SGS))
-- Ibovespa: 168.499,00 em 06/11/2026, +1,39% vs 05/11/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.376,86 em 06/11/2026, +0,31% vs 05/11/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 24.579,43 em 06/11/2026, +1,09% vs 05/11/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 97,02 em 09/11/2026, -1,32% vs 06/11/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 4.101,80 em 09/11/2026, +0,66% vs 06/11/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,5076 em 09/11/2026, +0,07% vs 05/11/2026 (Yahoo Finance (não oficial))
+- Ibovespa: 171.305,80 em 10/11/2026, -0,54% vs 09/11/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.499,95 em 10/11/2026, -0,66% vs 09/11/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 25.024,03 em 10/11/2026, -0,91% vs 09/11/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 91,24 em 10/11/2026, -1,44% vs 09/11/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 4.042,20 em 10/11/2026, -1,76% vs 09/11/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,6059 em 09/11/2026, +1,86% vs 08/11/2026 (Yahoo Finance (não oficial))
 
 ## B · Brasil: política e governo
-- s2be15c [2] PF investiga ameaças recebidas pela deputada eleita Ana Elisa (08/11 19h21) | A Polícia Federal informou, neste domingo (8), que investiga ameaças divulgadas pela deputada federal eleita Ana Elisa Santos Silva (PT- MG). A investigação prevê diligências especializadas e pedidos de cooperação policial internacional para obtenção de… | Agência Brasil, Folha Poder
-- s616ab8 [1] Quaest: 48% aprovam e 44% desaprovam governo Lula na primeira pesquisa após a eleição (08/11 09h38) | G1 Política
-- s7561fd [1] Governo Lula: leia a agenda de ministros do governo nesta 2ª feira (09/11 06h15) | Poder360
-- s0d8357 [1] Na TV, Lula promete responsabilidade fiscal, manda indireta a Flávio e cobra Judiciário ético e isento (08/11 21h05) | Folha Poder
-- sd4c434 [1] Onde ficam as urnas que Lula e Flávio Bolsonaro 'zeraram' no 2º turno (08/11 12h01) | G1 Política
-- sd86b8c [1] Quaest: 62% reprovam ida de Flávio Bolsonaro para os EUA, e 56% acham que ele está fugindo da Justiça (08/11 07h42) | G1 Política
-- sc80a76 [1] Lula viaja à Turquia e às Filipinas em 1ª agenda externa pós-eleição (09/11 06h00) | Poder360
-- sdb2d1b [1] Ajuste fiscal: o diagnóstico de organismos internacionais e o desafio de Lula 4 (09/11 00h00) | G1 Política
-- s9259a2 [1] Lula diz que reforma política e do Judiciário é urgente: 'Hora da Justiça brasileira recuperar a sua credibilidade' (08/11 21h07) | G1 Política
-- sd84abb [1] Veja a íntegra do pronunciamento de Lula em rede nacional de rádio e TV neste domingo (08/11 20h50) | G1 Política
-- s2de846 [1] Tarcísio deve usar Sebrae-SP em xadrez político, com provável ida de chefe do órgão para a Câmara (08/11 23h00) | Folha Poder
-- sdd61d4 [1] Concessionária de energia deve retirar fios de alta tensão de terreno de consumidor (08/11 17h59) | Conjur
-- s14e186 [1] STJ discute se polícia só pode revistar carro para fiscalizar o trânsito (08/11 13h52) | Conjur
-- sc3445f [1] TRE-MG suspende investigação da PF contra deputada eleita após denúncia de Flávio Bolsonaro (08/11 16h01) | Folha Poder
-- se9f068 [1] Quaest: Fim da 6x1 e isenção da cesta básica lideram prioridades de eleitores para Lula 4 (08/11 09h00) | Folha Poder
-- s5aad6e [1] Em perfil, The Economist define Janones como 'herói' da esquerda brasileira (08/11 21h20) | Folha Poder
-- s9f859c [1] RPPS não é instituição financeira: os limites da Lei 7.492/86 (08/11 17h24) | Conjur
-- sba4c63 [1] Padilha viaja à COP31 para apresentar plano de financiamento à saúde diante da crise climática (08/11 19h00) | Folha Poder
-- s37a000 [1] Exame de sangue poderá antecipar o risco de hipertensão pulmonar (09/11 06h33) | Poder360
-- s19f268 [1] Sem split payment, o crédito não pode esperar pelo pagamento (09/11 06h02) | Conjur
-- s553d31 [1] Itaú continua como a marca mais valiosa do Brasil (09/11 06h00) | Poder360
-- s997c9d [1] Avanço da teranóstica busca personalizar tratamento do câncer (09/11 06h00) | Poder360
-- sa267db [1] Produtores rurais de SP devem atualizar cadastro dos rebanhos (09/11 05h57) | Poder360
+- sf7a1a3 [5] Quem é o servidor do STJ suspeito de vazar dados para amigo de Flávio (10/11 12h50) | PF faz operação contra vazamento de dados do STJ A Polícia Federal cumpriu, na manhã desta terça-feira (10), um mandado de prisão contra Humberto Fontoura Pradera, ex-servidor do Superior Tribunal de Justiça (STJ) suspeito de vazar informações sigilosas. De… | CNN Brasil, Conjur, Agência Brasil, Folha Poder, G1 Política
+- sc7cb25 [2] Fachin pede varredura em investigações ligadas ao inquérito das fake news; entenda (10/11 13h20) | STF decide arquivar inquérito das Fake News após sete anos O presidente do Supremo Tribunal Federal (STF), Edson Fachin, determinou nesta segunda-feira (9) o arquivamento do inquérito das fake news, aberto há mais de sete anos e que apurou ataques e ameaças a… | InfoMoney, G1 Política
+- s31e6b5 [2] Parentes de deputado são alvos da PF por suspeita de desvio de emendas Pix (10/11 12h33) | A Polícia Federal deflagrou nesta terça-feira (10) a Operação Fluxo Paralelo, para investigar suspeitas de desvio de recursos públicos e lavagem de dinheiro envolvendo verbas federais destinadas a municípios da Bahia por meio de emendas parlamentares… | CNN Brasil, Folha Poder
+- s632e3c [2] Governo pede derrubada de 348 perfis que divulgam bets ilegais (10/11 11h18) | O Ministério da Justiça e Segurança Pública (MJSP) solicitou a derrubada de 348 perfis de influenciadores digitais usados para divulgar plataformas de apostas ilegais nas redes sociais. Segundo a pasta, as contas, todas no Instagram, somam mais de 150 milhões… | Poder360, G1 Política
+- s8c47bc [2] Partidos relatam a Hugo Motta falta de apoio e enterram proposta de voto distrital misto (10/11 13h00) | O relator da proposta que altera o sistema de votação no Brasil, deputado Domingos Neto (PSD-CE), apresentou, nesta segunda-feira (9), na Associação Comercial de São Paulo, as diretrizes do relatório que substitui o atual modelo proporcional de votação para… | Folha Em cima da hora, Folha Poder, Agência Brasil Política
+- s9f4051 [1] Ex-ministro diz que sugeriu a Lula meta de 4 milhões de unidades do Minha Casa no próximo mandato (10/11 11h28) | Folha Poder
+- s9ea766 [1] PF vai refazer relatórios sobre ministros do STF citados no caso Master (10/11 12h38) | G1 Política
+- s5a3074 [1] Trump publica vídeo feito por IA de CEO do UFC na Casa Branca (10/11 11h50) | Poder360
+- se3a0a6 [1] Juiz federal suspende regras que expandiram uso do vale-alimentação (10/11 10h12) | Conjur
+- sb06282 [1] Flávio tem direito de disputar Presidência em 2030, diz Tarcísio após admitir possibilidade de concorrer (10/11 13h07) | Folha Em cima da hora, Folha Poder
+- s3dfccf [1] Comissão especial debate redução da maioridade penal nesta terça-feira (10/11 08h30) | Agência Câmara
+- s7bcd28 [1] Podcast conta como está disputa para presidências da Câmara e do Senado (10/11 05h00) | Folha Poder
+- s027f49 [1] Campanha de Lula desestimulou manifestações decisivas para reeleição, diz presidente da UNE (10/11 04h00) | Folha Poder
+- s9ce1f0 [1] Sessão especial celebra os 80 anos da Secretaria-Geral da Mesa (10/11 13h15) | Agência Senado
+- s72403d [1] FBI investiga chefe da Nvidia por elo com possível espiã (10/11 12h55) | Poder360
+- s221a57 [1] TST rejeita ação de comissionada por vínculo de emprego com câmara municipal (10/11 12h47) | Conjur
+- sd17041 [1] “Feliz” no STF, Dino nega desejo de disputar Presidência em 2030 (10/11 12h35) | Poder360
+- sd8e7df [1] PT quer aprovar Ministério da Segurança em 2026, mas prazo aperta (10/11 12h29) | Poder360
+- s1eed94 [1] Política Nacional de Incentivo à Fabricação de Motores vai à Câmara (10/11 12h06) | Agência Senado
+- s44b7e8 [1] Comissão aprova projeto que regulamenta atuação das Casas da Mulher Brasileira (10/11 12h03) | Agência Câmara
+- sa3d9f7 [1] STF se meteu na 6 X 1 porque alguém pediu, diz Dino (10/11 11h45) | Poder360
+- s041e60 [1] Sem maioria absoluta, Constituição exige segundo turno para governo do Rio (10/11 09h30) | Conjur
+- s2ed03c [1] O estado do Rio de Janeiro precisa de um segundo turno (10/11 09h17) | Conjur
+- s1d322b [1] Nova posição do TSE sobre fraude à cota de gênero traz efeitos incertos (10/11 08h54) | Conjur
+- sd447d2 [1] Fim do inquérito das fake news repercute na luta pelo comando do Senado (10/11 11h46) | Folha Poder
+- s4f490a [1] Comissão analisa relatório sobre renegociação de dívidas de produtores rurais nesta terça-feira (10/11 08h19) | Agência Câmara
+- se8acd9 [1] Comissão da Câmara debate políticas públicas de saúde oncológica voltadas para as mulheres (10/11 08h15) | Agência Câmara
 
 ## C · Brasil: economia e negócios
-- s992df9 [3] Traição, espionagem e investigação: entenda o caso que expõe a Nvidia e seu CEO (09/11 01h00) | Jensen Huang, CEO da Nvidia, durante evento em Washington Julia Demaree Nikhinson/AP Photo O fundador e CEO da Nvidia, Jensen Huang, admitiu ter sido infiel à esposa em meio a suspeitas de que foi alvo de espionagem. A empresa anunciou neste domingo (8) que… | G1 Tecnologia, BBC News Brasil, Folha Mercado
-- se8a9f4 [3] Palmeiras bate Vasco nos pênaltis e vai à final da Copa do Brasil (08/11 20h52) | O Palmeiras garantiu presença na final da Copa do Brasil neste domingo (8) ao derrotar o Vasco nos pênaltis por 5 a 4, no Estádio de São Januário, no Rio de Janeiro. Em desvantagem por ter perdido o jogo de ida por 1 a 0, o Cruzmatino foi incansável e… | Agência Brasil, Gazeta Esportiva, InfoMoney
-- s04f09b [2] Lula reafirma compromisso fiscal, mas evita detalhar medidas para reduzir juros (08/11 21h22) | Veja a íntegra do pronunciamento na TV em que Lula defende responsabilidade fiscal sem detalhar medidas O presidente Luiz Inácio Lula da Silva (PT) disse durante um pronunciamento em rádio e TV na noite deste domingo (8) que se preocupa com a trajetória da… | InfoMoney, G1 Política
-- s4e3131 [2] Trufa branca é arrematada por R$ 613 mil em leilão na Itália (08/11 19h47) | Um homem cheira uma trufa branca vendida por 100 mil euros a um comprador de Hong Kong durante o 27º Leilão Mundial da Trufa Branca de Alba, realizado no castelo de Grinzane Cavour, próximo a Alba, no noroeste da Itália, em 8 de novembro de 2026 Marco… | Folha Mercado, G1 Economia
-- sda714a [1] Vitória de Lula muda perspectivas para small caps, pressionadas por juros e risco fiscal (08/11 23h00) | Folha Mercado
-- s856732 [1] Dow Jones Futuro sobe em início de semana marcada por inflação e balanços de IA (09/11 05h45) | InfoMoney
-- s0e93d6 [1] Ibovespa tenta firmar fundo e dólar encosta em sobrecompra: o que vigiar na segunda? (09/11 05h40) | InfoMoney
-- sb38fc9 [1] Banqueiros se preparam para falar de IA 'em todas as conversas' na cúpula do clima na Turquia (08/11 16h46) | Folha Mercado
-- s0dd05f [1] Ações da Nvidia caem enquanto CEO é investigado por alegações de espionagem (09/11 06h35) | InfoMoney
-- s0fe277 [1] Focus e discurso de Lula dividem atenções com balanços de Magalu e JBS nesta segunda (09/11 06h12) | InfoMoney
-- s241cca [1] 'Já tirei R$ 5 mil no mês': como funciona o trabalho de vender imagens de tarefas domésticas para IA e quais são os riscos (09/11 05h00) | G1 Economia
-- sd609ec [1] Tesouro Direto paga mais de 15% ao ano: é hora de aproveitar as taxas altas? (09/11 05h00) | InfoMoney
-- s68a3bd [1] O que a guerra no Oriente Médio e as mudanças climáticas têm a ver com o preço do hambúrguer? (09/11 03h00) | G1 Economia
-- s97f916 [1] ‘Imposto do pecado’: taxistas, autistas e PCDs não pagam taxa em carro zero km; veja categorias isentas (09/11 02h00) | G1 Economia
-- s622559 [1] Revisão tarifária de gasodutos gera ameaças de judicialização e corte de investimentos (09/11 04h00) | Folha Mercado
-- sb602ae [1] Mercados asiáticos podem sofrer pressão após investigação sobre a Nvidia (08/11 20h19) | InfoMoney
-- sb43eaa [1] Títulos atrelados à Selic dobram e colchão para rolar dívida pública de curto prazo diminui (08/11 23h00) | Folha Mercado
-- sbbf9d0 [1] Lula, Lara e Lincoln (08/11 23h00) | Folha Mercado
-- s6ce9fd [1] Gleisi acusa Folha de 'terrorismo fiscal' e de querer recessão ao criticar reportagem (08/11 20h57) | Folha Mercado
-- s16929a [1] Chefe ruim e falta de crescimento fazem profissional pedir demissão em 2027, diz estudo (09/11 03h00) | G1 Economia
-- sd7f599 [1] Quando cai o 13º salário em 2026? Veja prazos, valores e quem tem direito (09/11 00h00) | G1 Economia
+- seb1587 [3] Relação de chefe da Nvidia com chinesa facilitou envio de chips à China, diz site (10/11 11h50) | Como uma traição envolveu o CEO da Nvidia em investigação de espionagem O mundo da tecnologia passou o dia digerindo a notícia extraordinária de que Jensen Huang , o carismático CEO da Nvidia, empresa multibilionária , está sendo investigado pela sua própria… | Folha Mercado, G1 Economia, G1 Tecnologia, BBC News Brasil
+- s1abf59 [2] Petróleo Brent cai abaixo de US$ 90 pela primeira vez desde agosto (10/11 12h46) | Impactos do petróleo no Amapá: seminário na Unifap discute planejamento e mudanças O preço do barril de petróleo Brent caiu abaixo de US$ 90 nesta terça-feira (10), pela primeira vez desde agosto. A queda acontece em meio à expectativa de um acordo para… | G1 Economia, Folha Em cima da hora, Folha Mercado
+- s3b8a11 [1] Ata do Copom: Banco Central diz que piora nas expectativas de inflação exige juros mais altos por tempo maior (10/11 08h06) | G1 Economia
+- s84f48c [1] Dólar opera em alta e vai a R$ 5,60, de olho em dados de inflação nos EUA e ata do Copom; Ibovespa cai (10/11 09h00) | G1 Economia
+- sd5b5ce [1] Dólar salta quase 2% e atinge R$ 5,60 após inflação nos EUA superar expectativas (10/11 13h01) | InfoMoney
+- s3ad328 [1] TSMC investirá até US$ 1 bilhão na Anthropic e na OpenAI (10/11 12h59) | InfoMoney
+- s7f8d6d [1] Dona dos chips da Nvidia vai investir US$ 1 bilhão nas criadoras do ChatGPT e do Claude (10/11 12h38) | G1 Economia
+- s9e0efe [1] Microsoft pressiona Trump a desistir de proibição de tecnologia chinesa para data centers (10/11 11h58) | G1 Economia
+- sb4442a [1] Dirigente do Fed defende considerar alta de 0,5 ponto nos juros em dezembro (10/11 13h08) | Folha Em cima da hora, Folha Mercado
+- s714e9d [1] China supera US$ 1 trilhão em superávit comercial em dez meses (10/11 12h10) | Folha Mercado
+- saf520e [1] Anthropic revela plano de IPO de quase US$ 70 bilhões, mas retira dados após apontar erro (10/11 08h38) | G1 Economia
+- s9bfb55 [1] Banco Central do Paraguai diz que já ressarciu 93% dos clientes do ueno Bank (10/11 13h17) | G1 Economia
+- s4a64c7 [1] MP denuncia ex-presidente da Câmara Municipal de SP por organização criminosa (10/11 13h16) | InfoMoney
+- s8796d9 [1] Da conta corrente para a infraestrutura do banco: cibercriminosos melhoram alvos (10/11 12h43) | InfoMoney
+- s653cfd [1] Rubio diz ao G7 que EUA continuarão impondo custos “devastadores” ao Irã (10/11 12h42) | InfoMoney
+- sf6f795 [1] Mais de 70 entidades pedem prorrogação dos testes da reforma tributária (10/11 11h39) | Folha Mercado
+- s6d2114 [1] O CEO da Nvidia pode sobreviver a uma controvérsia sobre espionagem chinesa? (10/11 11h25) | Folha Mercado
+- scf9b3f [1] Anthropic envia preço de IPO para bancos, mas volta atrás sem explicação, diz agência (10/11 11h14) | Folha Mercado
+- s48cf09 [1] Inflação ao consumidor nos EUA sobe 0,4% em outubro, acima do esperado (10/11 11h06) | Folha Mercado
+- s9b1a57 [1] Gás do Povo libera vale-recarga para 3,1 milhões de famílias (10/11 07h30) | Agência Brasil Economia
+- saa2be8 [1] Aneel propõe Tarifa Hora Certa para reduzir valor em função do horário (09/11 19h23) | Agência Brasil Economia
+- s5f7b07 [1] Filipinas suspendem importação de carne suína brasileira por 60 dias (09/11 16h39) | Agência Brasil Economia
+- s9e3eac [1] JBS espera 4º tri mais forte ante o período anterior, diz CEO da JBS USA (10/11 12h56) | InfoMoney
+- se7f75e [1] Diretor financeiro da CSN renuncia e vai para a Aegea (10/11 13h12) | Folha Em cima da hora, Folha Mercado
 
 ## D · Mundo: geopolítica
-- s48b7a2 [5] Suspect in Mass Shooting in Krakow, Poland, Dies in Hospital. Here’s What to Know. (09/11 06h24) | Terrorism investigation was opened after a 24-year-old opened fire in a market square on the weekend A gunman suspected of killing six people in a popular market square in Kraków has died in hospital, Polish police said early on Monday. The suspect, a… | NYT World, BBC World, Al Jazeera, The Guardian World, DW
-- s814d1a [3] Trump says he was 'kidding' about Dana White press secretary offer (09/11 05h49) | President says it was ‘just a little fun’ to picture White, UFC boss and Trump’s friend, in briefing room with fighters Donald Trump said on Sunday that he “was only kidding” when he announced a day earlier that he had offered the job of White House press… | BBC World, Al Jazeera, The Guardian World
-- sbc0e1e [3] Trump says his immigration policy ‘too tough’ for voters (09/11 05h35) | President makes unusual acknowledgment that one of defining policies of his second administration had become a political liability Donald Trump has admitted that his deportation policy was “too tough” and has offered to strike an immigration deal with… | Al Jazeera, The Guardian World, DW
-- s474691 [3] At least 34 dead after Europe-bound migrant boat sinks off Senegal (09/11 05h16) | A boat carrying migrants along the hazardous Atlantic Ocean route from West Africa to Europe sank off the coast of Senegal, killed at least 34 people, authorities said Sunday. Only one survivor has so far been found, and "an indeterminate number" are still… | BBC World, France 24, DW
-- s2923dd [3] Pope delivers veiled rebuke of Milei's austerity measures (09/11 02h30) | Pontiff tells Argentina’s president the economy must benefit all on second stop of 12-day Latin America tour Pope Leo XIV has delivered a stinging critique of Argentine president Javier Milei’s harsh austerity measures, insisting growth must benefit all in a… | BBC World, The Guardian World, France 24
-- s80e03f [3] Leo XIV, before Milei: “The economy must serve the person” (09/11 00h00) | Pope Leo XIV arrived in Buenos Aires on Sunday, the first papal visit to Argentina in 39 years, and in his first address to the authorities, with President Javier Milei at his side, said that “the economy must be at the service of the person, and not the… | MercoPress, DW, NYT World
-- s7a7ca9 [2] “Economia deve estar a serviço das pessoas”, diz papa ao lado de Milei (09/11 06h33) | "A economia deve estar a serviço das pessoas, não as pessoas a serviço da economia", afirmou o papa Leão 14 ao lado de Javier Milei neste domingo (8), em um discurso cheio de recados ao presidente da Argentina no Palácio Libertad, em Buenos Aires . Leia mais… | Poder360, Folha Mundo
-- s9ebac5 [2] Trump culpa política migratória por derrota: “Rigorosa demais” (09/11 05h59) | O presidente dos EUA, Donald Trump, desembarca do Air Force One na Base Aérea Conjunta Andrews, após sua visita à Flórida, em Maryland, EUA, em 8 de novembro de 2026. Eric Lee/Reuters O presidente dos Estados Unidos, Donald Trump, reconheceu que a política de… | Poder360, G1 Mundo
-- s31f8ac [2] Trump diz que estava brincando sobre nomear chefe do UFC como porta-voz (09/11 05h13) | Trump diz que estava 'brincando' sobre indicar presidente do UFC para cargo na Casa Branca O presidente dos Estados Unidos, Donald Trump, afirmou neste domingo (8) que estava "apenas brincando" sobre o convite ao presidente do UFC, Dana White, para o cargo de… | CNN Brasil, G1 Mundo
-- s7c5608 [2] India news: Delhi air quality level 'severe' after Diwali (09/11 04h12) | Air quality in Indian capital reaches severe levels, posing heightened health risks for more than 30 million residents. | DW, Al Jazeera
-- saee84b [2] Incêndio em prédio mata 14 pessoas em Taiyuan, no norte da China (09/11 04h34) | Um incêndio em um prédio de apartamentos em Taiyuan, na província de Shanxi, no norte da China, deixou 14 mortos no domingo (8), segundo informações divulgadas nesta segunda-feira (9) pela agência estatal Xinhua. Até o momento, não foram divulgadas… | Folha Em cima da hora, Folha Mundo, G1 Mundo
-- s34283a [2] G7 ministers meet as Europe seeks greater say in Ukraine peace talks (09/11 01h18) | G7 foreign ministers will revisit Russia’s war in Ukraine and the prospect of further US strikes on Iran when they meet in Paris on Monday. Washington has kept the option of new strikes open since Republicans lost the midterm elections. US Secretary of State… | DW, France 24
-- sdc4404 [2] As disputas internas no Partido Republicano após a derrota de Trump nas eleições de meio de mandato (08/11 21h04) | O presidente americano, Donald Trump , disse neste domingo (8) que as eleições de meio de mandato , nas quais seu Partido Republicano perdeu o controle do Congresso, representaram "um gigantesco retrocesso" dos Estados Unidos . Leia mais (11/08/2026 - 14h23) | BBC News Brasil, Folha Mundo
-- sf17511 [2] Aramco Tower hit in heart of Saudi capital as Houthis launch fresh strikes (08/11 18h37) | The Saudi authorities said no one was hurt after “falling shrapnel” hit the building in Riyadh’s financial district , one of the highest-profile areas targeted by the Houthis. | BBC World, NYT World
-- sfd0824 [2] Seven dead and more than 100 injured after trains collide in Egypt (08/11 16h58) | A train derailed after colliding with another train south of Cairo, with authorities confirming several deaths and saying more than 100 passengers were injured. Over 50 ambulances were deployed to the scene. | BBC World, DW
-- sc9c241 [2] 'Devastating message' as ANC records worst-ever result in South Africa election (08/11 14h51) | The African National Congress, the party of late Nobel Prize winner Nelson Mandela, slumped to its worst-ever result in South Africa's municipal election. The voters blame the ANC for water and electricity shortages. | BBC World, DW
-- s55d27f [2] Papa Leão 14 pede aos homens que tratem suas esposas com respeito (08/11 12h25) | Papa em visita ao Uruguai no dia 7 de novembro de 2026; REUTERS/Yara Nardi O papa Leão XIV pediu, neste domingo (8), que os homens tratem "com respeito" as suas esposas, durante a sua primeira viagem oficial pela América Latina, onde, a cada dia, 11 mulheres… | Folha Mundo, G1 Mundo
-- s597a3b [1] Who are the seafarers caught in the US-Israeli war on Iran? (09/11 04h07) | Al Jazeera
-- sd515f1 [1] Can DeepSeek challenge OpenAI, Anthropic in AI agents as Harness adoption takes off? (09/11 04h00) | South China Morning Post
-- sbc0b84 [1] Nvidia CEO Huang admits affair amid rumors of China spy ties (08/11 20h07) | DW
-- s2109ef [1] Ukraine: Russian strikes leave hundreds of thousands without power (08/11 13h59) | France 24
-- s40c181 [1] Trump sinaliza ceder mais a Putin por fim da Guerra da Ucrânia (08/11 14h24) | Folha Mundo
-- sf74b5e [1] 'We call it war-life balance': Daryna's daily struggle to live, survive in wartime Ukraine (09/11 06h10) | France 24
-- s1a0090 [1] Kenya: China Opens 15 Government Scholarships for Kenyan Students, Sets November 18 Deadline (09/11 06h02) | AllAfrica
-- sd37704 [1] Turkiye pushes electrification top of climate agenda as COP31 set to open (09/11 02h02) | Al Jazeera
-- s393e32 [1] Papa chega à Argentina em visita que deve expor discordâncias com Javier Milei; veja pontos de divergência (09/11 00h00) | G1 Mundo
-- s18f3ab [1] Trump diz que novo ataque ao Irã é "altamente improvável" se negociações avançarem (08/11 19h05) | G1 Mundo
-- sa06a85 [1] 'I treat all these people like they are victims', says doctor who treated Krakow shooting suspect (08/11 19h05) | BBC World
-- s006f8a [1] Who Is Gadi Eisenkot, Israel’s Opposition Leader? (08/11 18h48) | NYT World
-- s4a7fa7 [1] Papa Leão XIV, em visita à Argentina, pede a Milei que preserve a democracia e reconheça os limites do poder (08/11 16h30) | G1 Mundo
-- s406e0e [1] Eisenkot convida partido de Netanyahu a formar coalizão após eleições em Israel (08/11 13h09) | Folha Mundo
-- s2a163d [1] Iran: US strikes ship after Hormuz blockade breach (08/11 10h00) | DW
-- s52da59 [1] Cop31 leaders urge world to accelerate fight against global warming (09/11 05h13) | South China Morning Post
-- s3090a4 [1] Trump says deportation crackdown was 'too tough' after midterm setback (09/11 05h02) | France 24
-- s529bb8 [1] Gunman who killed 6 in Polish city square dies in hospital (09/11 04h46) | South China Morning Post
-- s4fa1c6 [1] Nigeria: Police Rescue 10 Passengers After Gun Battle With Suspected Kidnappers (09/11 04h29) | AllAfrica
-- s31caa1 [1] Japan targets viral ‘Shorinji racing’ social media pranks harassing police (09/11 04h19) | South China Morning Post
-- s62b4cb [1] ‘It’s a feeling of being screwed over’: once-quiet village despairs over ‘monster’ warehouse (09/11 04h00) | The Guardian World
-- sa71e3b [1] Why we disrupted Annalena Baerbock’s award speech (09/11 03h49) | Al Jazeera
+- sa15149 [4] Anthropic targets valuation of up to $1.4tn in stock market flotation (10/11 13h13) | Claude chatbot developer had been reported to be aiming for $2tn IPO on Wall Street before investors cooled on AI Anthropic is seeking a valuation of up to $1.4tn (£1.05tn) in its imminent stock market flotation , short of the $2tn that had been expected… | The Guardian World, NYT Business, The Verge, BBC World
+- s706bbf [3] ‘It’s a farce’: Hegseth slams impeachment effort (10/11 13h10) | US Secretary of Defence Pete Hegseth called an impeachment bill against him a “farce” on Tuesday, defending the ongoing war in Iran and the air strikes against drug traffickers as “lawful operation”. Speaking at his first press conference in more than 180… | France 24, South China Morning Post, CNBC
+- s71ab83 [3] Israel's new parliament sworn in as leaders compete to form government (10/11 12h51) | Israel's new parliament will be sworn on Tuesday, November 10, with Prime Minister Benjamin Netanyahu set to lose his majority as rival Gadi Eisenkot works to form a new government. The opposition hopes to use its newfound legislative power to move quickly on… | BBC World, NYT World, France 24
+- s3f0a1e [3] A ilha espanhola com 12 mil habitantes que recebeu 8 mil imigrantes em barcos nas últimas semanas: 'É insustentável' (10/11 09h44) | Uma embarcação pouco antes de chegar ao cais de La Restinga, ao sul da ilha de El Hierro, no arquipélago das Canárias EPA Grupos de imigrantes continuam tentando fazer a perigosa travessia do Atlântico a partir da África Ocidental em direção às Ilhas… | G1 Mundo, Folha Mundo, BBC News Brasil
+- sbf15bf [2] Russia-Ukraine talks ‘very productive,’ says US’s Rubio – Europe live (10/11 13h04) | US-led talks in Abu Dhabi break up after four hours but are expected to resume tomorrow as Zelenskyy says humanitarian issues were discussed US officials seek ‘final end’ to Russia-Ukraine war as talks begin The EU has said it stands ready “to come with a… | The Guardian World, BBC World
+- sabeee2 [2] Sobrevivente de Epstein diz que executivo que segue ativo em agência de modelos a enviou para casa do abusador (10/11 12h58) | Roza afirma que, depois das fotos tiradas na casa de Epstein, ela passou três anos sendo estuprada por ele BBC Uma mulher estuprada por Jeffrey Epstein (1953-2019) afirma que o presidente da agência de modelos que a representava a colocou em perigo, ao… | G1 Mundo, BBC News Brasil
+- s87cfd7 [2] Lewis Hamilton visits Egypt’s Rafah crossing and Gaza aid facilities (10/11 12h39) | Seven-time F1 world champion tours border area and logistics warehouses operated by Egyptian Red Crescent Lewis Hamilton has visited Egypt’s Rafah border crossing with the Gaza Strip to meet organisations sending humanitarian aid to the territory. The… | The Guardian World, Al Jazeera
+- s1e3a87 [2] UK children’s author David Walliams accused of sexual assault – denies claims (10/11 12h12) | British children’s author and comedian David Walliams used his fame to groom girls and young women for sex, two British news outlets reported on Tuesday. ITV News and the Guardian newspaper said they spoke with multiple women who accused Walliams of preying… | South China Morning Post, NYT World
+- scc88fd [2] US-mediated talks on ending Russia-Ukraine war begin in Abu Dhabi (10/11 10h29) | First substantive peace talks since February to include US proposal for ‘long-term security architecture’ between Moscow and Europe Europe live – latest updates US officials have said they are seeking a “final end” to the war between Russia and Ukraine… | France 24, The Guardian World
+- s5643d3 [2] Police officer dies and another injured after backpack explosion in northern Spain (10/11 08h25) | After security services responded to a shooting, a bomb found in a backpack nearby detonated before it could be defused. | BBC World, DW
+- s18124b [2] California voters reject measure to tax the wealth of billionaires (10/11 08h20) | California voters have rejected a first-in-the-nation tax on the net worth of billionaires following a contentious ballot fight that generated huge spending by some prominent tech leaders eager to stop their taxes from going up. The measure would have imposed… | France 24, BBC Business
+- s0f0bda [2] Congo-Kinshasa: 66 Soldiers Sentenced to Death for Cowardice (10/11 07h20) | [DW] Dozens of defendants were put on trial over accusations that they abandoned their posts and refused to follow direct orders. | AllAfrica, DW
+- s8ae0a8 [1] Why is India trying to broker a Russia-Ukraine Black Sea food corridor? (10/11 12h04) | Al Jazeera
+- sd95ad1 [1] Megaspeed and the battle to go high-end Nvidia chips into China (10/11 11h32) | DW
+- s545157 [1] ‘Adding fuel to fire’: how Nvidia CEO’s troubles, US midterms may tighten China chip curbs (10/11 11h30) | South China Morning Post
+- sf2e778 [1] Alibaba chip unit T-Head files Hong Kong IPO plan amid China’s AI self-sufficiency drive (10/11 10h20) | South China Morning Post
+- se5eb01 [1] ‘Positive momentum’: Is the US war on Iran about to end? (10/11 12h18) | Al Jazeera
+- s05fde5 [1] Lewis Hamilton visita fronteira de Gaza em meio a ataques de Israel (10/11 12h12) | G1 Mundo
+- se98e6a [1] What is Shahid Kaveh, ⁠⁠the Iran cyberunit tied to France’s fridge hacking? (10/11 11h27) | Al Jazeera
+- s1078aa [1] Xi and Trump set for Apec talks, but major deliverables expected to wait for G20 (10/11 11h00) | South China Morning Post
+- s5877a9 [1] EUA: Maioria quer que novo Congresso ponha fim à guerra de Trump contra Irã, aponta Reuters/Ipsos (10/11 10h41) | G1 Mundo
+- sd108f4 [1] Papa faz referência ao conflito diplomático Argentina-Brasil, incitando Milei a superar tensões com Lula (10/11 09h56) | G1 Mundo
+- s50698d [1] Rússia e Ucrânia retomam negociações pela 1ª vez desde fevereiro; EUA veem diferenças 'estreitadas' (10/11 11h48) | Folha Mundo
+- s0088f3 [1] US Hegseth faces Republican impeachment bid over abuse of power in Iran war (10/11 08h03) | France 24
+- s3ac6d4 [1] Trump says more US attacks on Iran 'highly unlikely' (10/11 06h40) | BBC World
+- s42ec1e [1] Faisal Islam: What the boss of US tech giant Nvidia told me about China and national security (10/11 06h23) | BBC World
+- sd04905 [1] U.S. Received $12 Billion From Venezuela’s Oil, Report Shows (10/11 13h23) | NYT World
+- sa5c845 [1] Gambia: Electoral Commission Says 12 Presidential Aspirants Submit Papers As Six Withdraw (10/11 12h59) | AllAfrica
+- s21eb9b [1] Iran denies role in fridge hack, France summons ambassador (10/11 12h57) | DW
+- s9f595a [1] Father, child among six Palestinians killed in Israeli attacks on Gaza (10/11 12h49) | Al Jazeera
+- s476c58 [1] Venezuela signs a memorandum with ExxonMobil for the oil major’s return after leaving in 2007 (10/11 11h52) | MercoPress
+- s1080ea [1] UK and Argentina clash over Falklands oil project as Hamburg tribunal starts (10/11 11h49) | The Guardian World
+- se42246 [1] Activist Greta Thunberg arrives at UN climate talks in Turkey (10/11 11h25) | South China Morning Post
+- s9170d9 [1] The Man Who Helped the C.I.A. Secretly Operate in Mexico (10/11 11h15) | NYT World
 
 ## E · Mundo: economia e mercados
-- s2e104f [3] Nvidia stock falls 5% as scrutiny turns to Jensen Huang’s relationship with alleged Chinese spy (09/11 06h14) | Nvidia has announced that it is opening an investigation into CEO Jensen Huang and his relationship with Megaspeed executive Alice Huang, who was reportedly recruited by China's Ministry of State Security to spy on the company. A statement posted by the board… | CNBC, The Verge, NYT Technology
-- s20e382 [2] Nvidia launches investigation into CEO's affair with suspected Chinese spy (09/11 05h10) | Jensen Huang, the chief executive of the A.I. chip company, admitted to a romantic relationship with a woman who U.S. intelligence says was recruited by China’s top spy agency. | BBC Business, BBC World, NYT Technology
-- s1a2288 [2] Trump says renewed Iran strikes ‘highly unlikely’ if talks progress but warns he could still strike (08/11 18h53) | After weeks of rumors that the US and Israel were preparing new strikes on Iran, President Donald Trump said it was "highly unlikely" that he would order a new escalation as the Iranians "want to make a deal so badly." | CNBC, DW
-- se692bf [1] Why the Iran War Has Spurred Both Clean Energy and Fossil Fuels (08/11 12h39) | NYT Business
-- s1beeb6 [1] China wholesale inflation hits highest in more than four years as consumer measure slows (08/11 23h50) | CNBC
-- s84ab0f [1] Rubio Warned Officials About Nvidia Chief’s Entanglement With Chinese Spy (08/11 21h27) | NYT Business
-- s9ab1d6 [1] How Democrats will try to end Trump's tariffs (08/11 12h36) | CNBC
-- s5ed183 [1] Government's EV targets expected to be reduced this week (09/11 06h24) | BBC Business
-- s91b4e1 [1] Democrats amp up Trump investigation threats, Blanche counters he may probe lawmakers (08/11 15h57) | CNBC
-- seb3a50 [1] Recent AI agent experiments reveal a risky future of machine 'teamwork' inside corporations (08/11 11h14) | CNBC
-- sb99198 [1] From supermarket fridges to passenger flights, a wave of threats is testing Europe's defenses (09/11 05h59) | CNBC
-- sa22ece [1] Is it the end of free school milk? (09/11 05h12) | BBC Business
-- sd83663 [1] How you can get council's £250 cost of living help (09/11 03h11) | BBC Business
-- s5d0f6f [1] Indoor soft play centres struggling to stay open (09/11 03h10) | BBC Business
-- sa050d1 [1] Doing these things now will help you save money at Christmas (08/11 21h09) | BBC Business
-- s3120ee [1] When the Boss on the Phone Isn’t Real: How More Than $129 Million Was Stolen Using A.I. (08/11 20h34) | NYT Business
-- sdd0930 [1] Medicare Advantage vs. Traditional Medicare, Explained (08/11 19h42) | NYT Business
-- s78741d [1] Here are the 2 big things we're watching in the stock market in the week ahead (08/11 14h40) | CNBC
-- sa38288 [1] How a Duck Named Olivia Helped Pass D.C.’s Foie Gras Ban (08/11 14h03) | NYT Business
-- s525373 [1] Chinese carmaker BYD’s offices in Netherlands raided over JLR ‘copycat car’ claim (08/11 13h50) | The Guardian Business
-- sb62855 [1] Government 'looking seriously' at banning under-16s from Vinted and eBay (08/11 12h37) | BBC Business
-- s6d2318 [1] Can My Company Force Me to Reveal My Personal Email? (08/11 07h01) | NYT Business
+- sfc17e3 [3] Jensen Huang's affair with alleged Chinese spy further complicates Nvidia’s China problem (10/11 12h04) | California lawsuit comes as Donald Trump says FBI is investigating tech CEO’s links with Alice Huang Business live – latest updates Nvidia’s board needs to do some succession planning – sharpish Nvidia and its chief executive, Jensen Huang, have been accused… | CNBC, South China Morning Post, The Guardian Business
+- sf49c00 [1] Oil prices fall to lowest since August as Trump says Iran war is ‘effectively over’ (10/11 07h28) | The Guardian Business
+- s91d198 [1] France blames Iran for supermarket refrigerator cyberattacks, weighs sanctions (10/11 10h43) | CNBC
+- s9386fe [1] China’s Trade Surplus Passes $1 Trillion at Record Pace (10/11 06h00) | NYT Business
+- s9caa9b [1] Australia considers criminal penalties for rogue AI in wake of OpenAI hack (10/11 02h22) | BBC Business
+- s7deffa [1] Elevated Inflation Keeps Pressure on Fed to Raise Rates (10/11 13h14) | NYT Business
+- s1aee93 [1] Oil Prices Have Tumbled in November. Here’s Why. (10/11 12h59) | NYT Business
+- s752722 [1] Anthropic sets IPO price range of $70 to $78, looks to start trading Nov. 19, sources say (10/11 12h42) | CNBC
+- sd36840 [1] CoreWeave earnings put debt-fueled AI build-out under scrutiny (10/11 12h01) | CNBC
+- s928277 [1] US inflation higher than expected in October - here's what is happening with prices (10/11 11h45) | BBC Business
+- s015418 [1] New regulation for heating oil market, but no price controls (10/11 10h42) | BBC Business
+- sa11759 [1] Civil servant who secretly held five jobs found guilty of fraud (10/11 10h39) | BBC Business
+- s921350 [1] Nvidia’s Game of Thrones (10/11 10h21) | NYT Business
+- sf40c9d [1] Haaretz Expands US Presence Amid Israel’s Move to the Right (10/11 07h01) | NYT Business
+- s9b6cbb [1] Qantas to outsource 850 local jobs with most roles moving to India (09/11 22h55) | BBC Business
+- s8149be [1] U.S. gas prices fall below $4 for the first time since July (10/11 13h29) | CNBC
+- s8008cc [1] Here's the inflation breakdown for October 2026 , in one chart (10/11 13h18) | CNBC
+- s97eef2 [1] House Oversight calls on DOJ to interview key Epstein witnesses, says govt. ‘failed’ survivors (10/11 13h17) | CNBC
+- s430106 [1] Here’s the latest. (10/11 13h14) | NYT Business
+- s8f805a [1] Thousands of 'off-grid' homes eligible for £250 to help with heating bills (10/11 13h03) | BBC Business
+- s101705 [1] Tech’s biggest names sunk a tax on billionaires’ wealth with $425m and a familiar playbook (10/11 10h19) | The Guardian Business
+- seec41a [1] Boeing to cut about 5% of its commercial plane workforce (09/11 16h11) | The Guardian Business
+- sb653c4 [1] Economic relief is on the way, Democrats say. But what, how and when? (09/11 08h00) | The Guardian Business
 
 ## F · Tecnologia, IA e inovação
-- s0babc6 [1] Nvidia investiga suspeita de espionagem contra CEO; Jensen Huang admite relacionamento com executiva ligada à China (08/11 17h25) | G1 Tecnologia
-- s67abd9 [1] Here’s the full text of Jensen Huang’s memo to Nvidia (08/11 19h54) | The Verge
-- s53044e [1] Apple is racing to make Siri more agentic (08/11 16h18) | The Verge
-- s082de4 [1] Chatbots might be coming to Apple’s HomeView (08/11 12h00) | The Verge
-- s95ba6d [1] Soul Glo’s Diaspora Problems is a hardcore record like no other (08/11 23h34) | The Verge
-- s2b017c [1] There’s no slowing down media’s pivot-to-video 2.0 (08/11 23h24) | The Verge
-- s0ada17 [1] Epic Games Launcher is coming to SteamOS (08/11 17h52) | The Verge
-- sbfb781 [1] Physicists listened to electrical noise to crack a superconductor mystery (08/11 09h15) | Ars Technica
+- s952761 [2] Nvidia has a Jensen Huang problem,and no obvious successor (10/11 11h53) | The chief executive has a tight grip on his company, presenting a challenge for Nvidia’s board, which is investigating his affair with a woman believed to be a Chinese spy. | Ars Technica, NYT Technology
+- s50bad3 [2] FDA warns GLP-1 drugs may pose risk of rare condition that causes vision loss (10/11 11h43) | The agency has found evidence of a potential increased risk of a rare eye condition linked to the use of GLP-1 drugs used for weight management and diabetes. | Ars Technica, CNBC
+- se80c60 [2] DCU shake-up: James Gunn and Peter Safran out post-merger (09/11 18h55) | Peter Safran e James Gunn vão ao lançamento de 'Cara de Barro', em Los Angeles Richard Shotwell/Invision/AP James Gunn e Peter Safran não são mais os copresidente-executivos da DC Studios. Em anúncio feito nesta segunda-feira (9), a Skydance informou que a… | Ars Technica, G1 Pop & Arte
+- s45c537 [1] Who is the suspected Chinese spy at centre of the Nvidia investigation? (09/11 11h50) | BBC Technology
+- sffd1be [1] Ukraine’s fiber-optic drones get squeezed by AI data center demand (10/11 09h15) | Ars Technica
+- sa14681 [1] Google releases Gemini 4 Carbon with agent ‘swarm’ feature (10/11 12h30) | The Verge
+- sbea16f [1] Trump diz que FBI investiga suspeita de espionagem em caso de traição por CEO da Nvidia (09/11 19h53) | G1 Tecnologia
+- sad8153 [1] Anthropic, criadora do Claude, lança IA mais potente e barata a uma semana de possível estreia na bolsa (09/11 17h05) | G1 Tecnologia
+- s4221ba [1] Nvidia’s Board Has a History of Letting Jensen Huang Get His Way (10/11 10h07) | NYT Technology
+- s1e5c1e [1] Review: Apple's M6 MacBook Pro is good, but it's missing all the exciting stuff (10/11 09h00) | Ars Technica
+- s897edc [1] The Verge’s 2026 holiday gift guide for moms (10/11 13h28) | The Verge
+- s3e5051 [1] eBay appears to have shut the door on third-party AI agents (10/11 13h20) | The Verge
+- s04566e [1] Adobe is going all in on agentic AI (10/11 08h24) | The Verge
+- sed37d3 [1] Zoe Kleinman: Nvidia CEO's affair will cause ripples across US and beyond (09/11 18h52) | BBC Technology
+- sac80b5 [1] Man who lost $308,000 on sports bets sues Kalshi for offering illegal gambling (09/11 18h13) | Ars Technica
+- sde6c40 [1] A.I. Fueled Nvidia CEO Jensen Huang’s Elite Status, but Scandal Followed (09/11 14h58) | NYT Technology
+- s3b152a [1] França acusa grupo ligado ao Irã por ataque a geladeiras de supermercados e anuncia sanções (09/11 13h26) | G1 Tecnologia
+- s5d6375 [1] Nvidia CEO's affair becomes a national security problem (09/11 12h23) | Ars Technica
+- s7b3da8 [1] F1 in Brazil: You’ve got to keep your tires alive (09/11 12h16) | Ars Technica
+- sd8e8cb [1] Traição envolvendo CEO da Nvidia rende memes nas redes sociais (09/11 11h20) | G1 Tecnologia
+- s8c36a8 [1] Quem é Alice Huang, suposta amante do CEO da Nvidia (09/11 09h59) | G1 Tecnologia
+- s71fe24 [1] Ações da Nvidia despencam após investigação sobre suspeita de espionagem envolvendo CEO (09/11 07h52) | G1 Tecnologia
+- s004c51 [1] DeepMind reveals Gemini Robotics 2.5 and open safety benchmark "ASIMOV-jailbreak" (10/11 12h00) | Ars Technica
+- sb59dd3 [1] GTA VI will be available on Xbox Cloud Gaming for Xbox One consoles (10/11 13h29) | The Verge
+- s4becee [1] Reddit wants to guide your next purchase (10/11 13h07) | The Verge
 
 ## G · Esportes
-- s68549d [2] Renato afirma novo esquema no Grêmio com vaga na final da Copa do Brasil e invencibilidade (09/11 05h00) | Grêmio elimina o Galo e vai à 10ª final da Copa do Brasil O Grêmio finalmente encontrou um esquema inicial na temporada. Renato Portaluppi afirmou o time com três zagueiros e quatro jogadores no meio-campo, sem o típico camisa 10. Com essa formação, o técnico… | ge, Gazeta Esportiva
-- s1b4bdb [1] “Perdi uma Libertadores em lance semelhante”, diz Abel sobre não expulsão no Vasco contra o Palmeiras (08/11 20h36) | Gazeta Esportiva
-- sb62545 [1] Análise: com estrela de Carlos Miguel, Palmeiras supera susto e carimba vaga na final da Copa do Brasil (09/11 06h00) | Gazeta Esportiva
-- s49b27f [1] Herói do Palmeiras, Carlos Miguel ficou fora da Seleção ao lado de Samuel Lino por restrição da CBF (09/11 05h06) | ge
-- s873c91 [1] Palmeiras x Santos: saiba onde assistir à partida de ida das semifinais do Paulista sub-20 (08/11 23h06) | Gazeta Esportiva
-- s04edc0 [1] Festa no avião, chapéu de porco e textão da Leila: como Palmeiras comemorou vaga na final (09/11 06h00) | ge
-- s077df8 [1] Agenda do Coritiba: veja as datas dos jogos até a última rodada do Brasileirão (09/11 04h00) | ge
-- sb6e12e [1] Douglas Santos marca pelo Zenit antes de se apresentar à Seleção (09/11 04h00) | ge
-- s3ad059 [1] Abel faz revelação sobre pênaltis do Palmeiras e exalta Carlos Miguel: “Extremamente competente” (08/11 21h38) | Gazeta Esportiva
-- s059c1c [1] Presidente brinca com torcida do Palmeiras após classificação e diz: “Confiem na Tia Leila” (08/11 21h10) | Gazeta Esportiva
-- s069223 [1] The 110 seconds that almost won Verstappen the Sao Paulo GP (sem data) | Fórmula 1
-- s5cc164 [1] Leclerc and Hamilton lament ‘horrendous’ Sao Paulo GP (sem data) | Fórmula 1
-- s4008b8 [1] Rafa Câmara lamenta resultado e cita erros em estreia na F1: "Muito a aprender" (09/11 06h00) | ge
-- sa11ac6 [1] Bortoleto faz balanço da temporada na Fórmula 1 e pede paciência (09/11 05h00) | Gazeta Esportiva
-- s0653be [1] Metade do Maracanã: conheça Novo Horizonte, a menor cidade da Série A no século (09/11 05h00) | ge
-- sec8ea4 [1] All the key moments from the 2026 Sao Paulo Grand Prix (sem data) | Fórmula 1
-- sc224ad [1] How Lawson stated his case with a brilliant Brazilian weekend (sem data) | Fórmula 1
-- sbd29a0 [1] Antonelli ‘grateful’ for team glory amid Brazil frustration (sem data) | Fórmula 1
-- s561444 [1] What the teams said – Race day in Brazil (sem data) | Fórmula 1
+- s6920dc [1] Bastidores da classificação do Palmeiras sobre o Vasco na Copa do Brasil (10/11 10h17) | Gazeta Esportiva
+- s56bd0c [1] Lembra dele? Castanhal anuncia lateral ex-Remo, Santos e seleção búlgara (10/11 12h33) | ge
+- s1d387a [1] P10 in Sao Paulo GP 'the maximum possible' – Hulkenberg (sem data) | Fórmula 1
+- s9eecc7 [1] Paysandu lamenta morte de Fábio Matos; clube foi onde o meia mais participou de gols na carreira (10/11 13h11) | ge
+- sc2b304 [1] Flamengo recusa proposta milionária da Europa por Samuel Lino (10/11 13h09) | Gazeta Esportiva
+- s4cc455 [1] Final da Sul-Americana: saiba quantos ingressos foram vendidos para o setor da torcida do Atlético-MG (10/11 13h01) | ge
+- s52c115 [1] Alecsandro diz que Grêmio entregou jogo para impedir título do Inter em 2009 (10/11 12h46) | ge
+- s1d5f3f [1] Oeirense anuncia retorno do lateral Lorran para o Campeonato Piauiense 2027 (10/11 12h41) | ge
+- s982490 [1] Atlético-AC retorna, e Campeonato Acreano Feminino tem início adiado e novo formato de disputa (10/11 12h32) | ge
+- sa8fa65 [1] Bicampeã olímpica é hospitalizada em estado gravo após acidente com lareira (10/11 12h30) | Gazeta Esportiva
+- s65cec8 [1] Endrick reforça compromisso com a Seleção e projeta amistoso contra o Japão (10/11 11h38) | Gazeta Esportiva
+- s098d51 [1] Allan sobre começo no City e brincadeiras de Haaland: “Momento incrível” (10/11 11h34) | Gazeta Esportiva
+- s10a7bf [1] Estreante na Seleção, Allan admite nervosismo e exalta apoio de Endrick (10/11 11h32) | Gazeta Esportiva
+- seb0b2c [1] F1 ACADEMY announces 2027 calendar (sem data) | Fórmula 1
+- s604882 [1] Camara experiences every condition in ‘tricky’ Haas debut (sem data) | Fórmula 1
+- s68584f [1] 5 Winners and 5 Losers from Sao Paulo (sem data) | Fórmula 1
+- s44e173 [1] Rivals congratulate Mercedes on Constructors' Championship (sem data) | Fórmula 1
+- s0af6a6 [1] Why McLaren went the opposite way to Mercedes' front wing (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- sb64efc [1] Democrats to attend Cop31 climate talks boosted by midterms and eager to make up for Trump-era setbacks (09/11 03h00) | The Guardian Environment
-- s4fa035 [1] Cop31 live: world leaders gather for crucial climate crisis talks (09/11 06h09) | The Guardian Environment
-- s347f68 [1] Scientists predict 2026 hottest year on record as climate talks begin (09/11 04h30) | BBC Science
-- saec4b1 [1] ‘A new age of climate extremes’: Earth accumulating heat at accelerating rate (09/11 04h30) | The Guardian Environment
-- sd531f0 [1] Heavy rain floods displaced families’ tents in Gaza – in pictures (08/11 15h50) | The Guardian Environment
-- s44f50e [1] Print commissioned by Nasa uncovered for exhibition (09/11 03h18) | BBC Science
-- s23333f [1] How yesterday's waste is becoming tomorrow's fashion (09/11 03h05) | BBC Science
-- sbf62f4 [1] Charity wants bee, bird and butterfly population boost (09/11 03h00) | BBC Science
-- s6e8a79 [1] Is Cop31 a huge scam? Let’s ask the penguins of the future | First Dog on the Moon (09/11 02h39) | The Guardian Environment
-- s8fb2a2 [1] A glimmer of good news for Britain's sleepy dormouse (08/11 21h56) | BBC Science
-- s439ed6 [1] Nicola Jennings on Cop31 in Turkey – cartoon (08/11 14h11) | The Guardian Environment
-- s1392d5 [1] Dormice 'thrive' at National Trust site (08/11 09h22) | BBC Science
+- sf48ad2 [1] Slight fall in carbon emissions from fossil fuels as Iran war drives renewables push (10/11 08h55) | The Guardian Environment
+- s5e8891 [1] US and rest of world must follow China’s lead on green energy, says John Kerry (10/11 09h08) | The Guardian Environment
+- sa5a2e2 [1] Tuesday briefing: The world is falling short on climate action. Can Cop31 change that? (10/11 03h45) | The Guardian Environment
+- s44ff2b [1] The swan sanctuary wetland fighting climate change (10/11 03h30) | BBC Science
+- sdeb303 [1] Birds return to waterfowl park after oil vandalism (09/11 11h52) | BBC Science
+- s6c735a [1] Jimmy Carter’s Georgia farm to open to the public: ‘This land shaped him and his legacy’ (10/11 12h01) | The Guardian Environment
+- s7fb612 [1] This small Alaska town is swamped by cruise ship visitors every summer. But what happens when they all go home? (10/11 10h00) | The Guardian Environment
+- sf2e410 [1] Locals launch campaign to buy ancient wood (10/11 05h13) | BBC Science
+- s59a3d8 [1] House martin artificial nests scheme set to expand (10/11 04h27) | BBC Science
+- s21ff52 [1] Senate advances bill to speed up projects from gas pipelines to clean energy (09/11 23h28) | The Guardian Environment
+- sc32ad6 [1] The superpower battle over energy – and what it means for your bills (09/11 21h08) | BBC Science
 
 ## I · Cultura
-- s05153d [1] Maestra da própria obra, Marisa Monte rege sinfonia de 'Phonica', show que se conserva perfeito um ano após a estreia (08/11 16h57) | G1 Pop & Arte
-- s4efaae [1] Humberto Gessinger estreia turnê '3x4 – Um retrato' entre singles com parcerias com Dado Villa-Lobos e Duca Leindecker (08/11 10h22) | G1 Pop & Arte
-- se41119 [1] Roger Henri, compositor falecido aos 71 anos, trilhou belo caminho na área da música criada para a televisão (08/11 09h12) | G1 Pop & Arte
+- s88a844 [2] Russell Brand, condenado a 10 anos de prisão por estupro, é acusado de abuso por mais uma ex (10/11 10h52) | Russell Brand chega a tribunal para julgamento em 3 de novembro de 2026 REUTERS/Jack Taylor/File Photo/File Photo O comediante Russell Brand, que já foi um dos apresentadores mais conhecidos da Grã-Bretanha e uma estrela de Hollywood, foi condenado nesta… | BBC News Brasil, G1 Pop & Arte
+- sc69956 [1] Mangueira é a campeã no quesito samba de enredo a julgar pela safra do álbum do Carnaval carioca de 2027 (10/11 10h56) | G1 Pop & Arte
+- sd72bc3 [1] Capital Inicial grava ao vivo show em estádio de São Paulo, em junho de 2027, para documentar 45 anos de carreira (09/11 17h10) | G1 Pop & Arte
+- s841118 [1] Donos dos direitos autorais de Elvis e Eminem processam Suno por treinamento de IA (10/11 07h19) | G1 Pop & Arte
+- s2dc113 [1] Paul McCartney entra para lista de músicos bilionários da Forbes com fortuna de R$ 7 bilhões (09/11 15h51) | G1 Pop & Arte
+- s18db0c [1] Iza lança o terceiro álbum de estúdio, 'Zaza', em 20 de novembro (09/11 11h46) | G1 Pop & Arte
+- se5020d [1] Com canto bem discreto, Cézar Mendes gravita em torno do samba na refinada arquitetura do álbum 'Itapuano' (09/11 11h11) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- sd1d05e [2] Feira Literária de Campina Grande 2026 começa nesta segunda (9); veja programação (09/11 06h16) | Feira Literária de Campina Grande 2026 tem início nesta segunda-feira (9) Divulgação/FLIC Começa nesta segunda-feira (9) a Feira Literária Internacional de Campina Grande (FLIC) 2026. O evento tem programação gratuita e acontece até 15 de novembro, com… | G1, CNN Brasil
-- s5c9391 [1] Diretor do Palmeiras explica “caso Estêvão” e atrito com o Cruzeiro (09/11 05h00) | CNN Brasil
-- s40282a [1] Base do Palmeiras gerou R$ 2,8 bilhões em receitas, estima dirigente (09/11 06h00) | CNN Brasil
-- s3a633d [1] Trump diz que deve se reunir com Xi e Putin em cúpula na semana que vem (09/11 04h48) | CNN Brasil
-- s51e933 [1] São Paulo pode ter garoa e temperatura máxima de 20°C nesta segunda-feira (9) (09/11 05h00) | Folha Em cima da hora
-- s8923e5 [1] Lula se compromete com responsabilidade fiscal e busca conciliação (08/11 22h16) | Agência Brasil
-- scfaefa [1] Ministério informa ter adquirido 25 mil doses de vacina contra mpox (08/11 18h31) | Agência Brasil
-- s6f6096 [1] 4 investigações que os democratas podem lançar contra Trump após conquistar o controle do Congresso (08/11 14h29) | BBC News Brasil
-- s03f20b [1] Gadi Eisenkot: Quem é o principal rival de Netanyahu que pode se tornar novo primeiro-ministro de Israel? (08/11 09h00) | BBC News Brasil
-- s2fdcee [1] Por que mulheres podem estar por trás da vitória de Lula nas eleições (08/11 06h22) | BBC News Brasil
-- s9e8459 [1] Densa camada de fumaça encobre capital da Índia; poluição é 58 vezes maior que o limite recomendado (09/11 06h26) | G1
-- s2444a0 [1] Corrêa do Lago elogia Lula e defende resultados da COP30 em último discurso (09/11 06h13) | CNN Brasil
-- s95b1e5 [1] Crise financeira: entenda por que prefeitura no TO exonerou quase 200 servidores (09/11 06h00) | G1
-- s9e6aea [1] Painéis de LED viram tendência e transformam comércios e residências (09/11 06h00) | G1
-- s6130e7 [1] Miopia: Kalil e especialistas detalham critérios para cirurgia refrativa (09/11 06h00) | CNN Brasil
-- s2d95ea [1] Vacina Pneumo 20 em Belém: saiba onde tomar, quem tem direito e documentos para receber dose contra pneumonia (09/11 06h00) | G1
-- sa5ad7a [1] “Arcanjo Renegado” e “Os Anéis de Poder”: confira os lançamentos da semana (09/11 05h55) | CNN Brasil
-- s43e00d [1] PEC da Segurança não é bala de prata e pode vincular recursos a resultado nos estados, diz secretário (09/11 06h00) | Folha Em cima da hora
-- s7d5233 [1] Adoção de crianças mais velhas exige diálogo aberto durante a adolescência, dizem especialistas (09/11 04h00) | Folha Em cima da hora
-- s560dfc [1] Reforma tributária deve aumentar pedágios em 5% a partir de janeiro, dizem concessionárias (09/11 04h00) | Folha Em cima da hora
-- s83e363 [1] Sapatos clássicos viram febre entre jovens e desafiam o reinado informal dos tênis (09/11 04h00) | Folha Em cima da hora
-- sc8f62b [1] Movimentações no Senado antecipam disputa pelo comando da Casa em 2027 (08/11 20h37) | Agência Brasil
-- sf52767 [1] PM atira em van e mata uma mulher em Brasília (08/11 19h07) | Agência Brasil
+- s003b4e [2] A fascinante descoberta de uma vitória-régia gigante na América do Sul (10/11 12h35) | A descoberta ocorreu no último minuto, quando os pesquisadores Carlos Magdalena e Mauricio Bernal se davam por vencidos. Leia mais (11/10/2026 - 12h35) | Folha Em cima da hora, BBC News Brasil
+- sa40aab [1] Rússia e Ucrânia reabrem negociações mediadas pelos EUA, mas propostas seguem conflitantes (10/11 13h03) | G1
+- s3dfbeb [1] Tatá Werneck lamenta morte de amigo e fala sobre gravar durante o luto: 'Tirando forças do amor' (10/11 12h38) | Folha Em cima da hora
+- se456b3 [1] Ata do Copom indica que desaceleração da economia não conteve inflação (10/11 11h20) | Agência Brasil
+- s58abbc [1] Trump questiona integridade das eleições de meio de mandato após ter aceitado os resultados anteriormente (09/11 17h39) | BBC News Brasil
+- sbf397c [1] Nasa abre seleção para formar nova geração de astronautas que poderão morar na Lua (10/11 13h17) | CNN Brasil
+- s2a92e8 [1] Livro que reúne histórias de 70 mulheres empreendedoras na Amazônia será lançado em Manaus (10/11 13h09) | G1
+- s2d1f95 [1] Parlamento de Israel toma posse sem um novo governo definido (10/11 13h02) | CNN Brasil
+- s47da64 [1] Ministro manda exonerar coordenador da Funai preso pela PF por suspeita de organizar invasões de fazendas em MS (10/11 13h01) | G1
+- se093d0 [1] Taxas longas do DI sobem após ata do Copom (10/11 12h57) | CNN Brasil
+- s33d1ef [1] Análise: Edson Fachin dá contrapartida para conter crise no STF (10/11 12h46) | CNN Brasil
+- s340a5d [1] Papa Leão reúne 650 mil pessoas em nova multidão na Argentina (10/11 12h36) | CNN Brasil
+- sa8888b [1] Nelson Felix entrelaça idiomas por meio de beijo metafórico em exposição (10/11 13h00) | Folha Em cima da hora
+- s56b75a [1] Defesa de Vorcaro reforça pedido de soltura no STF (10/11 11h50) | Agência Brasil
+- s23a326 [1] 'Quase morri depois de uma dor de dente virar sepse e causar uma doença cardíaca rara' (10/11 08h34) | BBC News Brasil
+- sdf54a7 [1] Brasília recebe mutirão gratuito de saúde intestinal e nutrição (10/11 11h23) | Agência Brasil
+- sb69de5 [1] O novo esconderijo da cocaína no Porto de Santos (10/11 05h25) | BBC News Brasil
+- sbb36e7 [1] O que os números mostram sobre as alegações de fraude nas eleições (09/11 16h40) | BBC News Brasil
+- sc48622 [1] O que acontece com o bolsonarismo com Flávio nos EUA? (09/11 16h28) | BBC News Brasil
+- s50756c [1] 'Você está sendo anestesiado para ficar 9 horas por dia no celular', diz Ronaldo Lemos (09/11 14h40) | BBC News Brasil
+- s0898f6 [1] Como Sylvester Stallone duvidou de Pelé em set de filmagem e acabou com o dedo quebrado ao tentar defender um pênalti (10/11 13h25) | CNN Brasil
+- s080878 [1] Obra na região da Rodoviária Nova de Taubaté tem prazo de conclusão estendido por causa das chuvas (10/11 13h16) | G1
+- s8b15cd [1] Preparação Enem: professor dá dicas de física com foco em eletromagnetismo (10/11 13h15) | G1
 
-(170 de 333 histórias listadas; as demais estão em data/latest.json.)
+(192 de 444 histórias listadas; as demais estão em data/latest.json.)
