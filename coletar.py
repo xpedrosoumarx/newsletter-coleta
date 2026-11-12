@@ -34,6 +34,7 @@ DIAS_VISTOS = 10
 UA = "Mozilla/5.0 (compatible; newsletter-coleta/1.0; +https://github.com/)"
 
 SECOES = {
+    "K": "Brasil: construção civil e mercado imobiliário",
     "B": "Brasil: política e governo",
     "C": "Brasil: economia e negócios",
     "D": "Mundo: geopolítica",
@@ -161,6 +162,11 @@ def relevancia(titulo, destaques):
     return sum(1 for d in destaques if d in t)
 
 
+def eh_construcao(titulo, termos):
+    t = norm(titulo)
+    return any(x in t for x in termos)
+
+
 def similar(a, b):
     if not a or not b:
         return False
@@ -248,6 +254,8 @@ def main():
 
     destaques = [norm(x).strip(" ") if not x.startswith(" ") and not x.endswith(" ") else norm(x)[1:-1] for x in cfg.get("destaques", [])]
     ignorar = [norm(x).strip() for x in cfg.get("ignorar", [])]
+    termos_construcao = [norm(x) if x.startswith(" ") or x.endswith(" ") else norm(x).strip() for x in cfg.get("construcao_termos", [])]
+    termos_construcao = [x[1:-1] if x.startswith("  ") else x for x in termos_construcao]
     status, brutos = [], []
     with cf.ThreadPoolExecutor(max_workers=12) as ex:
         for f, itens, erro in ex.map(coletar_feed, cfg["feeds"]):
@@ -291,6 +299,8 @@ def main():
                 orgs.append(x["org"])
         secs = [x["sec"] for x in its if x["sec"] != "X"]
         sec = max(set(secs), key=secs.count) if secs else "X"
+        if sec in ("B", "C", "X") and eh_construcao(" ".join(x["t"] for x in its), termos_construcao):
+            sec = "K"  # notícia de construção vinda de veículo geral vai para a seção K
         principal = max(its, key=lambda x: len(limpar(x["r"])))
         datas = [x["d"] for x in its if x["d"]]
         saida.append({

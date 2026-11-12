@@ -14,6 +14,8 @@ Nenhuma inteligência artificial é usada aqui, então a coleta não consome a c
 
 ## Ajustes comuns
 
-- **Adicionar ou remover um veículo:** edite `feeds.json`. `sec` é a editoria sugerida (B política, C economia BR, D geopolítica, E mercados globais, F tecnologia, G esportes, H ciência, I cultura, X geral).
+- **Adicionar ou remover um veículo:** edite `feeds.json`. `sec` é a editoria sugerida (B política, C economia BR, K construção civil e mercado imobiliário BR, D geopolítica, E mercados globais, F tecnologia, G esportes, H ciência, I cultura, X geral).
 - **Rodar agora:** aba Actions > Coleta diária > Run workflow.
 - **Ver feeds com falha:** o log de cada execução lista OK/ERRO por feed; o topo de `data/latest.md` também.
+
+- **Seção K (construção civil):** feeds do setor entram com `sec: K`. Notícias de construção vindas de veículos gerais (editorias B, C ou X) também são movidas para K quando o título contém algum termo de `construcao_termos` em `feeds.json`. Ajuste essa lista se aparecer ruído ou faltar assunto.

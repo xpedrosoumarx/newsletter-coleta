@@ -1,5 +1,5 @@
 {
- "_sobre": "Lista de feeds lidos pelo coletor. sec = editoria sugerida (B política, C economia BR, D geopolítica, E mercados globais, F tecnologia, G esportes, H ciência/saúde/ambiente, I cultura, X geral). max = itens por feed.",
+ "_sobre": "Lista de feeds lidos pelo coletor. sec = editoria sugerida (B política, C economia BR, K construção civil e mercado imobiliário (BR), D geopolítica, E mercados globais, F tecnologia, G esportes, H ciência/saúde/ambiente, I cultura, X geral). max = itens por feed.",
  "feeds": [
   {
    "src": "Agência Brasil",
@@ -225,6 +225,51 @@
    "src": "Gazeta Esportiva",
    "sec": "G",
    "url": "https://www.gazetaesportiva.com/feed/"
+  },
+  {
+   "src": "CBIC",
+   "sec": "K",
+   "url": "https://cbic.org.br/feed/"
+  },
+  {
+   "src": "Sinduscon-SP",
+   "sec": "K",
+   "url": "https://sindusconsp.com.br/feed/"
+  },
+  {
+   "src": "Secovi-SP",
+   "sec": "K",
+   "url": "https://www.secovi.com.br/feed/"
+  },
+  {
+   "src": "Abrainc",
+   "sec": "K",
+   "url": "https://www.abrainc.org.br/feed/"
+  },
+  {
+   "src": "Agência Infra",
+   "sec": "K",
+   "url": "https://www.agenciainfra.com/blog/feed/"
+  },
+  {
+   "src": "Obra24Horas",
+   "sec": "K",
+   "url": "https://www.obra24horas.com.br/feed/"
+  },
+  {
+   "src": "Téchne",
+   "sec": "K",
+   "url": "https://techne.pini.com.br/feed/"
+  },
+  {
+   "src": "Construção Mercado",
+   "sec": "K",
+   "url": "https://construcaomercado.pini.com.br/feed"
+  },
+  {
+   "src": "Massa Cinzenta",
+   "sec": "K",
+   "url": "https://www.cimentoitambe.com.br/feed/"
   }
  ],
  "mercado": [
@@ -400,7 +445,22 @@
   "nobel",
   "descoberta",
   "study",
-  "climate"
+  "climate",
+  "construcao civil",
+  "construtora",
+  "incorporadora",
+  "mercado imobiliario",
+  "incc",
+  "sinapi",
+  "cbic",
+  "sinduscon",
+  "secovi",
+  "abrainc",
+  "minha casa minha vida",
+  "credito imobiliario",
+  "habitacao",
+  "obras publicas",
+  "retrofit"
  ],
  "ignorar": [
   "mega-sena",
@@ -420,5 +480,41 @@
   "serie b",
   "serie c",
   "serie d"
+ ],
+ "construcao_termos": [
+  "construcao civil",
+  "construtora",
+  "incorporadora",
+  "incorporacao",
+  "mercado imobiliario",
+  "imobiliari",
+  "financiamento habitacional",
+  "credito imobiliario",
+  "minha casa minha vida",
+  "incc",
+  "sinapi",
+  " cimento",
+  " aco ",
+  "canteiro de obras",
+  "obras publicas",
+  "obra publica",
+  "obras de infraestrutura",
+  "saneamento",
+  "habitacao",
+  "habitacional",
+  "deficit habitacional",
+  "loteamento",
+  "cbic",
+  "sinduscon",
+  "secovi",
+  "abrainc",
+  "desabamento",
+  "nr-18",
+  "retrofit",
+  "restauro",
+  "patrimonio historico",
+  "leilao de",
+  " pac ",
+  "engenharia civil"
  ]
 }
