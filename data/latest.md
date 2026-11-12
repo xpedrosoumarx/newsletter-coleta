@@ -1,9 +1,7 @@
-# Coleta 12/11/2026 09h53 (BRT) · data 2026-11-12
-Janela: últimas 30h · feeds 49/54 · 474 itens · 404 histórias.
+# Coleta 12/11/2026 09h55 (BRT) · data 2026-11-12
+Janela: últimas 30h · feeds 50/50 · 487 itens · 417 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
-
-Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construção Mercado
 
 ## Mercado (último valor disponível no momento da coleta)
 - Dólar PTAX (venda): 5,5606 em 11/11/2026, -0,42% vs 10/11/2026 (Banco Central (SGS))
@@ -11,9 +9,9 @@ Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construç
 - Ibovespa: 172.060,00 em 11/11/2026, +0,42% vs 10/11/2026 (Yahoo Finance (não oficial))
 - S&P 500: 7.619,38 em 11/11/2026, +1,31% vs 10/11/2026 (Yahoo Finance (não oficial))
 - Nasdaq: 25.466,19 em 11/11/2026, +1,60% vs 10/11/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 92,08 em 12/11/2026, -0,73% vs 11/11/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 3.941,30 em 12/11/2026, -1,48% vs 11/11/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,5969 em 11/11/2026, +0,25% vs 10/11/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 92,10 em 12/11/2026, -0,71% vs 11/11/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 3.941,10 em 12/11/2026, -1,48% vs 11/11/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,5992 em 11/11/2026, +0,30% vs 10/11/2026 (Yahoo Finance (não oficial))
 
 ## K · Brasil: construção civil e mercado imobiliário
 - s5123d3 [1] Placar apertado no STJ e reforma tributária marcam a agenda de riscos dos fundos imobiliários (11/11 19h07) | Secovi-SP
@@ -40,18 +38,22 @@ Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construç
 - s1f4008 [1] CNI: Faturamento da indústria cresce 0,8% em setembro, mas não reverte perdas anteriores (11/11 13h38) | CBIC
 
 ## B · Brasil: política e governo
-- s34dd6a [2] Defesa de Daniel Vorcaro critica parecer da PGR e volta a pedir soltura do ex-banqueiro (12/11 09h33) | A defesa do ex-dono do Banco Master Daniel Vorcaro divulgou nesta quinta-feira (12) uma nota na qual critica a manifestação da Procuradoria-Geral da República (PGR) favorável à manutenção da prisão preventiva do empresário e volta a pedir sua soltura. Na… | G1, Folha Em cima da hora, Folha Poder
-- s773b27 [2] Câmara aprova PL que torna hediondo maus-tratos a cães e gatos em caso de morte (12/11 09h26) | A Câmara dos Deputados aprovou nesta quarta-feira (11) projeto de lei que torna crime hediondo praticar maus-tratos contra animais quando resultarem na morte dos bichos. O texto segue para análise do Senado. Atualmente, a legislação já prevê penas maiores… | InfoMoney, G1 Política
-- s738ccf [2] “The Economist” pede saída de CEO da Nvidia após caso com suposta espiã (12/11 09h12) | Como uma traição envolveu o CEO da Nvidia em investigação de espionagem Jensen Huang lembra, de certa forma, o falecido Steve Jobs. Já entrevistei ambos e notei que compartilham um carisma marcante , além de uma genialidade que, por vezes, pode ser um tanto… | Poder360, G1 Economia, G1 Tecnologia
+- s773b27 [3] Câmara aprova PL que torna hediondo maus-tratos a cães e gatos em caso de morte (12/11 09h26) | A Câmara dos Deputados aprovou nesta quarta-feira (11) projeto de lei que torna crime hediondo praticar maus-tratos contra animais quando resultarem na morte dos bichos. O texto segue para análise do Senado. Atualmente, a legislação já prevê penas maiores… | InfoMoney, G1 Política, Agência Câmara
+- s34dd6a [2] Defesa de Daniel Vorcaro critica parecer da PGR e volta a pedir soltura do ex-banqueiro (12/11 09h33) | A defesa do ex-dono do Banco Master Daniel Vorcaro divulgou nesta quinta-feira (12) uma nota na qual critica a manifestação da Procuradoria-Geral da República (PGR) favorável à manutenção da prisão preventiva do empresário e volta a pedir sua soltura. Na… | G1 Política, Folha Em cima da hora, Folha Poder
+- sd86d5c [2] “The Economist” pede saída de CEO da Nvidia após caso com possível espiã (12/11 09h12) | Jensen Huang, CEO da Nvidia, durante evento em Washington Julia Demaree Nikhinson/AP Photo A revista britânica The Economist publicou nesta quarta-feira (11) um artigo de opinião em que pede a saída de Jensen Huang do cargo de CEO da Nvidia, após o executivo… | Poder360, G1 Tecnologia
 - se7dc84 [2] Inflação sobe 0,14% em outubro, aponta IBGE (12/11 09h04) | Resultado representa uma desaceleração na comparação com o dado de setembro, quando a inflação registrou alta de 0,82% | CNN Brasil, Poder360
 - s880537 [2] Limite de supersalários, mudanças no piso da saúde; veja as medidas do governo para ajuste fiscal de até R$ 60 bilhões (11/11 19h03) | Fazenda: ajuste fiscal sem estelionato eleitoral O senador Jaques Wagner (PT-BA) apresentou nesta quarta-feira (11) um projeto com medidas propostas pelo governo do presidente Luiz Inácio Lula da Silva (PT) de ajuste das contas públicas. A ideia é fazer um… | G1 Política, Agência Brasil Economia
 - s7c59b8 [2] Quaest: 62% dos brasileiros não se sentem representados por partidos políticos (11/11 16h59) | Urna eletrônica Isadora Pereira/g1 Pesquisa Quaest divulgada nesta quarta-feira (11) mostra que 62% dos brasileiros não se sentem representados por partidos políticos. Questionados se "existe algum partido que representa a maneira como você pensa", os… | G1 Política, Folha Poder
 - s9bd10c [1] Senado aprova MP que renegocia dívidas rurais e retira mudanças em regras propostas pela Câmara sobre cigarros eletrônicos (11/11 18h41) | G1 Política
+- s96715e [1] Congresso Nacional realiza sessão nesta quinta-feira (12/11 08h24) | Agência Câmara
 - s6492da [1] União Brasil negocia ministérios, mas descarta dar apoio integral a Lula (12/11 06h00) | Folha Poder
 - s3a8652 [1] PF diz a Ministério da Justiça que delegados do caso Master descumpriram combinado de debater relatórios (12/11 04h00) | Folha Poder
 - s6fadcb [1] Condenada pelo TSE a pagar R$ 7,5 milhões, Meta recebeu R$ 520 milhões de campanhas; 70 vezes o valor da multa (12/11 00h00) | G1 Política
 - s0d52ed [1] Bolsonaristas e aliados de Lula criticam gasto com Iphones pelo Senado e põem Alcolumbre sob pressão (12/11 00h06) | Folha Poder
+- s2920f2 [1] Câmara aprova convenção internacional sobre reciclagem segura de navios (11/11 19h35) | Agência Câmara
 - sc2b93e [1] Com Ricardo Salles, 5 dos 6 secretários anunciados por Tarcísio atuaram no governo Bolsonaro (11/11 22h02) | Folha Poder
+- se80681 [1] Câmara decide enviar ao Senado projeto que revoga lei sobre alienação parental (11/11 18h53) | Agência Câmara
+- sf5c22d [1] Ministro do Planejamento anuncia novas medidas de ajuste fiscal para 2027 (11/11 18h28) | Agência Câmara
 - s4192cb [1] 'É uma intervenção': presidente de associação de delegados critica ordem de diretor da PF para refazer relatório sobre ministros do STF (11/11 17h00) | G1 Política
 - s592c9e [1] Saiba quem pode ser o próximo CEO da Nvidia (12/11 09h25) | Poder360
 - sc8fb69 [1] ANÁLISE: O impasse é na PF, mas a solução está no STF (12/11 09h22) | G1 Política
@@ -64,10 +66,6 @@ Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construç
 - s9c7c95 [1] Áudio: Master: comissões convidam ministro da Justiça e diretor da PF (12/11 08h42) | Agência Senado
 - sa498d2 [1] Fachin e Gilmar Mendes pressionam Fux e Nunes Marques para destravar proposta que veta delegados em gabinetes do STF (12/11 08h40) | G1 Política
 - sd945c7 [1] Com 6 milhões de novos casos, litigância em São Paulo bate recorde (12/11 08h30) | Conjur
-- s48b67c [1] Derrotas do bolsonarismo e do trumpismo não enterram a direita radical, diz cientista político holandês (12/11 04h00) | Folha Poder
-- s16f1e6 [1] Cultura tem insatisfações, críticas e fritura no Lula 4 (12/11 04h00) | Folha Poder
-- s78a6d7 [1] Maioria da população, mulheres comandam só 13% das cidades brasileiras (12/11 00h00) | G1 Política
-- s1709df [1] Relator, Braga diz que Orçamento de 2027 depende de novas regras (11/11 21h26) | Agência Senado
 
 ## C · Brasil: economia e negócios
 - sfe0e4b [2] Como suposto novo caso extraconjugal de CEO da Nvidia aumenta pressão para que ele saia do cargo (12/11 07h43) | Conselho da Nvidia se reúne para decidir futuro de CEO após novos escândalos A gigante americana de tecnologia Nvidia está avaliando nesta quinta-feira (12) se seu presidente-executivo, Jensen Huang, permanecerá na empresa, segundo relatos da imprensa. A… | G1 Economia, BBC News Brasil
@@ -75,6 +73,7 @@ Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construç
 - s96bb5d [1] IPCA: inflação desacelera para 0,14% em outubro, mas segue acima do teto da meta (12/11 09h00) | G1 Economia
 - s89b884 [1] Dólar sobe com dados de inflação no Brasil e votação do pacote fiscal no radar (12/11 09h00) | G1 Economia
 - sc243f6 [1] Inflação medida pelo IPCA fica em 0,14% em outubro, abaixo das expectativas (12/11 09h04) | Folha Em cima da hora, Folha Mercado
+- s7ff66a [1] Jensen Huang: O papel do CEO da Nvidia investigado por caso com suposta espiã na guerra tecnológica entre EUA e China (12/11 00h00) | G1 Economia
 - s358e2e [1] Projeto quer retirar R$ 10,5 bi em subsídios ao diesel da meta fiscal (11/11 19h13) | Agência Brasil Economia
 - s869095 [1] Universidade chinesa conseguiu comprar chips da Nvidia apesar das restrições dos EUA (12/11 08h54) | G1 Economia
 - s5db902 [1] Dólar cai 0,42% e fecha a R$ 5,56 com foco em pacote fiscal (11/11 19h51) | Agência Brasil Economia
@@ -82,6 +81,7 @@ Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construç
 - s27006e [1] CEO do BB afirma que parte de devedores do agro se negou a renegociar (12/11 09h30) | InfoMoney
 - s444032 [1] Mulher de CEO da Nvidia pode receber US$ 75 bilhões em eventual acordo de divórcio (12/11 09h19) | InfoMoney
 - s6b22d0 [1] 'Tomate não nasce na prateleira do supermercado': entenda por que o preço disparou quase 90% e quando pode cair (12/11 09h04) | G1 Economia
+- s12740a [1] Porto de Santos diz que recuperou 70% de cópias de arquivos após ataque hacker (12/11 09h50) | Folha Mercado
 - sa8e396 [1] Petrobras assina aquisição de 100% da Logum por R$620 mi de olho na logística de etanol (12/11 09h17) | Folha Em cima da hora, Folha Mercado
 - s757f23 [1] Escândalo na Nvidia leva empresas chinesas a buscarem alternativas e fornecedores a reverem planos (12/11 08h25) | Folha Em cima da hora, Folha Mercado
 - s18c9d5 [1] Economia do Reino Unido cresce 0,7% no terceiro trimestre com impulso da IA (12/11 07h33) | Folha Mercado
@@ -89,17 +89,16 @@ Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construç
 - scb8ea5 [1] Conselho da Nvidia se reúne e avalia exigir renúncia de CEO ou afastamento temporário; ações despencam (12/11 07h11) | Folha Mercado
 - sc3a66f [1] Toyota levará minipicapes japonesas aos EUA após elogios de Trump (12/11 06h00) | Folha Mercado
 - sf44faf [1] Venezuela prepara privatização de empresas expropriadas pelo chavismo (12/11 04h00) | Folha Mercado
-- sbd2265 [1] Imposto Seletivo recebe 179 propostas de emendas, e mais da metade pretende reduzir tributação (12/11 04h00) | Folha Mercado
 - s1cbdf7 [1] CEO da Nvidia teve outro caso extraconjugal, com executiva da empresa, diz jornal (11/11 19h09) | G1 Economia
 - s5b8182 [1] Proposta que facilita transição tributária será enviada ao Congresso (11/11 13h32) | Agência Brasil Economia
 - s0f122c [1] Azul (AZUL4) tem Ebitda de R$ 1,2 bi no 3º tri, receita líquida soma R$ 5,6 bi (12/11 09h52) | InfoMoney
-- sc88735 [1] Braskem deixa de pagar debêntures de R$ 1,2 bilhão e cita recuperação extrajudicial (12/11 09h47) | InfoMoney
 
 ## D · Mundo: geopolítica
-- s6703ae [3] Zelenskyy urges Europe to ‘pay attention’ to security relations with Russia as US envoys meet Putin - Europe live (12/11 09h32) | The Ukrainian president said Europe should ‘become a regular part’ of negotiations with Russia Luxembourg’s PM Luc Frieden looks to be absolutely chuffed to be representing all three Benelux countries at today’s summit, as his Belgian and Dutch colleagues are… | The Guardian World, Al Jazeera, DW
+- sc6a889 [3] Ukraine says military Starlink disrupted again as US envoys meet Putin in Moscow (12/11 09h14) | The US president's son-in-law Jared Kushner and envoy Steve Witkoff are in Russia to meet Vladimir Putin. The expected meeting comes after two days of trilateral talks in Abu Dhabi. Follow DW for more. | BBC World, Al Jazeera, DW
 - s5ad75f [3] Nvidia board weighs Jensen Huang’s future: Can it remove its founder? (12/11 08h43) | Nvidia's board is holding a late-night meeting to decide whether or not to oust CEO Jensen Huang after a second extramarital affair was revealed. The scandal has revealed a major weakness at the heart of the chipmaker sitting at the heart of the AI boom: the… | Al Jazeera, France 24, NYT Technology
 - sbd9651 [3] Who is Scott Colom, Mississippi’s first Black senator in 150 years? (12/11 08h31) | PRESS REVIEW – Thursday, November 12: We look at reactions from Spain after the country's first nationwide general strike in 14 years. It comes two weeks before snap general elections. Also: Scott Colom makes history as the first Black senator in Mississippi… | Al Jazeera, France 24, BBC World
 - s6687a1 [3] Mississippi Democrat Scott Colom flips US Senate seat in stunning upset (12/11 07h39) | In a historic upset, Democrat Scott Colom has won his US Senate race in traditionally conservative Mississippi, networks projected Wednesday, making him the first African American elected to the chamber from the southern state in more than 140 years. Report… | France 24, DW, CNBC
+- sbf6ef3 [3] Manchester United demite técnico Carrick, e Pochettino deve assumir o cargo (12/11 09h24) | Manchester United anuncia saída de Michael Carrick após início ruim de temporada. Mauricio Pochettino, atual técnico da seleção dos Estados Unidos, é o favorito para assumir o cargo, mas sua contratação envolve uma multa rescisória de 10 milhões de dólares. O… | Folha Em cima da hora, Gazeta Esportiva, Al Jazeera
 - s0dc97d [2] Pakistan frees 2 of ex-PM Imran Khan’s sisters from jail (12/11 09h50) | Pakistan released two of former prime minister Imran Khan’s sisters from prison on Thursday, after weeks in jail ahead of a planned anti-government march by their brother’s party, their lawyer said. Uzma Khan and Noreen ‌Niazi were freed from Kot Lakhpat Jail… | South China Morning Post, Al Jazeera
 - sb8bb9c [2] Israeli strike on Gaza hospital kills six Palestinians, health ministry says (12/11 09h26) | Hospital director says 28 wounded in attack on one of few remaining medical facilities in the strip An Israeli airstrike on Nasser hospital in southern Gaza killed six people, including a surgeon and a disabled man, and wounded 28 others, according to the… | BBC World, The Guardian World
 - s33604c [2] New York City building collapse kills several people (12/11 09h17) | A three-storey building collapsed in New York’s Brooklyn on Wednesday, killing at least two and injuring 17 others. The building, in the Flatbush area, collapsed at around 4pm local time, and tumbled into a neighbouring construction site, with the cause of… | BBC World, France 24
@@ -113,13 +112,13 @@ Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construç
 - s985b9c [1] Just Security’s Russia–Ukraine War Archive (11/11 21h30) | Just Security
 - s1776dc [1] Em meio à reunião de enviados de Trump na Rússia, Putin diz que gostaria que a paz na Ucrânia 'durasse pra sempre' (12/11 07h42) | G1 Mundo
 - sb3a3d6 [1] Trump threatens to double tariffs on Mexico if it does not halt migrants (12/11 09h45) | South China Morning Post
+- s6703ae [1] Zelenskyy urges Europe to ‘pay attention’ to security relations with Russia as US envoys meet Putin - Europe live (12/11 09h32) | The Guardian World
 - s16c5f0 [1] Trump the ‘biggest loser’ for scrapping climate action, John Kerry says at Cop31 (12/11 08h00) | The Guardian World
 - sbb6db4 [1] China says US ‘fabricating’ Nvidia spy claims to justify tech ‘blockade’ (12/11 07h49) | Al Jazeera
 - s7d4fc3 [1] Ataques da Rússia causam apagão em 9 regiões da Ucrânia; Zelensky reclama de sistema de defesa aérea dos EUA (12/11 06h16) | G1 Mundo
 - s791db2 [1] Where the US's war with Iran stands after the midterms (12/11 02h50) | DW
 - s4de8f9 [1] Rússia e Ucrânia deixam negociação em Abu Dhabi sem grandes avanços (11/11 17h34) | Folha Mundo
 - sa685f8 [1] AI helped the UK defy expectations – but will Britain’s resilience fizzle out? (12/11 09h37) | The Guardian World
-- sc6a889 [1] Ukraine says military Starlink disrupted again as US envoys meet Putin in Moscow (12/11 09h14) | BBC World
 - s4049dd [1] Xi Jinping says Taiwan’s ‘complete reunification’ with China will happen (12/11 08h59) | Al Jazeera
 - s3d9fdc [1] Christine Lagarde, ex-FMI e Banco Central Europeu, surge como possível rival de candidatos de centro em eleição na França (12/11 08h46) | G1 Mundo
 - s981851 [1] Israel targets senior Hamas member in Gaza hospital strike (12/11 08h27) | DW
@@ -174,7 +173,6 @@ Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construç
 - se18c78 [1] Toyota’s Scion is back, starting with an American-made, 25-mph kei truck (11/11 14h09) | The Verge
 
 ## G · Esportes
-- sbf6ef3 [3] Manchester United demite técnico Carrick, e Pochettino deve assumir o cargo (12/11 09h24) | Manchester United anuncia saída de Michael Carrick após início ruim de temporada. Mauricio Pochettino, atual técnico da seleção dos Estados Unidos, é o favorito para assumir o cargo, mas sua contratação envolve uma multa rescisória de 10 milhões de dólares. O… | Folha Em cima da hora, Gazeta Esportiva, Al Jazeera
 - sdbc1ca [1] Andrey Santos fala sobre novo ciclo na Seleção e celebra reencontro com ex-companheiros do Vasco (12/11 09h38) | Gazeta Esportiva
 - s1a3af0 [1] Ataque x defesa: veja as armas de Flamengo e Palmeiras para a reta final do Cartola em 2026 (12/11 09h33) | ge
 - s40476a [1] Na mira do Vasco, volante do Goiás é cortado da seleção sub-20 por lesão (12/11 09h19) | ge
@@ -187,8 +185,6 @@ Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construç
 - s095471 [1] Sacada, janela e construção: os lugares onde Diego Souza assistiu aos jogos do Joinville (12/11 09h40) | ge
 - sac6a09 [1] Germán Cano, do Fluminense, participa de ensaio da Vila Isabel e confirma presença no Carnaval de 2027 (12/11 09h38) | ge
 - s66fa4c [1] Curry preocupa Warriors, e NBA tem noite de lesões com Doncic e Reaves (12/11 09h37) | ge
-- s23f039 [1] Lawson and Lindblad to remain at Racing Bulls for 2027 (sem data) | Fórmula 1
-- s4748cf [1] Ricciardo reacts to his best career moments (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
 - sa83cfd [1] Cop31 live: ‘No one is coming to rescue us,’ Greta Thunberg tells climate summit (12/11 09h25) | The Guardian Environment
@@ -214,10 +210,13 @@ Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construç
 - s5b0609 [1] Pelos pubianos de Russell Brand são removidos de 'museu de curiosidades' em Londres após condenação por estupro (11/11 19h49) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
+- s1e7ce3 [2] Linha 8-Diamante tem circulação normalizada após falha que deixou passageiros presos em trens na Grande SP (12/11 09h48) | Linha 8-Diamante tem circulação normalizada após falha que deixou passageiros presos em trens na Grande SP Passageiros quebram janelas e caminham pelos trilhos; relatos falam em 40 minutos parado. Composição ficou parada por cerca de 40 minutos entre as… | G1, Folha Em cima da hora
 - s1488f2 [1] Cadeirante é atropelado na faixa de pedestres na Praia de Itaparica, em Vila Velha (12/11 09h46) | G1
 - s3cde29 [1] Embaixador da Rússia nos EUA que morreu tinha doença crônica, diz Moscou (12/11 09h34) | CNN Brasil
 - s5e12e2 [1] Dólar abre em alta com dados do IPCA e medidas fiscais em foco (12/11 09h25) | CNN Brasil
 - sa76e74 [1] PGR apresentará primeira denúncia contra Vorcaro e ex-banqueiro deve se tornar réu no STF (12/11 08h38) | Folha Em cima da hora
+- s801f12 [1] Com quase 5 focos de dengue a cada 100 imóveis, Prudente reforça combate ao mosquito (12/11 09h51) | G1
+- sff89d3 [1] Gata é salva por bombeiros após ficar presa em pedreira de reservatório em Bezerros; VÍDEO (12/11 09h48) | G1
 - sdfc4ab [1] Justiça determina retirada de gado de áreas da Floresta Nacional do Jamanxim, no Pará (12/11 09h45) | G1
 - sed7e3e [1] Herbicida proibido é alvo de investigação por desmatamento químico em propriedade rural de MT (12/11 09h44) | G1
 - s0b40a5 [1] Homem é condenado a 20 anos de prisão por matar companheira a facadas em Natal (12/11 09h38) | G1
@@ -233,8 +232,6 @@ Feeds com falha hoje: Agência Câmara, Abrainc, Obra24Horas, Téchne, Construç
 - sd27527 [1] Petrobras amplia capacidade de 11 plataformas sem novos investimentos (11/11 20h19) | Agência Brasil
 - s9a7f04 [1] As 'armadilhas' que Lula terá de desarmar na política externa já a partir do ano que vem (11/11 16h48) | BBC News Brasil
 - se6a564 [1] Homens de meia-idade e com ensino médio: o perfil de quem elegeu os deputados campeões de voto em SP nas eleições de 2026 (11/11 14h25) | BBC News Brasil
-- scee58a [1] Edi Rock, Budah, Dexter e mais: Campinas recebe festival gratuito com nove horas de hip hop (12/11 09h44) | G1
-- s61097e [1] Dupla é presa tentando aplicar golpe em banco para sacar R$ 75 mil da conta de idoso (12/11 09h43) | G1
 - sadb1eb [1] 'Há uma guerra entre dois lados no Vaticano em que o abuso sexual se tornou uma arma', diz autor de livro sobre o papa (12/11 09h21) | BBC News Brasil
 
-(202 de 404 histórias listadas; as demais estão em data/latest.json.)
+(201 de 417 histórias listadas; as demais estão em data/latest.json.)

@@ -1,13 +1,13 @@
 {
  "meta": {
-  "gerado_em": "2026-11-12T12:53:27.326762+00:00",
-  "gerado_em_brt": "12/11/2026 09h53",
+  "gerado_em": "2026-11-12T12:55:45.238706+00:00",
+  "gerado_em_brt": "12/11/2026 09h55",
   "data": "2026-11-12",
   "janela_horas": 30,
-  "feeds_ok": 49,
-  "feeds_total": 54,
-  "itens": 474,
-  "historias": 404
+  "feeds_ok": 50,
+  "feeds_total": 50,
+  "itens": 487,
+  "historias": 417
  },
  "status": [
   {
@@ -132,9 +132,9 @@
   },
   {
    "src": "Agência Câmara",
-   "ok": false,
-   "itens": 0,
-   "erro": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "itens": 15,
+   "erro": null
   },
   {
    "src": "Conjur",
@@ -271,7 +271,7 @@
   {
    "src": "Fórmula 1",
    "ok": true,
-   "itens": 2,
+   "itens": 0,
    "erro": null
   },
   {
@@ -299,34 +299,10 @@
    "erro": null
   },
   {
-   "src": "Abrainc",
-   "ok": false,
-   "itens": 0,
-   "erro": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
    "src": "Agência Infra",
    "ok": true,
    "itens": 15,
    "erro": null
-  },
-  {
-   "src": "Obra24Horas",
-   "ok": false,
-   "itens": 0,
-   "erro": "URLError: <urlopen error [Errno -2] Name or service not known>"
-  },
-  {
-   "src": "Téchne",
-   "ok": false,
-   "itens": 0,
-   "erro": "URLError: <urlopen error timed out>"
-  },
-  {
-   "src": "Construção Mercado",
-   "ok": false,
-   "itens": 0,
-   "erro": "URLError: <urlopen error timed out>"
   },
   {
    "src": "Massa Cinzenta",
@@ -380,16 +356,16 @@
   {
    "nome": "Petróleo Brent (US$)",
    "fonte": "Yahoo Finance (não oficial)",
-   "valor": 92.08,
+   "valor": 92.1,
    "data": "12/11/2026",
    "anterior": 92.76,
    "data_anterior": "11/11/2026",
-   "var_pct": -0.73
+   "var_pct": -0.71
   },
   {
    "nome": "Ouro (US$/oz)",
    "fonte": "Yahoo Finance (não oficial)",
-   "valor": 3941.3,
+   "valor": 3941.1001,
    "data": "12/11/2026",
    "anterior": 4000.5,
    "data_anterior": "11/11/2026",
@@ -398,32 +374,61 @@
   {
    "nome": "Dólar/Real (mercado)",
    "fonte": "Yahoo Finance (não oficial)",
-   "valor": 5.5969,
+   "valor": 5.5992,
    "data": "11/11/2026",
    "anterior": 5.5827,
    "data_anterior": "10/11/2026",
-   "var_pct": 0.25
+   "var_pct": 0.3
   }
  ],
  "historias": [
   {
-   "id": "s6703ae",
-   "titulo": "Zelenskyy urges Europe to ‘pay attention’ to security relations with Russia as US envoys meet Putin - Europe live",
-   "resumo": "The Ukrainian president said Europe should ‘become a regular part’ of negotiations with Russia Luxembourg’s PM Luc Frieden looks to be absolutely chuffed to be representing all three Benelux countries at today’s summit, as his Belgian and Dutch colleagues are…",
-   "secao": "D",
+   "id": "s773b27",
+   "titulo": "Câmara aprova PL que torna hediondo maus-tratos a cães e gatos em caso de morte",
+   "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (11) projeto de lei que torna crime hediondo praticar maus-tratos contra animais quando resultarem na morte dos bichos. O texto segue para análise do Senado. Atualmente, a legislação já prevê penas maiores…",
+   "secao": "B",
    "n_veiculos": 3,
-   "relevancia": 4,
-   "mais_recente": "2026-11-12T12:32:27+00:00",
+   "relevancia": 1,
+   "mais_recente": "2026-11-12T12:26:02+00:00",
    "fontes": [
     {
-     "veiculo": "The Guardian World",
-     "titulo": "Zelenskyy urges Europe to ‘pay attention’ to security relations with Russia as US envoys meet Putin - Europe live",
-     "url": "https://www.theguardian.com/world/live/2026/nov/12/us-envoys-in-moscow-meeting-putin-abu-dhabi-trilateral-ukraine-ceasefire-talks-latest-news-updates",
-     "data": "2026-11-12T12:32:27+00:00"
+     "veiculo": "InfoMoney",
+     "titulo": "Câmara aprova PL que torna hediondo maus-tratos a cães e gatos em caso de morte",
+     "url": "https://www.infomoney.com.br/politica/camara-aprova-pl-que-torna-hediondo-maus-tratos-a-caes-e-gatos-em-caso-de-morte/",
+     "data": "2026-11-12T12:26:02+00:00"
+    },
+    {
+     "veiculo": "G1 Política",
+     "titulo": "Câmara aprova projeto que torna crime hediondo maus-tratos que resultarem em morte de animais",
+     "url": "https://g1.globo.com/politica/noticia/2026/11/11/camara-aprova-projeto-que-torna-hediondos-maus-tratos-que-resultarem-em-morte-de-animal.ghtml",
+     "data": "2026-11-11T23:25:38+00:00"
+    },
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Câmara aprova projeto que torna hediondo o crime de maus-tratos de cães e gatos quando resulta em morte",
+     "url": "https://www.camara.leg.br/noticias/1318510-camara-aprova-projeto-que-torna-hediondo-o-crime-de-maus-tratos-de-caes-e-gatos-quando-resulta-em-morte",
+     "data": "2026-11-11T23:15:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sc6a889",
+   "titulo": "Ukraine says military Starlink disrupted again as US envoys meet Putin in Moscow",
+   "resumo": "The US president's son-in-law Jared Kushner and envoy Steve Witkoff are in Russia to meet Vladimir Putin. The expected meeting comes after two days of trilateral talks in Abu Dhabi. Follow DW for more.",
+   "secao": "D",
+   "n_veiculos": 3,
+   "relevancia": 5,
+   "mais_recente": "2026-11-12T12:14:51+00:00",
+   "fontes": [
+    {
+     "veiculo": "BBC World",
+     "titulo": "Ukraine says military Starlink disrupted again as US envoys meet Putin in Moscow",
+     "url": "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo?at_medium=RSS&at_campaign=rss",
+     "data": "2026-11-12T12:14:51+00:00"
     },
     {
      "veiculo": "Al Jazeera",
-     "titulo": "US envoys meet Putin in Moscow for Russia-Ukraine talks",
+     "titulo": "US envoys meet Putin in Moscow to discuss Russia-Ukraine war",
      "url": "https://www.aljazeera.com/news/2026/11/12/us-envoys-arrive-in-moscow-for-russia-ukraine-talks-with-putin?traffic_source=rss",
      "data": "2026-11-12T09:01:24+00:00"
     },
@@ -526,7 +531,7 @@
    "id": "sbf6ef3",
    "titulo": "Manchester United demite técnico Carrick, e Pochettino deve assumir o cargo",
    "resumo": "Manchester United anuncia saída de Michael Carrick após início ruim de temporada. Mauricio Pochettino, atual técnico da seleção dos Estados Unidos, é o favorito para assumir o cargo, mas sua contratação envolve uma multa rescisória de 10 milhões de dólares. O…",
-   "secao": "G",
+   "secao": "D",
    "n_veiculos": 3,
    "relevancia": 0,
    "mais_recente": "2026-11-12T09:24:00-03:00",
@@ -571,6 +576,29 @@
      "titulo": "Pakistan releases two sisters of ex-PM Imran Khan from jail",
      "url": "https://www.aljazeera.com/news/2026/11/12/pakistan-releases-two-sisters-of-ex-pm-imran-khan-from-jail?traffic_source=rss",
      "data": "2026-11-12T12:12:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s1e7ce3",
+   "titulo": "Linha 8-Diamante tem circulação normalizada após falha que deixou passageiros presos em trens na Grande SP",
+   "resumo": "Linha 8-Diamante tem circulação normalizada após falha que deixou passageiros presos em trens na Grande SP Passageiros quebram janelas e caminham pelos trilhos; relatos falam em 40 minutos parado. Composição ficou parada por cerca de 40 minutos entre as…",
+   "secao": "X",
+   "n_veiculos": 2,
+   "relevancia": 0,
+   "mais_recente": "2026-11-12T12:48:54+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Linha 8-Diamante tem circulação normalizada após falha que deixou passageiros presos em trens na Grande SP",
+     "url": "https://g1.globo.com/sp/sao-paulo/ao-vivo/falha-em-trem-provoca-caos-na-linha-8-diamante-na-grande-sp.ghtml",
+     "data": "2026-11-12T12:48:54+00:00"
+    },
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Linha 8-diamante apresenta falha e passageiros caminham sobre os trilhos em Carapicuíba (SP)",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/linha-8-diamante-apresenta-falha-e-passageiros-caminham-sobre-os-trilhos-em-carapicuiba-sp.shtml",
+     "data": "2026-11-12T08:09:00-03:00"
     }
    ]
   },
@@ -636,7 +664,7 @@
    "mais_recente": "2026-11-12T12:33:58+00:00",
    "fontes": [
     {
-     "veiculo": "G1",
+     "veiculo": "G1 Política",
      "titulo": "Defesa de Daniel Vorcaro critica parecer da PGR e volta a pedir soltura do ex-banqueiro",
      "url": "https://g1.globo.com/politica/noticia/2026/11/12/defesa-de-daniel-vorcaro-critica-parecer-da-pgr-e-volta-a-pedir-soltura-do-ex-banqueiro.ghtml",
      "data": "2026-11-12T12:33:58+00:00"
@@ -652,29 +680,6 @@
      "titulo": "Defesa de Vorcaro critica PGR e diz que manutenção de sua prisão é 'política'",
      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/defesa-de-vorcaro-critica-pgr-e-diz-que-decisao-de-manter-sua-prisao-e-politica.shtml",
      "data": "2026-11-12T09:00:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "s773b27",
-   "titulo": "Câmara aprova PL que torna hediondo maus-tratos a cães e gatos em caso de morte",
-   "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (11) projeto de lei que torna crime hediondo praticar maus-tratos contra animais quando resultarem na morte dos bichos. O texto segue para análise do Senado. Atualmente, a legislação já prevê penas maiores…",
-   "secao": "B",
-   "n_veiculos": 2,
-   "relevancia": 1,
-   "mais_recente": "2026-11-12T12:26:02+00:00",
-   "fontes": [
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Câmara aprova PL que torna hediondo maus-tratos a cães e gatos em caso de morte",
-     "url": "https://www.infomoney.com.br/politica/camara-aprova-pl-que-torna-hediondo-maus-tratos-a-caes-e-gatos-em-caso-de-morte/",
-     "data": "2026-11-12T12:26:02+00:00"
-    },
-    {
-     "veiculo": "G1 Política",
-     "titulo": "Câmara aprova projeto que torna crime hediondo maus-tratos que resultarem em morte de animais",
-     "url": "https://g1.globo.com/politica/noticia/2026/11/11/camara-aprova-projeto-que-torna-hediondos-maus-tratos-que-resultarem-em-morte-de-animal.ghtml",
-     "data": "2026-11-11T23:25:38+00:00"
     }
    ]
   },
@@ -725,25 +730,19 @@
    ]
   },
   {
-   "id": "s738ccf",
-   "titulo": "“The Economist” pede saída de CEO da Nvidia após caso com suposta espiã",
-   "resumo": "Como uma traição envolveu o CEO da Nvidia em investigação de espionagem Jensen Huang lembra, de certa forma, o falecido Steve Jobs. Já entrevistei ambos e notei que compartilham um carisma marcante , além de uma genialidade que, por vezes, pode ser um tanto…",
+   "id": "sd86d5c",
+   "titulo": "“The Economist” pede saída de CEO da Nvidia após caso com possível espiã",
+   "resumo": "Jensen Huang, CEO da Nvidia, durante evento em Washington Julia Demaree Nikhinson/AP Photo A revista britânica The Economist publicou nesta quarta-feira (11) um artigo de opinião em que pede a saída de Jensen Huang do cargo de CEO da Nvidia, após o executivo…",
    "secao": "B",
    "n_veiculos": 2,
-   "relevancia": 3,
+   "relevancia": 1,
    "mais_recente": "2026-11-12T12:12:46+00:00",
    "fontes": [
     {
      "veiculo": "Poder360",
-     "titulo": "“The Economist” pede saída de CEO da Nvidia após caso com suposta espiã",
-     "url": "https://www.poder360.com.br/poder-internacional/the-economist-pede-saida-de-ceo-da-nvidia-apos-caso-com-suposta-espia/",
+     "titulo": "“The Economist” pede saída de CEO da Nvidia após caso com possível espiã",
+     "url": "https://www.poder360.com.br/poder-internacional/the-economist-pede-saida-de-ceo-da-nvidia-apos-caso-com-possivel-espia/",
      "data": "2026-11-12T12:12:46+00:00"
-    },
-    {
-     "veiculo": "G1 Economia",
-     "titulo": "Jensen Huang: O papel do CEO da Nvidia investigado por caso com suposta espiã na guerra tecnológica entre EUA e China",
-     "url": "https://g1.globo.com/tecnologia/noticia/2026/11/12/jensen-huang-o-papel-do-ceo-da-nvidia-investigado-por-caso-com-suposta-espia-na-guerra-tecnologica-entre-eua-e-china.ghtml",
-     "data": "2026-11-12T03:00:00+00:00"
     },
     {
      "veiculo": "G1 Tecnologia",
@@ -1156,6 +1155,74 @@
    ]
   },
   {
+   "id": "s86f0e5",
+   "titulo": "Africa: Author Simbarashe Kundizeza Cleared of AI Allegations",
+   "resumo": "[DW] Zimbabwean writer Simbarashe Kundizeza has been cleared of allegations that he had used artificial intelligence to write his award-winning short story, The Blue Fighter. The…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-11-12T12:51:55+00:00",
+   "fontes": [
+    {
+     "veiculo": "AllAfrica",
+     "titulo": "Africa: Author Simbarashe Kundizeza Cleared of AI Allegations",
+     "url": "https://allafrica.com/stories/202611120505.html",
+     "data": "2026-11-12T12:51:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": "scf0b3f",
+   "titulo": "Mulher morre em acidente entre carro e caminhão na BR-259, em Itueta",
+   "resumo": "Mulher morre em acidente na BR-259, em Itueta Uma mulher de 44 anos morreu em um acidente entre um carro e um caminhão nessa quarta-feira (11), na BR-259, em Itueta, no Vale do…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-11-12T12:51:37+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Mulher morre em acidente entre carro e caminhão na BR-259, em Itueta",
+     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/11/12/mulher-morre-em-acidente-entre-carro-e-caminhao-na-br-259-em-itueta.ghtml",
+     "data": "2026-11-12T12:51:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s801f12",
+   "titulo": "Com quase 5 focos de dengue a cada 100 imóveis, Prudente reforça combate ao mosquito",
+   "resumo": "Presidente Prudente reforça combate à dengue após índice apontar risco de surto A Vigilância Epidemiológica Municipal intensifica ações de combate ao mosquito Aedes aegypti em…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-11-12T12:51:27+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Com quase 5 focos de dengue a cada 100 imóveis, Prudente reforça combate ao mosquito",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/12/com-quase-5-focos-de-dengue-a-cada-100-imoveis-prudente-reforca-combate-ao-mosquito.ghtml",
+     "data": "2026-11-12T12:51:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sb2e66c",
+   "titulo": "Carro quase cai em rio após batida entre veículos; criança ficou ferida no acidente em Jaú",
+   "resumo": "Carro foi parar na margem do rio e por pouco não caiu na água em Jaú Arquivo pessoal Uma menina de 6 anos ficou ferida em um acidente envolvendo dois veículos, em Jaú (SP), na…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-11-12T12:50:45+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Carro quase cai em rio após batida entre veículos; criança ficou ferida no acidente em Jaú",
+     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/11/12/carro-quase-cai-em-rio-apos-batida-entre-veiculos-crianca-ficou-ferida-no-acidente-em-jau.ghtml",
+     "data": "2026-11-12T12:50:45+00:00"
+    }
+   ]
+  },
+  {
    "id": "s97b374",
    "titulo": "Áudio: CCT aprova aumento da proteção de idosos no uso de serviços digitais",
    "resumo": "A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) aprovou nesta quarta-feira (11) projeto que altera o Estatuto da Pessoa Idosa para garantir atendimento presencial…",
@@ -1169,6 +1236,57 @@
      "titulo": "Áudio: CCT aprova aumento da proteção de idosos no uso de serviços digitais",
      "url": "https://www12.senado.leg.br/noticias/audios/2026/11/cct-aprova-aumento-da-protecao-de-idosos-no-uso-de-servicos-digitais",
      "data": "2026-11-12T12:50:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sfa55e8",
+   "titulo": "Justiça mantém prisão de Diretor do Hospital Municipal preso por suspeita de corrupção para favorecer empresa em Cacoal, RO",
+   "resumo": "Hospital Materno Infantil de Cacoal Reprodução/Redes Sociais A Justiça de Rondônia converteu em preventiva a prisão de Celio Roberto Candil, diretor do Hospital Municipal Materno…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-11-12T12:50:09+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Justiça mantém prisão de Diretor do Hospital Municipal preso por suspeita de corrupção para favorecer empresa em Cacoal, RO",
+     "url": "https://g1.globo.com/ro/rondonia/noticia/2026/11/12/justica-mantem-prisao-de-diretor-do-hospital-municipal-preso-por-suspeita-de-corrupcao-para-favorecer-empresa-em-cacoal-ro.ghtml",
+     "data": "2026-11-12T12:50:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sff89d3",
+   "titulo": "Gata é salva por bombeiros após ficar presa em pedreira de reservatório em Bezerros; VÍDEO",
+   "resumo": "Gata é resgatada de paredão de reservatório em Bezerros Uma gata foi resgatada pelo Corpo de Bombeiros Militar de Pernambuco (CBMPE) após ficar presa em uma fenda de uma pedreira…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-11-12T12:48:33+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Gata é salva por bombeiros após ficar presa em pedreira de reservatório em Bezerros; VÍDEO",
+     "url": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/11/12/gata-e-salva-por-bombeiros-apos-ficar-presa-em-pedreira-de-reservatorio-em-bezerros-video.ghtml",
+     "data": "2026-11-12T12:48:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s5bfe98",
+   "titulo": "‘É um tapa na cara de cada mineiro’, diz presidente do TCE sobre transporte escolar sem autorização e em condições precárias em MG",
+   "resumo": "TCE encontra transporte escolar sem autorização e em condições precárias em MG O Tribunal de Contas do Estado de Minas Gerais (TCE-MG) divulgou, nesta quarta-feira (11), um…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-11-12T12:47:24+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "‘É um tapa na cara de cada mineiro’, diz presidente do TCE sobre transporte escolar sem autorização e em condições precárias em MG",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/12/e-um-tapa-na-cara-de-cada-mineiro-diz-presidente-do-tce-sobre-transporte-escolar-sem-autorizacao-e-em-condicoes-precarias-em-mg.ghtml",
+     "data": "2026-11-12T12:47:24+00:00"
     }
    ]
   },
@@ -1226,7 +1344,7 @@
   {
    "id": "sdfc4ab",
    "titulo": "Justiça determina retirada de gado de áreas da Floresta Nacional do Jamanxim, no Pará",
-   "resumo": "Gado Tabapuã surgiu no interior de São Paulo Divulgação A Justiça Federal determinou a retirada de rebanhos bovinos de propriedades rurais que realizavam atividade pecuária…",
+   "resumo": "Gado Divulgação A Justiça Federal determinou a retirada de rebanhos bovinos de propriedades rurais que realizavam atividade pecuária irregular dentro da Floresta Nacional do…",
    "secao": "X",
    "n_veiculos": 1,
    "relevancia": 1,
@@ -1394,6 +1512,23 @@
    ]
   },
   {
+   "id": "sc0b6c5",
+   "titulo": "‘Greater Israel’: How Christian Zionism infiltrated US policy",
+   "resumo": "Israel, the US, Christian Zionism and the search for Armageddon.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-11-12T12:39:21+00:00",
+   "fontes": [
+    {
+     "veiculo": "Al Jazeera",
+     "titulo": "‘Greater Israel’: How Christian Zionism infiltrated US policy",
+     "url": "https://www.aljazeera.com/features/2026/11/12/greater-israel-how-christian-zionism-infiltrated-us-policy?traffic_source=rss",
+     "data": "2026-11-12T12:39:21+00:00"
+    }
+   ]
+  },
+  {
    "id": "s0b40a5",
    "titulo": "Homem é condenado a 20 anos de prisão por matar companheira a facadas em Natal",
    "resumo": "Elizabeth Ferreira do Nascimento foi morta a facadas no bairro Mãe Luiza, em Natal Reprodução Geraldo Lopes Batista, acusado de matar a companheira, Elizabeth Ferreira do…",
@@ -1441,23 +1576,6 @@
      "titulo": "Andrey Santos fala sobre novo ciclo na Seleção e celebra reencontro com ex-companheiros do Vasco",
      "url": "https://www.gazetaesportiva.com/times/brasil/andrey-santos-destaca-confianca-na-selecao-e-celebra-encontro-com-crias-do-vasco/",
      "data": "2026-11-12T12:38:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "sa34c98",
-   "titulo": "VÍDEOS: Bom Dia Rio de quinta, 12 de novembro de 2026",
-   "resumo": "Assista aos vídeos do telejornal com as notícias do Rio de Janeiro.",
-   "secao": "X",
-   "n_veiculos": 1,
-   "relevancia": 0,
-   "mais_recente": "2026-11-12T12:38:01+00:00",
-   "fontes": [
-    {
-     "veiculo": "G1",
-     "titulo": "VÍDEOS: Bom Dia Rio de quinta, 12 de novembro de 2026",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/playlist/videos-bom-dia-rio-de-quinta-12-de-novembro-de-2026.ghtml",
-     "data": "2026-11-12T12:38:01+00:00"
     }
    ]
   },
@@ -1547,40 +1665,6 @@
    ]
   },
   {
-   "id": "s8631e4",
-   "titulo": "Homem é assassinado enquanto dormia no N-9 do perímetro irrigado Nilo Coelho em Petrolina",
-   "resumo": "Delegacia da Polícia Civil Petrolina Emerson Rocha / g1 Petrolina Um homem foi morto a tiros na madrugada desta quinta-feira (12) enquanto dormia em uma rede na sala de casa, na…",
-   "secao": "X",
-   "n_veiculos": 1,
-   "relevancia": 0,
-   "mais_recente": "2026-11-12T12:33:48+00:00",
-   "fontes": [
-    {
-     "veiculo": "G1",
-     "titulo": "Homem é assassinado enquanto dormia no N-9 do perímetro irrigado Nilo Coelho em Petrolina",
-     "url": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/11/12/homem-e-assassinado-enquanto-dormia-no-n-9-do-perimetro-irrigado-nilo-coelho-em-petrolina.ghtml",
-     "data": "2026-11-12T12:33:48+00:00"
-    }
-   ]
-  },
-  {
-   "id": "s1e7ce3",
-   "titulo": "Concessionária diz que Linha 8-Diamante foi normalizada; passageiros relatam trens lotados e sem ar-condicionado",
-   "resumo": "Concessionária diz que Linha 8-Diamante foi normalizada; passageiros relatam trens lotados e sem ar-condicionado Passageiros quebram janelas e caminham pelos trilhos; relatos…",
-   "secao": "X",
-   "n_veiculos": 1,
-   "relevancia": 0,
-   "mais_recente": "2026-11-12T12:33:47+00:00",
-   "fontes": [
-    {
-     "veiculo": "G1",
-     "titulo": "Concessionária diz que Linha 8-Diamante foi normalizada; passageiros relatam trens lotados e sem ar-condicionado",
-     "url": "https://g1.globo.com/sp/sao-paulo/ao-vivo/falha-em-trem-provoca-caos-na-linha-8-diamante-na-grande-sp.ghtml",
-     "data": "2026-11-12T12:33:47+00:00"
-    }
-   ]
-  },
-  {
    "id": "sc260dd",
    "titulo": "Áudio: Criação de Dia Nacional da Cachaça tem apoio em audiência",
    "resumo": "A Comissão de Educação e Cultura (CE) promoveu audiência pública sobre o projeto do senador Carlos Portinho (PL-RJ) que cria o Dia Nacional da Cachaça Brasileira, a ser comemorado…",
@@ -1594,23 +1678,6 @@
      "titulo": "Áudio: Criação de Dia Nacional da Cachaça tem apoio em audiência",
      "url": "https://www12.senado.leg.br/noticias/audios/2026/11/criacao-de-dia-nacional-da-cachaca-tem-apoio-em-audiencia",
      "data": "2026-11-12T12:33:40+00:00"
-    }
-   ]
-  },
-  {
-   "id": "s7a084f",
-   "titulo": "Mãe e padrasto são presos suspeitos de abusar sexualmente e agredir adolescente de 16 anos no AM",
-   "resumo": "Delegacia Especializada de Polícia (DEP) de Tefé. Divulgação/Polícia Civil Uma mulher de 34 anos e o marido dela, de 35, foram presos preventivamente suspeitos de estupro de…",
-   "secao": "X",
-   "n_veiculos": 1,
-   "relevancia": 0,
-   "mais_recente": "2026-11-12T12:33:33+00:00",
-   "fontes": [
-    {
-     "veiculo": "G1",
-     "titulo": "Mãe e padrasto são presos suspeitos de abusar sexualmente e agredir adolescente de 16 anos no AM",
-     "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/12/mae-e-padrasto-sao-presos-suspeitos-de-abusar-sexualmente-e-agredir-adolescente-de-16-anos-no-am.ghtml",
-     "data": "2026-11-12T12:33:33+00:00"
     }
    ]
   },
@@ -1632,19 +1699,19 @@
    ]
   },
   {
-   "id": "s33af83",
-   "titulo": "Adolescente de 17 anos é morto a tiros por criminosos em motocicleta em Codó, no MA",
-   "resumo": "Adolescente de 17 anos é morto a tiros por criminosos em motocicleta em Codó, no MA Reprodução/Redes Sociais Um adolescente de 17 anos, identificado como Guilherme Oliveira Rios…",
-   "secao": "X",
+   "id": "s6703ae",
+   "titulo": "Zelenskyy urges Europe to ‘pay attention’ to security relations with Russia as US envoys meet Putin - Europe live",
+   "resumo": "The Ukrainian president said Europe should ‘become a regular part’ of negotiations with Russia Luxembourg’s PM Luc Frieden looks to be absolutely chuffed to be representing all…",
+   "secao": "D",
    "n_veiculos": 1,
-   "relevancia": 0,
-   "mais_recente": "2026-11-12T12:32:49+00:00",
+   "relevancia": 3,
+   "mais_recente": "2026-11-12T12:32:27+00:00",
    "fontes": [
     {
-     "veiculo": "G1",
-     "titulo": "Adolescente de 17 anos é morto a tiros por criminosos em motocicleta em Codó, no MA",
-     "url": "https://g1.globo.com/ma/maranhao/noticia/2026/11/12/adolescente-de-17-anos-e-morto-a-tiros-por-criminosos-em-motocicleta-em-codo-no-ma.ghtml",
-     "data": "2026-11-12T12:32:49+00:00"
+     "veiculo": "The Guardian World",
+     "titulo": "Zelenskyy urges Europe to ‘pay attention’ to security relations with Russia as US envoys meet Putin - Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/nov/12/us-envoys-in-moscow-meeting-putin-abu-dhabi-trilateral-ukraine-ceasefire-talks-latest-news-updates",
+     "data": "2026-11-12T12:32:27+00:00"
     }
    ]
   },
@@ -1668,7 +1735,7 @@
   {
    "id": "s3a6ace",
    "titulo": "Sara dos Santos conquista ouro inédito para o Brasil no boxe das Olimpíadas da Juventude",
-   "resumo": "Sara dos Santos chorou ao ouvir o anúncio da vitória nesta quinta-feira, a final era um ouro inédito para o Brasil. A pugilista de 17 anos precisou arrancar uma virada diante da…",
+   "resumo": "Sara dos Santos Campos chorou ao ouvir o anúncio da vitória nesta quinta-feira. Era o anúncio de um ouro inédito para o Brasil. A pugilista de 17 anos precisou arrancar uma virada…",
    "secao": "G",
    "n_veiculos": 1,
    "relevancia": 1,
@@ -1713,23 +1780,6 @@
      "titulo": "Taesa decide não participar do leilão de baterias por incerteza regulatória",
      "url": "https://www.cnnbrasil.com.br/infra/taesa-decide-nao-participar-do-leilao-de-baterias-por-incerteza-regulatoria/",
      "data": "2026-11-12T12:30:53+00:00"
-    }
-   ]
-  },
-  {
-   "id": "s530950",
-   "titulo": "Responsáveis por jazigos devem atualizar cadastro em cemitérios de Itaberaba",
-   "resumo": "Cemitério Recanto da Paz Eterna, em Itaberaba Itaberaba Notícias O recadastramento de pessoas sepultadas e a regularização de gavetas e jazigos estão sendo realizados em…",
-   "secao": "X",
-   "n_veiculos": 1,
-   "relevancia": 0,
-   "mais_recente": "2026-11-12T12:30:47+00:00",
-   "fontes": [
-    {
-     "veiculo": "G1",
-     "titulo": "Responsáveis por jazigos devem atualizar cadastro em cemitérios de Itaberaba",
-     "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/11/12/responsaveis-por-jazigos-devem-atualizar-cadastro-na-bahia.ghtml",
-     "data": "2026-11-12T12:30:47+00:00"
     }
    ]
   },
@@ -2167,23 +2217,6 @@
      "titulo": "Operário-PR anuncia a saída do volante Índio, recordista de jogos e títulos pelo clube",
      "url": "https://ge.globo.com/pr/futebol/times/operario-pr/noticia/2026/11/12/operario-pr-anuncia-a-saida-do-volante-indio-recordista-de-jogos-e-titulos-pelo-clube.ghtml",
      "data": "2026-11-12T12:15:21+00:00"
-    }
-   ]
-  },
-  {
-   "id": "sc6a889",
-   "titulo": "Ukraine says military Starlink disrupted again as US envoys meet Putin in Moscow",
-   "resumo": "Later on Thursday, Jared Kushner and Steve Witkoff will travel to Dublin to meet Ukraine's Volodymyr Zelensky.",
-   "secao": "D",
-   "n_veiculos": 1,
-   "relevancia": 2,
-   "mais_recente": "2026-11-12T12:14:51+00:00",
-   "fontes": [
-    {
-     "veiculo": "BBC World",
-     "titulo": "Ukraine says military Starlink disrupted again as US envoys meet Putin in Moscow",
-     "url": "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo?at_medium=RSS&at_campaign=rss",
-     "data": "2026-11-12T12:14:51+00:00"
     }
    ]
   },
@@ -2880,23 +2913,6 @@
    ]
   },
   {
-   "id": "s667287",
-   "titulo": "Africa: COP31 High-Level Side Event - Towards Africa Food Systems Resilience Flagship (Resilafrica)",
-   "resumo": "[African Development Bank (AfDB)] What: African Development Bank Group high-level side event at COP31 When: 13 November 2026 | 16:30-18:00 UTC+3 Where: Africa Pavilion (A240)…",
-   "secao": "D",
-   "n_veiculos": 1,
-   "relevancia": 1,
-   "mais_recente": "2026-11-12T11:40:45+00:00",
-   "fontes": [
-    {
-     "veiculo": "AllAfrica",
-     "titulo": "Africa: COP31 High-Level Side Event - Towards Africa Food Systems Resilience Flagship (Resilafrica)",
-     "url": "https://allafrica.com/stories/202611120388.html",
-     "data": "2026-11-12T11:40:45+00:00"
-    }
-   ]
-  },
-  {
    "id": "sa498d2",
    "titulo": "Fachin e Gilmar Mendes pressionam Fux e Nunes Marques para destravar proposta que veta delegados em gabinetes do STF",
    "resumo": "Em meio à crise instalada na Polícia Federal (PF) com o afastamento de delegados que atuaram no caso Master, o presidente do Supremo Tribunal Federal (STF), Edson Fachin, e o…",
@@ -3114,6 +3130,23 @@
      "titulo": "Paraguayans get some savings back after banking collapse disrupted economy",
      "url": "https://www.france24.com/en/video/20261112-paraguayans-get-some-savings-back-after-banking-collapse-disrupted-economy",
      "data": "2026-11-12T11:24:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s96715e",
+   "titulo": "Congresso Nacional realiza sessão nesta quinta-feira",
+   "resumo": "Pauta com 24 projetos prevê liberação de recursos adicionais para órgãos públicos e ministérios",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-11-12T11:24:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Congresso Nacional realiza sessão nesta quinta-feira",
+     "url": "https://www.camara.leg.br/noticias/1318646-congresso-nacional-realiza-sessao-nesta-quinta-feira",
+     "data": "2026-11-12T11:24:00+00:00"
     }
    ]
   },
@@ -4172,6 +4205,40 @@
    ]
   },
   {
+   "id": "sc8a887",
+   "titulo": "BC do Paraguai diz que todos os clientes do Ueno Bank já receberam parte de seus saldos",
+   "resumo": "O Banco Central do Paraguai (BCP) anunciou nessa quarta-feira (11) que devolveu pelo menos uma parte de suas economias a todos os clientes do Ueno Bank com direito à garantia…",
+   "secao": "C",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-11-12T09:53:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Mercado",
+     "titulo": "BC do Paraguai diz que todos os clientes do Ueno Bank já receberam parte de seus saldos",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/bc-do-paraguai-diz-que-todos-os-clientes-do-ueno-bank-ja-receberam-parte-de-seus-saldos.shtml",
+     "data": "2026-11-12T09:53:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s12740a",
+   "titulo": "Porto de Santos diz que recuperou 70% de cópias de arquivos após ataque hacker",
+   "resumo": "A APS (Autoridade Portuária de Santos) informou nesta quinta-feira (12) que conseguiu recuperar cerca de 70% dos backups (cópias de segurança) de seus arquivos , afetados na…",
+   "secao": "C",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-11-12T09:50:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Mercado",
+     "titulo": "Porto de Santos diz que recuperou 70% de cópias de arquivos após ataque hacker",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/11/porto-de-santos-diz-que-recuperou-70-de-copias-de-arquivos-apos-ataque-hacker.shtml",
+     "data": "2026-11-12T09:50:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "sc3b1e2",
    "titulo": "They Left Iran, but Now the Regime Is Seizing Their Assets to Silence Them",
    "resumo": "The Iranian authorities are pursuing diaspora dissidents and journalists, extending the government’s repressive apparatus far beyond its borders.",
@@ -4600,40 +4667,6 @@
      "titulo": "Escândalo na Nvidia leva empresas chinesas a buscarem alternativas e fornecedores a reverem planos",
      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/escandalo-na-nvidia-leva-empresas-chineses-a-buscarem-alternativas-e-fornecedores-a-reverem-planos.shtml",
      "data": "2026-11-12T08:25:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "s7b2221",
-   "titulo": "Mississippi elects first Black Senator since 1874",
-   "resumo": "Democrat Scott Colom has won Mississippi’s Senate race, becoming the state’s first Black senator since 1874.",
-   "secao": "D",
-   "n_veiculos": 1,
-   "relevancia": 1,
-   "mais_recente": "2026-11-12T08:12:40+00:00",
-   "fontes": [
-    {
-     "veiculo": "Al Jazeera",
-     "titulo": "Mississippi elects first Black Senator since 1874",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/12/mississippi-elects-first-black-senator-since-1874?traffic_source=rss",
-     "data": "2026-11-12T08:12:40+00:00"
-    }
-   ]
-  },
-  {
-   "id": "sd95aef",
-   "titulo": "Linha 8-diamante apresenta falha e passageiros caminham sobre os trilhos em Carapicuíba (SP)",
-   "resumo": "A circulação da linha 8-diamante, operada pela ViaMobilidade, está interrompida na manhã desta quinta-feira (12) nas imediações da estação General Miguel Costa, em Carapicuíba, na…",
-   "secao": "X",
-   "n_veiculos": 1,
-   "relevancia": 0,
-   "mais_recente": "2026-11-12T08:09:00-03:00",
-   "fontes": [
-    {
-     "veiculo": "Folha Em cima da hora",
-     "titulo": "Linha 8-diamante apresenta falha e passageiros caminham sobre os trilhos em Carapicuíba (SP)",
-     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/linha-8-diamante-apresenta-falha-e-passageiros-caminham-sobre-os-trilhos-em-carapicuiba-sp.shtml",
-     "data": "2026-11-12T08:09:00-03:00"
     }
    ]
   },
@@ -5369,40 +5402,6 @@
    ]
   },
   {
-   "id": "s18e1c2",
-   "titulo": "Sem sistema pronto, regra que permite passar VR e VA em qualquer maquininha não sai do papel",
-   "resumo": "A regra que permitiria usar cartões de VR (Vale-Refeição) e VA (Vale- Alimentação ) de qualquer bandeira nas mesmas maquininhas começou a valer no sábado (7) , mas sem efeito…",
-   "secao": "C",
-   "n_veiculos": 1,
-   "relevancia": 0,
-   "mais_recente": "2026-11-12T04:00:00-03:00",
-   "fontes": [
-    {
-     "veiculo": "Folha Mercado",
-     "titulo": "Sem sistema pronto, regra que permite passar VR e VA em qualquer maquininha não sai do papel",
-     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/sem-sistema-pronto-regra-que-permite-passar-vr-e-va-em-qualquer-maquininha-nao-sai-do-papel.shtml",
-     "data": "2026-11-12T04:00:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "sbd2265",
-   "titulo": "Imposto Seletivo recebe 179 propostas de emendas, e mais da metade pretende reduzir tributação",
-   "resumo": "A MP (medida provisória) que estabeleceu as alíquotas do Imposto Seletivo para 2027 recebeu 179 propostas de emendas durante seis dias, entre 4 e 10 de novembro, prazo de…",
-   "secao": "C",
-   "n_veiculos": 1,
-   "relevancia": 1,
-   "mais_recente": "2026-11-12T04:00:00-03:00",
-   "fontes": [
-    {
-     "veiculo": "Folha Mercado",
-     "titulo": "Imposto Seletivo recebe 179 propostas de emendas, e mais da metade pretende reduzir tributação",
-     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/imposto-seletivo-recebe-179-propostas-de-emendas-e-mais-da-metade-pretende-reduzir-tributacao.shtml",
-     "data": "2026-11-12T04:00:00-03:00"
-    }
-   ]
-  },
-  {
    "id": "se74a6c",
    "titulo": "Democratas venceram as midterms, mas isso não muda muita coisa",
    "resumo": "Pouco depois de o Partido Democrata reconquistar a Câmara dos Representantes e o Senado nas eleições de meio de mandato dos Estados Unidos , o líder democrata na Câmara -e…",
@@ -5602,6 +5601,23 @@
      "veiculo": "G1 Política",
      "titulo": "Condenada pelo TSE a pagar R$ 7,5 milhões, Meta recebeu R$ 520 milhões de campanhas; 70 vezes o valor da multa",
      "url": "https://g1.globo.com/politica/noticia/2026/11/12/condenada-pelo-tse-a-pagar-r-75-milhoes-meta-recebeu-de-r-520-milhoes-de-campanhas-70-vezes-o-valor-da-multa.ghtml",
+     "data": "2026-11-12T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s7ff66a",
+   "titulo": "Jensen Huang: O papel do CEO da Nvidia investigado por caso com suposta espiã na guerra tecnológica entre EUA e China",
+   "resumo": "Como uma traição envolveu o CEO da Nvidia em investigação de espionagem Jensen Huang lembra, de certa forma, o falecido Steve Jobs. Já entrevistei ambos e notei que compartilham…",
+   "secao": "C",
+   "n_veiculos": 1,
+   "relevancia": 3,
+   "mais_recente": "2026-11-12T03:00:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1 Economia",
+     "titulo": "Jensen Huang: O papel do CEO da Nvidia investigado por caso com suposta espiã na guerra tecnológica entre EUA e China",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/11/12/jensen-huang-o-papel-do-ceo-da-nvidia-investigado-por-caso-com-suposta-espia-na-guerra-tecnologica-entre-eua-e-china.ghtml",
      "data": "2026-11-12T03:00:00+00:00"
     }
    ]
@@ -5857,6 +5873,23 @@
    ]
   },
   {
+   "id": "s8f0aee",
+   "titulo": "Câmara aprova criação da Política Nacional de Residência em Saúde",
+   "resumo": "Projeto estabelece regras para residências multiprofissionais e uniprofissionais e segue para análise do Senado",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-11-11T23:53:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Câmara aprova criação da Política Nacional de Residência em Saúde",
+     "url": "https://www.camara.leg.br/noticias/1318796-camara-aprova-criacao-da-politica-nacional-de-residencia-em-saude",
+     "data": "2026-11-11T23:53:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "sea6518",
    "titulo": "Davi informa que Senado não está comprando smartphones para os parlamentares",
    "resumo": "O presidente do Senado, Davi Alcolumbre, afirmou que a Casa não está comprando smartphones para os 81 senadores e alguns servidores com cargos de direção, conforme vêm noticiando…",
@@ -5870,6 +5903,23 @@
      "titulo": "Davi informa que Senado não está comprando smartphones para os parlamentares",
      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/11/davi-informa-que-senado-nao-esta-comprando-smartphones-para-os-parlamentares",
      "data": "2026-11-11T23:49:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s2f79c5",
+   "titulo": "Motta anuncia grupo de trabalho para discutir propaganda eleitoral nas redes sociais",
+   "resumo": "Colegiado terá 15 dias para apresentar proposta sobre regras para campanhas no ambiente digital",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-11-11T23:44:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Motta anuncia grupo de trabalho para discutir propaganda eleitoral nas redes sociais",
+     "url": "https://www.camara.leg.br/noticias/1318798-motta-anuncia-grupo-de-trabalho-para-discutir-propaganda-eleitoral-nas-redes-sociais",
+     "data": "2026-11-11T23:44:00+00:00"
     }
    ]
   },
@@ -5959,6 +6009,23 @@
    ]
   },
   {
+   "id": "s603da6",
+   "titulo": "Relator de mudanças no Código de Trânsito altera texto para facilitar aprovação",
+   "resumo": "Votação na comissão especial foi adiada para o dia 17; proposta retira obrigatoriedade de baliza",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-11-11T22:59:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Relator de mudanças no Código de Trânsito altera texto para facilitar aprovação",
+     "url": "https://www.camara.leg.br/noticias/1318733-relator-de-mudancas-no-codigo-de-transito-altera-texto-para-facilitar-aprovacao",
+     "data": "2026-11-11T22:59:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "s2f97a5",
    "titulo": "Petrobras avalia alternativas para desenvolver Sergipe Águas Profundas",
    "resumo": "Ana Luísa Egues, da Agência iNFRA A Petrobras avalia duas alternativas para o projeto Seap (Sergipe Águas Profundas) em meio às discussões sobre o programa de desconcentração do…",
@@ -5989,6 +6056,23 @@
      "titulo": "Pelos pubianos de Russell Brand são removidos de 'museu de curiosidades' em Londres após condenação por estupro",
      "url": "https://g1.globo.com/pop-arte/noticia/2026/11/11/pelos-pubianos-de-russell-brand-sao-removidos-de-museu-de-curiosidades-em-londres-apos-condenacao-por-estupro.ghtml",
      "data": "2026-11-11T22:49:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s2920f2",
+   "titulo": "Câmara aprova convenção internacional sobre reciclagem segura de navios",
+   "resumo": "Acordo estabelece regras para o desmonte de embarcações e a proteção de trabalhadores e do meio ambiente",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-11-11T22:35:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Câmara aprova convenção internacional sobre reciclagem segura de navios",
+     "url": "https://www.camara.leg.br/noticias/1318718-camara-aprova-convencao-internacional-sobre-reciclagem-segura-de-navios",
+     "data": "2026-11-11T22:35:00+00:00"
     }
    ]
   },
@@ -6040,6 +6124,23 @@
      "titulo": "Petrobras estuda ‘alternativa conjuntural’ para preços dos combustíveis",
      "url": "https://agenciainfra.com/blog/petrobras-estuda-alternativa-conjuntural-para-precos-dos-combustiveis/?utm_source=rss&utm_medium=rss&utm_campaign=petrobras-estuda-alternativa-conjuntural-para-precos-dos-combustiveis",
      "data": "2026-11-11T22:24:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "scef91d",
+   "titulo": "Câmara aprova perda de herança para quem tentar interditar idosos de forma fraudulenta",
+   "resumo": "A conduta abusiva deverá ser reconhecida por decisão judicial transitada em julgado",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-11-11T22:24:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Câmara aprova perda de herança para quem tentar interditar idosos de forma fraudulenta",
+     "url": "https://www.camara.leg.br/noticias/1318722-camara-aprova-perda-de-heranca-para-quem-tentar-interditar-idosos-de-forma-fraudulenta",
+     "data": "2026-11-11T22:24:00+00:00"
     }
    ]
   },
@@ -6146,6 +6247,23 @@
    ]
   },
   {
+   "id": "sc43cc7",
+   "titulo": "Comissão de Orçamento aprova relatório preliminar da LDO de 2027",
+   "resumo": "Votação do texto final será marcada para a semana de 9 a 11 de dezembro",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-11-11T22:00:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Comissão de Orçamento aprova relatório preliminar da LDO de 2027",
+     "url": "https://www.camara.leg.br/noticias/1318622-comissao-de-orcamento-aprova-relatorio-preliminar-da-ldo-de-2027",
+     "data": "2026-11-11T22:00:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "s433e4e",
    "titulo": "Fundos imobiliários buscam escala e parceria com incorporadoras para crescer com juros altos",
    "resumo": "Painel mediado por Adriano Sartori reuniu Rodrigo Abbud e Luiz Augusto Amaral, que defenderam consolidação de fundos, regras claras para troca de cotas e abertura ao investidor…",
@@ -6197,6 +6315,23 @@
    ]
   },
   {
+   "id": "se80681",
+   "titulo": "Câmara decide enviar ao Senado projeto que revoga lei sobre alienação parental",
+   "resumo": "Projeto já foi aprovado nas comissões permanentes e seguirá para análise dos senadores",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-11-11T21:53:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Câmara decide enviar ao Senado projeto que revoga lei sobre alienação parental",
+     "url": "https://www.camara.leg.br/noticias/1318504-camara-decide-enviar-ao-senado-projeto-que-revoga-lei-sobre-alienacao-parental",
+     "data": "2026-11-11T21:53:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "sc38532",
    "titulo": "Fórum de Fundos Imobiliários do Secovi-SP homenageia Arthur Parkinson e vê indústria com espaço para crescer",
    "resumo": "O post Fórum de Fundos Imobiliários do Secovi-SP homenageia Arthur Parkinson e vê indústria com espaço para crescer apareceu primeiro em SECOVI-SP .",
@@ -6210,6 +6345,23 @@
      "titulo": "Fórum de Fundos Imobiliários do Secovi-SP homenageia Arthur Parkinson e vê indústria com espaço para crescer",
      "url": "https://secovi.com.br/forum-de-fundos-imobiliarios-do-secovi-sp-homenageia-arthur-parkinson-e-ve-industria-com-espaco-para-crescer/",
      "data": "2026-11-11T21:51:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s01f08c",
+   "titulo": "Relator aponta amadurecimento do debate sobre redução da maioridade penal e marca votação para dezembro",
+   "resumo": "Comissão especial ouviu nesta quarta o alerta de especialistas sobre as falhas do sistema prisional",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-11-11T21:50:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Relator aponta amadurecimento do debate sobre redução da maioridade penal e marca votação para dezembro",
+     "url": "https://www.camara.leg.br/noticias/1318624-relator-aponta-amadurecimento-do-debate-sobre-reducao-da-maioridade-penal-e-marca-votacao-para-dezembro",
+     "data": "2026-11-11T21:50:00+00:00"
     }
    ]
   },
@@ -6248,6 +6400,40 @@
    ]
   },
   {
+   "id": "sf5c22d",
+   "titulo": "Ministro do Planejamento anuncia novas medidas de ajuste fiscal para 2027",
+   "resumo": "Segundo Moretti, a ideia é reforçar o cenário de estabilização da dívida pública",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-11-11T21:28:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Ministro do Planejamento anuncia novas medidas de ajuste fiscal para 2027",
+     "url": "https://www.camara.leg.br/noticias/1318603-ministro-do-planejamento-anuncia-novas-medidas-de-ajuste-fiscal-para-2027",
+     "data": "2026-11-11T21:28:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s603e48",
+   "titulo": "Comissão aprova obrigatoriedade de pelo menos um local por município para distribuição de absorventes",
+   "resumo": "Projeto de lei segue para o Senado, a menos que haja recurso para votação pelo Plenário da Câmara",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-11-11T21:19:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Comissão aprova obrigatoriedade de pelo menos um local por município para distribuição de absorventes",
+     "url": "https://www.camara.leg.br/noticias/1318517-comissao-aprova-obrigatoriedade-de-pelo-menos-um-local-por-municipio-para-distribuicao-de-absorventes",
+     "data": "2026-11-11T21:19:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "sdfb55e",
    "titulo": "TCU pede à Câmara aumento de penduricalhos para servidores de confiança; entenda o que muda",
    "resumo": "O Tribunal de Contas da União (TCU) encaminhou na terça-feira (10) à Câmara uma proposta para reajustar os penduricalhos pagos a servidores que ocupam cargos e funções de…",
@@ -6265,6 +6451,23 @@
    ]
   },
   {
+   "id": "s2cf8e1",
+   "titulo": "Comissão aprova criação do Cadastro Nacional de Protetores e Associações da Causa Animal",
+   "resumo": "A proposta pode seguir para análise do Senado, a menos que haja recurso para ser votada no Plenário da Câmara",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-11-11T21:08:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Comissão aprova criação do Cadastro Nacional de Protetores e Associações da Causa Animal",
+     "url": "https://www.camara.leg.br/noticias/1318499-comissao-aprova-criacao-do-cadastro-nacional-de-protetores-e-associacoes-da-causa-animal",
+     "data": "2026-11-11T21:08:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "see1998",
    "titulo": "BNDES recebe selo Diamante de transparência pública pela quarta vez",
    "resumo": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) recebeu, pela quarta vez consecutiva, o selo Diamante do Radar Nacional da Transparência Pública. Neste ano, a…",
@@ -6278,6 +6481,23 @@
      "titulo": "BNDES recebe selo Diamante de transparência pública pela quarta vez",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bndes-recebe-selo-diamante-de-transparencia-publica-pela-quarta-vez",
      "data": "2026-11-11T21:06:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s205e5c",
+   "titulo": "Deputadas e movimentos sociais homenageiam Benedita da Silva e Paulo Paim em sessão solene na Câmara",
+   "resumo": "Parlamentares desde as discussões da Constituição de 1988, ambos se despedem do Congresso Nacional no fim deste ano",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-11-11T21:02:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Deputadas e movimentos sociais homenageiam Benedita da Silva e Paulo Paim em sessão solene na Câmara",
+     "url": "https://www.camara.leg.br/noticias/1318549-deputadas-e-movimentos-sociais-homenageiam-benedita-da-silva-e-paulo-paim-em-sessao-solene-na-camara",
+     "data": "2026-11-11T21:02:00+00:00"
     }
    ]
   },
@@ -6346,6 +6566,23 @@
      "titulo": "Letramento digital precisa vir antes de uso da IA, diz Unesco",
      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/letramento-digital-precisa-vir-antes-de-uso-da-ia-diz-unesco",
      "data": "2026-11-11T20:46:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "sb27323",
+   "titulo": "Comissão aprova criação de serviço telefônico para atender pessoas com transtornos mentais e familiares",
+   "resumo": "Projeto poderá seguir para o Senado, a menos que haja recurso para votação pelo Plenário da Câmara",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-11-11T20:45:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Câmara",
+     "titulo": "Comissão aprova criação de serviço telefônico para atender pessoas com transtornos mentais e familiares",
+     "url": "https://www.camara.leg.br/noticias/1318489-comissao-aprova-criacao-de-servico-telefonico-para-atender-pessoas-com-transtornos-mentais-e-familiares",
+     "data": "2026-11-11T20:45:00+00:00"
     }
    ]
   },
@@ -7519,40 +7756,6 @@
      "titulo": "Instituto Ampliar fortalece o “S” da agenda ESG",
      "url": "https://secovi.com.br/instituto-ampliar-fortalece-o-s-da-agenda-esg/",
      "data": "2026-11-11T08:00:39+00:00"
-    }
-   ]
-  },
-  {
-   "id": "s23f039",
-   "titulo": "Lawson and Lindblad to remain at Racing Bulls for 2027",
-   "resumo": "Racing Bulls will retain their current pairing of Liam Lawson and Arvid Lindblad for the upcoming 2027 season.",
-   "secao": "G",
-   "n_veiculos": 1,
-   "relevancia": 0,
-   "mais_recente": null,
-   "fontes": [
-    {
-     "veiculo": "Fórmula 1",
-     "titulo": "Lawson and Lindblad to remain at Racing Bulls for 2027",
-     "url": "https://www.formula1.com/en/latest/article/lawson-and-lindblad-to-remain-at-racing-bulls-for-2027-as-team-confirm-unchanged-line-up.1vwKafZKAx8zw2Tb4B8fPx",
-     "data": null
-    }
-   ]
-  },
-  {
-   "id": "s4748cf",
-   "titulo": "Ricciardo reacts to his best career moments",
-   "resumo": "Former Red Bull and McLaren racer Daniel Ricciardo sat down with F1 to take a look back at his career highlights, from his sublime Monaco victory to unforgettable 'shoey'…",
-   "secao": "G",
-   "n_veiculos": 1,
-   "relevancia": 0,
-   "mais_recente": null,
-   "fontes": [
-    {
-     "veiculo": "Fórmula 1",
-     "titulo": "Ricciardo reacts to his best career moments",
-     "url": "https://www.formula1.com/en/latest/article/i-know-f1-is-serious-but-we-can-still-make-it-fun-ricciardo-reacts-to-his-best-career-moments.NaM7kMUTZmxIzbRrJPoHY",
-     "data": null
     }
    ]
   }
