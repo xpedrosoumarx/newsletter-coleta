@@ -1,242 +1,247 @@
-# Coleta 17/11/2026 14h43 (BRT) · data 2026-11-17
-Janela: últimas 30h · feeds 50/50 · 542 itens · 467 histórias.
+# Coleta 18/11/2026 14h24 (BRT) · data 2026-11-18
+Janela: últimas 30h · feeds 50/50 · 555 itens · 479 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
 ## Mercado (último valor disponível no momento da coleta)
-- Dólar PTAX (venda): 5,7851 em 17/11/2026, +0,92% vs 16/11/2026 (Banco Central (SGS))
+- Dólar PTAX (venda): 5,8102 em 18/11/2026, +0,43% vs 17/11/2026 (Banco Central (SGS))
 - Selic meta (% a.a.): indisponível (Banco Central (SGS))
-- Ibovespa: 170.836,69 em 17/11/2026, +0,91% vs 16/11/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.342,21 em 17/11/2026, -1,00% vs 16/11/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 24.271,98 em 17/11/2026, -0,97% vs 16/11/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 93,02 em 17/11/2026, +0,63% vs 16/11/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 3.868,50 em 17/11/2026, +0,40% vs 16/11/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,7728 em 16/11/2026, +1,91% vs 15/11/2026 (Yahoo Finance (não oficial))
+- Ibovespa: 167.186,80 em 18/11/2026, -1,55% vs 17/11/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.342,41 em 18/11/2026, +0,03% vs 17/11/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 24.458,60 em 18/11/2026, +0,54% vs 17/11/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 88,05 em 18/11/2026, -5,46% vs 17/11/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 3.744,80 em 18/11/2026, -3,09% vs 17/11/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,8263 em 17/11/2026, +0,76% vs 16/11/2026 (Yahoo Finance (não oficial))
 
 ## K · Brasil: construção civil e mercado imobiliário
-- sab43c0 [1] Basilio Jafet aponta burocracia e lentidão nas aprovações como desafios para o setor imobiliário (17/11 13h13) | Secovi-SP
-- s7687fb [1] ‘Venda’ de excesso de energia solar na rede vai a consulta pública (17/11 12h47) | Agência Infra
-- sd9fb28 [1] Artigo | O recado dos leilões vazios no saneamento brasileiro (17/11 12h42) | Agência Infra
-- se7171f [1] Postes: Willamy Frota pede vista na ANEEL para aguardar decisão do Senado (17/11 12h38) | Agência Infra
-- sa2f18c [1] ANEEL aprova reajuste médio de 20,16% nas tarifas da CEEE-D no RS (17/11 11h31) | Agência Infra
-- s2be27c [1] Aliado de Alckmin e ex-diretor disputam cadeira de diretor-geral da ANM (17/11 11h00) | Agência Infra
-- sf4da2b [1] ANEEL pode votar regra de postes um dia antes de análise no Senado (17/11 08h30) | Agência Infra
-- s680d79 [1] CBIC promove 2ª Maratona de Inovação para aproximar jovens da engenharia e estimular soluções para o setor (16/11 16h20) | CBIC
-- sf4271c [1] Seconci-SP: entidade lança Observatório de Acidentes da Construção (16/11 16h18) | CBIC
-- s8ba2bc [1] Rio Preto vive bom momento e contraria a tendência de mercado (17/11 13h13) | Sinduscon-SP
+- s427c92 [2] Receita dispõe sobre divulgação de benefícios fiscais (18/11 11h06) | A Receita Federal do Brasil (RFB) estabeleceu novos critérios para a divulgação de informações sobre incentivos, renúncias, benefícios e imunidades tributárias utilizados por pessoas jurídicas. A medida foi oficializada pela Portaria RFB nº 745/2026… | Sinduscon-SP, CBIC
+- sa49438 [1] Pesquisa Mensal do Mercado Imobiliário – Setembro 2026 (17/11 17h23) | Secovi-SP
+- s35def9 [1] Conexão CBIC: programação do evento debate cenário econômico, habitação e infraestrutura em Brasília (17/11 16h40) | CBIC
+- s2633e0 [1] CBIC destaca papel estratégico do FGTS para a habitação durante sessão solene na Câmara dos Deputados (17/11 14h52) | CBIC
+- sc21aa5 [1] Inteligência urbana, infraestrutura e planejamento orientam debate sobre o futuro imobiliário de Jundiaí (18/11 11h02) | Secovi-SP
+- s4ba583 [1] Curso de Mestre de Obras forma 15 profissionais especializados (18/11 13h51) | Sinduscon-SP
+- s7873bb [1] Ponte, pedágio e caminhão: obra pública diante da reforma tributária (18/11 13h21) | Conjur
+- sae22ca [1] ANP nega recurso para suspender revisão tarifária do transporte de gás (18/11 11h34) | Agência Infra
+- sb35a73 [1] ‘Câmara não deve votar custeio de baterias nesta semana’, diz Motta (18/11 10h00) | Agência Infra
+- sa79734 [1] Programa Bota para Industrializar impulsiona debate sobre industrialização da construção na Bahia (18/11 08h20) | CBIC
+- sad8dfc [1] Transmissoras de energia querem evitar dividir receita de leilão de baterias com consumidores (18/11 11h00) | Folha Mercado
+- sd06dd2 [1] Implementação da reforma tributária precisa ser adiada (18/11 05h00) | Secovi-SP
+- sd33d24 [1] ANAC formaliza regras para descarbonização com flexibilização de metas (17/11 19h35) | Agência Infra
+- s18219e [1] ANEEL: Sandoval pede vista para avaliar alegações finais da Enel SP (18/11 14h17) | Agência Infra
+- sbc9c03 [1] ANTT e Transbrasiliana fecham acordo e repactuação deve ir ao TCU (18/11 14h00) | Agência Infra
+- s0e51c9 [1] ANTT deve abrir audiência sobre renovação da FTL na próxima semana (18/11 13h54) | Agência Infra
+- s984f8f [1] Regional amplia participação nas discussões ambientais (18/11 09h29) | Sinduscon-SP
+- sab4854 [1] MDIC oferece capacitação gratuita em BIM com formação a distância (17/11 16h35) | CBIC
 
 ## B · Brasil: política e governo
-- s59bd49 [3] Tributária pode provocar “pequeno impacto na inflação”, diz Durigan (17/11 14h23) | O ministro da Fazenda, Dario Durigan, admitiu nesta terça-feira (17) que a reforma tributária sobre o consumo, cujos efeitos começam em janeiro com o início do imposto federal sobre o consumo, pode gerar um "pequeno impacto" na inflação. Durante audiência… | Poder360, CNN Brasil, G1 Política
-- s06e02f [3] De Batman a James Bond: as pistas sobre o que esperar do 007 de Robert Pattinson (17/11 14h10) | Ele participou de grandes sucessos de bilheteria como "Crepúsculo", "Tenet" e "Batman", além de uma série de filmes independentes e peculiares -então, que pistas os papéis anteriores de Robert Pattinson podem nos dar sobre como ele será como James Bond? Leia… | Folha Em cima da hora, Poder360, BBC News Brasil
-- s1a4b1d [2] CNJ propõe unificar regras para emissão e pagamento de precatórios (17/11 14h06) | O Conselho Nacional de Justiça realiza, nesta terça-feira (17/11) a 3ª Sessão Extraordinária de 2026. Entre os 11 itens pautados para julgamento, está a minuta que institui a Resolução Nacional sobre Precatórios e Requisições de Pequeno Valor (RPVs)… | CNN Brasil, Conjur
-- s6f218b [2] STJ dá 90 dias para Buzzi desocupar imóvel funcional em Brasília (17/11 13h31) | O presidente do Superior Tribunal de Justiça (STJ), ministro Luis Felipe Salomão, determinou que o ministro afastado Marco Buzzi desocupe o apartamento funcional situado na Asa Sul, em Brasília, no prazo de 90 dias. Além da devolução do imóvel, a decisão… | Poder360, G1 Política
-- sff1766 [2] De volta, Lula retoma articulações sobre ministérios e ajuste fiscal (17/11 12h46) | No domingo (15), o vice-presidente Geraldo Alckmin afirmou que, ao voltar para o Brasil, o presidente Lula vai trabalhar na formação do ministério para o próximo governo. Lula fez seu primeiro giro internacional pós-reeleição sem nenhuma indicação para a… | Poder360, G1 Política
-- s538196 [1] Na expectativa de votar ajuste fiscal na Câmara, governo retira urgência de projeto sobre criminalização de bets (17/11 14h24) | G1, G1 Política
-- s4b4400 [1] China diz que adotará contramedidas após restrição dos EUA a chips (17/11 14h14) | Poder360
-- s4a18fd [1] Alcolumbre e Motta se reúnem com Moraes e pedem que ministro paute no STF lei que reduz penas de Bolsonaro (17/11 14h39) | Folha Poder
-- sbf4f7f [1] Diretor da PF sinaliza que não vai ao Senado nesta quarta esclarecer mudança de relatório sobre ministros do STF (17/11 11h19) | G1 Política
-- sa43b4e [1] Equipe de Lula manda esquerda parar de atacar ajuste fiscal para evitar derrota no Senado (17/11 07h30) | G1 Política
-- s5aae43 [1] Ministro da Fazenda diz que pacote é só o 'primeiro passo' e prega ajuste gradual 'sem negacionismo' para baixar juros (17/11 14h10) | G1 Política
-- s784b64 [1] Superbet prepara fim de patrocínios a São Paulo e Fluminense (17/11 14h00) | Poder360
-- sb9fd7b [1] Instituição financeira deve devolver o ITCMD retido sobre VGBL e PGBL após o Tema 1.214/STF? (17/11 13h24) | Conjur
-- s0d9c14 [1] PF entrega nesta quarta relatório com ministros citados em mensagens de Vorcaro e crise no STF pode voltar a esquentar (17/11 09h47) | G1 Política
-- s5a3c04 [1] Áudio: Senado discute alimentação nas escolas, tema de guia lançado pela OMS (17/11 08h36) | Agência Senado
-- s6ef6b1 [1] Sob impacto do 8/1, Moraes concentra quase metade dos casos penais no STF e 98% das ações (16/11 23h00) | Folha Poder
-- s56b780 [1] Líder do governo afirma que ajuste fiscal não retira recursos da saúde e da educação (16/11 18h15) | Agência Câmara
-- s87a518 [1] Condenação posterior à sentença não afasta tráfico privilegiado, decide STJ (17/11 14h13) | Conjur
-- sdca6b3 [1] Reforma tributária: apuração 'assistida', a declaração pré-preenchida das empresas, será liberada nesta semana, diz Receita (17/11 13h33) | G1 Política
-- s556975 [1] Juiz vai inspecionar mina de lítio por violação socioambiental em MG (17/11 13h05) | Conjur
-- sa36fa4 [1] Sessão especial destaca atuação da CNseg no setor de seguros (17/11 12h35) | Agência Senado
-- s6cddb7 [1] STJ anula assembleia de credores que aprovou mudanças de última hora (17/11 11h45) | Conjur
-- s7dd715 [1] Defensoria da União e programa da ONU lançam atlas sobre desigualdades no Brasil (17/11 14h30) | Folha Em cima da hora, Folha Poder
-- sc9190f [1] Áudio: Eleitores têm até 60 dias para justificar ausência nas eleições (17/11 10h55) | Agência Senado
-- sd10520 [1] Dino decide julgar mérito de ações que questionam escala 5x2, diz que liminar segue valendo e dá prazo para partes se manifestarem (17/11 09h53) | G1 Política
-- s80c309 [1] Senador vê interferência de Andrei contra delegados e tentativa de acobertamento na PF (17/11 12h30) | Folha Poder
-- s4ae910 [1] Mapas mostram voto em Lula por escolaridade, religião e renda; veja vídeo (17/11 12h13) | Folha Poder
+- s368b7c [3] CCJ do Senado aprova maior pena a motorista que mata sob efeito de álcool (18/11 13h05) | A Comissão de Constituição e Justiça (CCJ) do Senado aprovou, nesta quarta-feira (18), projeto de lei (PL) que aumenta as penas de homicídio culposo praticado por motoristas que tenham consumido álcool ou outras drogas “que comprometam a capacidade de… | CNN Brasil, Agência Brasil, G1 Política
+- s173383 [2] Morre Paulo Gallotti, ministro aposentado do STJ, aos 81 anos (18/11 12h39) | O ministro aposentado Paulo Gallotti, do Superior Tribunal de Justiça, morreu na manhã desta quarta-feira (18/11) em Florianópolis, aos 81 anos. Com carreira iniciada em Santa Catarina, onde começou como assessor judiciário e chegou a desembargador, Gallotti… | Folha Poder, Conjur
+- s0fde01 [2] Os filhos que lutam na Justiça para apagar nomes de pais ausentes ou abusivos dos documentos: 'Só quero por um ponto final nesta história' (18/11 05h41) | Marcello Casal Jr/Agência Brasil Aos 30 anos, a catarinense Isabella Pertsch decidiu recorrer à Justiça para tentar apagar dos seus documentos um registro de alguém que ela considera que nunca representou cuidado, presença ou carinho para ela. Isabella não… | G1 Política, BBC News Brasil
+- s2c4776 [1] Comissão debate propostas para ampliar recursos destinados ao fortalecimento da agropecuária (18/11 08h40) | Agência Câmara
+- s26d700 [1] TSE apresenta sistema de auditoria das urnas eletrônicas em congresso no México (18/11 11h00) | Folha Poder
+- s492024 [1] Lula gasta R$ 133 mi na eleição e Flávio, R$ 115 mi; marketing, redes sociais e viagens lideram despesas (17/11 23h00) | Folha Poder
+- s3b8b5f [1] Durigan descarta recessão, mas vê crescimento em 'patamar menor' em 2027; ministro diz acreditar em aprovação de ajuste fiscal (18/11 13h11) | G1 Política
+- sb36202 [1] Justiça suspende licitação que previa gasto de R$ 6 milhões com iPhones e outros celulares para parlamentares e servidores do Senado (18/11 12h03) | G1 Política
+- s5fdd28 [1] Conversa com Lula faz Andrei mudar de posição e confirmar presença no Senado (18/11 11h02) | G1 Política
+- s6fcb81 [1] Ministro do STJ suspende decisão e libera ‘passe para motoristas’ da Uber (18/11 10h43) | Conjur
+- sf8618f [1] Relatórios da PF sobre ministros do STF e Master causam apreensão e incerteza sobre reação de Fachin (18/11 13h00) | Folha Poder
+- sc7ec20 [1] Lula deve encontrar Alcolumbre hoje para tratar de STF e composição do governo (18/11 12h42) | Folha Poder
+- sea2bab [1] Risco de derrota no ajuste fiscal mostra que Lula terá de ceder mais espaço ao Centrão e partidos da Frente Ampla (18/11 08h25) | G1 Política
+- s09b8f7 [1] Diretor da PF confirma que irá ao Senado prestar esclarecimentos sobre troca de delegados (18/11 08h13) | G1 Política
+- s1bb1e9 [1] 'Supersecretária' de Tarcísio ganha nova pasta no governo de SP e cuidará de orçamento e investimentos (18/11 10h04) | Folha Poder
+- s8a61b3 [1] Tarcísio avalia manter delegado Nico na Segurança Pública, e PM vê riscos à implementação de PEC (18/11 04h00) | Folha Poder
+- sa3e797 [1] Senado adia votação de destaques do projeto de ajuste fiscal (17/11 19h23) | Agência Brasil Política
+- s87d347 [1] Congresso pede que STF julgue lei que beneficia condenados pelo 8/1 (17/11 16h26) | Agência Brasil Política
+- se4b93e [1] Durigan diz que governo fará novo ajuste fiscal estrutural (18/11 13h49) | Poder360
+- se09e08 [1] Congresso Nacional celebra 30 anos de criação da Aneel (18/11 13h43) | Agência Senado
+- sea43d8 [1] Comissão aprova medidas para tornar agricultura mais resiliente a adversidades climáticas (18/11 13h42) | Agência Câmara
+- sc6bdbe [1] A geografia da polarização na eleição presidencial: o empate nacional que o interior não vivencia (18/11 13h07) | G1 Política
+- s95593e [1] Parlamento de Israel elege opositor de Netanyahu para presidência (18/11 12h38) | Poder360
+- sff5f26 [1] Áudio: Vai à Câmara pena maior a motorista embriagado que causar morte no trânsito (18/11 12h30) | Agência Senado
+- s08fabe [1] Oferta de veículo PcD com prazo inviável para obter isenção fiscal é abusiva (18/11 12h18) | Conjur
 
 ## C · Brasil: economia e negócios
-- se746ca [2] Elon Musk quer fundir Tesla e SpaceX. Os negócios das empresas já se sobrepõem (17/11 14h39) | Elon Musk reage durante encontro com o primeiro-ministro da Índia, Narendra Modi, na Blair House, em Washington, D.C., nos Estados Unidos, em 13 de fevereiro de 2025. Foto: Nathan Howard/Reuters "… | InfoMoney, Folha Mundo
-- sd8a902 [2] Abono salarial: mais de 276 mil trabalhadores ainda não sacaram; veja como receber (17/11 13h50) | Mais de 276 mil trabalhadores ainda não retiraram o abono salarial 2026. Segundo levantamento do Ministério do Trabalho e Emprego (MTE), 276.831 pessoas têm valores disponíveis para saque, que somam R$ 304,8 milhões. O prazo para receber o benefício termina… | InfoMoney, Agência Brasil Economia
-- scba9b1 [2] Até onde o dólar pode subir? Por que o real é a moeda que mais perdeu valor desde a reeleição de Lula (17/11 11h01) | Notas de Dólar x Real BCC O real brasileiro foi a moeda, entre as 20 mais usadas no comércio exterior, que mais se desvalorizou no mundo nas últimas semanas , tendo perdido quase 14% do seu valor frente ao dólar americano. Na segunda-feira, a moeda brasileira… | G1 Economia, BBC News Brasil
-- s51324a [2] União Europeia adia votação e mantém veto a frango e mel importados do Brasil (17/11 12h28) | União Europeia adia decisão sobre a compra de frango e mel do Brasil A União Europeia adiou para os dias 7 e 8 de dezembro a discussão sobre a volta do Brasil à lista de países autorizados a exportar carne de frango e mel para o bloco. O tema seria analisado… | Folha Mercado, G1 Economia
-- sd6cfac [1] China ameaça retaliar contra EUA por restrições a chips de IA que também afetam o Brasil (17/11 13h05) | G1 Economia
-- s308626 [1] Ministro da Fazenda defende disciplina fiscal e diz que meta para 2027 não é ilusória (17/11 12h30) | Folha Mercado
-- sc207aa [1] Presidente de gigante chinês alerta para risco de bolha na IA antes de reunião entre Xi e Trump (17/11 12h40) | Folha Mercado
-- s1e62d4 [1] Rio aperta cerco a devedores contumazes e cria programa de renegociação fiscal (17/11 14h02) | InfoMoney
-- sb8013c [1] Corinthians entra com pedido de tutela cautelar e caminha para Recuperação Judicial (17/11 13h49) | InfoMoney
-- sde4275 [1] Durigan defende revisão de isenções e regimes especiais para reduzir CBS em 2028 (17/11 13h48) | InfoMoney
-- sd8a7e2 [1] Ex-CEO da Nvidia pede desculpas por erros pessoais e diz que aceitaria voltar ao comando: 'Assumo meus erros' (17/11 13h45) | G1 Economia
-- sd34f39 [1] Ataque usa páginas de sites famosos para roubar criptomoedas e infectar celulares; entenda (17/11 12h18) | G1 Economia
-- s39c9a7 [1] Alíquota da CBS teve impacto de isenções propostas pelo STF, diz Durigan (17/11 14h34) | Folha Em cima da hora, Folha Mercado
-- s8f5c99 [1] Meta lança app de compra e venda de produtos usados no Brasil para concorrer com Enjoei (17/11 11h00) | G1 Economia
-- s40610f [1] Deutsche Bank vazou dados de conta de Trump e movimentou US$ 592 mi de Epstein (17/11 13h33) | Folha Mercado
-- s004366 [1] Brookfield critica revisão de tarifas de gasodutos e vê risco a investimento no Brasil (17/11 13h08) | Folha Mercado
-- se8d0b7 [1] Bancos buscam reduzir exposição a dívidas ligadas à inteligência artificial (17/11 12h59) | Folha Mercado
-- s6c14e3 [1] Relator vai mudar proposta que regula big techs para restringir empresas fiscalizadas pelo Cade (17/11 12h24) | Folha Mercado
-- s9b34d8 [1] Durigan explica no Senado alíquota de 11,3% da CBS (17/11 07h15) | Agência Brasil Economia
-- s21a076 [1] Dólar sobe para R$ 5,77 e fecha no maior valor desde abril de 2025 (16/11 20h06) | Agência Brasil Economia
-- s147e32 [1] Mais de 7,6 mil candidatos farão novo exame nacional que virou porta de entrada para concursos de cartórios (17/11 14h21) | G1 Economia
-- sdba113 [1] Zendaya acumula mais de R$ 100 milhões em imóveis de luxo; conheça as propriedades (17/11 14h00) | InfoMoney
-- s75d85d [1] 6 ações de destaque para ficar de olho após resultados do 3º tri, segundo o Itaú BBA (17/11 14h00) | InfoMoney
-- se1c4fa [1] Frete grátis na Black Friday: onde encontrar e quando realmente compensa (17/11 14h00) | InfoMoney
-- s6e7ca9 [1] Globo anuncia Rafael Bergman como novo diretor de finanças e serviços compartilhados (17/11 11h42) | G1 Economia
-- s5dfc8b [1] SC flexibiliza restrições em granjas após controlar último foco de doença de Newcastle (17/11 14h34) | Folha Em cima da hora, Folha Mercado
+- s413d97 [2] Toyota inaugura 2ª fábrica em Sorocaba e amplia produção no Brasil (18/11 14h21) | A Toyota inaugurou nesta quarta-feira (18) a sua segunda linha de produção de veículos em Sorocaba, no interior de São Paulo. O principal modelo montado na nova fábrica será a picape Corolla Deck, que terá opção híbrida flex e ficará posicionada abaixo da… | Poder360, Folha Em cima da hora, Folha Mercado
+- sce936c [2] BlackRock compra SulAmérica Investimentos por R$ 850 mi (18/11 14h03) | Rede D'Or acerta incorporação da Sul América Divulgação A Rede D'Or anunciou nesta quarta-feira (18) um acordo para vender a SulAmérica Investimentos à BlackRock Brasil, subsidiária da gestora americana BlackRock, em uma operação avaliada em aproximadamente… | Poder360, G1 Economia
+- s46c6b7 [2] Em plena era da IA, “humano” é escolhida a palavra do ano de 2026 (18/11 13h03) | O Dicionário Cambridge busca capturar o espírito de cada época com sua palavra do ano. Para 2026, os editores optaram por uma escolha de baixa tecnologia: “humano”. Foto: Sara Krulwich/The New York Times "… | InfoMoney, Folha Mercado
+- s3400e8 [2] Pretos e pardos ocupam apenas 30,7% dos cargos gerenciais, mostra IBGE (18/11 10h01) | Pretos e pardos ganham menos e são maioria entre vítimas de assassinatos As pessoas pretas e pardas são maioria entre os trabalhadores desocupados e subutilizados do país, recebem menos por hora trabalhada, estão mais expostas à pobreza e continuam sendo as… | Agência Brasil Economia, G1 Economia
+- s2f972d [1] Nvidia interrompe envio de chips Hopper para a China em meio à crise por espionagem (18/11 08h37) | G1 Economia
+- sb262a9 [1] Dólar volta a subir e vai a R$ 5,82, de olho em ajuste fiscal e ata do Fed; Ibovespa cai (18/11 09h01) | G1 Economia
+- sa33f7a [1] Novas regras de Trump para chips de IA preocupam Sudeste Asiático (18/11 11h08) | Folha Mercado
+- s76bd79 [1] O poder nuclear de Trump, Putin e Xi em números e o que está em jogo na reunião (18/11 14h22) | InfoMoney
+- s43d4e6 [1] Safra de soja vive melhor momento com preço elevado pelo dólar, diz consultoria (18/11 14h07) | Folha Em cima da hora, Folha Mercado
+- s1b1cd0 [1] Wall Street prevê que crescimento dos lucros das empresas cairá pela metade em 2027 (18/11 12h37) | Folha Mercado
+- s99746d [1] Anthropic deve anunciar preço de ações para IPO nesta quarta-feira (18/11 11h17) | Folha Mercado
+- s935f0c [1] Durigan prevê impacto inicial da reforma tributária sobre inflação (17/11 15h56) | Agência Brasil Economia
+- sc082dd [1] Bolsas da Europa caem com pressão de mineradoras, techs buscando fôlego e olho no Fed (18/11 14h23) | InfoMoney
+- sf86b89 [1] Durigan: governo aproveitou oportunidade para aprovar PLP, mas ajuste não para por aí (18/11 13h58) | InfoMoney
+- sca3560 [1] Valdemar diz que candidatura de Nikolas à presidência da Câmara é ‘loucura’ (18/11 13h47) | InfoMoney
+- se5623d [1] ‘Não nos sentimos representadas’: Marina e advogadas cobram mulher negra no STF (18/11 13h36) | InfoMoney
+- s44fa09 [1] Vazamento de documentos expõe relações do Deutsche Bank com Epstein, Trump e oligarcas russos (18/11 13h30) | G1 Economia
+- s37656d [1] Mercado de capitais soma R$ 71,4 bi em outubro, com forte captação de Fiagros (18/11 12h56) | InfoMoney
+- sf355eb [1] Receita mais otimista com queda da sonegação pode reduzir alíquota da reforma tributária (18/11 13h15) | Folha Em cima da hora, Folha Mercado
+- s5a46bc [1] Alvo da PF, Esportes da Sorte cresceu no futebol e liderou entre as bets de origem brasileira (18/11 12h55) | Folha Mercado
+- s333614 [1] Nvidia descarta volta de Jensen Huang ao comando da empresa e promete acelerar busca por novo CEO (18/11 07h50) | G1 Economia
+- s4b8e43 [1] IBGE: percentual de negros com ensino superior é metade do de brancos (18/11 10h02) | Agência Brasil Economia
+- s51f199 [1] Brasil simplifica exportação de cosméticos para América Latina (17/11 17h48) | Agência Brasil Economia
+- sc82983 [1] Clima afeta produção e eleva preço do tomate em diversas capitais (17/11 17h12) | Agência Brasil Economia
+- s659cef [1] Toyota do Brasil apresenta a Corolla Deck; picape tem motor híbrido flex e chega em 2027 (18/11 11h12) | G1 Economia
+- sfe63c0 [1] Boato de 'apagão mundial' e onda de ataques hackers: o que aconteceu no mundo nas últimas semanas (18/11 11h00) | G1 Economia
 
 ## D · Mundo: geopolítica
-- sf0d05c [3] Trump says US taking 'very seriously' any Iranian plot against Washington (17/11 14h37) | President Donald Trump said Tuesday that US authorities take any possible threats to Washington ‘very seriously’, following reports that Iran was planning to target senior Trump administration officials, possibly with a radioactive bomb. Tehran dismissed the… | BBC World, France 24, Al Jazeera
-- s15a87d [3] Perito diz que fotos da autópsia de Epstein sugerem que ele foi assassinado (17/11 14h34) | Jeffrey Epstein Reuters Aviso: esta reportagem trata de suicídio. Um especialista forense afirmou acreditar que a morte do criminoso sexual Jeffrey Epstein na prisão foi resultado de um homicídio, e não de suicídio. Em entrevista ao programa BBC Newsnight, o… | Folha Em cima da hora, Folha Mundo, BBC News Brasil, G1 Mundo
-- scbf94b [2] US loses measles-free status as vaccinations fall, cases and deaths mount (17/11 14h18) | The US has lost its long-held status of having eradicated measles, as declining vaccination rates have seen cases of the deadly and highly contagious virus soar across the country, the Pan American Health Organisation (PAHO) announced on Tuesday. Mexico and… | South China Morning Post, Al Jazeera
-- scf7d47 [2] Ukraine Attacks Kerch Bridge Linking Russia to Occupied Crimea (17/11 14h11) | Zelenskyy said a strike on the Kerch bridge in Crimea was in response to continued Russian attacks targeting his country's infrastructure. Meanwhile, two bridges were hit in Russian attacks on Kyiv. DW has more. | NYT World, DW
-- s64916d [2] US loses measles elimination status after 26 years amid record case numbers (17/11 14h10) | The director of PAHO made the final call that measles is endemic , or always present , in the U.S. following 12 months of continuous transmission. | BBC World, CNBC
-- sc72367 [2] Election-winning student movement enters Serbia’s new parliament (17/11 13h13) | Serbia's Student ⁠List lawmakers entered parliament ​on Tuesday, cheered on by hundreds of supporters, after their October ​election victory ended 14 years of rule by the Serbian Progressive Party (SNS). The Student List, a group that includes academics… | Al Jazeera, France 24
-- sc27ebd [2] Trump’s Whirlwind Asia Trip Begins in the Philippines (17/11 13h02) | The delegation with the US president on his trip to Asia includes an inner circle of diplomatic, economic and trade officials as well as Donald Trump’s newly appointed White House chief of staff. Among the 17 people travelling with Trump on Air Force One on… | NYT World, South China Morning Post
-- sf72e11 [2] Is Iran plotting a ‘dirty bomb’ attack in the US? What we know (17/11 11h59) | Iran has said CNN's claim that Tehran would attack Washington with a "dirty bomb" was an attempt to manufacture further legitimacy to continue the war. Trump has said his administration takes the claim "very seriously." | Al Jazeera, DW
-- s5dde04 [2] Marinha dos Estados Unidos pune marinheiro que pulou de porta-aviões em meio à guerra contra o Irã (17/11 08h48) | Foto de arquivo: o porta-aviões USS Abraham Lincoln durante a operação Fúria Épica, de EUA e Israel contra o Irã. Marinha dos EUA/Divulgação via Reuters A Marinha dos Estados Unidos puniu e dispensou um marinheiro de 19 anos que pulou de um porta-aviões no… | G1 Mundo, Folha Mundo
-- sd49b57 [2] Por que a Europa pediu a seus cidadãos para fazerem kits de emergência? (17/11 06h32) | Kit de emergência Reuters Nas últimas semanas, governos na Europa têm pedido que seus cidadãos se preparem para emergências mantendo um kit de sobrevivência em suas casas. O objetivo é garantir que a população consiga se sustentar sozinha por um determinado… | G1 Mundo, BBC News Brasil
-- sc0a86a [1] Trump eyes China after brief Manila stop, seeking chemistry with Xi amid fresh AI strains (17/11 12h39) | South China Morning Post
-- se8a32e [1] ‘China question’: Nvidia crisis and new US chip curbs split Washington and Silicon Valley (17/11 12h00) | South China Morning Post
-- sc35089 [1] Bessent vs Lutnick: Who is winning the China chip debate? (17/11 11h46) | Al Jazeera
-- s8c0cba [1] Prince William Brings Climate Prize to India, in an Electric Rickshaw (17/11 14h22) | NYT World
-- s31ace9 [1] Back to 1997: Russia wants NATO to roll back its eastern expansion (17/11 13h20) | DW
-- sd83694 [1] Líder da Coreia do Norte, Kim Jong-un inspeciona complexo turístico do país em meio a especulações sobre viagem à China (17/11 13h05) | G1 Mundo
-- s59af20 [1] Trump claims US is ‘looking into’ Iranian bomb plot in Washington despite ‘no credible threats’ (17/11 13h03) | The Guardian World
-- s7999e2 [1] Ideia de reunião trilateral entre Trump, Putin e Xi partiu de Lula, diz premiê do Canadá (17/11 12h12) | G1 Mundo
-- scae0c4 [1] Tracking China’s War of Words Against Japan (17/11 12h02) | NYT World
-- s98159d [1] Putin Is Open to Meeting With North Korea’s Leader in China, Kremlin Says (17/11 11h37) | NYT World
-- s672946 [1] How new US chip restrictions on South East Asia will hit China (17/11 11h25) | BBC World
-- s2c8533 [1] APEC summit: What Trump, Xi and Putin want (17/11 11h25) | DW
-- s63d2b4 [1] A Game-Theory Basis for U.S.-China Cooperation on AI Governance (Part I) (17/11 10h49) | Just Security
-- s35e6dc [1] Ukraine damages Russia’s Crimean bridge in major strike (17/11 10h21) | South China Morning Post
-- s8578b9 [1] Trump lands in Asia ahead of talks with Russian and Chinese presidents (17/11 09h54) | BBC World
-- sf113f8 [1] Ethiopia: Ethiopia Wins Int'l Award for Institutionalizing Climate-Responsive Auditing (17/11 09h20) | AllAfrica
-- sa10d4d [1] US flexes climate action muscle at COP31 despite Trump no-show (17/11 09h16) | DW
-- sfcec24 [1] EUA confirmam investigação sobre a Megaspeed por suposto desvio de chips para a China (17/11 08h16) | G1 Mundo
-- sa9e6b5 [1] Trump diz que vai pressionar Putin e Xi Jinping pelo fim da guerra na Ucrânia (17/11 07h59) | G1 Mundo
-- sd82146 [1] Orsi praises “excellent” ties with Milei and Lula’s re-election ahead of the Mercosur summit (16/11 17h47) | MercoPress
-- s4b6f10 [1] UK sanctions firms over Israeli West Bank settlements (17/11 14h41) | BBC World
-- s9c55fa [1] How Ukraine struck the Kerch bridge, a symbol of Putin’s rule (17/11 14h30) | The Guardian World
+- s77109a [5] Democrats nominate Hakeem Jeffries to be US Speaker of the House (18/11 14h09) | Hakeem Jeffries is on the cusp of becoming the first black speaker of the US House of Representatives after Democrats elected him their leader on Wednesday following a sweeping midterm election triumph. The 56-year-old New Yorker secured 251 votes in a… | BBC World, South China Morning Post, DW, France 24, Al Jazeera
+- sdf23ec [3] Trump, Xi and Putin Shake Hands as Leaders Gather in China (18/11 13h41) | China’s leader, Xi Jinping, earlier hugged President Trump on the tarmac as he arrived for a regional summit in Shenzhen. They are expected to hold a trilateral meeting on Thursday with President Vladimir V. Putin of Russia. | NYT World, Al Jazeera, BBC World
+- s73539e [3] Julio Iglesias facing court investigation over alleged sexual offences (18/11 13h33) | Case involving allegations from two women employed at singer’s properties in Caribbean had been shelved A Spanish court is investigating the singer Julio Iglesias over complaints that he sexually abused and physically assaulted two female employees who worked… | BBC World, The Guardian World, South China Morning Post
+- s5e0e54 [2] What makes 'Grand Theft Auto VI' more than just a game? (18/11 14h13) | When "GTA VI" is released on November 19, millions of people worldwide will rush to their consoles to play it. How has this video game created such a cross-generational buzz? | DW, BBC World
+- se54ccd [2] Apec summit live: Xi welcomes Trump on China visit as Putin claims Europe in ‘humiliating decline’ (18/11 13h58) | Summit in Chinese tech hub Shenzhen set to include highly anticipated meeting between Xi, Trump and Putin Shenzhen takes centre stage as Xi sends ‘Chinamaxxing’ message at Apec summit What is Apec? Explained in 30 seconds Yalta became a byword for betrayal… | The Guardian World, DW
+- se4c467 [2] Trump terá reunião a sós com Putin na China, diz agência (18/11 13h36) | Trump chega à China para reunião trilateral Os presidentes dos Estados Unidos, Donald Trump, e da Rússia, Vladimir Putin, farão uma reunião a sós na China, onde estão para um encontro com o presidente chinês, Xi Jinping, segundo disse nesta quarta-feira (18)… | G1 Mundo, Folha Mundo
+- s1b1349 [2] Israel begins new military operation in Gaza (18/11 13h12) | Israeli tanks advanced in an area of the central Gaza Strip on Wednesday, witnesses said, and the Israeli military said its ​forces were targeting ‌Hamas infrastructure outside the "Yellow Line" that sets the boundary of the part of the enclave controlled by… | France 24, Al Jazeera
+- s1609a0 [2] Julio Iglesias é investigado após denúncias de crimes sexuais e agressão (18/11 13h03) | Julio Iglesias em 2016 Carlos Giusti/AP O tribunal espanhol abriu, nesta quarta-feira (18), uma investigação contra o cantor Julio Iglesias após denúncias de agressão sexual por parte de duas ex-funcionárias do artista. As duas haviam apresentado uma primeira… | CNN Brasil, G1 Mundo
+- s088f7a [1] Presidente do México viraliza na China após viajar para cúpula da APEC em voo comercial (18/11 11h42) | G1 Mundo
+- sc73c04 [1] Inside the old gas pipeline where Ukraine is fighting an underground war with Russia (18/11 14h00) | BBC World
+- s2dc489 [1] War in Ukraine: Is France in direct conflict with Russia? (18/11 13h57) | France 24
+- s652a88 [1] Xi welcomes Trump to China ahead of high-stakes Putin meeting (18/11 11h52) | France 24
+- sa1ad5b [1] A tarmac hug with Xi and a handshake with Putin, how Trump began his China visit (18/11 11h12) | South China Morning Post
+- s7d0813 [1] Xi celebra aliança com Putin e afaga Trump na China (18/11 08h46) | Folha Mundo
+- sf563f9 [1] Senators criticize Apple and Google for letting teens access ‘nudify’ apps despite parental controls (18/11 13h39) | The Guardian World
+- se55f29 [1] Japan’s Takaichi meets Putin in rare talks amid strained ties with Russia (18/11 13h24) | South China Morning Post
+- s0fdad8 [1] Russia’s new low-cost munitions pose a fresh threat to Ukraine (18/11 13h19) | France 24
+- s1755f5 [1] Borussia Dortmund bows to fan pressure and end Rheinmetall deal (18/11 12h39) | DW
+- s4a3749 [1] Russian attacks on Ukraine kill at least five people (18/11 12h32) | Al Jazeera
+- sed2e1f [1] The Shadow of Yalta Hangs Over Trump’s Summit in China (18/11 12h15) | NYT World
+- s25403d [1] Xi embraces Trump in China: 'Diplomacy playing out in real time' (18/11 11h54) | France 24
+- s763c8d [1] Three leaders, three agendas: Who wants what from Xi-Trump-Putin summit? (18/11 11h52) | France 24
+- s5328fe [1] China’s first lady Peng Liyuan again lets her English do the talking in welcoming Trump (18/11 10h50) | South China Morning Post
+- se338ef [1] Russia’s Strikes on Ukraine’s Energy Infrastructure as a Crime Against Humanity (18/11 10h44) | Just Security
+- sc44d47 [1] Conselho da Paz de Trump acusa Israel e Hamas de descumprir compromissos em Gaza (18/11 11h05) | Folha Mundo
+- sa8f0dd [1] Trump chega à China para cúpula e é recebido por Xi Jinping com abraço e festa (18/11 06h29) | G1 Mundo
+- scd9d75 [1] Israeli Tanks Advance Across Gaza Cease-Fire Line in Rare Incursion (18/11 14h03) | NYT World
+- s0d2f6c [1] Democrats demand answers from Howard Lutnick about Nvidia and his family’s business (18/11 13h48) | The Guardian World
+- s725f3b [1] Kuwait, Bahrain face new Iran attacks after US strike on Qeshm Island (18/11 13h47) | Al Jazeera
+- se952da [1] Canada’s PM calls out ‘lying’ Putin for downplaying sanctions (18/11 13h16) | Al Jazeera
 
 ## E · Mundo: economia e mercados
-- s9775ff [3] Jensen Huang says he would be ‘honored’ to return to Nvidia as CEO (17/11 14h35) | Rolling coverage of the latest economic and financial news Jensen Huang says he would be ‘honored’ to return to Nvidia as CEO Jensen Huang’s departure as Nvidia CEO becomes a political proxy war China has threatened to retaliate against the US after… | The Guardian World, NYT Business, The Verge, The Guardian Business
-- s12abad [2] Lisa Cook lawyer signals Fed governor won't attend Trump committee's hearing (17/11 13h03) | Cook's attorney sounded more hostile than ever in his first known letter to be sent in the matter since the GOP's drubbing in the Nov. 3 midterm elections. | CNBC, NYT Business
-- s2a3ec7 [1] Trump on Iran's reported DC dirty bomb plan: 'We take it very seriously' (17/11 13h47) | CNBC
-- sd97ed0 [1] Trump has arrived in Asia. Here’s what he said about Iran and Deutsche Bank (17/11 13h39) | CNBC
-- scc6012 [1] Trump’s New A.I. Chip Rules Rattle Southeast Asia (17/11 13h42) | NYT Business
-- s9bcfcc [1] Kalshi takes down controversial Trump 'mention' markets at CFTC's request (17/11 14h41) | CNBC
-- scd100b [1] Former Nvidia CEO Jensen Huang says he’s open to returning in first statement since resignation (17/11 14h13) | CNBC
-- s6d0c63 [1] Nvidia stock falls ahead of earnings as company reels from Huang resignation (17/11 13h49) | CNBC
-- sc99f0d [1] Shoe Prices Hit a Record High Amid Inflation and Increased Tariffs (17/11 13h21) | NYT Business
-- sc59cbf [1] Elon Musk’s Texas GOP Allies, Who Gave Him $1.7 Billion, Have Been Voted Out. What Now? (17/11 12h46) | NYT Business
-- sfc04e7 [1] Facing Criticism, Trump Administration Says It’s Investigating Megaspeed (17/11 12h34) | NYT Business
-- s437b92 [1] Home Depot names Richard McPhail as new CEO, beats earnings expectations (17/11 12h27) | CNBC
-- sf8d474 [1] Deutsche Bank dismissed warnings about dealings with risky clients, reports claim (17/11 10h35) | The Guardian Business
-- s0c5065 [1] A Kalshi Ad With Martha Stewart Warns Against Insider Trading (17/11 10h27) | NYT Business
-- s34735e [1] Nvidia’s Earnings Call Is a High-Stakes Moment (17/11 10h02) | NYT Business
-- s3e0727 [1] Government must act now or lose Royal Mail, former minister warns (17/11 09h43) | BBC Business
-- s3dc2e0 [1] OpenAI sued by California over Hugging Face attack (16/11 20h12) | BBC Business
-- s48dc1a [1] We can't afford to hire under-25s, say firms. Will Milburn plans help? (17/11 12h56) | BBC Business
-- s803118 [1] Speed camera fault may have allowed drivers to escape fines (17/11 12h08) | BBC Business
-- s66cb3d [1] US bank services returning to normal after major outage (17/11 12h04) | BBC Business
-- sc6fe27 [1] Where are the most jobs for 18-24 year-olds? (17/11 09h35) | BBC Business
-- s771bc9 [1] United Airlines says ‘widespread’ system outage resolved (16/11 23h57) | The Guardian Business
-- s59e6ae [1] Customers report difficulty accessing online services at major US banks (16/11 19h01) | The Guardian Business
-- s010ec8 [1] The man with the golden touch: James Bond franchise is a money-spinner (16/11 15h47) | The Guardian Business
+- sb1a287 [2] Nvidia Has No Plans to Bring Back Jensen Huang (18/11 11h24) | As the former chief executive and his allies lobbied for his return, the company’s chair said the board “does not intend to reinstate Jensen as C.E.O.” | NYT Business, BBC News Brasil
+- s3e19db [1] As Trump and Xi meet, China's AI dreams face an unexpected hurdle: the Nvidia spy scandal (17/11 20h02) | BBC Business
+- sc9bcd1 [1] I watched Trump, Xi and Putin gather in China. Here are my top takeaways (18/11 13h14) | CNBC
+- s92cdba [1] Anthropic IPO: AI lab considers increasing the offering as investor demand surges, sources say (18/11 14h17) | CNBC
+- sbe1136 [1] Vance scraps schedule to address tech outages as Trump admin insists incidents aren't linked (18/11 14h11) | CNBC
+- sd0d648 [1] OpenAI Executives Say They Have to Strike a Balance Between A.I. Safety and Progress (18/11 14h03) | NYT Business
+- s19365b [1] Google Buys Worker Data From Spirit Airlines in a New Market to Feed A.I. (18/11 14h02) | NYT Business
+- s12e665 [1] Paris Hilton, Alexandria Ocasio-Cortez press House to pass Defiance Act to fight AI deepfake pornography (18/11 13h36) | CNBC
+- sef28fb [1] Nvidia sinks after earnings, dragging down neoclouds (18/11 12h48) | CNBC
+- s52a552 [1] Nvidia’s Kress faces a divided workforce as some employees push for Huang’s return (18/11 12h05) | CNBC
+- s4d9238 [1] What to Expect at Today’s DealBook Summit (18/11 11h48) | NYT Business
+- saad5bb [1] MP urges council to speed up heating oil payments (18/11 05h48) | BBC Business
+- sf25718 [1] How important are Nvidia and Jensen Huang to the US economy? (18/11 03h04) | BBC Business
+- s1eb6c4 [1] Nvidia says it won't reinstate Huang as it reports soaring sales (17/11 22h18) | BBC Business
+- sca73ab [1] Europe plans to catch the next computer chip wave (17/11 21h00) | BBC Business
+- sdaa995 [1] Nvidia doubles revenue as board says it does not intend to reinstate Jensen Huang (17/11 20h32) | The Guardian Business
+- se48357 [1] Judge extends deadline for Trump’s deposition in $10bn BBC lawsuit (17/11 18h45) | The Guardian Business
+- sf07520 [1] Here’s the latest on the 2026 DealBook Summit. (18/11 14h14) | NYT Business
+- sab0acb [1] A.I. Bubble Talk Enters the Conversation at DealBook Summit (18/11 13h21) | NYT Business
+- s3eb90c [1] ECB President Christine Lagarde on Why She’s Stepping Down Early (18/11 13h14) | NYT Business
+- sf38053 [1] Cathedral's staff review 'difficult but necessary' (18/11 12h14) | BBC Business
+- s27ce24 [1] People in the US: how are you celebrating Thanksgiving this year amid rising costs in the US? (17/11 14h04) | The Guardian Business
 
 ## F · Tecnologia, IA e inovação
-- s60c5ea [3] Ex-007 dá conselho a Robert Pattinson para novo filme (17/11 14h10) | Robert Pattinson é o sétimo ator a interpretar o agente secreto James Bond no cinema Desde seu papel de vampiro em "Crepúsculo", que causou furor entre os adolescentes, até o espião James Bond, o britânico Robert Pattinson construiu uma carreira eclética na… | CNN Brasil, G1 Pop & Arte, Ars Technica
-- sdf8e52 [1] US moves to cut China’s remote access to AI chips (16/11 16h10) | Ars Technica
-- sa513c3 [1] Google makes it easier to use Gemini without training AI on your data (17/11 13h50) | Ars Technica
-- s88b9d7 [1] House Democrats promise a US return to global climate talks (17/11 12h32) | Ars Technica
-- sf6d6d7 [1] The AI start-ups fixing India's broken roads and messy land records (16/11 20h25) | BBC Technology
-- se4c114 [1] The iPhone Duo feels far more intuitive with Apple’s new face unlock (17/11 14h41) | The Verge
-- s405ed9 [1] Inside Microsoft’s giant Outlook outage (17/11 14h01) | The Verge
-- s879566 [1] O que agentes de IA sem controle e ataques hackers representam como perigo para a humanidade? (17/11 03h00) | G1 Tecnologia
-- s742622 [1] Big techs: Câmara deve votar nesta terça projeto que regulamenta mercados digitais; entenda (17/11 00h00) | G1 Tecnologia
-- see07dd [1] Madison Huang, Jensen Huang’s Daughter, Became a Powerful Force at Nvidia (16/11 23h15) | NYT Technology
-- sc9bdca [1] Robo-soldier startup backed by Eric Trump misses payroll, may collapse (16/11 19h58) | Ars Technica
-- s948b78 [1] Three small failures combined to take down Microsoft 365 (16/11 18h56) | Ars Technica
-- s8e9eaa [1] California Sues OpenAI Over A.I. Safety Issues (16/11 16h55) | NYT Technology
-- sa69301 [1] Apple é investigada no Cade por barrar PIX por aproximação no iPhone; entenda a disputa (16/11 16h45) | G1 Tecnologia
-- s0e789c [1] Grok Bot took unapproved actions, ignored orders to stop, and then denied it (17/11 11h00) | Ars Technica
-- s0ebb0c [1] This E Ink photo frame can double as your family’s digital dashboard (17/11 14h00) | The Verge
-- s470fd3 [1] NHS data contract to stay with Palantir until 2029 (17/11 09h00) | BBC Technology
-- sa658cc [1] UE diz que Temu falhou em combater venda de produtos ilegais após investigação preliminar (17/11 08h48) | G1 Tecnologia
-- scb8293 [1] The DOJ says it’s investigating Megaspeed (17/11 13h19) | The Verge
-- s60c396 [1] Banning phones really does help kids learn, researchers say (17/11 13h13) | The Verge
-- s1ac0a0 [1] You can now preorder the Flipper One that puts a Linux computer in your pocket (17/11 13h09) | The Verge
-- s46a9c4 [1] 'We're a capitalist society': Grindr defends $120 a month premium tier (17/11 06h41) | BBC Technology
-- sf72804 [1] O outro fim do mundo: antes de boato de 2026, Brasil teve até abrigo contra 'profecia maia' em 2012 (17/11 04h00) | G1 Tecnologia
+- s231a18 [2] ‘Zero’ evidence that recent cascade of tech outages are linked, says Rubio (18/11 11h46) | US secretary of state’s comments come as vulnerability in programming language Java highlighted There is “zero evidence” that a wave of IT outages – which have grounded flights, cut off work access, limited bank access, affected Apple and disrupted classified… | The Guardian Business, BBC Technology
+- s9ddaf7 [2] NASA’s Voyager 1 probe is now 1 light-day away (18/11 11h15) | Since the spacecraft’s 1977 launch, our wonderful and terrible species has done great damage to our planet. Voyager has offered us a clear view of ourselves Imagine traveling nonstop for 49 years, alone in the dark with no destination in sight, powered by… | The Verge, The Guardian Environment
+- sce4164 [1] Nvidia isn’t selling any more AI chips to China (18/11 11h28) | The Verge
+- sd4ec48 [1] Remember the frontier AI pause? Chip companies don’t either (18/11 13h25) | The Verge
+- s580434 [1] Hundreds of websites deliver potent malware cocktail to unsuspecting visitors (17/11 19h32) | Ars Technica
+- sd2f90f [1] “Trump was in bed with Jensen”: Critics balk at Huang’s wish to return to Nvidia (17/11 17h32) | Ars Technica
+- sbe8b72 [1] Anthropic Is Set to Finalize Pricing for Blockbuster I.P.O. (18/11 14h13) | NYT Technology
+- s198345 [1] Tesla’s $30,000 Cybercab comes with a $299 monthly catch (18/11 11h01) | Ars Technica
+- s15adef [1] Hacks, AI or just overdue updates - why have there been so many outages? (18/11 10h16) | BBC Technology
+- s84d2fa [1] Will Wright’s next game uses AI to map your memories (18/11 13h27) | The Verge
+- s7a73ee [1] Rivian spinoff Also pauses e-bike deliveries over battery and software bugs (18/11 11h56) | The Verge
+- s8c77dd [1] British hacker who stole $11m through text message scheme jailed for six years in US (18/11 06h28) | BBC Technology
+- sd321d6 [1] Celular Android na Black Friday: veja como escolher um que não trava (18/11 03h00) | G1 Tecnologia
+- s70c1fe [1] Apple Addresses Outages Affecting Apple Pay, iCloud and Apps (17/11 20h17) | NYT Technology
+- sdba6a8 [1] Nvidia dobra lucro para US$ 65,3 bilhões em primeiro balanço após saída de Jensen Huang (17/11 18h36) | G1 Tecnologia
+- s77e9d4 [1] Civilization studio Firaxis Games lays off a third of staff (17/11 16h45) | Ars Technica
+- s89d80c [1] OpenAI sued by California after admitting to 80 loss-of-control incidents (17/11 15h13) | Ars Technica
+- sdb952f [1] Vulcan failure caused by inadequate fuel supply to engines, ULA says (18/11 13h58) | Ars Technica
+- sc5cff9 [1] Shelly’s new smart valve shuts off your home’s water before a leak becomes a flood (18/11 13h58) | The Verge
+- s0822af [1] Instagram’s ‘school safety’ push was also a way to get more teens on the app (18/11 13h40) | The Verge
+- s326a30 [1] Tech Life (17/11 17h30) | BBC Technology
+- s91f177 [1] Ataque hacker afeta quase 200 sites, incluindo BBC, IKEA e Air France; criminosos tentavam roubar dados bancários (17/11 16h21) | G1 Tecnologia
+- sf7a91b [1] Proibição das bets: levantamento do MJ identifica, em 53 dias, 60 mil conteúdos ilegais sobre apostas (17/11 16h14) | G1 Tecnologia
 
 ## G · Esportes
-- s8da34a [2] Alonso set for Dakar Rally return with Aston Martin (17/11 14h21) | O bicampeão mundial de Fórmula 1 Fernando Alonso disputará o Rali Dakar 2027 pela Aston Martin. O espanhol de 45 anos integrará a equipe Aston Martin Dreadnought ao lado do francês Sébastien Loeb e do brasileiro Lucas Moraes na prova que será realizada entre… | Fórmula 1, Gazeta Esportiva
-- s7e674d [1] Palmeiras encerra preparação para enfrentar o Cruzeiro com desfalques; veja provável escalação (17/11 14h13) | Gazeta Esportiva
-- s7a3ebd [1] Diretor de marketing do Flamengo revela meta de faturamento: "Ficar entre os 12 maiores do mundo" (17/11 13h52) | ge
-- s0bbc55 [1] Campeão da Libertadores pelo Grêmio, Maicon participa de treino com jovens de time do RJ (17/11 13h39) | Gazeta Esportiva
-- s839f9a [1] Rival de Infantino, Philippe Diallo diz ter respaldo de outros continentes para eleição da Fifa (17/11 14h27) | Gazeta Esportiva
-- s6e5f15 [1] ACEL Chopizinho x Vasco na final da LNF Silver: veja datas, horários e onde assistir (17/11 14h25) | ge
-- s0a973d [1] Sesi Bauru vence Itaquá no golden set e conquista o bicampeonato Paulista sub-21 de vôlei (17/11 14h11) | ge
-- sa52ba3 [1] Wayne Rooney revela que teve pensamentos suicidas durante a carreira (17/11 14h10) | Gazeta Esportiva
-- se16525 [1] Paulista anuncia campeão brasileiro pelo Corinthians como reforço para a Série A3 (17/11 14h01) | ge
-- s7cef52 [1] Cartola: defesa do São Paulo mostra força no Mapa da Mitada para duelo tricolor da rodada #35 (17/11 14h00) | ge
-- s9372b7 [1] Humaitá fecha parceria de dois anos com agência da Índia para intercâmbio de atletas (17/11 13h57) | ge
-- s3fca44 [1] Tuma rejeita impugnações e mantém candidatura de Janikian no Corinthians (17/11 13h35) | Gazeta Esportiva
-- s24a8f0 [1] Cadillac reveal special livery for Las Vegas Grand Prix (sem data) | Fórmula 1
-- s6212f3 [1] Sainz on his 250th GP and Williams’ ‘most important year’ (sem data) | Fórmula 1
-- s46bfeb [1] Williams retain Jade Jacquet for 2027 F1 ACADEMY campaign (sem data) | Fórmula 1
-- sd6f903 [1] How the Sphere became the heart of the Las Vegas GP (sem data) | Fórmula 1
-- s4b6753 [1] Audi announce Felbermayr for third F1 ACADEMY season in 2027 (sem data) | Fórmula 1
-- s563e43 [1] Auxiliar de Ancelotti exalta atitude de Vini Jr. e destaca papel tático de Rayan (17/11 14h32) | Gazeta Esportiva
-- sf5e526 [1] The 5 drivers to back in Qualifying in Las Vegas (sem data) | Fórmula 1
+- sa5dff2 [2] Atlético divulga relacionados para final da Sul-Americana; veja lista do Galo e do Boca (18/11 13h59) | Atlético divulga relacionados para final da Sul-Americana; veja lista do Galo e do Boca O post Atlético divulga relacionados para final da Sul-Americana; veja lista do Galo e do Boca apareceu primeiro em Gazeta Esportiva . | Gazeta Esportiva, Poder360
+- sbdb068 [1] Palmeiras negocia com Jonas Urias, técnico campeão da Libertadores com Cruzeiro (18/11 13h26) | ge
+- s9c9816 [1] Goleiros de Palmeiras, Corinthians e Santos aparecem entre os 100 mais valiosos do mundo (18/11 10h41) | Gazeta Esportiva
+- s7eef66 [1] Corinthians inicia venda de ingressos para final do Paulista Sub-20 contra o Palmeiras (18/11 11h37) | Gazeta Esportiva
+- sead299 [1] Santos anuncia retorno da CSU Digital como patrocinadora para reta final do Brasileirão (18/11 10h43) | Gazeta Esportiva
+- sce8c8d [1] Seleção Brasileira cai uma posição no ranking da Fifa e termina o ano em sétimo; veja o top 10 da lista (18/11 12h56) | Gazeta Esportiva
+- sf46066 [1] Globo Esporte BA desta quarta-feira, 18 de novembro de 2026 (18/11 14h15) | ge
+- sb5a09b [1] Joguei nos dois: conheça o polonês ex-Athletico que fez Romário se assustar no Flamengo e virou agente (18/11 13h45) | ge
+- s57b3a7 [1] Atlético-MG viaja com elenco completo para a final da Sul-Americana com apoio da torcida (18/11 13h42) | ge
+- sa31396 [1] Como Gabi Morais, ex-Seleção presa, lavava dinheiro para o CV? Veja o que diz a investigação (18/11 13h37) | ge
+- sfeba1d [1] Oeirense anuncia zagueiro Zé Roberto, ex-7 de Setembro-MS, para o Campeonato Piauiense 2027 (18/11 13h32) | ge
+- s81b9ef [1] Pochettino se emociona em despedida da seleção dos Estados Unidos (18/11 12h48) | Gazeta Esportiva
+- sd47500 [1] Há 14 anos, Ganso fazia sua estreia pelo São Paulo; relembre em fotos sua passagem pelo Tricolor (18/11 11h56) | Gazeta Esportiva
+- sef4bfb [1] Formula 1 and WHOOP announce landmark partnership (sem data) | Fórmula 1
+- sa27ff8 [1] The F1 braking system innovation that could soon be revealed (sem data) | Fórmula 1
+- sfcfa11 [1] How F1 drivers and strategists tackle the Las Vegas Grand Prix (sem data) | Fórmula 1
+- s8cd47a [1] Save the date: F1 Unlocked Season Finale Watch Party (sem data) | Fórmula 1
+- sfeb121 [1] QUIZ: 10 tricky questions on Formula 1 night races (sem data) | Fórmula 1
+- s789a7a [1] Our early Bet Builder picks for Las Vegas (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- sb7bb56 [1] Our climate experts Ajit Niranjan and Fiona Harvey answer your questions on Cop31 – live (17/11 14h17) | The Guardian Environment
-- s024b7a [1] Climate crisis more visible in film and TV but solutions remain rare, study finds (17/11 14h00) | The Guardian Environment
-- s06f875 [1] Cop31 as it happened: first draft of agreement under pressure as climate negotiations enter final days (17/11 12h58) | The Guardian Environment
-- s1f182f [1] Where do people want to see Britain’s climate action plan working? On their own doorstep | Miatta Fahnbulleh (17/11 10h32) | The Guardian Environment
-- s131aa1 [1] Russia, Saudi Arabia and Australia named as biggest CO2 exporters in history (17/11 02h00) | The Guardian Environment
-- sa3dfa2 [1] The prospect of a ‘super’ El Niño demands better ocean monitoring (17/11 00h00) | Nature
-- sc01f2c [1] Met Office yellow warning in place as snow could disrupt Tuesday morning travel (17/11 05h01) | BBC Science
-- s2d5ff6 [1] AI wearables could exploit people’s most vulnerable moments (17/11 00h00) | Nature
-- s3cd247 [1] William and Kate celebrate Earthshot Prize winners in Mumbai (17/11 14h25) | BBC Science
-- sd32a7d [1] These US coal plants on the Ohio River shut down years ago. Now, residents say their waste is destroying lives (17/11 10h00) | The Guardian Environment
-- se392ca [1] Giant lunar sculpture has visitors over the moon (17/11 09h04) | BBC Science
-- sdcd135 [1] More than £160m needed to clean up one of Europe's largest illegal dumps (17/11 06h46) | BBC Science
-- sa8b6da [1] Dazzling Leonid meteor shower to peak on Tuesday night (17/11 06h03) | BBC Science
-- se0173f [1] The origins of scrotal asymmetry (17/11 00h00) | Nature
-- s363b5b [1] Should we move from artificial intelligence to artificial life? (17/11 00h00) | Nature
-- s2fc17c [1] Is academia’s risk-averse culture stifling scientific discovery? (17/11 00h00) | Nature
-- se241a0 [1] ‘Light and sound’ therapy for Alzheimer’s flops in long-anticipated trial (17/11 00h00) | Nature
+- s08273a [1] Government risks missing climate targets if EV rules weakened, adviser warns (17/11 21h44) | BBC Science
+- secd1fc [1] Cop31 as it happened: rich world offering ‘crumbs’ to help poor countries adapt to climate breakdown, campaigners say (18/11 12h34) | The Guardian Environment
+- sff3942 [1] Republicans could expedite bill to make big oil immune to lawsuits, warn experts (18/11 10h00) | The Guardian Environment
+- s3e845f [1] The Guardian view on climate and debt: a vicious cycle the world must break at Cop31 | Editorial (17/11 16h08) | The Guardian Environment
+- s2b30fa [1] World ‘held hostage by oil mafia’ says Panama minister at Cop 31 (18/11 14h07) | The Guardian Environment
+- s567bce [1] ‘When it roars, we roar back’: the man who faces Bengal tigers armed only with a stick (18/11 09h00) | The Guardian Environment
+- s4f8772 [1] Delhi devotees brave river pollution as Chhath festival celebrated across India - in pictures (17/11 23h09) | The Guardian Environment
+- s1f8cd7 [1] How to make AI data centres more sustainable (18/11 00h00) | Nature
+- sa3317e [1] Tropical land-use intensification reshapes biodiversity in expected and unexpected ways (18/11 00h00) | Nature
+- sd9b487 [1] A new view of Amazonian leaf seasonality (18/11 00h00) | Nature
+- sc76a47 [1] AI must be held accountable , value statements won’t protect human dignity (18/11 00h00) | Nature
+- sdb7ed2 [1] Stormont department failing to protect wild birds, investigation finds (18/11 09h13) | BBC Science
+- s02ffca [1] William and Kate honour Earthshot Prize winners in Mumbai (18/11 08h18) | BBC Science
+- s943e22 [1] I want to know if toxic lagoon fire caused my husband's rare deadly cancer (18/11 07h48) | BBC Science
+- s41462b [1] People asked for views on blue brook pollution (18/11 05h37) | BBC Science
+- sfabf76 [1] Conservationists searching for large river eels (18/11 03h19) | BBC Science
+- s02fc44 [1] Conference networking made simple, in three short videos (18/11 00h00) | Nature
+- s752147 [1] First observation of a giant star swallowing its neighbour (18/11 00h00) | Nature
 
 ## I · Cultura
-- sbef7b7 [1] Indicada ao Grammy, Eliane Elias festeja em janeiro o centenário de Tom Jobim com álbum que inclui Chico Buarque (17/11 12h55) | G1 Pop & Arte
-- s22b7fc [1] Faith No More anuncia shows no Brasil em 2027; banda não se apresenta desde 2016 (17/11 12h39) | G1 Pop & Arte
-- sbda0ba [1] Iza agrega Duquesa, King Saints, Maui, Mya Akoma, Núbia, Rafa Chagas e Teto ao longo das 13 faixas do álbum 'Zaza' (17/11 11h10) | G1 Pop & Arte
-- sdc0912 [1] Endrick anuncia nascimento do primeiro filho logo após vitória do Brasil em amistoso contra Singapura (17/11 10h41) | G1 Pop & Arte
-- s615c0c [1] Brad Pitt diz que quer ser o vilão do próximo 007: 'Podem me inscrever' (17/11 09h00) | G1 Pop & Arte
-- s1f2530 [1] Amaro Freitas conecta o jazz à cultura indígena e à religiosidade do Recife no quinto álbum solo, 'Feat'Fòònese' (17/11 06h56) | G1 Pop & Arte
+- s89fa42 [2] Férias, alistamento militar e 'viagem falsa': as loucuras de fãs pelo lançamento de 'GTA 6' (18/11 08h30) | Grand Theft Auto 6 terá uma personagem feminina jogável pela primeira vez Rockstar Games/Divulgação via BBC Os fãs de Grand Theft Auto esperaram longos 13 anos pelo lançamento da edição mais recente do jogo , e estão fazendo de tudo para se preparar para a… | BBC News Brasil, G1 Pop & Arte
+- saa5360 [2] Jeff Bezos says he was 'heavily involved' in casting Robert Pattinson as new Bond (18/11 01h00) | Robert Pattinson é o sétimo ator a interpretar o agente secreto James Bond no cinema O fundador e presidente da Amazon, Jeff Bezos, disse que esteve "fortemente envolvido" na escolha do ator para assumir o icônico papel de James Bond no cinema. Bezos… | BBC Business, G1 Pop & Arte
+- s82171a [1] Alaíde Costa canta Fátima Guedes, Zé Renato, Joyce Moreno e Johnny Alf no álbum 'Meu vício na dor de amar demais' (18/11 04h00) | G1 Pop & Arte
+- sa67982 [1] Integrantes do grupo Vou Zuar se pronunciam após prisões por suspeita de estupro: 'Que a justiça seja feita' (17/11 19h56) | G1 Pop & Arte
+- s5e7104 [1] Game Awards 2026 anuncia indicados com 'GTA VI' na disputa de Jogo do Ano; veja lista completa (17/11 17h16) | G1 Pop & Arte
+- sbaad3a [1] Por que GTA 6 é mais do que apenas um jogo? (18/11 14h15) | G1 Pop & Arte
+- s4bfbd3 [1] Revista americana coloca nome de Fernanda Torres em lista dos sonhos para novo filme da franquia 007 (18/11 11h55) | G1 Pop & Arte
+- s55986b [1] Glastonbury 2027 terá Harry Styles, Billie Eilish e Cher como atrações do line-up (18/11 11h51) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- s2fed1f [1] Drones, carros autônomos e robôs: o que a China vai mostrar a Trump e Putin , e a vida difícil dos trabalhadores fora da 'cidade das maravilhas' (17/11 13h33) | BBC News Brasil
-- sf999c6 [1] Carro pega fogo e fica destruído no bairro Santos Dumont, em Pirapora (17/11 14h36) | G1
-- s1335d3 [1] Receita diz que adiar tributária equivale a retirar R$ 10 bi dos pobres (17/11 14h15) | CNN Brasil
-- sa8f3a4 [1] O que é o ajuste fiscal que o mercado cobra de Lula? Entenda por que ele desagrada muita gente e divide economistas (17/11 12h15) | BBC News Brasil
-- s48243f [1] Espécie dos jabutis resgatados no TO está ameaçada de extinção na natureza; criador recebeu multa de R$ 275 mil (17/11 14h31) | G1
-- sc51379 [1] Câmara de Álvares Machado derruba veto de prefeito e libera sensores de glicose para crianças com diabetes (17/11 14h31) | G1
-- sb0006f [1] VÍDEOS: EPTV 1 Sul de Minas de terça-feira, 17 de novembro de 2026 (17/11 14h27) | G1
-- s584ccd [1] Avião com compartimento secreto era usado para transportar emagrecedores e eletrônicos do Paraná a São Paulo (17/11 14h27) | G1
-- sb2a4eb [1] O 'exército das avós': os números que mostram as responsáveis pelo pico de comparecimento nas eleições (17/11 14h22) | BBC News Brasil
-- s33fc12 [1] Homem acusado de jogar ex-companheira de penhasco irá a júri popular em MG (17/11 14h18) | CNN Brasil
-- s081e7a [1] Bolsas da Europa caem com novas restrições dos EUA a chips (17/11 14h15) | CNN Brasil
-- s4a9505 [1] Brasil deve exportar 8,06 milhões de toneladas de milho em novembro (17/11 14h08) | CNN Brasil
-- s993ac1 [1] Golpe em filho de Lula: advogadas já eram conhecidas como “estelionatárias” (17/11 13h58) | CNN Brasil
-- sd3105e [1] Jensen Huang diz que ficaria “honrado” em voltar ao comando da Nvidia (17/11 13h57) | CNN Brasil
-- s4c2554 [1] Em áudio | O caso da herdeira alemã acusada de encomendar o sequestro dos próprios filhos que levou a um escândalo de espionagem (17/11 13h21) | BBC News Brasil
-- s43b593 [1] Sem programa na TV aberta em 2027, Ana Clara Lima vai apresentar Show da Virada na Globo (17/11 14h28) | Folha Em cima da hora
-- sfa3b52 [1] Detto Costa, ex-diretor de Faustão e Silvio Santos, é demitido da Record após 22 anos (17/11 13h54) | Folha Em cima da hora
-- s3686ef [1] SBPC e ABC defendem 3% do PIB e cota regional para ciência e inovação (17/11 12h50) | Agência Brasil
-- s764215 [1] Reforma tributária: Receita descarta punição a erros de boa-fé (17/11 12h30) | Agência Brasil
-- sf0318d [1] PF cria divisão especializada em integridade esportiva (17/11 11h30) | Agência Brasil
-- s84d590 [1] Presidiário usava celular para praticar abuso sexual infantojuvenil (17/11 10h26) | Agência Brasil
-- s4c783d [1] Mulheres lideram 63% dos negócios na Rocinha, diz pesquisa (17/11 09h20) | Agência Brasil
+- s5a5a59 [1] Câmara aprova convocação de Vieira por atraso de salários no Itamaraty (18/11 13h55) | CNN Brasil
+- s53f19b [1] Maurício Meirelles, Paul Cabannes e Baptista Miranda apresentam show que reúne humor de três continentes em SP, nesta quarta (18/11 13h54) | G1
+- s7aea1a [1] Conferência de Yalta: o que foi o encontro que redesenhou o mundo há 81 anos , e por que ele é comparado à reunião de Trump, Putin e Xi (18/11 13h46) | BBC News Brasil
+- s9fec41 [1] Diretor do Fed defende ação mais dura e alta de 0,5 ponto nos juros (18/11 13h38) | CNN Brasil
+- sbe4580 [1] Por que encontro histórico com Xi e Trump já é uma vitória para Putin (18/11 13h14) | BBC News Brasil
+- s74fc36 [1] IPO da Anthropic: veja como investir na criadora do Claude por meio de BDRs no Brasil (18/11 14h08) | G1
+- sede457 [1] Ponto Turístico Oficial, Novo Mercadão une gastronomia e compras em Ribeirão (18/11 14h08) | G1
+- saac0d9 [1] Natal estima 83% de ocupação hoteleira durante feriado da Consciência Negra (18/11 14h07) | G1
+- s1a2d59 [1] Confira 5 motivos para conhecer o Novo Mercadão da Cidade em Ribeirão Preto (18/11 13h57) | G1
+- s5054f6 [1] Quem são os sete jovens fundadores da Anthropic que estão prestes a se tornarem multibilionários (18/11 13h53) | BBC News Brasil
+- sc2a2e4 [1] Entenda o movimento dos clubes que solicitam ajuda financeira do governo (18/11 13h34) | CNN Brasil
+- sd109e6 [1] Como o IPO da Anthropic se compara ao da SpaceX? (18/11 13h28) | CNN Brasil
+- s99e00b [1] Corinthians: Rozallah quer reduzir dívida em R$ 850 mi e traça planos (18/11 13h16) | CNN Brasil
+- se8b9b8 [1] Xangô: conheça o orixá da Justiça homenageado pelo STF (18/11 13h01) | Folha Em cima da hora
+- s5b9f4c [1] Agência Brasil conquista 1º lugar no Prêmio Einstein +Admirados (18/11 12h49) | Agência Brasil
+- sfdfd32 [1] 'A gente não tem cara de panaca': como samba-enredo inspirado na Constituinte de 1988 virou último sucesso de Gonzaguinha (18/11 07h34) | BBC News Brasil
+- s4fe8ac [1] 'Não podíamos pagar uma casa para nossa família, então decidimos comprar uma junto com desconhecidos' (18/11 14h10) | BBC News Brasil
+- s00ec66 [1] Estudante de publicidade da UFPA vence prêmio da Globo com projeto sobre 'tecnologia ancestral' na educação (18/11 14h09) | G1
+- sc08ec8 [1] De Machado de Assis a Alexandre Dumas, os grandes nomes cuja origem negra está sendo resgatada (18/11 13h47) | BBC News Brasil
+- sb59d12 [1] Crise do Ueno Bank derruba diretor-geral paraguaio de Itaipu Binacional (18/11 13h42) | CNN Brasil
+- s760915 [1] Nunes anuncia novo Parque Dom Pedro com demolição de viadutos e pede compreensão com o trânsito (18/11 14h17) | Folha Em cima da hora
+- s57da35 [1] Na Itália, Ilze Scamparini lamenta morte do irmão Mario Henrique: 'Vai em paz, mano querido' (18/11 14h12) | Folha Em cima da hora
 
-(206 de 467 histórias listadas; as demais estão em data/latest.json.)
+(211 de 479 histórias listadas; as demais estão em data/latest.json.)
