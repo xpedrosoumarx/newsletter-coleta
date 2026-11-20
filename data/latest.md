@@ -1,5 +1,5 @@
-# Coleta 19/11/2026 14h29 (BRT) · data 2026-11-19
-Janela: últimas 30h · feeds 49/50 · 556 itens · 497 histórias.
+# Coleta 20/11/2026 14h04 (BRT) · data 2026-11-20
+Janela: últimas 30h · feeds 49/50 · 545 itens · 488 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
@@ -7,240 +7,236 @@ Feeds com falha hoje: Massa Cinzenta
 
 ## Mercado (último valor disponível no momento da coleta)
 - Dólar PTAX (venda): 5,8889 em 19/11/2026, +1,35% vs 18/11/2026 (Banco Central (SGS))
-- Selic meta (% a.a.): indisponível (Banco Central (SGS))
-- Ibovespa: 165.926,36 em 19/11/2026, -0,96% vs 18/11/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.267,47 em 19/11/2026, -0,77% vs 18/11/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 24.309,78 em 19/11/2026, -0,49% vs 18/11/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 89,78 em 19/11/2026, -2,36% vs 18/11/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 3.686,60 em 19/11/2026, -1,48% vs 18/11/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,9005 em 18/11/2026, +2,14% vs 17/11/2026 (Yahoo Finance (não oficial))
+- Selic meta (% a.a.): 13,75 em 20/11/2026 (Banco Central (SGS))
+- Ibovespa: 166.376,00 em 19/11/2026, -0,69% vs 18/11/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.027,17 em 20/11/2026, -2,07% vs 19/11/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 23.039,36 em 20/11/2026, -3,52% vs 19/11/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 88,80 em 20/11/2026, -3,46% vs 19/11/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 3.540,70 em 20/11/2026, -3,93% vs 19/11/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,9488 em 19/11/2026, +1,14% vs 18/11/2026 (Yahoo Finance (não oficial))
 
 ## K · Brasil: construção civil e mercado imobiliário
-- s5b300d [1] Missão empresarial à China: CBIC busca parcerias para ampliar industrialização e produtividade na construção civil (18/11 15h04) | CBIC
-- s7ca806 [1] Senado debate alíquota da CBS para 2027 e medidas de adaptação do setor imobiliário à Reforma Tributária (18/11 15h53) | CBIC
-- s3a1588 [1] CBIC e Ministério das Cidades debatem desafios e soluções para requalificação urbana em workshop (19/11 14h11) | CBIC
-- s18b51b [1] Tarcísio decide manter secretário da Habitação no seu segundo mandato (19/11 08h06) | Folha Poder
-- s66c404 [1] Ministro defende SecexConsenso na resolução de problemas históricos (19/11 14h00) | Agência Infra
-- s2f47a2 [1] SindusCon-SP participa de encontro com parlamentares em Rio Preto (19/11 13h55) | Sinduscon-SP
-- s9000de [1] Senado aprova PL que mantém gestão de postes com distribuidoras (19/11 11h29) | Agência Infra
-- sa9cf5b [1] Comissão da Câmara quer explicação sobre retenção de Cfem (18/11 19h45) | Agência Infra
-- s4f612b [1] TCU diz que uso total de receitas por agências pode engessar orçamento (18/11 19h09) | Agência Infra
-- s517b5d [1] Petrobras conquista selo máximo de transparência com índice de 98,68% (18/11 18h28) | Agência Infra
-- s3bebc8 [1] COMAT reúne governo e setor produtivo para avançar na industrialização da construção (18/11 18h18) | CBIC
-- s47e464 [1] Lançamentos desaceleram em setembro em São Paulo (18/11 17h17) | Sinduscon-SP
-- s587b3c [1] CBIC destaca desafios da eficiência energética em edificações durante o COBEE 2026 (18/11 15h51) | CBIC
-- sdd82ce [1] Trabalhadores da construção buscam urologista após os 50 (18/11 15h06) | Sinduscon-SP
-- s536f02 [1] Guia Prático de Gestão Compartilhada 3ª Edição Revisado e ampliado (19/11 14h10) | CBIC
-- s536820 [1] ANP considera realizar os leilões do Gas Release em parceria com a PPSA (19/11 12h56) | Agência Infra
-- sf50718 [1] Seconci-SP combate o racismo estrutural (18/11 16h11) | Sinduscon-SP
-- s11020f [1] Brasil Expo Self Storage 2026 chega à 12ª edição (18/11 15h53) | Secovi-SP
+- s39b33e [1] CBIC conhece soluções de inteligência artificial e gestão digital da construção durante missão à China (19/11 15h36) | CBIC
+- sdd088e [1] Conexão CBIC: reforma tributária e mudanças na jornada de trabalho estão entre os desafios da construção para 2027 (19/11 16h43) | CBIC
+- s70eb68 [1] Mercado de câmbio trava após fala de Lula sobre escolha de ministros e BC intervém com leilão de dólar (19/11 16h28) | G1 Economia
+- s713c7a [1] Após decreto sobre fim da escala 6×1, CBIC alerta para impactos na construção civil (19/11 15h49) | CBIC
+- s575b67 [1] A história de racismo e especulação imobiliária por trás do 1º gibi a cair na Fuvest (20/11 08h14) | BBC News Brasil
+- s0339af [1] Petrobras diz que concentração não equivale a abuso de poder de mercado (19/11 17h36) | Agência Infra
+- s0e6afb [1] Setor de saneamento pede adiamento da reforma tributária para 2028 (19/11 17h00) | Agência Infra
+- s57257a [1] Fernando Guedes destaca desafios da mão de obra na construção civil em entrevista à CBN Maringá (19/11 16h12) | CBIC
+- s9ac66f [1] Sinduscon-Rio debate reforma tributária com empresários e profissionais do setor (19/11 16h10) | CBIC
+- s1cf974 [1] Sinduscon-RR: 13º Censo Imobiliário aponta crescimento de 162% nas vendas de imóveis (19/11 15h41) | CBIC
+- s5e18ed [1] Rumo à industrialização da construção (20/11 07h30) | Sinduscon-SP
+- s430b60 [1] Minha Casa, Minha Vida caminha para 3 milhões de unidades contratadas, afirma secretário nacional de Habitação (19/11 18h29) | Secovi-SP
+- s9d16be [1] Abeeólica aciona STF contra custeio de baterias por geradores em leilão (19/11 17h24) | Agência Infra
+- sc3d3d5 [1] Santos Brasil amplia operação remota de guindastes no Tecon Santos (19/11 16h54) | Agência Infra
+- sbe0898 [1] “Brasil 2030”: encontro do MoveInfra debate infraestrutura do próximo ciclo (19/11 16h50) | Agência Infra
+- sab2b94 [1] Palco Arena debate IA, dados e novas fontes de receita para corretores e imobiliárias (19/11 16h38) | Secovi-SP
+- s83b235 [1] ANAC apresenta propostas para ampliar conectividade aérea internacional (19/11 15h40) | Agência Infra
 
 ## B · Brasil: política e governo
-- s18fccb [2] Fachin autoriza PF a acessar dados sobre gastos de Vorcaro com autoridades (19/11 13h51) | O presidente do Supremo Tribunal Federal (STF), Edson Fachin, autorizou nesta quinta-feira (19) a Polícia Federal a acessar a íntegra de documentos da empresa Signature Luxury Services relacionados viagens pagas pelo ex-banqueiro Daniel Vorcaro, do Master… | CNN Brasil, G1 Política
-- saa35bb [1] Lula critica especulações sobre ministérios e diz que indicará nomes na hora que quiser (19/11 12h02) | Folha Poder
-- sdedbc3 [1] Proposta de ajuste fiscal entra na pauta de sessão extraordinária da Câmara na próxima segunda-feira (18/11 21h50) | Agência Câmara
-- sb64594 [1] PGR denuncia Flávio Bolsonaro sob acusação de calúnia contra Lula em postagem sobre Maduro (18/11 20h34) | Folha Poder
-- s9d60f2 [1] Lula diz que vai criar o Ministério das Pessoas Idosas (19/11 13h41) | Poder360
-- s8c08c9 [1] Mercado vê Selic em 15%; juros futuros sobem cerca de 30 pontos-base (19/11 13h30) | Poder360
-- s613249 [1] “Quem deseja controle fiscal sou eu, não o mercado”, diz Lula (19/11 13h23) | Poder360
-- s93a184 [1] Comissão convoca ministro para explicar a crise financeira do Itamaraty (19/11 13h00) | Agência Câmara
-- s912a6d [1] Pressionado a apresentar nomes da equipe econômica, Lula diz que vai indicar ministros 'quando quiser' (19/11 11h29) | G1 Política
-- s47aa7f [1] Alcolumbre vai se reunir com Lula nos próximos dias para debater indicação ao STF e montagem do novo governo (19/11 11h11) | G1 Política
-- sf05a1a [1] Lula assina regulamentação da escala 5x2; medida está prevista para começar a valer em dezembro (19/11 10h33) | G1 Política
-- see5f69 [1] Salles na Justiça é escárnio de Tarcísio com São Paulo (19/11 13h23) | Folha Poder
-- s6106a4 [1] Depois da vitória no Senado, líderes governistas afirmam que Lula fará novo ajuste nas contas públicas (19/11 09h33) | G1 Política
-- sabe6ef [1] Stedile, do MST, chama ajuste fiscal de enganação e defende ministros mais jovens e representativos (19/11 04h00) | Folha Poder
-- s301c3f [1] PF entrega relatórios sobre citações a ministros do STF no caso Master, e Fachin anuncia envio à PGR (18/11 20h23) | Folha Poder
-- s83b016 [1] Senado rejeita mudanças no texto e aprova ajuste fiscal do governo (18/11 19h39) | Agência Brasil Política
-- s24883e [1] STJ julga apuração do ganho de capital para tributar investidor estrangeiro (19/11 14h13) | Conjur
-- s6806cc [1] Lula faz piada com lente de fotógrafo no Planalto: “Canhão” (19/11 13h19) | Poder360
-- s2fbc5c [1] Votos anulados para Garotinho devem gerar segundo turno no Rio (19/11 13h19) | Conjur
-- sda6c19 [1] Cobrança de condomínio no Juizado Especial Federal pode incluir cotas vincendas (19/11 12h52) | Conjur
-- sd0fd12 [1] Após regulamentação da escala 5x2, Lula diz que vai articular transporte gratuito no fim de semana (19/11 11h24) | G1 Política
-- s824926 [1] Licença ambiental do Comperj cabe ao Ibama e deve ser refeita, confirma STJ (19/11 10h50) | Conjur
-- s9c5251 [1] Câmara de SP aponta R$ 5 bi em dívidas renegociadas desde 2025 (19/11 12h58) | Folha Poder
+- s8cd59a [3] Fachin manda quebrar sigilo de relatório da PF com menções a Mendonça (20/11 10h34) | Mendonça abre mão de sigilo de documentos O ministro André Mendonça , do Supremo Tribunal Federal (STF), pediu nesta sexta-feira (20) ao presidente da Corte, Edson Fachin, que "dê ampla publicidade" ao relatório da Polícia Federal com menções a Mendonça no… | Agência Brasil, Folha Poder, G1 Política
+- sfe8010 [2] Galípolo diz que alertou PF sobre possível fuga de Vorcaro (20/11 12h44) | Galípolo diz ter alertado PF sobre possível fuga de Vorcaro O presidente do Banco Central, Gabriel Galípolo, afirmou à Polícia Federal que alertou a corporação sobre a suspeita de que Daniel Vorcaro, ex-dono do Banco Master, poderia tentar fugir do país. Em… | Poder360, G1 Política
+- sef390e [2] Moraes vota no STF para manter passaportes de Flávio Bolsonaro cancelados (20/11 12h42) | O ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes votou nesta sexta-feira (20) para manter o cancelamento dos passaportes de Flávio Bolsonaro (PL) e proibição de que o senador deixe o país. O voto foi em resposta a defesa de Flávio, que pediu à… | Folha Poder, Poder360
+- s2378ae [1] Relator do ajuste fiscal na Câmara mantém texto do Senado; projeto deve ser votado na segunda-feira (19/11 20h37) | G1 Política
+- s7feb4f [1] Ministérios, ajuste fiscal e articulações políticas: veja o que se sabe sobre o novo governo Lula (20/11 00h00) | G1 Política
+- sc942cc [1] Moraes diz que fuga de Flávio para os EUA é tentativa de obstruir investigações e vota para manter restrições a senador (20/11 11h17) | G1 Política
+- s9cdca8 [1] Michelle Bolsonaro disse ficar feliz por ter uma mulher candidata no Senado, afirma Tereza Cristina (20/11 13h37) | Folha Em cima da hora, Folha Poder
+- s4b4b85 [1] Fachin encaminha à PGR citações a quatro ministros do STF no caso Master (20/11 10h30) | Conjur
+- s5d2192 [1] Entenda o que se sabe sobre relatórios da PF a respeito de ministros do STF e o que acontece agora (20/11 13h13) | Folha Em cima da hora, Folha Poder
+- s7ab2d7 [1] Master: relatório da PF sobre Mendonça cita tentativas de aproximação de Vorcaro ao ministro do STF (20/11 08h43) | G1 Política
+- s4ed18e [1] PSD recorre ao STF e volta a pedir segundo turno entre Paes e Ruas no RJ (20/11 10h01) | Folha Poder
+- s1b775d [1] Briga na esquerda menos de um mês após eleição expõe divergências sobre rumos do governo Lula 4 (20/11 00h00) | G1 Política
+- sc8e623 [1] Marina Silva, Fachin e Erika Hilton ampliam pressão sobre Lula por ministra negra no STF: 'Abismo social e estrutural' (20/11 00h00) | G1 Política
+- s361669 [1] PGR terá núcleo com Gonet para avaliar relatórios sobre ministros do STF e deve superar prazo de 15 dias (19/11 23h03) | Folha Poder
+- s0e93a5 [1] Lula diz que quer evitar erros do atual mandato com ministros e que busca equipe sólida (19/11 23h00) | Folha Poder
+- sdcdfcd [1] Câmara dos Deputados reconhece boas iniciativas na educação brasileira com Prêmio Darcy Ribeiro (19/11 18h26) | Agência Câmara
+- s01a970 [1] Governo espera definir vaga no STF para soltar nomeações de agências (20/11 14h00) | Poder360
+- s2db7ba [1] STJ nega restituição de PIS e Cofins a varejistas de cigarros (20/11 13h20) | Poder360
+- s05862f [1] Lula e aliados falam de igualdade racial no Dia da Consciência Negra (20/11 13h19) | Poder360
+- se8a4dc [1] Câmara aprova pontos extras para cursos militares em concursos (20/11 13h00) | Poder360
+- s50a439 [1] Oxê de Xangô no STF: escultura iorubá não fere a laicidade do Estado (20/11 11h14) | Conjur
+- s40362c [1] André Mendonça pede ao STF abertura de sigilo de relatório da PF sobre ele (20/11 08h44) | Folha Poder
+- s508972 [1] Governo Tarcísio chega a 161 convênios com cidades da região de São José dos Campos (20/11 07h45) | Folha Poder
+- sa5eff0 [1] Após embates, Nunes e Pavanato trocam elogios e se aproximam (20/11 07h18) | Folha Poder
+- s2fbdcb [1] Áudio: Comissões aprovam emendas ao Orçamento de 2027 (19/11 18h30) | Agência Senado
 
 ## C · Brasil: economia e negócios
-- s975374 [3] Fachin mantém prisão de primo de Vorcaro por risco de ingerência na investigação do caso Master (19/11 13h36) | O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, negou o pedido de liberdade e manteve a prisão preventiva de Felipe Vorcaro, primo de Daniel Vorcaro, ex-dono do Banco Master. A decisão foi assinada nesta quarta-feira (18). Felipe… | Folha Em cima da hora, Folha Mercado, CNN Brasil, G1 Política
-- sb2938c [2] ANTH34: BDR da Anthropic dispara em estreia na B3 junto com ação na Nasdaq (19/11 14h08) | O logo da Anthropic. Fotógrafa: Gabby Jones/Bloomberg " data-large-file="https://www.infomoney.com.br/wp-content/uploads/2026/04/453674821.jpg?fit=1000%2C666&quality=70&strip=all" />Ativo negociado sob o código ANTH34 permite investir na empresa de… | InfoMoney, CNN Brasil
-- s0b223d [1] Declaração de Xi, Trump e Putin rejeita guerra nuclear e pede reforma da ONU; confira (19/11 14h21) | InfoMoney
-- s48d313 [1] Ministro afirma que pacote fiscal dará segurança ao mercado, mas admite possíveis novas medidas para cumprir metas (19/11 13h05) | G1 Política, G1 Economia
-- s98c44e [1] Dólar sobe para R$ 5,87 com expectativa sobre votação de ajuste fiscal (18/11 19h26) | Agência Brasil Economia
-- sd82a16 [1] Previsão de safra mundial de milho 2026/27 é reduzida após revisões na Ucrânia e EUA (19/11 14h27) | InfoMoney
-- s1a428f [1] Ibovespa acelera perdas seguindo exterior e com receio fiscal (19/11 14h16) | InfoMoney
-- s581bca [1] Pesquisa da Febraban mostra carteira crédito crescendo menos e inadimplência em alta (19/11 14h16) | InfoMoney
-- s8bab8f [1] Lula prepara novo pacote fiscal com travas para gastos nos próximos 4 anos, diz TV (19/11 14h04) | InfoMoney
-- s5e2ff1 [1] Anthropic estreia na Nasdaq com IPO recorde de US$ 81 bilhões e testa apetite de investidores por IA (19/11 12h51) | G1 Economia
-- s0fd3bb [1] Ataque com uso de IA leva Comissão Europeia a tirar aplicativos do ar (19/11 10h18) | G1 Economia
-- sba2c4d [1] Com El Niño, Bradesco Seguros registra alta de 37,5% nos casos de prejuízos ligados ao clima (19/11 12h44) | Folha Mercado
-- s0b069d [1] Proposta de ajuste fiscal deve passar na Câmara sem alterações substanciais (19/11 12h13) | Folha Mercado
-- s3d084c [1] Compra de supercomputador de IA por Lula dependerá de aval da Casa Branca, dizem servidores (19/11 12h00) | Folha Mercado
-- s88fe31 [1] Imóveis de FIIs valem o que dizem os laudos? Professor da USP explica métodos (19/11 14h10) | InfoMoney
-- s6582ff [1] Anthropic abre a US$ 111,50 por ação, alta de 34,3%; valor da empresa chega a US$ 2 trilhões (19/11 13h51) | G1 Economia
-- sb4cd0d [1] Anthropic: fortunas de fundadores disparam e somam R$ 817,5 bilhões com estreia na bolsa; veja ranking (19/11 13h02) | G1 Economia
-- s101feb [1] IPO da Anthropic pode criar 2.800 milionários entre funcionários e ex-funcionários (19/11 12h20) | G1 Economia
-- s79aef1 [1] Entidades apresentam dados alarmantes na Câmara sobre fim da escala 6x1 (19/11 14h13) | Folha Em cima da hora, Folha Mercado
-- s98d539 [1] Copel vê nova era para hidrelétricas com avanço da energia solar e eólica (19/11 14h12) | Folha Em cima da hora, Folha Mercado
-- sdadfac [1] Ações da Anthropic estreiam com alta de mais de 30% na Nasdaq (19/11 14h02) | Folha Em cima da hora, Folha Mercado
-- s05b954 [1] UE adia aplicação de lei contra o metano para 2029 (19/11 13h28) | Folha Em cima da hora, Folha Mercado
-- s3c800f [1] Anthropic estreia na bolsa nesta quinta; saiba quanto custa investir na criadora do Claude pelo Brasil (19/11 10h21) | G1 Economia
-- s422a46 [1] Lula diz que parte de seus aliados não entendeu plano Moretti de ajuste nas contas (19/11 11h56) | Folha Mercado
+- sca8182 [2] Milhares protestam na Itália em greve geral contra governo Meloni (20/11 13h48) | Estudantes protestam em frente à Faculdade de Ciências Políticas contra o aumento do custo de vida e dos gastos militares em Zagreb, Croácia , em 20 de novembro de 2026. REUTERS/Antonio Bronic "… | Poder360, InfoMoney
+- s20c786 [2] Fachin rejeita pedido da defesa e mantém prisão preventiva de Vorcaro (20/11 10h28) | Fachin mantém prisão de Daniel Vorcaro O presidente do Supremo Tribunal Federal (STF), Edson Fachin, manteve nesta quinta-feira (19) a prisão do ex-banqueiro Daniel Vorcaro, do Master, alvo da Operação Compliance Zero. Ele está preso desde 4 de março… | Folha Mercado, G1 Política
+- s8f6ca1 [1] Dólar caminha para quarta alta semanal, apoiado por expectativas de aperto do Fed e busca por proteção impulsionada pela IA (20/11 10h38) | Folha Mercado
+- s32ea57 [1] Bessent defende alta mais moderada dos juros pelo Fed e cita choque de energia (20/11 13h36) | InfoMoney
+- s226080 [1] Anthropic x OpenAI: como a rivalidade entre os CEOs virou símbolo da corrida pelo domínio da IA (20/11 03h00) | G1 Economia
+- s729868 [1] Governo Trump liberou quase 900 mil chips avançados de IA para empresas chinesas, diz comitê dos EUA (19/11 18h50) | G1 Economia
+- s82c179 [1] Trump comprou até US$ 265 mil em ações da Nvidia enquanto governo avaliava regras para chips (19/11 15h34) | G1 Economia
+- s9beb19 [1] Briga entre Nikolas, Marinho e Tereza Cristina favorece Lula, diz analista (20/11 14h00) | InfoMoney
+- sbcd017 [1] Nasdaq cai cerca de 3% e vira para queda no ano; Dow Jones entra em “correção” (20/11 13h58) | InfoMoney
+- sfa9e91 [1] Bitcoin cai abaixo de US$ 60 mil pela primeira vez desde julho (20/11 13h50) | InfoMoney
+- s683036 [1] Nvidia é superada pela Alphabet em valor de mercado em meio à queda forte das ações (20/11 13h40) | InfoMoney
+- sd8d56f [1] Previdência privada: como usar para pagar faculdade ou mudar de carreira (20/11 13h13) | InfoMoney
+- s903642 [1] 'Robôs assassinos' já são usados em guerras, mas países não chegam a acordo sobre limites na ONU (20/11 11h00) | G1 Economia
+- s6bcec8 [1] Proibição da União Europeia às exportações de resíduos plásticos entra em vigor (20/11 13h29) | Folha Em cima da hora, Folha Mercado
+- s8bd066 [1] 'Um mal necessário': como a Anthropic conseguiu realizar seu IPO (20/11 13h15) | Folha Em cima da hora, Folha Mercado
+- s60dfeb [1] Editora L&PM vai à Justiça contra OpenAI por suposta violação de direitos autorais (20/11 13h10) | Folha Em cima da hora, Folha Mercado
+- s4c077c [1] Linha 6-Laranja do metrô de SP terá usina solar para ajudar na demanda por energia (20/11 12h00) | Folha Mercado
+- sdcd5b8 [1] Credores tentam impedir SpaceX de lançar US$ 40 bilhões em chips em órbita (20/11 11h25) | Folha Mercado
+- s449481 [1] IA confundiu pacote de Doritos com arma, afirma ação movida por adolescentes (20/11 10h54) | Folha Mercado
+- s758964 [1] Black Friday nos EUA coloca gastos do consumidor no foco em mercado abalado pela IA (20/11 10h05) | Folha Mercado
+- s95bf4d [1] É #FAKE que Pix MEI de até R$ 5 mil terá de baixar para R$ 363 para 'caber' no orçamento reservado pelo governo (20/11 04h00) | G1 Economia
+- s0b312c [1] Dívidas viraram uma bola de neve? Entenda os riscos da inadimplência e como sair dela (20/11 02h00) | G1 Economia
+- sc74419 [1] Banco Central amplia acesso de cooperativas ao mercado aberto (19/11 20h22) | Agência Brasil Economia
+- sf91550 [1] Dólar supera R$ 5,93 e fecha no maior valor desde abril de 2025 (19/11 19h47) | Agência Brasil Economia
 
 ## D · Mundo: geopolítica
-- s11685b [4] Myanmar committed genocide against Rohingya minority, top UN court rules (19/11 13h55) | Analysis of the International Court of Justice's judgment in The Gambia v. Myanmar on genocide. The post The International Court of Justice Finds that Myanmar Committed Genocide Against the Rohingya: A Preliminary Analysis appeared first on Just Security . | BBC World, NYT World, DW, Just Security
-- s354e72 [3] Tribunal da ONU conclui que Mianmar cometeu genocídio contra rohingyas (19/11 11h20) | ONU afirma que Mianmar está promovendo uma limpeza étnica contra a minoria muçulmana O mais alto tribunal das Organizações das Nações Unidas (ONU) decidiu, nesta quinta-feira (19), que os milhares de assassinatos e a violência sexual generalizada perpetrados… | Agência Brasil, Folha Mundo, G1 Mundo
-- s432c77 [2] Saudi Sovereign Wealth Fund Tower Damaged as Houthis Attack Riyadh (19/11 13h17) | Riyadh’s tallest skyscraper, headquarters of the Saudi sovereign wealth fund, was struck on Thursday by a suspected Houthi missile in the latest blow in the Iran-backed Yemeni group’s war with the kingdom. The strike blew out windows across seven to eight… | NYT World, South China Morning Post
-- s26035d [2] ‘Everyone struggled for this justice’: tears in court as Rohingya vindicated in Myanmar genocide ruling (19/11 13h15) | Erin Ogunkeye welcomes Reed Brody, Member of the International Commission of Jurists, Human Rights Lawyer and veteran war crimes prosecutor. The International Court of Justice's ruling on Myanmar marks, according to Brody, "a historic victory for the… | The Guardian World, France 24
-- s8a8850 [2] Inside a Rohingya Camp After a Genocide Ruling (19/11 13h10) | On Thursday, the International Court of Justice ruled that the atrocities against the Rohingya ethnic minority constituted a genocide waged by the Myanmar state. Before the decision, Hannah Beech, a New York Times correspondent, spent a week in the refugee… | NYT World, Al Jazeera
-- sde0694 [2] Cop31 as it happened: Fossil fuels dumped from latest draft deal at climate summit (19/11 13h09) | New draft decision omits cause of climate crisis in blow to vulnerable countries on penultimate day of UN climate talks Ethiopia can show that taking strong action to solve the climate crisis can go along with economic growth in the developing world, the… | The Guardian Environment, DW
-- s116411 [2] Trump, Putin and Xi release 'peace declaration' after historic meeting (19/11 12h23) | The three world leaders discussed the Russian invasion of Ukraine as well as nuclear arms controls. Following the trilateral talks, President Trump reportedly headed to the airport. Follow DW live. | BBC World, DW
-- s6c344e [2] Trump, Xi, Putin summit: What was it all about? (19/11 12h12) | Donald Trump has left China after a historic first meeting with Xi Jinping and Vladimir Putin on the sidelines of the APEC summit. Ukraine was discussed without Kyiv or European leaders in the room, which raised eyebrows, though Trump defended dialogue with… | France 24, Al Jazeera
-- sfb9b21 [2] Denmark ratifies Trump security deal over Greenland after months of diplomatic tensions (19/11 09h02) | The deal provides the US with expanded military access, on top of what it already had based on a previous agreement. It comes after threats by US President Trump to take Greenland with force. | CNBC, DW
-- sd0946e [2] Anthropic starts trading on Wall Street (19/11 14h01) | Anthropic has officially gone public. It began trading on the Nasdaq under the ticker symbol "ANT" at $111.50 per share, up from its initial $83 per share price that put company's value at around $1.5 trillion. The listing comes nearly a month after Anthropic… | The Verge, Al Jazeera
-- sc0d0d9 [2] Trump, Xi e Putin encerram reunião histórica na China (19/11 09h59) | Reunião histórica: líderes de EUA, Rússia e China se encontram em Shenzhen Donald Trump, Vladimir Putin e Xi Jinping realizaram sua tão esperada reunião trilateral histórica na cidade de Shenzhen, na China, nesta quinta-feira (19). O encontro começou às 5h30… | Agência Brasil, G1 Mundo
-- s4dffa5 [1] China, Russia and US agree peace declaration with no mention of Ukraine and Iran wars (19/11 14h13) | The Guardian World
-- s1bf42c [1] Iran balances ties with China and Russia as Trump ramps up pressure (19/11 06h07) | DW
-- sa1c74b [1] China, Russia and US at Apec: 3 presidents, 3 nuclear powers and 1 historic precedent (19/11 12h25) | South China Morning Post
-- s3774a2 [1] Putin diz que reunião com Trump e Xi não definiu compromissos obrigatórios; Rússia pode participar de encontro do G20 (19/11 09h48) | G1 Mundo
-- sdd2771 [1] EUA e China podem ajudar a acabar com a guerra na Ucrânia, diz Trump a Xi antes de reunião trilateral com Putin (19/11 04h35) | G1 Mundo
-- s38e303 [1] Trump accused of falling asleep during Xi Jinping speech at Apec summit in China (19/11 14h12) | The Guardian World
-- s6cc885 [1] Xi demonstrating China's 'global status', occupying 'central position' in relation to Trump & Putin (19/11 12h40) | France 24
-- s7e7f49 [1] Europa se preocupa com resultado de reunião trilateral entre Estados Unidos, China e Rússia (19/11 10h31) | G1 Mundo
-- s494c9d [1] China, Rússia e EUA dizem, em declaração de paz conjunta, que 'guerra nuclear nunca deve acontecer' (19/11 08h17) | G1 Mundo
-- s11b9c6 [1] Power plays, verbal displays, Xi-Trump-Putin talk: historic Apec summit explained (19/11 12h13) | South China Morning Post
-- sf2a006 [1] ‘Gaza Syndrome’: Israel’s Soldiers Haunted by Genocide – Cost of War (19/11 10h54) | Al Jazeera
-- s4bb1c6 [1] China’s abundant electricity is not yet a decisive AI edge (19/11 09h30) | South China Morning Post
-- sfee19e [1] Trump fecha os olhos durante fala de Xi em cúpula na China; veja vídeo (19/11 08h44) | Folha Mundo
-- sd48626 [1] Ucrânia faz terceiro ataque à ponte da Crimeia às vésperas de encontro de Putin com Trump e Xi (18/11 22h28) | Folha Mundo
-- sc0f9eb [1] Trump, Xi and Putin Seek to Project Power at Their First Summit (19/11 14h25) | NYT World
-- s74f735 [1] Is Europe now in the shadow of a Trump, Putin and Xi alliance? – podcast (19/11 14h23) | The Guardian World
-- s5ac648 [1] Ukraine allies warn ‘Yalta format’ will not bring about peace – Europe live (19/11 14h21) | The Guardian World
-- sc3261a [1] Israeli military completes ground operation in Gaza beyond Yellow Line (19/11 14h03) | BBC World
-- se4654b [1] After Bridge Attack, Putin Says He Will ‘Not Be Negotiating’ Ukraine Cease-Fire (19/11 13h51) | NYT World
-- s47004d [1] Anthropic trading tests investors' appetite for AI (19/11 12h52) | DW
-- s47123d [1] Trump, Xi e Putin ignoram guerras e passam ao largo do multilateralismo em 'declaração de paz' (19/11 12h10) | G1 Mundo
-- s96484f [1] EU Commission confirms it was targeted in cyberattack using AI tools (19/11 11h58) | DW
+- sacf404 [2] Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk (20/11 13h54) | Moscow pounded Ukraine with massive strikes Friday, with Kyiv saying at least six people were killed in the capital, and neighbouring Poland reporting two Russian missiles likely landed in the south-east corner of the NATO country, accusing Moscow of a… | BBC World, France 24
+- sc44500 [2] Cost of living protests sweep across Europe (20/11 13h45) | Protesters across Europe are set took to the streets on Friday in a show of cross-border solidarity, joining coordinated demonstrations against the rising cost of living, militarisation and other causes, in a bid to increase pressure on their governments… | BBC World, France 24, BBC Business
+- sd18de4 [2] Como mulher foi dopada e oferecida a desconhecidos pelo marido durante 13 anos (20/11 11h20) | Atenção: esta reportagem aborda violência e abuso sexual. Promotores no Reino Unido disseram que Joanne, que abriu mão do direito de ter sua identidade preservada, é uma fonte de "inspiração" Reuters Quando Joanne Young acordou amarrada à cama, não fazia… | G1 Mundo, BBC News Brasil
+- saf3f3f [2] O drama das pessoas com deficiências afetadas pela política de Milei na Argentina: 'Estão presos em suas casas, sem futuro' (20/11 13h48) | Familiares de pessoas com deficiências denunciaram que sua rede de assistência , terapeutas, lares de assistência e transportadores , entrou em colapso na Argentina. Agora, uma nova lei tenta mudar esta situação. | Folha Em cima da hora, Folha Mundo, BBC News Brasil
+- s890feb [2] 8 killed in Ukraine as Russia hits back after Crimea bridge attacks (20/11 10h33) | Russia launched one of the largest missile and drone attacks of the war on Ukraine on Friday, pummelling electricity facilities and killing eight people, after President Vladimir Putin vowed to retaliate for Ukrainian attacks on a bridge to Crimea. Overnight… | South China Morning Post, BBC World
+- sa20d28 [2] Protestos contra gastos militares e alta do custo de vida mobilizam jovens na Europa nesta sexta (20/11 12h48) | Manifestações estudantis tomam conta da Europa Jovens tomaram as ruas de diversas cidades europeias nesta sexta (20) para protestar contra o alto custo de vista e em defesa de direitos sociais. A expectativa é que manifestações aconteçam em pelo menos 25… | Folha Mundo, G1 Mundo
+- sece128 [1] After Nvidia, will AMD be a target as China’s ‘2nd-choice’ supplier for AI chips? (20/11 09h30) | South China Morning Post
+- sb9a550 [1] The Iran War: A Case Study in (Likely) Strategic Defeat (20/11 10h49) | Just Security
+- sa9b1e1 [1] Rússia mata 8 em ataques à Ucrânia após Putin prometer retaliação por ponte da Crimeia (20/11 08h26) | Folha Mundo
+- s777322 [1] Perigo global: conheça as armas nucleares mais poderosas de Estados Unidos, Rússia e China (20/11 05h00) | G1 Mundo
+- s42a972 [1] Europe ready for talks with Russia on ending war in Ukraine, leaders say (19/11 21h50) | BBC World
+- sbea53a [1] Russian missiles and drone hit Poland during attacks on Ukraine (20/11 13h16) | The Guardian World
+- s97c2c6 [1] Rússia tentou matar rapper ucraniano na Dinamarca, diz Serviço Secreto dinamarquês (20/11 12h34) | G1 Mundo
+- s3fcc04 [1] What we know about the latest Russian missile strikes on Ukraine (20/11 12h14) | BBC World
+- s1cbf49 [1] How Beijing’s South China Sea stance benefits from a rare joint warning to the ICC (20/11 11h00) | South China Morning Post
+- sd163b3 [1] What Can Congress Do to Stop the Iran War? (20/11 10h14) | Just Security
+- s469d09 [1] US and China hold maritime security talks in parallel with Xi-Trump meetings (20/11 10h05) | South China Morning Post
+- sa06816 [1] Tropas europeias de 11 países realizam exercício militar inédito na Polônia mirando pós-guerra na Ucrânia (20/11 09h58) | G1 Mundo
+- s37c313 [1] China didn’t just host an Apec summit. It ran a year-long campaign (20/11 09h30) | South China Morning Post
+- s4bf58b [1] Collection: The Iran War (20/11 09h00) | Just Security
+- s9bb00b [1] Ukraine updates: Russian attack 'one of largest,' Zelenskyy says (20/11 08h44) | DW
+- sbf8b51 [1] Rússia ataca Kiev após Putin prometer retaliação; 6 morrem, há apagões e pontes são atingidas (20/11 05h39) | G1 Mundo
+- s894961 [1] Trump Flaunts Camaraderie With Xi and Putin but Has Little to Show for It (19/11 23h10) | NYT World
+- sb103e6 [1] Watch live: Trump holds press conference after meeting with Xi, Putin (20/11 13h30) | France 24
+- s0045ca [1] Iraqi Forces Enter Stronghold of Powerful Iran-Backed Militia (20/11 13h18) | NYT World
+- sbb0cfb [1] The War Is Ravaging Ukraine’s Wildlife, Too (20/11 13h05) | NYT World
+- s745e25 [1] ‘Russian Objects’ Crashed in Poland, Officials Say. Here’s What We Can See. (20/11 12h49) | NYT World
+- s22506e [1] Inside COP31: Part Trade Show, Part Climate Therapy Session (20/11 12h20) | NYT World
 
 ## E · Mundo: economia e mercados
-- s879c59 [2] Nvidia interim CEO Kress tells employees ‘let’s move forward’ at first all-hands meeting since Jensen Huang exit (19/11 09h04) | At an all-hands meeting with employees, Colette Kress sought to put the indiscretions of Nvidia’s co-founder, Jensen Huang, behind them. | CNBC, NYT Technology
-- s795407 [1] Trump, Xi, Putin said they plan to boost oil production, revamp UN after trilateral talks (19/11 14h01) | CNBC
-- s3544a4 [1] China Is Shut Out of Anthropic’s Blockbuster I.P.O. (19/11 13h10) | NYT Business
-- s157cfc [1] How the War in Iran Will Remake the Global Energy Order (19/11 09h51) | NYT Business
-- s4524fd [1] AMD falls on short-seller report of alleged China exposure (19/11 13h53) | CNBC
-- s7377e6 [1] Anthropic’s Trillion-Dollar Debut Is Watershed Moment for A.I.’s Risks and Rewards (19/11 13h39) | NYT Business
-- sf5a616 [1] Anthropic IPO: Investors who flip the stock may face brokerage penalty (19/11 13h31) | CNBC
-- s9e53b4 [1] Iran Keeps Up Unrelenting Attacks on Ships in the Strait of Hormuz (19/11 12h32) | NYT Business
-- s50a5a4 [1] AI demand will push up interest rates around the world, IMF head warns (19/11 12h15) | The Guardian Business
-- sba7769 [1] Anthropic IPO, AI wealth spawn a new, leaner kind of family office (19/11 11h57) | CNBC
-- sd742ae [1] Russia’s Takeover of Japan Tobacco Units Deals $8.6 Billion Blow (19/11 08h24) | NYT Business
-- s5d886e [1] Who are the investors ready to jump on Anthropic? (18/11 22h22) | BBC Business
-- s0a4eec [1] Simon Jack: Can Anthropic's record-breaking IPO stop the AI bubble bursting? (18/11 18h28) | BBC Business
-- s8ea62b [1] Anthropic valued at $2tn as shares begin trading at $111.50 each – business live (19/11 13h58) | The Guardian Business
-- s07dff4 [1] Big bets against AI debt, from CoreWeave to Oracle and the Mag 7, could soon hit the ETF market (19/11 13h34) | CNBC
-- s46bbe8 [1] Anthropic’s Public Debut Sets Up ‘Experiment’ in Corporate Power (19/11 13h12) | NYT Business
-- sc6d87b [1] Anthropic raises $81bn in record-breaking stock market debut (19/11 12h58) | BBC Business
-- s1e75cc [1] More support for households reliant on heating oil (19/11 12h22) | BBC Business
-- s4752dd [1] Labor leaders call on governments to stop awarding Amazon public contracts (19/11 11h05) | The Guardian Business
-- s53a025 [1] Family offices move more money into stocks, hedge AI risk, according to CNBC Family Office Portfolio Tracker (19/11 09h46) | CNBC
-- s6820ae [1] Crew unaware of risks before Mike Lynch's yacht Bayesian sank, say investigators (18/11 21h05) | BBC Business
-- sa837c0 [1] Viagogo may have broken law on hidden fees, watchdog provisionally finds (19/11 10h35) | BBC Business
-- s676ff9 [1] Grade I interiors, gold bars, cost fears: Bank of England faces headache over £160m revamp (19/11 03h00) | The Guardian Business
+- sfd2811 [2] Anthropic shares slump on second day of trading as markets reel from AI sell-off (20/11 13h26) | Asian markets record worst week since 2020 as investors question huge sums being poured into AI build-out Who are Anthropic’s seven co-founders, now worth $180bn? Anthropic’s shares have slumped at the start of a second day of trading, as its record-breaking… | The Guardian World, NYT Business
+- scccff3 [2] White House replaces cyber director Sean Cairncross amid widespread tech outages (20/11 12h52) | CBS is reporting he has been fired after losing the confidence of White House chief of staff Stephen Miller. | CNBC, BBC World
+- s2b8291 [2] Judge Allows Trump’s Case Against The Times to Proceed (20/11 12h14) | Trump alleges defamation by three Times reporters and Penguin Random House in campaign against news outlets A federal ⁠judge in Florida on Thursday said Donald Trump’s $15bn defamation lawsuit against the New York Times and book publisher Penguin Random House… | NYT Business, The Guardian Business
+- s3116f8 [1] Jensen Huang wasn't mentioned in latest talks with China, Bessent says (20/11 13h34) | CNBC
+- s18b598 [1] Anthropic shares slide as AI sell-off hits global markets - as it happened (20/11 12h25) | The Guardian Business
+- s997da4 [1] Warsh wants Fed officials to talk less. Instead, they’re talking more (20/11 12h20) | CNBC
+- se56c29 [1] China’s A.I. Ambitions Are Running Into a Money Problem (20/11 07h01) | NYT Business
+- sa59aeb [1] From Gig Workers to Tycoons, China Is Reaching Into Every Pocket (20/11 07h00) | NYT Business
+- sc536ac [1] Cathie Wood’s Ark Invest was a big buyer of Anthropic as she tells CNBC she’s ‘quite optimistic’ (20/11 13h18) | CNBC
+- s06ee38 [1] AI can help find holiday deals , but it's not great at spotting scams, experts say (20/11 12h12) | CNBC
+- sde372a [1] As Anthropic shares tank, investors scramble to hedge. It could be very expensive (20/11 12h12) | CNBC
+- s8cb976 [1] The secret cyber scramble to protect UK fridge freezers (20/11 12h08) | BBC Business
+- sf8b144 [1] C.F.T.C. Officials Considered Investigating Trump’s Memecoin, Then Punted (20/11 12h03) | NYT Business
+- saafc6c [1] Anthropic raises $93.5 billion total as underwriters scoop up ‘greenshoe’ overallotment (20/11 11h59) | CNBC
+- sb6009c [1] Should You Invest in Anthropic? Here’s What to Consider. (20/11 11h39) | NYT Business
+- sf5e361 [1] Can Anthropic Revive the A.I. Trade? (20/11 10h07) | NYT Business
+- s1b4cc6 [1] Stocks Often Prosper After an Abrupt C.E.O. Exit. Is Nvidia Different? (20/11 07h02) | NYT Business
+- s5b5e77 [1] Should AI be judging our credit worthiness? (20/11 04h32) | BBC Business
+- sfea67c [1] Anthropic closes first day of public trading at $1.3tn valuation after largest-ever IPO (19/11 19h09) | The Guardian Business
+- s4f6023 [1] Faisal Islam: This cost-cutting UK-EU deal doesn't mean lower prices will follow (20/11 13h41) | BBC Business
+- s8e3d04 [1] Airbnb's divisive new house rules come into force (20/11 12h48) | BBC Business
+- scbe3af [1] Could you spot a fake banknote? (20/11 12h40) | BBC Business
+- s819d3b [1] GTA 6 drives spike in download demand, as estimated sales top $2.3bn (20/11 10h08) | BBC Business
+- s849d57 [1] What impact has Brexit had on the UK and EU economies? (20/11 04h00) | The Guardian Business
 
 ## F · Tecnologia, IA e inovação
-- s62e0bc [2] Avaliada em R$ 8,8 tri, Anthropic bate recorde em estreia na bolsa: empresa pode evitar o estouro da bolha da IA? (19/11 11h39) | Por que tanta gente está falando do Claude? Conheça a IA mais perigosa do mundo Foi em novembro de 2020 que, em algum lugar de São Francisco, nos Estados Unidos, uma mulher chamada Daniela Amodei telefonou para uma amiga, pedindo conselhos. Daniela… | BBC News Brasil, G1 Tecnologia
-- s7f74d4 [1] How Nvidia Chips Ended Up Within Reach of China’s Military (19/11 01h13) | NYT Technology
-- s6a43cb [1] Trump diz que discutiu IA com Xi Jinping e que mencionou apenas 'brevemente' situação do ex-CEO da Nvidia (18/11 21h34) | G1 Tecnologia
-- sa91c9a [1] De ruptura com a OpenAI a gigante da bolsa: veja 5 fatos importantes sobre a Anthropic (19/11 00h00) | G1 Tecnologia
-- s6ba1ba [1] A.I. Makes More Tech Outages Likely, Microsoft’s Chief Warns (18/11 20h58) | NYT Technology
-- s71d620 [1] Ukraine blew up Putin’s bridge using relay drones to bypass Starlink limits (18/11 20h10) | Ars Technica
-- se802c0 [1] Dutch watchdog tells people not to buy AI smart glasses (19/11 13h33) | BBC Technology
-- scd00fa [1] Some of the Gulf’s largest investors have put big bets on Anthropic. (19/11 12h35) | NYT Technology
-- s3f8a3c [1] Google Disrupts Its Search Advertising With Its Embrace of A.I. (19/11 12h16) | NYT Technology
-- s0be3fe [1] Microsoft is killing its great tasks app in favor of its worse tasks app (19/11 13h28) | The Verge
-- s45584a [1] How to tell a cyberattack from a plain old outage (19/11 08h13) | Ars Technica
-- s6d2c09 [1] The Analogue 3D can now update itself over Wi-Fi (19/11 12h28) | The Verge
-- s0b3a38 [1] With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line (19/11 11h26) | The Verge
-- s6977df [1] Anthropic, dona do Claude, estreia na bolsa avaliada em US$ 1,5 trilhão; conheça a empresa (19/11 00h00) | G1 Tecnologia
-- s012abe [1] Maior IPO da história: como a Anthropic superou a SpaceX em estreia bilionária na bolsa (19/11 00h00) | G1 Tecnologia
-- se228e0 [1] How We Broke Open the Nvidia Investigation (18/11 20h52) | NYT Technology
-- s37938f [1] Ted Cruz-led committee approves Trump FCC nominee 15-0 as Democrats boycott vote (18/11 20h25) | Ars Technica
-- se0deff [1] Trump abandons his FDA nominee, and Senate scraps vote on his NSF pick (18/11 19h08) | Ars Technica
-- sbe28d2 [1] Muse privacy invasions are freaking out Meta staffers, internal chats show (18/11 16h19) | Ars Technica
-- s313425 [1] Trump admin orders Kalshi to halt wagers on what words Trump will say (18/11 15h46) | Ars Technica
-- s9b09dc [1] Tech Outages May Become Routine. Experts Say Don’t Panic, but Prepare. (19/11 13h49) | NYT Technology
-- sdee9bc [1] UK joins in GTA 6 frenzy as game becomes available worldwide (19/11 09h26) | BBC Technology
-- s103b02 [1] JPMorgan Chase reveals data breach, but says it’s unrelated to this week’s banking outage (19/11 13h47) | The Verge
+- sa22c68 [1] Apple is hiring engineers to build its own AI agent (20/11 12h13) | The Verge
+- sad6bb3 [1] Meta vê emissões subirem 45% e reavalia meta climática (20/11 01h29) | G1 Tecnologia
+- s192dc2 [1] Nvidia Asked to Sell Chips to Companies Tied to Chinese Military and Megaspeed (19/11 22h13) | NYT Technology
+- s545852 [1] Man hired by Russia spied on Silicon Valley tech and defense company, feds say (19/11 17h29) | Ars Technica
+- s2c6337 [1] "You’re right",LLMs will get climate info wrong if you ask (19/11 15h44) | Ars Technica
+- s3164b2 [1] G.T.A. VI Is a Monumental Human Achievement (20/11 12h19) | NYT Technology
+- s507718 [1] How Jensen Huang Made Humiliation Routine at Nvidia (20/11 11h43) | NYT Technology
+- s84ea6c [1] Trump admin still won't let Wi-Fi giant TP-Link sell its latest routers in US (20/11 09h00) | Ars Technica
+- s859ee3 [1] Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude (20/11 13h57) | The Verge
+- sf8baae [1] Boys Noize turns to the club (and an obscure Italian synth) for inspiration on 7LLVSION (20/11 13h22) | The Verge
+- s2c5247 [1] Andrey Zvyagintsev believes filmmakers know what the audience wants , not executives (20/11 13h08) | The Verge
+- s779ccf [1] Signal is blocking Gemini and Siri AI from reading your screen (20/11 11h36) | The Verge
+- sbde5d8 [1] Anthropic’s I.P.O. Turns Tech Researchers Into Overnight Millionaires (19/11 21h25) | NYT Technology
+- s779c3a [1] Anthropic becomes one of world's most valuable public companies in stock market debut (19/11 20h33) | BBC Technology
+- s942f3c [1] Anthropic Debuts on Wall Street as a $2 Trillion Company (19/11 19h45) | NYT Technology
+- s1a8108 [1] Why Is the Stock Market Down After Anthropic’s Successful IPO? (19/11 19h17) | NYT Technology
+- sa18d40 [1] Traumatized teens sue school, cops after Doritos bag triggers AI gun alert (19/11 17h19) | Ars Technica
+- s2fefa2 [1] Google turns to Blue Origin for a rocket, but its long-term problem remains (19/11 16h52) | Ars Technica
+- sb2b737 [1] Google will launch Android app verification requirement globally in January 2027 (19/11 15h00) | Ars Technica
+- sa5f095 [1] UN court cites military Facebook posts while finding Myanmar guilty of genocide (20/11 12h04) | The Verge
+- s91681b [1] Tens of thousands of UK fridges secured from hackers in secret nationwide operation (19/11 21h02) | BBC Technology
+- sc24d39 [1] iFood sofre ataque hacker que expõe dados de clientes, entregadores e representantes de restaurantes (19/11 15h00) | G1 Tecnologia
 
 ## G · Esportes
-- sb850e9 [1] Trégua em Itaquera e pressão no Botafogo: os bastidores de Tite na goleada para o Corinthians (19/11 14h00) | ge
-- sb19882 [1] Técnico do Borussia diz que espera que atletas não joguem tanto GTA VI: "Não troquem dia pela noite" (19/11 13h38) | ge
-- s445a57 [1] Matheus Pereira importância do elenco no seu desempenho individual pelo Cruzeiro (19/11 12h59) | Gazeta Esportiva
-- s7abb40 [1] Samuel Lino diz que Fla manteve foco na própria partida e já mira o Palmeiras (19/11 12h38) | Gazeta Esportiva
-- s85044b [1] Renato mantém confiança após empate: “O Grêmio depende de si” (19/11 12h00) | Gazeta Esportiva
-- s4aa115 [1] Leonardo Jardim prega cautela e projeta decisão pelo título contra o Palmeiras (19/11 11h40) | Gazeta Esportiva
-- sb27c5f [1] Cuca quer o ‘máximo de pontos possíveis’ do Santos por Libertadores (19/11 11h32) | Gazeta Esportiva
-- s8af468 [1] Corinthians reduz risco de rebaixamento em 30% após goleada sobre o Botafogo (19/11 11h27) | Gazeta Esportiva
-- saf2925 [1] Após vencer luta com LCA rompido, Bia Ferreira fará cirurgia e mira retorno para Los Angeles 2028 (19/11 14h00) | ge
-- sb79c04 [1] Santos recebe projeto nacional de capacitação de basquete 3x3 (19/11 13h56) | ge
-- s103f49 [1] Globo Esporte BA desta quinta-feira, 19 de novembro de 2026 (19/11 13h40) | ge
-- scd4554 [1] The F1 Fantasy Strategist on Las Vegas and Qatar (sem data) | Fórmula 1
-- sc6df0c [1] Facts, stats and trivia ahead of the 2026 Las Vegas GP (sem data) | Fórmula 1
-- sf4b3c5 [1] Camara offers update on plans for final races of 2026 (sem data) | Fórmula 1
-- s747f19 [1] Suzano fica fora da Copinha 2027 após avaliação da FPF (19/11 14h15) | ge
-- s3979ef [1] All the stories that got the Las Vegas paddock talking (sem data) | Fórmula 1
-- sf3f746 [1] Why Cadillac have stuck with Bottas for 2027 (sem data) | Fórmula 1
-- s3a86d6 [1] What could shake up the Las Vegas betting markets? (sem data) | Fórmula 1
+- s6f6f0f [2] VÍDEOS: Jornal da Manhã Alagoas de sexta-feira, 20 de novembro de 2026 (20/11 13h59) | Veja as reportagens do telejornal com as notícias do DF. | G1, ge
+- sc672d5 [1] Palmeiras x Flamengo: saiba onde assistir ao jogo pela 36ª rodada do Brasileirão (20/11 08h00) | Gazeta Esportiva
+- s8215fa [1] Mike Tyson prestigia evento da Kings Championship e é ovacionado pela plateia em São Paulo (20/11 13h42) | ge
+- s74ac67 [1] Seleção brasileira define numeração para a Copa do Mundo Sub-17; veja a lista (20/11 13h15) | ge
+- sab3fc1 [1] Atuações do São Paulo: veja quem foi mal e quem se salvou na derrota para o Fluminense (20/11 07h00) | Gazeta Esportiva
+- sd4d2fb [1] Flamengo-PI acerta com Almir Dionísio para assumir cargo de diretor executivo de futebol em 2027 (20/11 13h50) | ge
+- sf8c2e4 [1] Maior ídolo do Íbis completa 70 anos e fez história com apenas um (misterioso) gol na carreira (20/11 13h28) | ge
+- s64230d [1] Ex-Coritiba, Marquinhos Santos é o novo técnico do Azuriz (20/11 13h27) | ge
+- sea7108 [1] "Exuberante e extraordinário": Aerofla se transforma em 10 anos e carrega Flamengo antes das decisões (20/11 13h25) | ge
+- s64d710 [1] Corinthians lança plataforma de combate ao racismo no Mês da Consciência Negra (20/11 11h39) | Gazeta Esportiva
+- sd9faa1 [1] Com pistas molhadas, Russell lidera o segundo treino livre do GP de Las Vegas (20/11 10h41) | Gazeta Esportiva
+- sc14098 [1] Dorival sai em defesa de Arboleda após derrota do São Paulo: “Se entrega de corpo e alma” (20/11 08h00) | Gazeta Esportiva
+- s3b2d6a [1] Futebol marca viagem do papa Leão XIV por Uruguai, Argentina e Peru (20/11 08h00) | Gazeta Esportiva
+- sb3fcfd [1] Best Qualifying bets before the Las Vegas GP (sem data) | Fórmula 1
+- s5d49d2 [1] Thursday rains in Las Vegas leave teams playing catch-up (sem data) | Fórmula 1
+- s5ed934 [1] Winner of the F1® X Heineken® 2027 Season Ticket revealed (sem data) | Fórmula 1
+- s00cc09 [1] Cadillac CEO Towriss on Herta’s future and Bottas’ extension (sem data) | Fórmula 1
+- s997a4a [1] Aron leaves Alpine as Vesti doubles up in reserve role (sem data) | Fórmula 1
+- s11e4c7 [1] Palmowski makes history as she secures pole in Las Vegas (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- s3c9480 [1] IPCC report delay will threaten global effort to tackle climate crisis, says top scientist (19/11 04h16) | The Guardian Environment
-- s2c2c80 [1] AI is turbocharging cyberattacks , can computer scientists catch up? (19/11 00h00) | Nature
-- sb2b5d5 [1] Anthropic IPO: four ways the AI giant wants to disrupt science (19/11 00h00) | Nature
-- s1be6b9 [1] Trump takes 500 actions to weaken cancer protections, new report says (19/11 11h15) | The Guardian Environment
-- s14cc44 [1] ‘It’s a biohazard’: Native communities in US south-west try to recover after flooding intensified by El Niño (19/11 09h30) | The Guardian Environment
-- s2b675c [1] AI is ditching hallucinated references , and other bad habits (19/11 00h00) | Nature
-- s823466 [1] Bacteria and viruses team up to hasten the demise of algal blooms (19/11 00h00) | Nature
-- s0a9843 [1] US army’s plan to detonate bomb-making chemicals has Iowa residents bracing for lead dust cloud (19/11 14h18) | The Guardian Environment
-- s934285 [1] BBC Inside Science (19/11 14h00) | BBC Science
-- sfdbd95 [1] Rare rhino's first steps captured on video at zoo (19/11 13h28) | BBC Science
-- sb0ce29 [1] Wading bird called Phil tracked in epic migration to Siberia and back (19/11 10h35) | BBC Science
-- sf134fe [1] Race to replant five South African baobabs after export blocked (19/11 08h03) | The Guardian Environment
-- sdf26cf [1] Developer accused of 'environmental vandalism' (19/11 03h09) | BBC Science
-- s7a0174 [1] Car use in London forecast to rise by 10% in next decade (19/11 03h00) | The Guardian Environment
-- s7c82c5 [1] Retraction Note: Detection of anisotropic cosmic structures on a gigaparsec scale (19/11 00h00) | Nature
-- s377735 [1] Calcium catalysed nucleophilic fluorination (19/11 00h00) | Nature
-- s363e00 [1] Torrential rain causes widespread flooding in South Florida (18/11 17h29) | BBC Science
+- sbc7ca4 [2] Cop31 live: factious climate talks enter overtime without new draft deal in sight (20/11 13h53) | The COP31 climate conference slipped into overtime on Friday as negotiators from nearly 200 ⁠countries struggled to bridge deep divisions ⁠over fossil fuels and climate finance. Environmental groups tracking the two-week conference ⁠heaped pressure on host… | The Guardian Environment, South China Morning Post
+- s3c8df5 [2] US Senate passes bill to speed up energy project approvals (20/11 13h10) | Bipartisan legislation now goes to the House amid concerns by some Democrats and environmental groups The Senate approved bipartisan legislation on Thursday aimed at speeding up permitting reviews to build power plants, transmission lines and other energy… | Al Jazeera, The Guardian Environment
+- s41ddc4 [1] How the war in Iran turned the Gulf into a climate catastrophe – video explainer (20/11 09h00) | The Guardian Environment
+- s8c001d [1] These US fishers see offshore wind as a ‘godsend’. Trump wants to shut it down (20/11 11h00) | The Guardian Environment
+- s7b38ae [1] How AI is affecting science careers (20/11 00h00) | Nature
+- s81bb2f [1] Claude, find me a planet: amateur astronomers are using AI with mixed results (20/11 00h00) | Nature
+- sad3e73 [1] Oil firm fined for breaking environmental rules hundreds of times (19/11 16h58) | BBC Science
+- saf5be0 [1] What are heat pumps and how much do they cost? (20/11 07h24) | BBC Science
+- s34ed93 [1] California’s coastal communities on alert as biggest waves in years hit state (20/11 06h03) | The Guardian Environment
+- sffede2 [1] Week in wildlife: Christmas crabs, a shy possum and baboons taking liberties (20/11 05h00) | The Guardian Environment
+- s1bbcd0 [1] Wildlife conservation cash targets ex-colliery sites (20/11 03h21) | BBC Science
+- s64b2c8 [1] ‘The Pacific is not for sale’: outcry after US holds first deep sea mining lease sale near American Samoa (20/11 00h14) | The Guardian Environment
+- s8bc065 [1] Lifting weights reduces muscle loss from obesity drugs (20/11 00h00) | Nature
+- s11df84 [1] Fraud helps little fire ants to survive and conquer (20/11 00h00) | Nature
+- s0d9c13 [1] ‘I had felt overconfident’: senior scientists reveal mistakes that aided discovery (20/11 00h00) | Nature
+- s19fc4c [1] ‘Incredibly frustrating’: prestigious fellowship applications close in just 21 hours (20/11 00h00) | Nature
+- sba91cc [1] Cop31 told it risks being ‘ghost’ summit as all mentions of fossil fuels removed from draft text (19/11 14h58) | The Guardian Environment
 
 ## I · Cultura
-- see8a63 [2] Por que GTA 6 não é recomendado para menores de 18 anos , e o alerta de psiquiatras e psicólogos (19/11 13h24) | Jason e Lucia, os personagens principais de GTA 6, em assalto a banco Rockstar via BBC O café da manhã de muitas famílias nesta quarta-feira (19/11) pode ter sido acompanhado de uma pergunta indigesta: "Pai/mãe, por que não posso jogar Grand Theft Auto VI, o… | G1 Pop & Arte, BBC News Brasil
-- s650ae3 [1] Dólar a R$ 2,20, morte de Chorão e novo Papa: como era mundo no ano de lançamento do último 'GTA' (19/11 00h01) | G1 Pop & Arte
-- se91300 [1] As primeiras impressões do 'GTA 6' pelo mundo (18/11 18h43) | G1 Pop & Arte
-- sdbb306 [1] Flavia Bittencourt canta xote com Geraldo Azevedo, regrava hit de Diana e faz baião com Ayrton Montarroyos no álbum 'Origens', previsto para janeiro (19/11 12h32) | G1 Pop & Arte
-- sdbd38c [1] Quem são Rai Araújo e Rauany Barcellos, influenciadoras que esperam filhas de Hugo Souza (19/11 11h39) | G1 Pop & Arte
-- sf6997d [1] Revista lista as 100 maiores estrelas do cinema (19/11 11h14) | G1 Pop & Arte
-- s4c85be [1] Quadro de Van Gogh bate recorde em leilão e é vendido por US$ 190,4 milhões (19/11 10h57) | G1 Pop & Arte
+- s9c1447 [1] Iza se solta no reggae em 'ZAZA', melhor álbum da carreira (20/11 02h00) | G1 Pop & Arte
+- s12febe [1] Pedro Sampaio fará show do intervalo na final da Libertadores (19/11 19h20) | G1 Pop & Arte
+- sd37796 [1] Gerárd Depardieu e escritor Michel Houellebecq são investigados na França por suposto estupro coletivo (20/11 11h02) | G1 Pop & Arte
+- s02b44d [1] Black Pantera, Mateus Fazeno Rock e MC Taya se juntam em single inédito para lembrar que o rock nasceu preto (20/11 04h00) | G1 Pop & Arte
+- s851a8c [1] 'Jogos Vorazes: Amanhecer na Colheita' traz de volta a emoção dos melhores filmes da franquia; g1 já viu (20/11 02h00) | G1 Pop & Arte
+- s4a81ba [1] O mundo sem Claudette Soares... (20/11 00h02) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- s800385 [1] Trump, Xi e Putin em encontro histórico na China: o que cada um falou e quer na cúpula (19/11 09h15) | BBC News Brasil
-- s6f9bfe [1] Crime custou R$ 440 bilhões ao Brasil em 2025, o equivalente a 3,5% do PIB, diz pesquisa (19/11 14h00) | Folha Em cima da hora
-- s11a0a1 [1] BoJ: Ueda diz que monitorará efeitos do Fed e mantém postura de juros altos (19/11 13h04) | CNN Brasil
-- s2a216e [1] Lula promete manter direitos e diz que controle fiscal é prioridade (19/11 12h30) | Agência Brasil
-- sad2437 [1] Trump encontra Putin: 'Ele é meu amigo' (19/11 07h32) | BBC News Brasil
-- seec750 [1] O raro encontro de indígenas awás isolados com outra aldeia na Amazônia , e por que preocupa autoridades brasileiras (18/11 15h07) | BBC News Brasil
-- s73af81 [1] Operação contra crimes na fronteira apreende porções de ouro em Oiapoque (19/11 14h17) | G1
-- sb19f14 [1] IPO da Anthropic coloca empresa entre as mais valiosas do mundo; veja ranking (19/11 14h16) | G1
-- s981f88 [1] Manifestantes jogam cinzas em comissário europeu em protesto contra agrotóxicos; VÍDEO (19/11 14h11) | G1
-- s96ab65 [1] Cruzeiro Buenavista: fiscais encontram remédios vencidos, jornadas de até 19h e racionamento de água (19/11 14h10) | G1
-- sb2529c [1] Dia da Consciência Negra: veja o que abre e o que fecha em Ribeirão Preto e Franca (19/11 14h08) | G1
-- sb4d10d [1] 'Crime da 113 Sul': julgamento no STJ termina empatado e deve manter anulação da pena de Adriana Villela (19/11 14h03) | G1
-- s7f22e9 [1] Orçamento de 2027 será ajustado para incluir R$ 40,1 bi em novas despesas (19/11 13h56) | CNN Brasil
-- s3dc45f [1] Sueli Carneiro, Milton Santos e Carolina Maria de Jesus: as negras e negros que deveriam ser mais estudados nas escolas (19/11 13h47) | BBC News Brasil
-- s2e49e4 [1] COP31: Novo rascunho de acordo desagrada por retirada de pontos importantes (19/11 13h41) | CNN Brasil
-- s44cac7 [1] Sabrina Sato fala sobre ter energia na reta final da gravidez: “Amo viver” (19/11 13h08) | CNN Brasil
-- s9b864c [1] Alibaba triplica lucro no 2º tri com a melhora da rentabilidade em IA (19/11 13h06) | CNN Brasil
-- s52838d [1] Quando começa a valer o fim da escala 6x1? Qual a regra de transição? Entenda o que está mudando na lei (19/11 12h12) | BBC News Brasil
-- s2f3723 [1] Comissário de bordo de voo de retorno de Santos para SP faz música em homenagem ao time (19/11 14h14) | Folha Em cima da hora
-- sd207b0 [1] Lula diz que vai avançar com demarcação de terra indígena de cacique Raoni (19/11 13h44) | Folha Em cima da hora
-- s3eec36 [1] Prevendo judicialização, Lula cobra atenção à aplicação da escala 5x2 (19/11 13h28) | Agência Brasil
-- s545b87 [1] Financial Times inclui Itamar Vieira Junior entre melhores livros do ano (19/11 13h24) | Folha Em cima da hora
+- s437044 [1] Brasileirão: Rádio Nacional transmite duelo entre Palmeiras e Flamengo (20/11 08h32) | Agência Brasil
+- s8c6559 [1] Greer diz que terras raras definirão extensão da trégua entre EUA e China (20/11 12h40) | CNN Brasil
+- sf7f5fc [1] Trump chamou Putin de amigo; Zelensky diz à CNN: “Para nós, é um assassino” (20/11 13h40) | CNN Brasil
+- s1660ca [1] CBF e TNT Sports negociam parceria após testes em jogos de seleção brasileira sub-20 (20/11 13h58) | Folha Em cima da hora
+- sbf87bd [1] Carlo Ancelotti tem que ficar na seleção brasileira (20/11 13h37) | Folha Em cima da hora
+- sadebc3 [1] Por que o Sul é a região do Brasil mais propícia à formação de supercélulas (20/11 13h55) | G1
+- s9bdc40 [1] Festa de Nossa Senhora da Penha começa nesta sexta-feira (20), em João Pessoa; veja programação do fim de semana (20/11 13h55) | G1
+- se7b608 [1] Por que os jogadores de GTA VI estão preferindo reformar casas, observar 62 espécies de pássaros e fazer outras atividades inusitadas (20/11 13h42) | CNN Brasil
+- s5604aa [1] Cleitinho diz que vai a Lula “quantas vezes precisar” por dívida de MG (20/11 12h39) | CNN Brasil
+- sa99844 [1] Nasdaq abre em baixa de 1% com pressão sobre ações de IA (20/11 12h33) | CNN Brasil
+- s1ffa41 [1] Troca de válvula de 16 toneladas paralisa estação do Cantareira e pode afetar abastecimento até terça (24) (20/11 13h58) | Folha Em cima da hora
+- s5a86cb [1] Batido em 2025, Atlético-MG tenta de novo a sorte na decisão da Sul-Americana (20/11 13h27) | Folha Em cima da hora
+- s69ceac [1] Arquitetura de Brasília é racista e excludente, defendem pesquisadores (20/11 12h47) | Agência Brasil
+- se8c479 [1] Mulheres retomam defesa de indicação inédita de ministra negra ao STF (20/11 07h50) | Agência Brasil
+- se3af8b [1] Zumbi é farol para luta em defesa da democracia, diz pesquisador (20/11 06h42) | Agência Brasil
+- s4ea04c [1] O primeiro país a ser condenado na ONU por genocídio (19/11 16h20) | BBC News Brasil
+- s336876 [1] 'A cidade acabou': a destruição causada por temporal que provocou mortes no RS (20/11 14h03) | BBC News Brasil
+- s9c7946 [1] Ônibus é atravessado em protesto de moradores da Maré na Linha Amarela (20/11 13h56) | G1
+- s85a56d [1] Imagens mostram turista sendo perseguido por dupla de moto e morto a tiros no Rio (20/11 13h55) | G1
+- s7b17d3 [1] Duas caminhonetes furtadas em Ibirité e BH são recuperadas pela polícia em Salinas (20/11 13h53) | G1
+- s2ada26 [1] ‘Não há previsão de alta’, diz família de motorista que perdeu visão e parte do nariz após ser sequestrado e baleado no AC (20/11 13h53) | G1
+- s41f4cd [1] Homem gritou de dor em execução que durou uma hora no Texas, nos Estados Unidos (20/11 13h47) | BBC News Brasil
 
-(208 de 497 histórias listadas; as demais estão em data/latest.json.)
+(204 de 488 histórias listadas; as demais estão em data/latest.json.)
