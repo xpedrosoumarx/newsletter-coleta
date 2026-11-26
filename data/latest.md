@@ -1,246 +1,234 @@
-# Coleta 25/11/2026 15h44 (BRT) · data 2026-11-25
-Janela: últimas 30h · feeds 49/50 · 546 itens · 476 histórias.
+# Coleta 26/11/2026 15h31 (BRT) · data 2026-11-26
+Janela: últimas 30h · feeds 49/50 · 507 itens · 445 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
 Feeds com falha hoje: Massa Cinzenta
 
 ## Mercado (último valor disponível no momento da coleta)
-- Dólar PTAX (venda): 5,8825 em 25/11/2026, +0,43% vs 24/11/2026 (Banco Central (SGS))
-- Selic meta (% a.a.): 13,75 em 25/11/2026, +0,00% vs 24/11/2026 (Banco Central (SGS))
-- Ibovespa: 166.800,69 em 25/11/2026, +1,65% vs 24/11/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.172,28 em 25/11/2026, -0,40% vs 24/11/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 23.475,39 em 25/11/2026, -1,09% vs 24/11/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 90,08 em 25/11/2026, -1,44% vs 24/11/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 3.559,70 em 25/11/2026, -0,06% vs 24/11/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,8136 em 24/11/2026, -1,93% vs 23/11/2026 (Yahoo Finance (não oficial))
+- Dólar PTAX (venda): 5,7446 em 26/11/2026, -2,34% vs 25/11/2026 (Banco Central (SGS))
+- Selic meta (% a.a.): 13,75 em 26/11/2026, +0,00% vs 25/11/2026 (Banco Central (SGS))
+- Ibovespa: 172.991,88 em 26/11/2026, +3,78% vs 25/11/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.182,78 em 25/11/2026, -0,25% vs 24/11/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 23.585,80 em 25/11/2026, -0,62% vs 24/11/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 91,63 em 26/11/2026, -3,15% vs 25/11/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 3.593,30 em 26/11/2026, +1,63% vs 25/11/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,7463 em 25/11/2026, -2,67% vs 24/11/2026 (Yahoo Finance (não oficial))
 
 ## K · Brasil: construção civil e mercado imobiliário
-- s14f978 [2] Governo prorrogará subvenção ao diesel por mais 1 mês, diz Moretti (25/11 15h27) | Ana Luísa Egues, da Agência iNFRA O ministro do Planejamento e Orçamento, Bruno Moretti, afirmou que o governo deve anunciar, ainda nesta semana, a renovação por mais um mês da subvenção de R$ 2,12 por litro do óleo diesel. Segundo Moretti, ainda que os… | Poder360, Agência Infra
-- sfc08d8 [2] Justiça Federal nega pedido de suspensão do leilão de baterias (25/11 14h34) | Geraldo Campos Jr. e Lais Carregosa, da Agência iNFRA O juiz Diego Câmara, da 17ª Vara Federal da Seção Judiciária do Distrito Federal, negou nesta quarta-feira (25) o pedido de liminar da Abeeólica (Associação Brasileira de Energia Eólica e Novas… | CNN Brasil, Agência Infra
-- s677d9e [1] Conexão CBIC confirma especialistas para participar de debates sobre habitação e infraestrutura (24/11 17h52) | CBIC
-- s9338b5 [1] Missão à China: CBIC acompanha avanços em robótica e industrialização da construção (24/11 16h45) | CBIC
-- s7a27c9 [1] Petrobras mira o agro com aquisições na produção e logística de etanol (25/11 10h00) | Agência Infra
-- sfd726d [1] CBIC é admitida como amicus curiae em julgamentos do STJ sobre distrato imobiliário (24/11 17h46) | CBIC
-- sc24e2c [1] Rodrigo von Uhlendorff assumirá a presidência do SindusCon-SP para o biênio 2027-2028 (25/11 14h17) | Sinduscon-SP
-- sb21ab9 [1] COI debate perspectivas para a construção industrial em 2027 (25/11 13h26) | Sinduscon-SP
-- sda4963 [1] Teto de juros do financiamento imobiliário “vai ser resolvido”, acredita presidente do Bradesco (25/11 12h37) | Secovi-SP
-- s9b1293 [1] CBIC apresenta demandas da construção à Vice-Presidência da República (24/11 17h59) | CBIC
-- sd4a9d1 [1] 2ª Maratona de Inovação CBIC & SESI premia soluções para atrair novos talentos à engenharia (25/11 15h23) | CBIC
-- s3503e2 [1] Porto de Santos inaugura segundo ponto de eletrificação para rebocadores (25/11 15h21) | Agência Infra
-- s4e2442 [1] Reforma Tributária: Simples Nacional terá novas regras para IBS e CBS (25/11 15h00) | CBIC
-- scc541a [1] Insegurança aumenta custos da infraestrutura, aponta MoveInfra (25/11 14h00) | Agência Infra
-- s273fc6 [1] Aviação prevê 2027 com pressão sobre tarifas e teme retração da demanda (25/11 13h00) | Agência Infra
-- sd7ba02 [1] Hipoteca entre construtora e banco não atinge comprador que quitou imóvel (25/11 12h17) | Conjur
-- s8b1543 [1] Demanda por energia registra recorde com 108,7 GW (24/11 20h19) | Agência Infra
-- s1dc73c [1] Magda diz ver ANP disposta a ampliar proteção ao gás próprio da Petrobras (24/11 20h15) | Agência Infra
-- sd8fd4a [1] Condomínio não é empresa (25/11 05h00) | Secovi-SP
+- sfd9560 [1] CBIC apresenta avanços no enfrentamento dos vícios construtivos e perspectivas para 2027 (26/11 15h15) | CBIC
+- s96e822 [1] Artigo | O ajuste fiscal e a conta da infraestrutura (26/11 10h39) | Agência Infra
+- sb31f81 [1] Construtoras oferecem descontos em imóveis e condições especiais na Black Friday; veja cuidados (26/11 12h30) | Folha Mercado
+- sa3b4bc [1] TCU retira condenações de Gabrielli e ex-diretores da Petrobras sobre Pasadena (25/11 20h14) | Agência Infra
+- s7841a1 [1] CBIC e Ministério das Cidades discutem ampliação de investimentos em requalificação urbana (25/11 19h23) | CBIC
+- sf50023 [1] Conexão CBIC: agenda de debates para quem quer antecipar os rumos da construção (25/11 17h34) | CBIC
+- sb9bc83 [1] APS abre consulta sobre reorganização de áreas do Porto de Santos (26/11 15h19) | Agência Infra
+- s7e88cc [1] GT de Produtividade avança no desenvolvimento de indicador para a construção (26/11 14h34) | Sinduscon-SP
+- s995ee0 [1] Segurança na construção: cumprimento da NR-6 vai além do fornecimento de EPIs (26/11 13h11) | CBIC
+- s7a79a8 [1] Proposta para OIT 169 tira poder de veto de comunidades tradicionais (26/11 13h00) | Agência Infra
+- s2a34a7 [1] Áudio: CRA aprova recursos para ampliar saneamento em áreas rurais (26/11 10h47) | Agência Senado
+- sb9b453 [1] Confiança da construção desaba em novembro (26/11 09h46) | Sinduscon-SP
+- s63b34c [1] INCC-M cresce 0,30% em novembro (26/11 09h44) | Sinduscon-SP
+- s2b5079 [1] Senado aprova urgência de PL que libera indicação de políticos a agências (26/11 09h29) | Agência Infra
+- s8d32ad [1] Descomissionamento já representa metade do caixa do Porto do Açu, diz CEO (25/11 20h38) | Agência Infra
 
 ## B · Brasil: política e governo
-- s603ff6 [2] CCJ do Senado tipifica crime de fraude contábil após caso Americanas (25/11 14h40) | Em resposta ao escândalo das Lojas Americanas, a Comissão de Constituição e Justiça (CCJ) do Senado aprovou, nesta quarta-feira (25), projeto de lei (PL) que tipifica o crime de fraude contábil usado para esconder a real situação financeira de uma empresa com… | Poder360, Agência Brasil
-- scd2355 [2] Lula ouve de ex-ministros da Justiça que nova pasta da Segurança Pública deve olhar para crime transnacional (25/11 14h43) | O presidente Luiz Inácio Lula da Silva (PT) reuniu, na manhã desta quarta-feira (25), três ex-ministros da Justiça e atuais membros do governo para discutir a criação do Ministério da Segurança Pública. A reunião, que ocorreu no Palácio da Alvorada, contou… | Folha Em cima da hora, G1 Política
-- s9fb004 [2] Equipe de Lula não descarta convocação do Congresso em janeiro, no recesso, para aprovar PEC da 2ª etapa do ajuste fiscal (25/11 10h33) | A equipe do presidente Lula não descarta pedir à cúpula do Congresso uma convocação extraordinária do Legislativo em janeiro para aprovar a PEC que contém a segunda etapa do ajuste fiscal. O plano ideal é aprovar tudo ainda em dezembro, mas há uma avaliação… | G1 Política, Agência Brasil Política
-- s6dba39 [2] Os bastidores da reunião com Lula que pode ter selado o destino de Haddad fora do próximo governo (25/11 10h19) | Reunião com Lula pode ter selado destino de Haddad A reunião de uma hora e meia entre o presidente Lula e Fernando Haddad, nesta terça-feira (24), começou e terminou com o mesmo recado: Haddad não pretende voltar a morar em Brasília nem integrar a equipe do… | G1 Política, Folha Poder
-- sd76f5a [1] Trabuco se fortalece para ir para o Ministério da Fazenda de Lula 4 (25/11 14h43) | Poder360
-- sb1138e [1] STJ veta recurso especial contra decisão monocrática de segundo grau (25/11 13h47) | Conjur
-- se7c6ad [1] Lula sonda Haddad sobre pasta de Investimentos, mas ex-ministro diz que não quer estar no governo; Trabuco ganha força para Fazenda (25/11 13h25) | G1 Política
-- sb550c5 [1] Em busca da reeleição, Alcolumbre recebe senadoras e se compromete com propostas para ampliar presença feminina na política (25/11 12h36) | G1 Política
-- s3e622a [1] Coordenador do plano de governo de Lula diz que cortes contrariam pauta que venceu eleição (25/11 14h30) | Folha Poder
-- sdaf37d [1] Ministro do Planejamento não cita PEC e sim 'conjunto de medidas' para melhorar contas públicas, mas não detalha propostas (25/11 11h15) | G1 Política
-- saef6af [1] Impasse entre Messias e Pacheco zera corrida ao STF, e Lula vê profusão de candidatas (25/11 13h27) | Folha Poder
-- s646c6b [1] Tarifaço de Trump: EUA propõem taxa de 10% sobre aviões brasileiros e aumento de imposto sobre açúcar (25/11 10h16) | G1 Política
-- sc060c2 [1] Alcolumbre ameaça anular voto do senador que quebrar sigilo de cédula na eleição do Senado (24/11 23h00) | Folha Poder
-- s722f51 [1] O ministério de Lula (24/11 23h00) | Folha Poder
-- s0583c4 [1] CCJ aprova registro de motéis como meio de hospedagem no Ministério do Turismo (25/11 15h39) | Agência Senado
-- safa16e [1] Comissão convoca ministro para explicar concessão de rodovia entre RO e MT (25/11 15h37) | Agência Senado
-- scebf2d [1] Comissão de Orçamento aprova relatório que eleva em R$ 37,1 bilhões a previsão de receita para 2027 (25/11 15h27) | Agência Câmara
-- sb263c2 [1] Áudio: Medidas protetivas para mulheres poderão valer em todo o Mercosul (25/11 14h38) | Agência Senado
-- s303267 [1] Bancada feminina cobra mais espaço nas decisões do Senado (25/11 14h34) | Agência Senado
-- s317b5f [1] Reforma tributária e contratos intragrupo: aderência contratual à realidade operacional (25/11 14h19) | Conjur
-- s7de89f [1] Paulinho da Força diz que se reuniu com Moraes e que espera apoio unânime do STF a lei que reduz penas do 8 de janeiro (25/11 14h09) | G1 Política
-- s2f7fa4 [1] Governo diz que bloqueou quase quatro mil celulares usados por presos em menos de 50 dias (25/11 13h31) | G1 Política
-- s658991 [1] Juiz natural e direito de petição: Resolução STF nº 921 e o controle das incidentais (25/11 13h21) | Conjur
-- sedd361 [1] Sobrepartilha não serve para revisar acordo consensual de separação, diz STJ (25/11 13h07) | Conjur
-- sc4544a [1] Seminário debate papel da educação ambiental no enfrentamento de emergências climáticas; participe (25/11 12h47) | Agência Câmara
-- saaacd1 [1] Comissão de Constituição e Justiça aprova prazo de validade para autorização de viagem internacional de crianças (25/11 12h46) | Agência Câmara
+- s71d7e7 [2] Senado aprova projeto que proíbe fiança em caso de morte no trânsito causada por embriaguez ao volante (26/11 15h12) | A Comissão de Constituição e Justiça (CCJ) do Senado aprovou um projeto que acaba com a possibilidade de fiança nos casos de homicídio culposo em acidentes de trânsito provocados por embriaguez ao volante. 🔎Um crime afiançável é aquele em que a lei admite a… | G1, Agência Senado
+- s8e5458 [2] Investimento estrangeiro no país chega a US$ 1,416 trilhão em 2025 (26/11 12h50) | O Banco Central informou nesta quinta-feira (26) que o investimento direto no país, ou seja, o valor acumulado dos investimentos de estrangeiros em empresas e negócios no Brasil, atingiu a marca de R$ 1,41 trilhão no fim de 2025. O montante equivale a 49,3%… | Agência Brasil, G1 Política
+- s249663 [1] Entidades articulam mobilização popular por ministra negra no STF diante de Senado hostil a Lula (26/11 13h22) | Folha Poder
+- s158de6 [1] Número de pedidos para primeira CNH cresce 193% em 2026, segundo Ministério dos Transportes (26/11 13h56) | G1 Política
+- s6b34e5 [1] TSE: Estela Aranha relata ataques misóginos e cobra solidariedade de colegas; ministros rebatem (26/11 13h28) | G1 Política
+- s812b26 [1] Reforma tributária: sem benefícios a produtos e setores, imposto do governo cairia de 11,3% para 7% em 2027, estima órgão do Senado (26/11 13h00) | G1 Política
+- s83f615 [1] Lula precisa negociar com aliados novas medidas fiscais antes de fazer convites para ministérios (26/11 10h02) | G1 Política
+- sec6e76 [1] Centrão escolhe nomes 'coringa' para ministérios enquanto espera Lula distribuir pastas (26/11 12h50) | Folha Poder
+- sc08206 [1] Câmara pode votar seis propostas nesta quinta-feira (26/11 09h26) | Agência Câmara
+- s5e5949 [1] Lula quer Ministério da Segurança turbinado e foco em secretaria de combate ao crime organizado (26/11 09h03) | G1 Política
+- s1eca33 [1] Câmara aprova projeto que prevê alertas sonoros e luminosos em tornozeleiras de agressores de mulher (26/11 08h45) | G1 Política
+- s195de2 [1] Especialistas divergem sobre proposta de redução da maioridade penal durante debate na Câmara (25/11 19h37) | Agência Câmara
+- s1e40bd [1] Senado apresenta sistema para ações de acessibilidade, equidade e sustentabilidade (26/11 15h14) | Agência Senado
+- sb18350 [1] Áudio: Audiência pública vai discutir inteligência artificial e novos riscos cibernéticos (26/11 15h07) | Agência Senado
+- s0a9e72 [1] TJ-RJ condena réus por incêndio que matou jovens da base do Flamengo (26/11 14h44) | Conjur
+- s7cafa5 [1] Caixa estuda compra do BRB; governo federal nega (26/11 14h36) | Poder360
+- s7e69b2 [1] Papa alerta para riscos do uso militar da inteligência artificial (26/11 13h54) | Poder360
+- s67ea76 [1] Conselho de Gestão Fiscal deve melhorar eficiência dos gastos, dizem debatedores (26/11 13h53) | Agência Senado
+- sd5b763 [1] Projeto Transparência que Conecta, do Rio, ganha destaque no Atlas de Inovação da ONU (26/11 13h00) | Conjur
+- s4bfdfe [1] TRF-6 autoriza entrada de companheira e filho de haitiano no Brasil sem visto prévio (26/11 12h15) | Conjur
+- sc7ad44 [1] Ministra cobra TSE e diz que colegas que defendem mais mulheres em tribunais falam 'da boca para fora' (26/11 15h02) | Folha Em cima da hora, Folha Poder
+- sabc8f8 [1] Áudio: Tipificação de fraude no mercado de capitais segue para a Câmara (26/11 12h00) | Agência Senado
+- s33ad52 [1] Cleitinho encontra Lula, convida presidente para posse e pede renegociação da dívida de Minas Gerais (26/11 15h00) | Folha Em cima da hora, Folha Poder
+- s32f027 [1] Deputados aprovam acordo de cooperação jurídica na área penal entre Brasil e Guiana (26/11 12h00) | Agência Câmara
 
 ## C · Brasil: economia e negócios
-- sfe8223 [2] Anvisa determina apreensão de todos os lotes de água mineral Pura (25/11 15h36) | A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão de todos os suplementos alimentares à venda na empresa Vinicius Morais Advisor Empresarial Ltda. Os produtos são comercializados na loja Four Fitness Suplementos, na plataforma Shopee… | Folha Em cima da hora, Folha Mercado, Agência Brasil
-- s8d13ad [1] Trump amplia ofensiva comercial e propõe novas tarifas contra Brasil, China e outros parceiros (25/11 12h19) | G1 Economia
-- s0fc0e3 [1] Tarifas de Trump e crise da IA provocam dia de queda em Wall Street (25/11 13h55) | G1 Economia
-- s73915a [1] EUA deixam de lado proposta de acordos comerciais com Rússia para tentar encerrar guerra na Ucrânia, diz jornal (25/11 12h58) | G1 Economia
-- seb42b8 [1] Trabuco, do Bradesco, vira opção para ministro da Fazenda de Lula, e ala do PT lembra fantasma de Levy (25/11 13h30) | Folha Mercado
-- sb0010e [1] China e EUA realizam primeiras reuniões de grupo para debater agricultura (25/11 12h59) | Folha Mercado
-- s7d8609 [1] Dólar cai para R$ 5,91 com expectativa de ajuste fiscal (24/11 19h01) | Agência Brasil Economia
-- s956c74 [1] Tesouro Direto sai do ar de novo em dia de especulação sobre nome para a Fazenda (25/11 15h43) | InfoMoney
-- sb36566 [1] Ceron: não devem criar expectativa por bala de prata com PEC ou PLP de ajuste fiscal (25/11 14h45) | InfoMoney
-- s63975f [1] Trabuco participa de sessão na Câmara e evita comentar reunião com Lula (25/11 14h39) | InfoMoney
-- sf61ee1 [1] Ibovespa ganha forças e sobe mais de 1% em meio a especulações de nomes para Fazenda (25/11 14h38) | InfoMoney
-- s58f561 [1] Efeito China: Ford vai trazer SUV Bronco eletrificado chinês para o Brasil (25/11 13h46) | G1 Economia
-- s9bcc7c [1] Embraer reage a possível tarifa de 10% dos EUA e defende isenção: 'vigente desde a década de 1980' (25/11 13h10) | G1 Economia
-- s0796e9 [1] Juros forçados para baixo podem acabar em recessão, com mais inflação e pobreza (25/11 14h51) | Folha Em cima da hora, Folha Mercado
-- s4ad303 [1] Ações da Embraer caem mais de 4% após EUA proporem tarifa sobre aviões brasileiros (25/11 11h26) | G1 Economia
-- s40435c [1] Após taxação dos EUA, Embraer defende tarifa zero para a setor aeroespacial (25/11 13h21) | Folha Mercado
-- s6da38e [1] Lula quer nova governança para articular investimentos de forma integrada nos ministérios (25/11 13h00) | Folha Poder, Folha Mercado
-- s2a2a12 [1] Governo libera R$ 3,43 bilhões do Orçamento após ajuste fiscal (25/11 07h02) | Agência Brasil Economia
-- sf6b812 [1] Controle de capitais no forno? Medida não segura dólar e encarece ajuste, diz UBS (25/11 15h00) | InfoMoney
-- scf3f0b [1] Bolsonaro segue estável na UTI e sem previsão de alta, diz boletim médico (25/11 14h47) | InfoMoney
-- s36419b [1] Quem é o grupo hacker do Irã que estaria por trás dos ataques a freezers na Europa (25/11 13h49) | Folha Mercado
-- sa9a9ef [1] Caixa discute com BC operação para comprar BRB, e plano será submetido a Lula (25/11 13h02) | Folha Mercado
-- sd52734 [1] PGFN diz que não há contradição entre alíquota elevada para Imposto Seletivo e função extrafiscal (25/11 12h35) | Folha Mercado
+- s56681f [3] Macron diz que carne brasileira é “dopada”; associações respondem (26/11 15h15) | Imagem do presidente da França, Emmanuel Macron, durante uma reunião com representantes do setor agrícola francês no Palácio do Eliseu, em 25 de novembro d e2026. Reprodução O presidente da França, Emmanuel Macron, chamou a carne brasileira de "dopada" e… | Poder360, Folha Mercado, G1 Economia
+- s5a8d6d [2] Entidades do agro, comércio e transporte acionam STF para adiar reforma tributária (26/11 15h17) | Estátua da Justiça em frente ao edifício-sede do Supremo Tribunal Federal (STF) (Foto: Marcello Casal Jr./Agência Brasil) " data-large-file="https://www.infomoney.com.br/wp-content/uploads/2024/02/justica-stf.png?fit=1170%2C700&quality=70&strip=all"… | InfoMoney, Agência Infra
+- sca0401 [2] Pela 1ª vez em 100 anos: mau tempo adia desfile de Ação de Graças da Macy’s em NY (26/11 14h57) | Keira Kornacki, de 2 anos, observa os carros alegóricos do Desfile de Ação de Graças da Macy’s, adiado, em Nova York, Estados Unidos, em 26 de novembro de 2026. REUTERS/Adam Gray "… | InfoMoney, Folha Mundo
+- se72a39 [2] Alckmin trata possível tarifa a aviões do Brasil como “descabida” (26/11 14h46) | Geraldo Alckimin defendeu código de ética e mandato para ministros do STF em Ribeirão Preto Valdinei Malagutti/EPTV O vice-presidente Geraldo Alckmin disse nesta quinta-feira (26) que as novas tarifas propostas pelos EUA são completamente irrazoáveis e que o… | Agência Brasil, G1 Economia
+- s01a068 [1] Embraer diz que tarifa de Trump sobre aviões pode elevar preço das passagens e inflação nos EUA (26/11 11h29) | G1 Economia
+- sd35dc2 [1] Ibovespa dispara e dólar cai abaixo de R$ 5,80, de olho em nomes para a Fazenda e política fiscal (26/11 09h00) | G1 Economia
+- s078951 [1] Lula não terá “lua de mel”, mas há espaço para fazer ajuste fiscal, diz Zeina Latif (26/11 15h31) | InfoMoney
+- s530046 [1] Alíquota da CBS na reforma tributária cairia pela metade com novo cálculo e sem exceções (26/11 14h14) | Folha Mercado
+- s284537 [1] Preço dos alimentos: o que ficou mais caro e o que barateou na prévia da inflação de novembro (26/11 10h15) | G1 Economia
+- se055a7 [1] Ministério da Justiça manda Google ampliar dados públicos sobre anúncios no Brasil (26/11 11h59) | Folha Mercado
+- sfed5d8 [1] Kassab diz que mercado está equivocado sobre governo Lula 4 e pede voto de confiança (26/11 15h20) | InfoMoney
+- sed7942 [1] Vale a pena comprar PS5 na Black Friday? Compare preços e ofertas (26/11 15h10) | InfoMoney
+- s3f1d7f [1] Festa da posse de Lula tem atrito entre Janja e o PT e indefinição sobre custos (26/11 15h00) | InfoMoney
+- s07ec72 [1] Black Friday: celulares lideram descontos no PIX entre produtos monitorados pelo g1; veja lista (26/11 13h00) | G1 Economia
+- sffc8d1 [1] 'Carne dopada': exportadores brasileiros rebatem fala de Macron: 'grave e inaceitável um chefe de Estado recorrer a inverdades' (26/11 12h24) | G1 Economia
+- s264e77 [1] Pablo Hernández de Cos vence disputa pela presidência do Banco Central Europeu (26/11 15h22) | Folha Em cima da hora, Folha Mercado
+- sb2c667 [1] Relator da CBS no Senado prevê revisão trimestral para analisar efeito da queda da sonegação (26/11 15h19) | Folha Em cima da hora, Folha Mercado
+- s0a5519 [1] Quase 70% dos consumidores já se sentiram enganados na Black Friday (26/11 15h18) | Agência Brasil Economia
+- sfd7f1c [1] Quênia se torna destino de componentes solares chineses e amplia exportações aos EUA (26/11 14h33) | Folha Mercado
+- s1a12ee [1] Dólar alto traz incerteza, mas Latam mantém planos de expansão para 2027 (26/11 12h35) | Folha Mercado
+- s2b9ca7 [1] Lukoil venderá ativos no exterior a grupo americano por US$ 10 bilhões (26/11 12h11) | Folha Mercado
+- s1cb980 [1] Durigan fala em combater supersalários e mudar aposentadoria de militares em novo pacote fiscal (26/11 12h06) | Folha Mercado
+- s34c62d [1] IPCA-15 teve alta de 0,22% em novembro (26/11 09h30) | Agência Brasil Economia
+- sc6e761 [1] Amcham participará de consulta dos EUA sobre tarifas ao Brasil (25/11 20h22) | Agência Brasil Economia
+- s080f22 [1] CEO da Fictor inflou capital da holding de R$ 4 mi para quase R$ 1 bi, diz MP (26/11 15h15) | InfoMoney
+- scf6131 [1] Conheça o jato de luxo do fundador do Madero, grupo que faturou R$ 2,3 bi em 2025 (26/11 15h00) | InfoMoney
 
 ## D · Mundo: geopolítica
-- sd708fb [4] US Army detonates nearly five tonnes of toxic explosives in Iowa (25/11 13h22) | The US government on Wednesday ⁠conducted its planned detonation of an ageing stockpile of lead-based explosives at a US Army munitions depot, as residents of an adjacent tiny Iowa farm town hunkered down in their homes to avoid any toxic dust emitted from… | Al Jazeera, France 24, South China Morning Post, DW
-- s51474f [3] All hostages rescued after Colombian security forces storm supermarket (25/11 15h20) | Operation in which one hostage-taker was killed ends daylong siege in Cartagena shopping centre, where 30 people were initially held Colombian police have stormed a supermarket in one of the country’s most popular tourist cities, ending a daylong siege in… | The Guardian World, Al Jazeera, France 24
-- s20b847 [2] Poundland collapses putting 11,000 jobs at risk (25/11 15h29) | US owner Gordon Brothers rejected at least two last-ditch bids for UK budget retailer Do you work for Poundland? Tell us how you’re affected Poundland has called in administrators, putting 12,000 jobs at risk in the run-up to Christmas after its owners… | BBC Business, The Guardian World
-- sce3d5d [2] ‘I am leaving with my freedom’: Kilmar Ábrego García lands in Spain after choosing to leave US - live (25/11 15h23) | Before his departure, Immigration and Customs Enforcement agents met him at the airport and removed his ankle monitor, an advocacy group reported Sign up for the Breaking News US email to get newsletter alerts in your inbox US trade representative Jamieson… | The Guardian World, Al Jazeera
-- s9cfcba [2] Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets (25/11 13h33) | Huawei didn’t try very hard to hide thefts of US trade secrets, DOJ says. | Ars Technica, BBC World
-- s0f8129 [2] Jerusalem Daily: Israel kills Hamas’s Gaza security chief (25/11 13h02) | Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, was killed with his wife and two teenage daughters, doctors say. | Al Jazeera, BBC World
-- sdca406 [2] South Africa's Ramaphosa wins court battle over impeachment threat (25/11 12h42) | The break-in happened in 2020, when thieves allegedly stole bundles of US dollar bills hidden inside a sofa at the farm. | BBC World, Al Jazeera
-- sae3071 [2] Os riscos que Trump corre com a volta de Jensen Huang ao comando da Nvidia (25/11 08h11) | Trump articula retorno de Huang à Nvidia Após a fabricante de chips de inteligência artificial Nvidia anunciar o retorno de Jensen Huang e as ações da empresa dispararem, o presidente dos Estados Unidos, Donald Trump, fez questão de reivindicar publicamente o… | G1 Mundo, BBC News Brasil, G1 Tecnologia
-- sf845e2 [1] Why Indian nationals are still ending up in Russia's war on Ukraine (25/11 10h17) | DW
-- s64a5b6 [1] ‘Russia wants more than Ukraine,’ Germany’s Merz warns – as it happened (25/11 13h20) | The Guardian World
-- s197c45 [1] Russian casualties in Ukraine war: New reports suggest death toll as high as 700,000 (25/11 13h17) | France 24
-- s96dc0d [1] US proposes new tariffs on China a week after Trump-Xi summit (25/11 11h03) | South China Morning Post
-- s3ae134 [1] Russia's own figures show it has lost nearly 500,000 people in Ukraine war (25/11 09h21) | BBC World
-- s513dc3 [1] 'Manipulação política': China critica plano de Trump de impor novo tarifaço (25/11 08h32) | G1 Mundo
-- sdcd69f [1] US finds no evidence China told tech exec to spy on Nvidia’s Jensen Huang, report says (25/11 15h23) | South China Morning Post
-- s794003 [1] US announces new tariffs on host of countries including China (25/11 13h21) | BBC World
-- s86b79b [1] 'We need to stop the war in Iran': US Congresswoman Pramila Jayapal (25/11 12h46) | France 24
-- sd9173a [1] US plans new tariffs on EU, China and 12 others (25/11 11h54) | DW
-- s2ade05 [1] Five Russian military jets hit in airfield strike, says Ukraine (25/11 11h46) | BBC World
-- s5e34a7 [1] How an Iranian Ally Gained the Upper Hand in Yemen’s War (25/11 10h59) | NYT World
-- s8112b4 [1] Could potential US tariffs put the US-China trade truce at risk? (25/11 10h39) | South China Morning Post
-- s0c4b2f [1] Libyan Forces Threaten Retaliation Over Ukraine’s Attack on Russian Ships (25/11 10h25) | NYT World
-- s904449 [1] Expectativa de vida em Cuba cai pela primeira vez em quase 80 anos, diz OMS (25/11 09h48) | Folha Mundo
-- s315f4c [1] Iraq’s top court rules government can take over Kurdish borders, oil fields (25/11 14h29) | Al Jazeera
-- sbb3a04 [1] North Korea Kicks Out Swiss Diplomats in Spat Linked to Ukraine War (25/11 14h00) | NYT World
-- s2efa70 [1] Iranian family seeks release of twin sisters facing death penalty and 25 years in prison (25/11 13h20) | France 24
-- s7ff4c2 [1] China se movimenta para evitar guerra entre Etiópia e Eritreia (25/11 15h05) | Folha Em cima da hora, Folha Mundo
-- s7d4c19 [1] China embeds ‘loyal wingman’ drone simulations in fighter pilot training (25/11 11h00) | South China Morning Post
-- s985945 [1] Mexico Investigates Possible Cartel Links of Prosecutor Who Aided C.I.A. (25/11 10h34) | NYT World
-- s0dc77b [1] China calls on Netherlands to help safeguard industrial and supply chains (25/11 10h27) | South China Morning Post
+- s98f0fe [5] French actor Gerard Depardieu to stand trial for alleged 2018 rape (26/11 14h18) | Film star ⁠Gerard Depardieu, one of the ⁠leading faces of French cinema, will face trial on charges of raping actress Charlotte Arnould in 2018, after a Paris appeal court on Thursday rejected his bid to avoid having the case tried. Arnould first accused… | Al Jazeera, South China Morning Post, BBC World, NYT World, France 24
+- s5a59a4 [3] Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say (26/11 15h18) | The deaths follow a series of strikes on Gulf Arab states that host U.S. military facilities in recent weeks as talks to end the war continue to stall. | NYT World, BBC World, Al Jazeera
+- s7a1f26 [3] Diesel tanker capsizes near Ibiza, killing crew member (26/11 12h56) | Authorities rescued 17 crew members but one later died in hospital after a diesel tanker sank off the Spanish island of Ibiza. A contingency plan against possible pollution damage is now in place. | Al Jazeera, BBC World, DW
+- sdffed8 [2] Trump says he urged Putin to 'pull back' military aggression in Europe (26/11 13h54) | This blog is now closed The Danish prime minister, Mette Frederiksen, has acknowledged that leaders remain “very far apart,” agreeing with Germany’s Merz that the current proposal is not going to work. “The budget is too large and not sufficiently… | DW, The Guardian World
+- s8f76b2 [2] Net Migration to U.K. Falls to Lowest Level Since 1997, Excluding Pandemic (26/11 10h51) | Net migration to the UK fell to 77,000 for the year to June, the lowest annual figure since 1997 excluding the Covid years, statistics showed on Thursday. The net migration figures – the difference between the numbers of people arriving in and leaving Britain… | NYT World, South China Morning Post
+- s1269f1 [2] Trump agora pede para Putin recuar de agressões na Europa (26/11 13h00) | Presidente dos Estados Unidos, Donald Trump, dá coletiva de imprensa com o secretário-geral da Otan, Mark Rutte, em Ancara, na Turquia, em 8 de julho de 2026. FILIP SINGER/Pool via REUTERS O presidente dos Estados Unidos, Donald Trump, pediu nesta… | Folha Mundo, G1 Mundo
+- s59c263 [1] Russian court jails Colombian fighter for 20 years over Ukraine war role (26/11 09h16) | South China Morning Post
+- s87e45b [1] 720 mil militares mortos: custo humano da guerra de Putin na Ucrânia ameaça o futuro da Rússia (26/11 08h31) | G1 Mundo
+- sc954a7 [1] Brazilian Duped Into Fighting for Russia: ‘War Is Hell’ (26/11 12h27) | NYT World
+- s135268 [1] Shenzhen’s Apec legacy: China’s shift from recognition to responsibility (26/11 09h30) | South China Morning Post
+- s009d0f [1] Ministro de Israel ameaça deslocar 1 milhão de palestinos em Gaza caso Hamas não entregue armas (26/11 09h28) | G1 Mundo
+- s542fcc [1] Tarifaço: China, Brasil e União Europeia criticam nova rodada de tarifas proposta pelos EUA (26/11 08h16) | G1 Mundo
+- s12924d [1] Em eleição espanhola, Lula inspira batalha digital da esquerda e recebe críticas da direita por suposta intervenção (26/11 07h45) | G1 Mundo
+- s0f72c7 [1] Brazil withdraws its ambassador to Argentina and will not invite Milei to Lula's inauguration (26/11 01h45) | MercoPress
+- s9fc728 [1] Israeli strikes kill 16 schoolchildren so far this month, Gaza ministry says (26/11 14h59) | The Guardian World
+- s08768f [1] Trial of Berlin woman accused of spying for Russia begins after delay (26/11 14h44) | DW
+- sbd5d5a [1] On his last Africa trip, Steinmeier urges German firms to invest and take risks as China pushes ahead (26/11 14h23) | DW
+- s1685af [1] Protests in Iraqi Kurdistan at plans for government in Baghdad to take over oil, border crossings (26/11 13h13) | DW
+- s6bea02 [1] Qatari, Egyptian leaders discuss Gaza ‘ceasefire’ and regional security (26/11 12h45) | Al Jazeera
+- se3cd7d [1] Brasileiros foram atraídos para lutar pela Rússia e roubados pelos próprios recrutadores, relata NYT (26/11 12h30) | G1 Mundo
+- s0c7f0b [1] Iranian drone kills 2 Italian workers in Kuwait, Meloni says (26/11 12h11) | DW
+- s47226d [1] Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia (26/11 11h01) | NYT World
+- s31bbce [1] More than 50% of Americans believe China is winning. So does the rest of the world (26/11 11h00) | South China Morning Post
+- s1e5a46 [1] Dois italianos morrem em ataque de drones iraniano no Kuwait (26/11 10h53) | G1 Mundo
+- s9829db [1] China busts cross-border blood smuggling ring over biosecurity fears (26/11 10h20) | South China Morning Post
+- s85c2c5 [1] China’s tech ambitions to stay on track despite Shanghai party chief’s ouster: analysts (26/11 10h00) | South China Morning Post
+- sbe56d6 [1] What is the US permitting bill and would it actually help the climate? (26/11 08h22) | DW
+- s1fc85f [1] Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza (26/11 07h14) | BBC World
 
 ## E · Mundo: economia e mercados
-- s08800a [3] US proposes new tariffs on 14 trading partners, including China, Japan and the EU – as it happened (25/11 14h19) | New tariffs planned as Trump administration clamps down on ‘unfair trade practices’ Hannah Webster , senior economist at the think tank New Economics Foundation , also called for other measures. The price cap increase will be difficult news for households to… | The Guardian Business, France 24, CNBC
-- sdd9641 [1] Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips (25/11 11h29) | CNBC
-- s727197 [1] Trump Administration Unveils New Tariffs for China, EU and More, Citing Unfair Practices (25/11 12h58) | NYT Business
-- s6d22e0 [1] Investors led by U.S. billionaire Todd Boehly to buy Lukoil's oil and gas assets outside Russia, sources say (25/11 13h00) | CNBC
-- sac22be [1] Nvidia leads tech sell-off as Huang comeback rally fizzles and AI concerns return (25/11 15h33) | CNBC
-- s092caf [1] Prediction markets push OpenAI IPO expectations later into 2027 (25/11 14h08) | CNBC
-- s775d27 [1] Trump's accounts traded Nvidia shares 44 times this year, records show (25/11 13h42) | BBC Business
-- s94a480 [1] Anthropic's stock has been a clunker post-IPO. Why that matters for the AI trade (25/11 13h05) | CNBC
-- s35ce48 [1] Saudi national in OpenAI bugging case is out on bond after DOJ tries to block release (25/11 15h23) | CNBC
-- s2d44e5 [1] Martin Lewis' tips on staying warm this winter (25/11 14h59) | BBC Business
-- s8e1c50 [1] Anthropic’s Stock Debut Could Hurt Tech Start-Ups (25/11 12h43) | NYT Business
-- s9a0d62 [1] Stock Sell-Off Continues as Investors Fret About A.I., Tariffs and Inflation (25/11 11h47) | NYT Business
-- s0c3830 [1] Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again (25/11 11h21) | NYT Business
-- s9a6cce [1] Why the Nvidia Rally Fizzled (25/11 09h53) | NYT Business
-- sdd3901 [1] Our ‘Paris manifesto’ proposes how to deal with extreme wealth in the AI age | Open letter (25/11 08h00) | The Guardian Business
-- s16f337 [1] Trapped on the Tarmac: 3-Hour Flight Delays Spike Under Trump (25/11 07h03) | NYT Business
-- s2cb7a4 [1] Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’ (24/11 17h32) | The Guardian Business
-- sc36363 [1] Energy price increase 'could put me in hospital' (25/11 14h26) | BBC Business
-- s6f90ee [1] Scots react to news of rising energy prices (25/11 13h56) | BBC Business
-- s165de2 [1] Why has Poundland collapsed and what happens next? (25/11 13h24) | BBC Business
-- sa61ab5 [1] US inflation hits highest since May after prices climb 3.8% over the last year (25/11 12h46) | The Guardian Business
-- s04972a [1] Fuel price hike will make life 'almost impossible' (25/11 11h37) | BBC Business
+- s4a8ad4 [4] European Central Bank Chooses Pablo Hernández de Cos as Next President (26/11 14h53) | Spain’s Pablo Hernandez de Cos will be the next head of the European Central Bank, taking over from Christine Lagarde, diplomats said on Thursday. His nomination comes at a time of tension on European bond markets and before a series of high-stakes elections… | NYT Business, The Guardian World, South China Morning Post, CNBC
+- sb00ec1 [3] Federal judge blocks the FCC from reviewing ABC’s licenses early (26/11 13h38) | US District Judge Loren AliKhan has blocked the Federal Communications Commission from conducting an early review of ABC's broadcast licenses in a preliminary injunction, and rejected its efforts to dismiss ABC's First Amendment lawsuit. ABC has accused the… | The Verge, Al Jazeera, NYT Business
+- sa2f8f0 [2] Trump’s Latest Tariffs Revive Focus on Pressuring China (26/11 14h03) | Administration is suggesting an added 20% tax on Chinese imports, which would bring the total to about 40% US politics live – latest updates Donald Trump is proposing new tariffs on 14 trading partners, including China and the European Union, that would go… | NYT Business, The Guardian Business
+- sa6cb16 [2] Norse Atlantic suspends all flights as it faces potential collapse (26/11 11h28) | Norse Atlantic has suspended all flights and said it may it have to file for bankruptcy, a day after it warned its financial position was "critical." | BBC Business, CNBC
+- s798ddd [1] Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify (26/11 13h12) | CNBC
+- s73ba92 [1] Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions (26/11 09h04) | NYT Business
+- s0d82fc [1] Trump Tried to Cripple Huawei. Now It Is Central to China’s A.I. Push. (26/11 07h01) | NYT Business
+- s37c539 [1] Semiconductor chips are the new oil. Here's why (26/11 14h52) | CNBC
+- s62bdeb [1] Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains' (26/11 09h22) | CNBC
+- s86a17b [1] In China, the ‘Female Gaze’ Is Driving a New Entertainment Boom (26/11 02h00) | NYT Business
+- s7cde59 [1] Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long. (25/11 22h53) | NYT Business
+- s0b6e45 [1] Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher (26/11 14h57) | CNBC
+- sb57e50 [1] Who Picked This Gift? My A.I. Holiday Shopper. (26/11 12h13) | NYT Business
+- s02d65a [1] U.S. tariff-hike threats pile pressure on partners to sign trade deals (26/11 09h46) | CNBC
+- s1b0192 [1] Latin America has the copper and energy the AI build-out needs. Infrastructure is the test (26/11 05h59) | CNBC
+- s6d461e [1] Jensen Huang Is Back, and So Is His Plaque at Denny’s (26/11 14h41) | NYT Business
+- s1f475a [1] When will Poundland shops close? Five key questions answered (26/11 14h21) | BBC Business
+- sfe6205 [1] Millions of people to see average monthly mortgage payments rise by £100 (26/11 11h00) | BBC Business
+- s8f59fc [1] Simon Jack: Is Poundland's US owner to blame for its collapse? (26/11 10h40) | BBC Business
+- s392ef1 [1] Cost of living roadshow highlights support on offer (26/11 09h49) | BBC Business
+- se18a1c [1] New boss appointed to lead Travelodge (26/11 09h03) | BBC Business
+- s4fbd5d [1] Drivers over 70 face eye tests every three years under new plans (26/11 08h21) | BBC Business
+- s9be8ef [1] Judge blocks Brendan Carr-led FCC from taking any further action against ABC’s licenses (25/11 23h52) | The Guardian Business
+- s882812 [1] UK food inflation could hit 5% next year, Bank of England says (25/11 16h25) | The Guardian Business
 
 ## F · Tecnologia, IA e inovação
-- sb8e65d [2] SpaceX wins FCC approval to deploy 1 million orbital data center satellites (25/11 15h22) | SpaceX won approval from the FCC to put 1 million orbital data center satellites into space, a proposal that was opposed by Amazon and other groups. | CNBC, Ars Technica
-- sb8004c [1] A familiar Iranian hacking group has found a new way to cause chaos (25/11 11h29) | Ars Technica
-- s5ce3ed [1] Microsoft's historic cloud outage exposed an engineering “fog of war” (24/11 19h36) | Ars Technica
-- s61ca50 [1] Etsy clarifies AI terms after seller backlash (25/11 14h12) | Ars Technica
-- s148a75 [1] Ars Live recap: Don’t expect military attacks on data centers to stop (25/11 13h47) | Ars Technica
-- se97fae [1] AI may soon change what it means to be a theoretical physicist (25/11 09h00) | Ars Technica
-- s6b1c4a [1] Nothing offers a full look at its AI earbuds and charging case (25/11 13h00) | The Verge
-- se1845e [1] Amazon is reportedly in talks to end Muse AI shopping block (25/11 11h12) | The Verge
-- s49df10 [1] Microsoft declares ‘Code Red’ after huge Outlook outage (25/11 11h10) | The Verge
-- s222e2e [1] Blanche Downplays Questions Over Nvidia as Investigators Examine Company’s Customers (24/11 20h27) | NYT Technology
-- s568c88 [1] Chinesa Huawei é condenada nos EUA por negócios no Irã e roubo de segredos comerciais; entenda (24/11 17h51) | G1 Tecnologia
-- s766bb8 [1] US financial crimes bureau discloses ‘cybersecurity incident’ (24/11 22h45) | The Verge
-- s6f9372 [1] Backblaze explains why it's sharing customer information with advertisers (25/11 15h38) | Ars Technica
-- s64f5f4 [1] EA adds AI-generated John Motson to FC 27 video game (25/11 07h11) | BBC Technology
-- sbca523 [1] How to Talk to Your Family About A.I. Doom at Thanksgiving (25/11 07h04) | NYT Technology
-- s0774f5 [1] Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang (25/11 07h03) | BBC Technology
-- sb29475 [1] The Web May Be Dying. Can Net Art Save It? (25/11 07h02) | NYT Technology
-- se010f7 [1] Tapo’s new indoor security camera includes a touchscreen for video calls (25/11 12h02) | The Verge
-- s922b90 [1] The Verge’s guide to affordable holiday gifts under $25 (25/11 11h33) | The Verge
-- sd55d4f [1] Why tiny cars are taking off across Europe (24/11 21h34) | BBC Technology
-- s1c46ac [1] Tech Life (24/11 18h00) | BBC Technology
-- se8b4a5 [1] CIA e agência de inteligência dos EUA sofrem ataque cibernético e têm dados expostos, diz NYT (24/11 16h45) | G1 Tecnologia
+- sdc33b3 [1] Por que Trump pressionou pela volta de Jensen Huang à chefia da Nvidia (26/11 03h00) | G1 Tecnologia
+- sabca0f [1] Draining peatlands is responsible for a few percent of our global warming (26/11 09h15) | Ars Technica
+- sd1dc51 [1] Em meio a suspeita de espionagem, Nvidia suspende envio de servidores ao Sudeste Asiático (26/11 07h59) | G1 Tecnologia
+- s5acdb5 [1] Google search alternative Kagi launches Gmail rival (25/11 17h57) | Ars Technica
+- s242c08 [1] Ford unveils the GT41 as it hopes to win Le Mans again (26/11 15h00) | Ars Technica
+- sfc3f6c [1] Android app developers will soon have to share their address publicly (26/11 15h19) | The Verge
+- sb3d04d [1] FIFA diz ter sido vítima de ataque cibernético que acessou 'informações pessoais e comerciais' (26/11 09h22) | G1 Tecnologia
+- sb8b8a9 [1] The MacBook Neo is receiving a rare $100 discount for Black Friday (26/11 14h15) | The Verge
+- s400430 [1] From minimalist to maximalist: Ars staffers show off their home offices (26/11 09h00) | Ars Technica
+- s8018ea [1] GTA VI developers vote against unionization (26/11 12h55) | The Verge
+- s747f3d [1] Qual iPhone 'antigo' comprar na Black Friday? (26/11 02h00) | G1 Tecnologia
+- s3e56a8 [1] European spacecraft finds chaotic scene after asteroid deflection experiment (25/11 19h36) | Ars Technica
+- s1b18ea [1] A Man in Denver Has Been Throwing Eggs at Waymo Vehicles (25/11 18h36) | NYT Technology
+- sfc2ca1 [1] FCC autoriza SpaceX a lançar 1 milhão de satélites para criar data centers no espaço (25/11 18h17) | G1 Tecnologia
+- s8400b4 [1] Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday (25/11 22h29) | The Verge
+- s719fec [1] Why GTA VI’s version of Florida feels so real (25/11 19h18) | The Verge
+- s019518 [1] Samsung’s R95H TV shows what RGB LED is capable of (25/11 19h05) | The Verge
 
 ## G · Esportes
-- s34c5f8 [2] Palmeiras: Piquerez e Murilo avançam e devem jogar final da Liberta (25/11 14h37) | Com Piquerez e Murilo, Palmeiras abre preparação para final da Libertadores O post Com Piquerez e Murilo, Palmeiras abre preparação para final da Libertadores apareceu primeiro em Gazeta Esportiva . | CNN Brasil, Gazeta Esportiva
-- sa6e33f [1] Atlético-MG perde Vitão para jogo contra o Corinthians e critica STJD: "Descaso" (25/11 15h19) | ge
-- sf6b614 [1] Irmãs do Santos são convocadas simultaneamente para a Seleção Brasileira (25/11 13h33) | Gazeta Esportiva
-- s16ecec [1] Boto comenta negociações com Pedro e Léo Pereira e não garante Lino no Flamengo: "Não há inegociáveis" (25/11 15h24) | ge
-- s133794 [1] Cruzeiro-PB desiste da Copinha 2027 para focar na disputa do Campeonato Paraibano (25/11 15h20) | ge
-- sd46c1d [1] CBF divulga áudio do VAR e valida pênalti contestado pelo Santos contra o Grêmio (25/11 15h14) | Gazeta Esportiva
-- s928907 [1] Inter será julgado pelo STJD por confusão no Beira-Rio e pode perder mandos de campo (25/11 14h55) | ge
-- scf6b73 [1] Corinthians nega afastamento de Allan e explica ausência contra o Atlético-MG (25/11 13h55) | Gazeta Esportiva
-- s389da2 [1] Galvez se recupera, vence a 1ª e fica a uma vitória da decisão do Campeonato Acreano Feminino (25/11 15h36) | ge
-- sab9f34 [1] Cruzeiro tem melhor sequência do clube desde título Brasileiro e briga por liderança do returno (25/11 15h33) | ge
-- sce3fc9 [1] Presidente do Juventude celebra retorno à Série A, explica planejamento e revela meta para 2027 (25/11 14h03) | Gazeta Esportiva
-- s8cc5fd [1] Fórmula E destaca importância do Brasil e projeta crescimento do E-Prix de São Paulo em 2027 (25/11 13h05) | Gazeta Esportiva
-- s58722f [1] Simeone sobre sua paixão à beira do campo: “Ficar calmo me entedia” (25/11 12h28) | Gazeta Esportiva
-- s996117 [1] 5 storylines we're excited about ahead of the Qatar GP (sem data) | Fórmula 1
-- s63cf00 [1] QUIZ: 10 tricky questions on F1 driver bust-ups (sem data) | Fórmula 1
-- s39912f [1] From Monza mayhem to Suzuka showdowns – 10 dramatic F1 rivalry flashpoints (sem data) | Fórmula 1
-- sba5e35 [1] EXPLAINED: Why there's a 27-lap tyre limit for the Qatar GP (sem data) | Fórmula 1
-- sadad79 [1] How to stream the 2026 Qatar Grand Prix on F1 TV Premium (sem data) | Fórmula 1
-- sa8d71f [1] FIA confirm Williams’ minor overspend breach of 2025 Cost Cap (sem data) | Fórmula 1
+- s6d8432 [1] Com Hulk e Zé Lucas, América-RN disputa Libertadores de futebol de areia pela primeira vez (26/11 15h07) | ge
+- s499767 [1] Grêmio faz nova ação com ingresso e transporte gratuitos a torcedores em jogo com o Corinthians (26/11 15h00) | ge
+- s580961 [1] Você sabia? Nei Silva foi rival do Rio Branco-AC como jogador pelo Vasco na Copa do Brasil de 2015 (26/11 14h46) | ge
+- s040729 [1] Kompany pede foco no futuro ao Bayern após tropeço contra o Lille (26/11 14h11) | Gazeta Esportiva
+- s787f05 [1] Palmeiras recebe festa da torcida antes de embarque para o Uruguai (26/11 11h49) | Gazeta Esportiva
+- s1d58aa [1] Bastidores da vitória do Grêmio sobre o Santos no Morumbis (26/11 11h44) | Gazeta Esportiva
+- s86e4c6 [1] China fecha campos de golfe como parte da campanha anticorrupção (26/11 11h18) | Gazeta Esportiva
+- s940cca [1] Em áudio, David, do Vasco, disse que ofereceu R$ 5 mil para testemunha mudar depoimento (26/11 15h20) | ge
+- scfd99a [1] Ministério Público alega irregularidades estruturais e pede interdição de áreas da Arena Batistão (26/11 15h19) | ge
+- s98a96b [1] Rodada #37 terá sete jogos válidos para Cartola; confira o horário de fechamento do mercado (26/11 15h10) | ge
+- sa8c789 [1] Emprestado pelo Santos ao Vila Nova, Hayner teria ameaçado testemunhas: “É pra matar os dois” (26/11 14h51) | Gazeta Esportiva
+- s8eab9d [1] Iraola fala sobre a crescente parceria entre Isak e Wirtz (26/11 11h58) | Gazeta Esportiva
+- s85707d [1] Camara reacts to decision to sacrifice F2 title challenge (sem data) | Fórmula 1
+- s59210d [1] LIVE COVERAGE: All the build-up ahead of the Qatar GP weekend (sem data) | Fórmula 1
+- s05e38b [1] Facts, stats and trivia ahead of the 2026 Qatar GP (sem data) | Fórmula 1
+- s22ac94 [1] 2027 line-ups confirmed: Who is on the grid for next season? (sem data) | Fórmula 1
+- sca7f34 [1] Lindblad left ‘trying to hold back tears’ after Las Vegas spin (sem data) | Fórmula 1
+- sc69de5 [1] Bearman reflects on new Haas deal and Ferrari hopes (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- s3ee734 [2] What is the Riemann hypothesis? A guide to the famed conjecture that rules prime numbers (25/11 00h00) | Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03854-x The biggest problem in mathematics has to do with a statistical test familiar to scientists. | Nature, Ars Technica
-- s025c6c [1] Why has China sent the first Pakistani astronaut to space? (25/11 07h26) | BBC Science
-- s71e16b [1] China’s AI-powered smart-city model is going global (25/11 00h00) | Nature
-- s4001d0 [1] Climate scientists urge US lawmakers to vote no on sweeping permitting bill (24/11 19h09) | The Guardian Environment
-- s7f6a68 [1] The rising cost of putting food on the table in India (24/11 22h02) | BBC Science
-- sb2f14f [1] From sketch to publication-ready flowchart: how AI tools can bridge the gap (25/11 00h00) | Nature
-- sd35e19 [1] Iowans anxious over lead detonation: ‘We had only five days of warning’ (24/11 18h49) | The Guardian Environment
-- sa319fd [1] California beaches close as record-breaking tides and major flooding loom (25/11 14h20) | The Guardian Environment
-- sf50e1c [1] World has six consecutive days 2C above preindustrial levels for first time (25/11 11h52) | The Guardian Environment
-- s3ed2c7 [1] New York's annual Thanksgiving Parade threatened by approaching storm (25/11 11h41) | BBC Science
-- s9d648d [1] Swiss tourist killed and British and Americans injured by elephants in Cameroon (25/11 11h03) | The Guardian Environment
-- s433125 [1] Bill McKibben: 2027 may be the year Americans turn on fossil fuels – Stateside with Kai and Carter (25/11 08h00) | The Guardian Environment
-- s497020 [1] Huge fly-tip grew undetected over several months (25/11 03h14) | BBC Science
-- s27a4ae [1] Will there be a white Christmas this year? (24/11 22h03) | BBC Science
-- s9deea4 [1] The leading cities in the world for high-quality research in 2025 (25/11 00h00) | Nature
-- s4b8032 [1] Dual proofs of legendary Riemann hypothesis stun mathematicians (25/11 00h00) | Nature
-- s3bc547 [1] An in situ redox-converted molecule for all-perovskite tandem solar cells (25/11 00h00) | Nature
-- sfffee1 [1] How Singapore has turned a nation into a smart-city testing ground (25/11 00h00) | Nature
+- s0f1165 [1] Second court defeat for Trump's deep-sea mining ambitions (26/11 15h22) | BBC Science
+- scb6452 [1] Fireball steals the show during Thanksgiving drone display in Indiana (26/11 13h18) | BBC Science
+- s95ba70 [1] The dhow builders crafting giant historic ships in India – in pictures (26/11 07h00) | The Guardian Environment
+- sdbf1f5 [1] California warns of flooding as King Tides peak over Thanksgiving (25/11 22h22) | BBC Science
+- sc3c1b3 [1] Expect fewer frosts and more hot days as UK seasons shift, says Met Office (25/11 21h08) | BBC Science
+- s19762d [1] BBC Inside Science (26/11 14h00) | BBC Science
+- s36bf8f [1] I helped organise the letter from Labour MPs urging Andy Burnham to reject Rosebank. This is why | Catherine Fookes (26/11 12h00) | The Guardian Environment
+- sc6adc1 [1] ‘Disaster’ unfolding as Sydney fire ant outbreak partly blamed on ignored biosecurity recommendations (26/11 11h00) | The Guardian Environment
+- s66f84d [1] Ministers have ‘failed to make the case’ for Heathrow third runway, MPs say (26/11 10h43) | The Guardian Environment
+- s273d40 [1] Faulty electrical goods returned to UK supermarkets ending up on Ghana ‘megadump’ (26/11 09h00) | The Guardian Environment
+- s5a1a12 [1] Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law (26/11 09h00) | The Guardian Environment
+- s7dbc46 [1] US Army says controlled blast of explosives in Iowa was 'huge success' (26/11 07h38) | BBC Science
+- s0976ce [1] Editorial Expression of Concern: Dual control of nuclear EIN3 by bifurcate MAPK cascades in C 2 H 4 signalling (26/11 00h00) | Nature
+- s909c86 [1] Navigating grief in academia: ways to find balance (26/11 00h00) | Nature
+- s8d39e5 [1] Orangutans face bleak future after Indonesia’s devastating wildfires (26/11 00h00) | Nature
 
 ## I · Cultura
-- sd708bd [2] 'O Brasil inteiro procurando Belchior e ele na sala da minha casa': como foram os últimos anos do cantor no Rio Grande do Sul (25/11 08h34) | Belchior passou últimos anos recluso, compondo e traduzindo obra de poeta Durante grande parte de seus últimos quatro anos e cinco meses de vida, enquanto era procurado no país e no exterior por familiares, fãs e repórteres, o cantor e compositor Antônio… | G1 Pop & Arte, BBC News Brasil
-- s744e10 [1] Como John Turturro aprendeu a furtar carteiras para seu novo filme (25/11 14h27) | G1 Pop & Arte
-- s9c4440 [1] Brasileira Marcella Kozinski fica entre as 30 semifinalistas do Miss Universo 2026, mas não avança ao Top 12 (25/11 09h15) | G1 Pop & Arte
-- s0fb58e [1] Miss Universo 2026: Jennifer Barreto, de Porto Rico, faz história como a primeira mãe a vencer o concurso; Brasil fica no top 30 (25/11 06h56) | G1 Pop & Arte
-- s90c57f [1] Como é o show atual do Gorillaz, headliner do Primavera Sound São Paulo 2026 (25/11 03h00) | G1 Pop & Arte
-- se29f3b [1] Após chuvas no RS, Roberto Carlos adia show em Porto Alegre para junho (25/11 14h57) | G1 Pop & Arte
-- sf48234 [1] Atriz Hayden Panettiere morreu sem testamento e deixou patrimônio de R$ 35 milhões (25/11 14h14) | G1 Pop & Arte
+- s10aa48 [2] Tributes for Duran Duran guitarist Andy Taylor after his death aged 65 (26/11 09h33) | Andy Taylor, guitarrista do Duran Duran, morre aos 65 anos Reprodução/Site da banda O guitarrista inglês Andy Taylor, da banda britânica de new wave Duran Duran, morreu na última segunda-feira (23), aos 65 anos. Ele lutava contra um câncer de próstata e… | BBC World, G1 Pop & Arte
+- s072cc4 [1] Veruschka, a primeira supermodelo da Alemanha, morre aos 87 anos (25/11 18h21) | G1 Pop & Arte
+- se95cb9 [1] Mannequin Pussy cancela shows no Primavera Sound São Paulo (25/11 17h17) | G1 Pop & Arte
+- s95004e [1] Black Eyed Peas fará show gratuito em São Paulo em 2027; entenda (25/11 16h51) | G1 Pop & Arte
+- s606e24 [1] Dora Morelenbaum dilui a difusão do álbum solo 'Pique' em minimalista gravação de show captado em estúdio (26/11 11h14) | G1 Pop & Arte
+- sb78fea [1] Documentário 'Alucinação Belchior' estreia nos cinemas nos 50 anos do clássico disco do cantor (26/11 04h00) | G1 Pop & Arte
+- se1b182 [1] Terror, queer, colegial, anos 2000: 'O Corpo' parece uma lista de tendências, mas funciona (26/11 04h00) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- s4f05b0 [1] Brasil decide que embaixador não deve voltar à Argentina de Milei (25/11 14h41) | Agência Brasil
-- sbf885e [1] CCJ do Senado aprova PEC sobre papel da União no financiamento do DF (25/11 13h09) | Agência Brasil
-- scdf154 [1] Clima: Brasil é vítima da falta de compromisso de outros, diz ministro (25/11 11h23) | Agência Brasil
-- s4c6956 [1] A iraniana acusada de 'declarar guerra a Deus' após denunciar morte da filha (25/11 08h15) | BBC News Brasil
-- s69143b [1] Julgamento de Van Hattem no STF é o primeiro round da guerra entre Senado e Supremo em 2027? (25/11 05h44) | BBC News Brasil
-- s7b8325 [1] PF faz operação contra grupo suspeito de vender madeira retirada de terras indígenas em RO (25/11 15h34) | G1
-- s9b1315 [1] Cobras flagradas em 'dança-combate' em cachoeira do RJ podem chegar a dois metros; mamíferos de médio porte apontados como predadores (25/11 15h31) | G1
-- s7ae8fb [1] Fiscalização em barco que saiu de Manaus termina com prisão de foragido em Óbidos (25/11 15h28) | G1
-- s6676af [1] CNN Talks MoveInfra debaterá futuro da infraestrutura nacional até 2030 (25/11 15h27) | CNN Brasil
-- s1561c2 [1] Alphamar apoia o lançamento de romance em Santos (25/11 15h23) | G1
-- se7b42c [1] Bolsas da Europa fecham em queda com nova proposta tarifária dos EUA (25/11 15h18) | CNN Brasil
-- sd8460b [1] Artur Jorge e Fenômeno “resenham” sobre Cruzeiro em leilão (25/11 14h46) | CNN Brasil
-- s665c8c [1] Zico “abre as portas” para Gabigol de volta ao Flamengo (25/11 14h41) | CNN Brasil
-- sfaac83 [1] Justiça de SP autoriza jovem a retirar nome da mãe da certidão após abusos (25/11 14h32) | CNN Brasil
-- s2fdc08 [1] Brasil vê nova tarifa dos EUA com preocupação e prepara nota (25/11 14h31) | CNN Brasil
-- s8015bb [1] 'Pago R$ 2 mil por mês para outra pessoa cuidar das burocracias do meu dia a dia , e vale a pena' (25/11 14h18) | BBC News Brasil
-- se0528a [1] Justiça revoga prisão de suspeito de importunação sexual em academia de São Paulo (25/11 14h50) | Folha Em cima da hora
-- sef54c7 [1] Tempestades e frente fria devem atingir Centro-Sul até sexta-feira (25/11 12h11) | Agência Brasil
-- sfce2d3 [1] “Animação brasileira precisa de estética própria”, diz Otto Guerra (25/11 11h23) | Agência Brasil
-- sdb3844 [1] Caminhão-tanque pega fogo e deixa ao menos 21 mortos no Egito (25/11 15h34) | G1
-- sa82af7 [1] Policlínica de Santarém oferece exames do coração; veja quais são e como funcionam (25/11 15h32) | G1
-- s6b9317 [1] A influenciadora que ficou 2 meses internada em clínica psiquiátrica por um erro: 'Fui rotulada como psicótica por ser mulher' (25/11 14h30) | BBC News Brasil
+- scb5f49 [1] Análise: Estudiantes não é zebra contra o Palmeiras na Libertadores (26/11 14h48) | CNN Brasil
+- sa32c93 [1] Edital do Tecon Santos 10 ficará para o início do ano, diz ministro (26/11 15h16) | CNN Brasil
+- sfeb1c5 [1] Análise: se o Grêmio vencer o Corinthians, Timão será rebaixado (26/11 14h52) | CNN Brasil
+- s3544aa [1] CEO da Embraer alerta para efeito de nova taxação na inflação dos EUA (26/11 14h36) | CNN Brasil
+- sbb84d5 [1] Tomie Ohtake, que espalhou cor por São Paulo, ganha nova retrospectiva robusta (26/11 15h00) | Folha Em cima da hora
+- sdc8908 [1] Como campanha de Lula inspirou até a direita na eleição da Espanha , e as críticas ao presidente por se envolver na disputa (26/11 07h40) | BBC News Brasil
+- s1f14d9 [1] 'Dracarys': por que as explosões do Ibama são contestadas na Justiça - depois de terem virado até meme (26/11 15h26) | BBC News Brasil
+- s186810 [1] Airbnb sugere “preços razoáveis” a anfitriões durante posse de Lula (26/11 15h17) | CNN Brasil
+- sb174ee [1] Inscrições para 21 cursos gratuitos de música e teatro da Fundec em Sorocaba terminam nesta 2ª feira (26/11 15h09) | G1
+- s973af9 [1] Fumaça que encobre o Amazonas expõe vulnerabilidade climática da região, diz meteorologista (26/11 15h06) | G1
+- s9a867e [1] VÍDEOS: Jornal Anhanguera 1ª Edição-TO de quinta-feira, 26 de novembro de 2026 (26/11 15h05) | G1
+- sf5c7d8 [1] Preço das passagens aéreas cai 9,57%, mas IPCA sobe em novembro (26/11 14h33) | CNN Brasil
+- s7da863 [1] Espanha avalia risco ambiental após navio-tanque com 7 mil toneladas de diesel virar perto de Ibiza (26/11 13h08) | BBC News Brasil
+- s075a09 [1] Em áudio | Como novos vírus criados por IA podem mudar a ciência (apesar de causarem preocupação) (26/11 12h42) | BBC News Brasil
+- sbe1725 [1] Michelle Bolsonaro reage a memes de sardinha à parmegiana (26/11 15h13) | Folha Em cima da hora
+- s520eda [1] Trivia Trens retoma operação das linhas 11- Coral e 12-Safira (26/11 13h35) | Agência Brasil
+- sd59c35 [1] Seca na Amazônia: governo estuda auxílio emergencial para pescadores (26/11 12h56) | Agência Brasil
+- s2c6e7f [1] Jogador do Vasco é preso por suspeita de tentativa de homicídio (26/11 12h54) | Agência Brasil
+- sa2c748 [1] Menos sexo, mais pornografia: o que pesquisa revela sobre jovens britânicos (26/11 08h31) | BBC News Brasil
+- s95b01a [1] 'Meio milhão de mortos': vazamento de dados revela números impressionantes de soldados russos que perderam a vida na guerra na Ucrânia (25/11 16h43) | BBC News Brasil
+- saed47e [1] Motorista suspeito de atropelar e matar motoboy é solto após audiência de custódia em Porto Velho (26/11 15h12) | G1
+- sd193aa [1] Deso reduz em 30% produção de água tratada após vazamento de adutora em Sergipe (26/11 15h11) | G1
 
-(208 de 476 histórias listadas; as demais estão em data/latest.json.)
+(196 de 445 histórias listadas; as demais estão em data/latest.json.)
