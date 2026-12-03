@@ -2,8 +2,10 @@ name: Coleta diária
 
 on:
   schedule:
-    # 08:30 UTC = 05:30 em Brasília. A rotina do Claude lê o resultado às 06:20.
-    - cron: "30 8 * * *"
+    # Horários em UTC. A rotina do Claude lê o resultado às 06:20 de Brasília.
+    - cron: "17 6 * * *"   # 03:17 BRT (principal)
+    - cron: "47 7 * * *"   # 04:47 BRT (reserva)
+    - cron: "23 8 * * *"   # 05:23 BRT (última reserva)
   workflow_dispatch: {}
   # Roda também quando o coletor ou a lista de feeds mudam (serve de teste).
   push:
@@ -20,26 +22,48 @@ concurrency:
 jobs:
   coletar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      - name: Verificar se a coleta de hoje já existe
+        id: checar
+        run: |
+          HOJE=$(TZ=America/Sao_Paulo date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && head -n 1 data/latest.md 2>/dev/null | grep -q "data $HOJE"; then
+            echo "Coleta de $HOJE já feita."
+            echo "pular=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Coletar feeds e mercado
-        run: python coletar.py
+        if: steps.checar.outputs.pular != 'true'
+        run: |
+          for tentativa in 1 2 3; do
+            python coletar.py && exit 0
+            echo "Tentativa $tentativa falhou."
+            sleep 60
+          done
+          exit 1
 
       - name: Gravar resultado
+        if: steps.checar.outputs.pular != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data state
           if git diff --cached --quiet; then
             echo "Nada mudou."
-          else
-            git commit -m "Coleta $(TZ=America/Sao_Paulo date +%Y-%m-%d\ %Hh%M)"
-            git pull --rebase --autostash
-            git push
+            exit 0
           fi
+          git commit -m "Coleta $(TZ=America/Sao_Paulo date +%Y-%m-%d\ %Hh%M)"
+          for tentativa in 1 2 3; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep 20
+          done
+          exit 1
