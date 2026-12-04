@@ -1,254 +1,254 @@
-# Coleta 03/12/2026 13h57 (BRT) · data 2026-12-03
-Janela: últimas 30h · feeds 49/50 · 594 itens · 515 histórias.
+# Coleta 04/12/2026 11h52 (BRT) · data 2026-12-04
+Janela: últimas 30h · feeds 48/50 · 526 itens · 443 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
-Feeds com falha hoje: Massa Cinzenta
+Feeds com falha hoje: Agência Senado, Massa Cinzenta
 
 ## Mercado (último valor disponível no momento da coleta)
 - Dólar PTAX (venda): 5,6065 em 03/12/2026, +0,27% vs 02/12/2026 (Banco Central (SGS))
-- Selic meta (% a.a.): 13,75 em 03/12/2026, +0,00% vs 02/12/2026 (Banco Central (SGS))
-- Ibovespa: 171.671,69 em 03/12/2026, -0,55% vs 02/12/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.410,58 em 03/12/2026, +0,13% vs 02/12/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 24.821,62 em 03/12/2026, +0,54% vs 02/12/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 91,32 em 03/12/2026, -4,21% vs 02/12/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 3.770,30 em 03/12/2026, +2,47% vs 02/12/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,6143 em 02/12/2026, +0,42% vs 01/12/2026 (Yahoo Finance (não oficial))
+- Selic meta (% a.a.): 13,75 em 04/12/2026, +0,00% vs 03/12/2026 (Banco Central (SGS))
+- Ibovespa: 171.450,53 em 04/12/2026, +0,44% vs 03/12/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.337,89 em 04/12/2026, -0,92% vs 03/12/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 24.333,73 em 04/12/2026, -1,77% vs 03/12/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 88,13 em 04/12/2026, -5,18% vs 03/12/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 3.755,70 em 04/12/2026, -0,40% vs 03/12/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,7022 em 03/12/2026, +2,04% vs 02/12/2026 (Yahoo Finance (não oficial))
 
 ## K · Brasil: construção civil e mercado imobiliário
-- s39462f [2] PIB da construção cresce 2% no terceiro trimestre, enquanto economia brasileira recua 0,4% (02/12 16h52) | A construção cresceu 2% no terceiro trimestre de 2026 em relação aos três meses anteriores. É importante destacar que de abril a junho o setor apresentou estabilidade (0,1%) em relação a janeiro a março. Esses dados são do Produto Interno Bruto, calculado e… | Sinduscon-SP, CBIC
-- sc8c1d8 [1] Conexão CBIC: Governo sinaliza manutenção de crédito para o mercado imobiliário apesar de ajuste fiscal (02/12 14h01) | CBIC
-- s38f3c2 [1] Rui Costa vai comandar Minas e Energia no governo Lula 4, dizem fontes (03/12 09h30) | Agência Infra
-- seced14 [1] Incorporadoras e administradoras devem atuar juntas desde a concepção do empreendimento, defendem vice-presidentes do Secovi-SP (02/12 17h49) | Secovi-SP
-- s6979f8 [1] CBIC apresenta questionamentos ao Ministério do Trabalho e Emprego sobre a implementação da escala 5×2 (02/12 15h53) | CBIC
-- s5c6dae [1] Conexão CBIC: Integração logística e concessões estão entre os caminhos para ampliar investimentos em infraestrutura no Brasil (02/12 13h26) | CBIC
-- s3df22f [1] Artigo | Por uma Lei de Responsabilidade Tarifária no setor elétrico (03/12 13h29) | Agência Infra
-- s589110 [1] XP Asset amplia atuação no Rio com R$ 240 milhões em investimentos imobiliários (03/12 13h03) | InfoMoney
-- s4a8eb7 [1] Disputa sobre vedação a familiares adia votação de PL sobre reguladoras (03/12 09h00) | Agência Infra
-- s21e506 [1] Carteira de concessões de imóveis da União começa com leilões em 2027 (03/12 08h00) | Agência Infra
-- sf8563e [1] NPS de condomínio com síndico bem avaliado chega a 72, contra média de 13, aponta pesquisa do SíndicoNet (02/12 18h23) | Secovi-SP
-- sdfae4a [1] Diretores regionais debatem Jornadas de Habitação (02/12 17h28) | Sinduscon-SP
-- sbd7d7b [1] Justiça manda bloquear R$ 1,5 milhão de leilão de tríplex em Guarujá para pagar Lula (02/12 20h18) | Folha Poder
-- s8d1290 [1] Pontos críticos nas rodovias brasileiras aumentam 45,3%, aponta CNT (02/12 16h34) | Agência Infra
-- s21a285 [1] CBIC divulga Radar Convenções Coletivas de outubro (02/12 13h31) | CBIC
-- sa0c0a3 [1] Planejamento, segurança jurídica e menos burocracia: os desafios para destravar obras públicas (02/12 13h21) | CBIC
-- se5f71b [1] Cidades de baixo carbono para mitigar efeitos de mudanças climáticas (02/12 11h10) | Secovi-SP
-- sfa9961 [1] Trabalhador morre e outros 2 ficam feridos em desabamento de estrutura em fábrica na Grande Fortaleza (03/12 13h50) | G1
-- sede8a2 [1] Associação cita economia de R$ 4,1 bi ao ano com leilão de baterias (03/12 13h37) | Poder360
-- s7db4a6 [1] bp inicia perfuração para delimitar reservatório de Bumerangue (03/12 12h43) | Agência Infra
-- s8b93ff [1] Para head de CX da Cyrela, NPS é só um farol: avisa da febre, mas o diagnóstico exige um conjunto de indicadores (02/12 18h30) | Secovi-SP
-- sbdaa63 [1] “A experiência do cliente não pode depender do heroísmo das equipes”, diz cofundadora da WenUp ao defender governança de CX (02/12 18h18) | Secovi-SP
-- s7b3976 [1] Histórico de atendimento centralizado no CRM ajuda a documentar defesa em disputas por vício construtivo, diz advogada (02/12 18h13) | Secovi-SP
+- sf019c3 [1] Reforma Tributária: decreto altera regras da CBS para a construção civil e o mercado imobiliário (03/12 16h17) | CBIC
+- s2b4a48 [1] CBIC reforça preocupação com reforma tributária, redução da jornada e juros elevados em reunião da CII (03/12 17h43) | CBIC
+- s28ad96 [1] TCU e AGU avaliam impactos da reforma tributária na infraestrutura (04/12 10h30) | Agência Infra
+- sb83175 [1] Infra S.A: consórcio da Ipiranga domina leilão de terminais da FNS (04/12 09h56) | Agência Infra
+- s47d088 [1] A construção e a crise climática (04/12 07h30) | Sinduscon-SP
+- s35e412 [1] Câmara aprova urgência de PL que coloca subsídios da CDE no orçamento da União (03/12 18h01) | Agência Infra
+- sbf1da7 [1] CBIC discute soluções de funding para a habitação de interesse social (03/12 17h16) | CBIC
+- sa36b94 [1] Construção fecha outubro com saldo negativo em sete das 11 Regionais do SindusCon-SP (03/12 15h41) | Sinduscon-SP
+- s01b6a3 [1] Simpósio do CPR debate saúde mental, ergonomia e prevenção de riscos na construção civil (03/12 15h14) | Sinduscon-SP
+- s4fa1f8 [1] Escavações dos poços na Linha 4-Amarela passam da metade em Taboão da Serra (04/12 10h00) | Agência Infra
+- s941abe [1] CBIC apresenta ferramentas para orientar o setor na transição para a escala 5×2 (03/12 18h42) | CBIC
+- s03c66f [1] STJ adia retomada do julgamento sobre uso de fracking para fevereiro (03/12 18h31) | Agência Infra
+- se3540b [1] Absolar projeta retração de 34% no mercado de energia solar em 2027 (03/12 17h29) | Agência Infra
+- sa74d88 [1] COINFRA encerra 2026 com balanço de ações e debate prioridades para 2027 (03/12 16h03) | CBIC
+- s1a558d [1] Senai-SP e Sesi-SP abrem novas licitações (03/12 15h23) | Sinduscon-SP
 
 ## B · Brasil: política e governo
-- s30616c [5] Lula assina medida provisória que cria Ministério da Segurança Pública (03/12 13h38) | O Congresso Nacional promulgou nesta quinta-feira (3) a Emenda Constitucional 142, que amplia a integração entre as forças de segurança pública do país e estabelece novos mecanismos de enfrentamento ao crime organizado. Durante a sessão solene, o presidente… | Agência Brasil Política, Agência Senado, Poder360, CNN Brasil, G1 Política
-- s9cfe62 [4] Lula diz que indicará “muitas” mulheres ao STF (03/12 13h37) | Lula responde 'muitas mulheres' ao ser questionado sobre indicação feminina ao STF O presidente Luiz Inácio Lula da Silva (PT) respondeu "muitas mulheres" nesta quinta-feira (3), ao ser questionado por uma jornalista se ele vai indicar uma mulher para o… | Poder360, Folha Poder, InfoMoney, G1 Política
-- s475443 [3] Congresso promulga Emenda com novo pacto federativo para a segurança (03/12 13h04) | O Congresso Nacional promulgou, nesta quinta-feira (3), a Emenda Constitucional nº 142 que cria um novo pacto entre municípios, estados, Distrito Federal e União para combater o crime organizado. A mudança ainda endurece regras para chefes de facções e… | Agência Brasil, G1 Política, CNN Brasil
-- s8a7304 [2] Partido norueguês nega renovação a chefe do comitê do Nobel da Paz (03/12 13h00) | Os legisladores noruegueses tomaram, nesta quarta-feira (2), a medida incomum de destituir o presidente do comitê do Prêmio Nobel da Paz , envolvendo o órgão -normalmente sóbrio- em uma turbulência política excepcional. Leia mais (12/03/2026 - 04h00) | Poder360, Folha Mundo
-- sb02865 [2] Lula envia ao Congresso projeto contra uso de recursos públicos por facções (03/12 11h02) | O presidente Luiz Inácio Lula da Silva assinou, nesta quarta-feira (2) a mensagem ao Congresso Nacional encaminhando o projeto de Lei (PL) que institui o Processo Administrativo Antifacção no Serviço Público. A proposta que será analisada pelo Congresso visa… | Conjur, Agência Brasil Política
-- s504415 [2] STF arquiva inquérito contra Bolsonaro sobre desinformação na pandemia (03/12 11h58) | O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou o arquivamento de um inquérito que investigava o ex-presidente Jair Bolsonaro (PL) por divulgar informações falsas sobre a vacinação contra a Covid-19 e o uso de máscaras… | Agência Brasil, G1 Política
-- sa7c87f [1] Lula dá sinal verde e deputado que apoiou Flávio Bolsonaro deve virar ministro da Integração (03/12 11h46) | Folha Poder
-- sc98d7e [1] Lula diz que escolha de ministros “é como fazer a seleção brasileira” (03/12 13h03) | Poder360
-- se6026d [1] ANÁLISE: Centrão mira ministérios de obras e pode assumir a articulação de Lula com o Congresso (03/12 09h39) | G1 Política
-- s52d3d8 [1] Governo Lula anuncia novo pacote de ajuste fiscal na 6ª feira (03/12 13h10) | Poder360
-- sa8d655 [1] Ajuste fiscal: nova votação no Congresso vai testar negociações de Lula com Centrão e Frente Ampla (03/12 09h21) | G1 Política
-- sfe0a44 [1] Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários (03/12 08h13) | Agência Câmara
-- seba43e [1] Áudio: Espaço cultural do Senado terá o nome de Eunício Oliveira (03/12 13h55) | Agência Senado
-- se1892a [1] Congresso analisa medida provisória que abre crédito de R$ 11 bilhões para subsídios ao diesel (03/12 13h23) | Agência Câmara
-- s470cfa [1] Lula acerta com Alcolumbre e Motta apresentação de medidas fiscais nesta sexta-feira (03/12 12h45) | G1 Política
-- s43f355 [1] Lula quebra protocolo e deixa Alckmin discursar no Senado (03/12 12h19) | Poder360
-- s931315 [1] Organização do Mercosul divulga foto de Mauro Vieira com bigode; imagem teria sido editada com IA (03/12 11h30) | G1 Política
-- s7c6e6b [1] Google é condenado por não remover vídeos de falsos médicos criados por IA (03/12 10h42) | Conjur
-- sbaea11 [1] Lula não pretende vetar nomes indicados pelo centrão para comandar ministérios (03/12 13h30) | Folha Em cima da hora, Folha Poder
-- s648cb9 [1] Câmara pode votar projetos sobre primeira infância e mercados digitais (03/12 10h25) | Agência Câmara
-- s4315a8 [1] ANÁLISE: PGR pode pedir investigação de ministros do STF no caso Master (03/12 09h39) | G1 Política
-- scf070e [1] Pressão por ministra mulher no STF determinou adiamento da indicação de Lula para 2027 (03/12 09h38) | G1 Política
-- s0e783d [1] Último mandato dá a Lula liberdade de propor anistia a Bolsonaro para pacificar Brasil (03/12 10h00) | Folha Poder
-- s4b2687 [1] Cotado para o STF, Salomão nomeou no STJ juiz que atuou com seu filho (02/12 23h00) | Folha Poder
-- sf402b5 [1] China e Brasil estendem isenção de vistos até final de 2028 (02/12 11h41) | Agência Brasil Política
-- s982846 [1] Câmara analisa incentivos à Copa do Mundo Feminina de Futebol (03/12 13h49) | Agência Câmara
-- s5b3f62 [1] STJ autoriza Anatel a transferir autorização de uso de frequência 5G (03/12 12h49) | Conjur
-- s4c3571 [1] Nunes Marques garante acesso de réu a delação e suspende ação penal no STJ (03/12 12h20) | Conjur
+- sd840fe [3] Zanin vota para rejeitar ação do PSD que pede 2º turno no Rio (04/12 11h31) | O ministro Cristiano Zanin , do STF (Supremo Tribunal Federal), votou nesta sexta-feira (4) pelo encerramento da ação do PSD que pede a realização de um segundo turno no Rio de Janeiro entre o governador eleito, Douglas Ruas ( PL ), e o ex-prefeito da capital… | Poder360, Folha Em cima da hora, Folha Poder, CNN Brasil
+- seff5cf [3] Leia o voto de Moraes pela constitucionalidade da Lei da Dosimetria (04/12 11h26) | O ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal), votou para validar a Lei da Dosimetria , que permite reduzir a pena de condenados pelos ataques de 8 de janeiro de 2023 e pela trama golpista, abrindo caminho para redução do tempo de prisão… | Poder360, Folha Em cima da hora, Folha Poder, CNN Brasil
+- s7326f8 [2] Juro real neutro no Brasil chega a 6,1% ao ano, acima do patamar de 2025, estima IFI (04/12 11h24) | Foto: Pixabay " data-large-file="https://www.infomoney.com.br/wp-content/uploads/2025/03/money-2387280_1280-1.jpg?fit=1280%2C722&quality=70&strip=all" />Estudo da IFI aponta que o juro real neutro no Brasil atingiu 6,1% ao ano no 3º trimestre de 2026, acima… | InfoMoney, Poder360
+- s46fdbe [2] IBGE: Pobreza cai para 24,8% em 2025, menor nível desde 2012 (04/12 11h22) | Notas sendo contadas. Marcello Casal Júnior/Agência Brasil. Em 2025, a proporção brasileiros que viviam na pobreza chegou ao menor nível desde 2012. Os dados são da pesquisa Síntese de Indicadores Sociais (SIS) do Instituto Brasileiro de Geografia e… | CNN Brasil, G1 Política
+- s37844c [2] Proporção de jovens que não estudam nem trabalham é até 7,7 vezes maior entre os mais pobres (04/12 10h00) | Jundiaí recebe circuito gratuito com maratona de inovação para estudantes da rede pública Reprodução/Circuito Coca-Cola FEMSA Brasil Arte de Inovar Em 2025, 19,2% dos brasileiros de 15 a 29 anos não frequentavam a escola nem trabalhavam, a menor proporção da… | G1 Política, Folha Mercado
+- s848b81 [2] Desemprego nos EUA cai a 4%, mas número de vagas também reduz em novembro (04/12 11h01) | A economia dos Estados Unidos perdeu empregos inesperadamente em novembro, mas a taxa de desemprego caiu para 4%, sugerindo que o mercado de trabalho não está se deteriorando rapidamente. Leia mais (12/04/2026 - 11h01) | Folha Em cima da hora, Folha Mercado, Poder360
+- s98fff5 [2] Lula publica MP que cria Ministério da Segurança Pública e transfere Abin para a Justiça (04/12 07h58) | Ministério da Segurança Pública deve coordenar os trabalhos da PF e PRF O governo do presidente Luiz Inácio Lula da Silva (PT) publicou nesta sexta-feira (4), no Diário Oficial da União (DOU), a medida provisória que cria o Ministério da Segurança Pública e… | G1 Política, Agência Brasil Política
+- s2fe6bf [2] Saem regras do fim da escala 6x1 para telemarketing, petroleiros e outros; veja lista de profissões (04/12 09h28) | O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece regras de jornada de trabalho e descanso semanal para categorias profissionais com regimes especiais, como jornalistas, radialistas, operadores de telemarketing e… | Folha Mercado, G1 Política
+- sf3e8f9 [2] Câmara aprova projeto para regular concorrência em mercados digitais (03/12 18h09) | A Câmara dos Deputados aprovou, nesta quinta-feira (3), o projeto de lei (PL) que cria regras para concorrência em mercados digitais, setor amplamente controlado pelas chamadas big techs no Brasil . Foram 311 votos favoráveis, 160 contrários e duas… | Agência Brasil Política, Agência Câmara
+- sa6d3c6 [1] Governo Lula deixa novo pacote fiscal para 2ª feira (04/12 11h32) | Poder360
+- s590728 [1] Rússia autoriza visita consular a jogadora brasileira presa (04/12 10h03) | Poder360
+- scd9c75 [1] O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859 (04/12 00h30) | G1 Política
+- s1bf21d [1] Ajustes finais atrasam envio da segunda etapa do ajuste fiscal ao Congresso e desagradam o mercado (04/12 11h43) | G1 Política
+- sc5fff3 [1] Câmara inicia sessão de votações desta sexta-feira; acompanhe (04/12 11h38) | Agência Câmara
+- s91f138 [1] Ao votar pela validade de lei que pode beneficiar Bolsonaro, Moraes diz que grupo do ex-presidente agiu de forma 'covarde' e 'traiçoeira' (04/12 11h36) | G1 Política
+- s78a3ff [1] Transação fiscal não desobriga banco fiador da dívida, diz relator no STJ (04/12 11h00) | Conjur
+- s6fa06a [1] Diálogo com Lula não ofende, diz senador do PL (04/12 10h21) | Poder360
+- s34cc16 [1] STF arquiva inquérito sobre declarações de Jair Bolsonaro na pandemia (04/12 10h02) | Conjur
+- s16536a [1] Câmara pode votar proposta que inclui primeira infância como prioridade na Constituição (04/12 08h55) | Agência Câmara
+- s7f7a8b [1] Sob pressão do PSB, PCdoB pede a Lula para manter Ministério da Ciência e Tecnologia (04/12 06h00) | Folha Poder
+- s95d531 [1] Lula e Milei frente a frente: relembre os ataques e a crise diplomática entre os países (04/12 03h00) | G1 Política
+- saf9588 [1] STF deve deixar para 2027 discussão sobre abertura de investigação de ministros por elo com Master (04/12 04h03) | Folha Poder
+- sf97e4a [1] Leitores avaliam decisão de Lula ao adiar indicação para o STF (04/12 04h02) | Folha Poder
+- s7bade4 [1] Novos relatórios da PF sobre relação entre ministros do STF e Master podem arrastar crise no tribunal para 2027 (04/12 00h00) | G1 Política
+- scf2465 [1] Ministro do Desenvolvimento conversa com Lula e é favorito para assumir a Defesa (03/12 23h00) | Folha Poder
+- s343d71 [1] Governo Lula propõe ao STF modelo de rastreio de emendas com implementação até junho de 2028 (03/12 22h06) | Folha Poder
+- s77b1fc [1] Câmara aprova prêmio para jogadoras da seleção feminina de futebol participante da Copa de 1995 (03/12 18h19) | Agência Câmara
+- s893ba7 [1] Brasileiros esperam viver até os 100 anos, mas temem desastre climático e efeitos nocivos da tecnologia (04/12 10h00) | G1 Política
+- s454ff2 [1] Recuperação judicial é último recurso do agronegócio, diz consultora do BB (04/12 09h45) | Conjur
+- s6c619f [1] Crédito de Tântalo: LC 239 e nova limitação às compensações do agronegócio (04/12 09h15) | Conjur
+- s178fa4 [1] STF discute 2º turno no RJ pela última vez antes da posse de Douglas Ruas (03/12 23h00) | Folha Poder
 
 ## C · Brasil: economia e negócios
-- sc4d28e [2] Mercosul corrige foto oficial após Mauro Vieira aparecer com bigode “artificial” (03/12 13h51) | À esquerda, foto do chanceler Mauro Vieira editada artificialmente; à direita, a foto registrada do ministro brasileiro. Foto: Divulgação/Mercosul "… | InfoMoney, Folha Mundo
-- s75e6c6 [2] Senado aprova Estatuto do Aprendiz e reduz multa a empresas que descumprirem cota (03/12 13h31) | Senado deve votar hoje projeto de lei que cria o Estatuto do Aprendiz O Senado aprovou nesta quarta-feira (2) um projeto que cria o Estatuto do Aprendiz e estabelece regras para a contratação e a formação profissional de jovens pelas empresas. A proposta… | InfoMoney, G1 Economia
-- sbe3390 [2] Suposta espiã chinesa pediu cargo na Nvidia a CEO, diz advogado da empresa (03/12 11h59) | O depoimento do principal advogado da Nvidia , Tim Teter, a parlamentares dos EUA nesta quarta-feira (2) expôs contradições em relação ao que foi dito pelo CEO da empresa, Jensen Huang, um dia antes . A principal delas é a revelação de que Alice Huang , com… | CNN Brasil, Folha Mercado
-- sd4eea7 [1] Surpresas na inflação afastam expectativas da meta e prolongam pressão sobre os preços, diz Itaú (03/12 13h00) | Folha Em cima da hora, Folha Mercado
-- s98e677 [1] Dólar supera R$ 5,60 com produção industrial e pacote fiscal no radar; Ibovespa cai (03/12 09h00) | G1 Economia
-- saaa072 [1] Durigan dividirá com Trabuco decisões sobre nova PEC fiscal (02/12 17h25) | Agência Brasil Economia
-- s1f5e0d [1] Alcolumbre e Motta exaltam união em cerimônia com Lula que promulgou PEC da Segurança (03/12 13h33) | InfoMoney
-- se85727 [1] Meta restringe recomendações de conteúdo realista gerado por IA sem identificação (03/12 12h58) | G1 Economia
-- s49d9e4 [1] Muse, IA da Meta que pode enviar e-mails e reservar viagens por você, chega ao Brasil com versão grátis (03/12 09h00) | G1 Economia
-- sa04b28 [1] Governo Lula incluirá tributação de big techs em novo ajuste, diz relator do plano Moretti (03/12 11h36) | Folha Mercado
-- s1e194d [1] México limita importação de carnes com tarifa zero e frango brasileiro pode ter taxa de até 75% (03/12 08h19) | G1 Economia
-- sd33f07 [1] TSE libera Avante para integrar federação com PRD e Solidariedade (03/12 13h29) | InfoMoney
-- sbed736 [1] Futuro do Trabalho: IA e funções analíticas devem guiar criação de empregos (03/12 12h51) | InfoMoney
-- sa7547b [1] Dono de fortuna de R$ 877 bilhões, Warren Buffett morou até morrer em casa que custou R$ 176 mil; veja (03/12 12h43) | G1 Economia
-- s6cba5f [1] Especialistas recomendam evitar pânico, mas pedem ação após alertas sobre criptografia (03/12 13h53) | Folha Mercado
-- sb7c880 [1] Imóveis sem uso da União serão tema de debate na Câmara (03/12 13h49) | Folha Em cima da hora, Folha Mercado
-- s04f6cf [1] Coca-Cola, Apple, Kraft Heinz, seguradoras e ferrovia: as apostas de Buffett que deram certo e fracassaram (03/12 12h25) | Folha Mercado
-- sd4faef [1] Governo avalia vetar trechos da renegociação de dívidas do agro que ampliam alcance da medida (03/12 12h18) | Folha Mercado
-- s7153d2 [1] Show de Shakira no Réveillon faz diárias em Balneário Camboriú saltarem para até R$ 40 mil (03/12 12h11) | Folha Mercado
-- sabfe08 [1] STF libera contratação fora de cadastro para portos se adaptarem a fim da 6x1 (03/12 12h05) | Folha Mercado
-- sce5172 [1] Meta pode ser multada pela UE por não proteger usuários do Facebook e Instagram contra golpes (03/12 08h44) | G1 Economia
-- s6e2378 [1] Fazenda mantém previsão de PIB em 1,9%, mas vê risco de queda (02/12 16h46) | Agência Brasil Economia
-- sb16fd1 [1] Erros de boa-fé na reforma tributária não terão multa, diz Receita (02/12 16h41) | Agência Brasil Economia
-- s335ad2 [1] Vídeo mostra mulher sendo levada pelo vento e batendo em poste em Niterói (03/12 13h22) | InfoMoney
-- sd8e72d [1] Bitcoin tem alívio após despencar mais de 14% com alerta dos EUA sobre criptografia (03/12 13h05) | InfoMoney
+- sfd189e [2] TSE tem 3 votos para aprovar prestação de contas de Lula sem ressalvas (04/12 11h48) | Lula (PT) e Geraldo Alckmin (PSB) durante ato na Avenida Paulista no sábado (23). Foto: Ricardo Stuckert " data-large-file="https://www.infomoney.com.br/wp-content/uploads/2026/10/55610090413_37df5a5c40_c.jpg?fit=800%2C533&quality=70&strip=all" />Somente após… | InfoMoney, CNN Brasil
+- sed6491 [2] FGC afasta presidente após divulgação de conversas com Daniel Vorcaro (04/12 10h11) | FGC afasta presidente após divulgação de conversas com Daniel Vorcaro O Fundo Garantidor de Créditos (FGC) anunciou nesta sexta-feira (4) o afastamento de seu diretor-presidente, Daniel Lima, após a divulgação de mensagens que teriam sido trocadas entre o… | G1 Economia, Folha Mercado
+- s57f07c [2] Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA (04/12 07h54) | Gigantes de tecnologia fazem alerta sobre segurança digital O bitcoin atingiu o menor valor em dois anos devido a preocupações com o potencial impacto da inteligência artificial (IA) sobre os sistemas de segurança digital. A maior criptomoeda do mundo caiu… | G1 Economia, BBC News Brasil
+- sbef5be [2] Dólar sobe e Bolsa avança após divulgação de dados do emprego nos EUA (04/12 09h52) | Entenda o que faz o preço do dólar subir ou cair %a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia… | Folha Mercado, G1 Economia
+- s78bf55 [1] China apresenta soldados-robôs, caças furtivos e armas antissubmarino em feira (04/12 09h20) | Folha Mercado
+- s59e915 [1] Herdeiros de ex-presidente do Senado morto devem receber R$ 1,5 mi da Câmara (04/12 11h35) | InfoMoney
+- s118335 [1] BC liquida instituições de grupo que fornece infraestrutura financeira para Casas Bahia e Mercado Pago (04/12 11h25) | Folha Em cima da hora, Folha Mercado
+- scc5b8d [1] Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal (03/12 19h56) | Agência Brasil Economia
+- sa0ddb7 [1] Desconfiança do mercado com ajuste fiscal volta e afetam Bolsa e real em dezembro (04/12 11h43) | InfoMoney
+- s677095 [1] Governo publica MP com crédito de R$ 3 bi para aéreas e adia pagamento de tarifas (04/12 11h33) | InfoMoney
+- sbfa0ee [1] Moraes vota a favor de lei que pode reduzir pena de Bolsonaro e condenados pelo 8/1 (04/12 11h25) | InfoMoney
+- s30e31c [1] FGC decidiu afastar presidente após reunião do órgão com a cúpula do Banco Central (04/12 10h59) | G1 Economia
+- sce4785 [1] Banco Central decreta liquidação extrajudicial de duas empresas de crédito do grupo BMP e da Conta Pronta (04/12 08h33) | G1 Economia
+- s66312d [1] DeepSeek e Moonshot avançam na corrida por IA para robôs (04/12 11h22) | Folha Em cima da hora, Folha Mercado
+- sf7a220 [1] Trump diz não ver 'nada de criminoso' na conduta de Jensen Huang (04/12 11h12) | Folha Em cima da hora, Folha Mercado
+- sac3242 [1] Seis momentos cruciais do depoimento de Huang no Senado dos EUA (04/12 10h40) | Folha Mercado
+- s73ae8e [1] Número de idosos trabalhando bate recorde e maioria atua por conta própria, diz IBGE (04/12 11h40) | InfoMoney
+- s79b3e1 [1] Número de jovens nem-nem, sem trabalho e fora da escola em 2025 é o menor registrado (04/12 11h34) | InfoMoney
+- sd8c93e [1] Supermercado australiano diz que dados de até 14 milhões de clientes podem ter sido expostos em ataque hacker (04/12 09h17) | G1 Economia
+- s4d909f [1] PF vai intimar ex-diretor do BC alvo de ataques de Vorcaro para prestar depoimento sobre Master (04/12 11h29) | Folha Em cima da hora, Folha Mercado
+- s1107a5 [1] OCDE reduz previsão de crescimento do Brasil e vê desaceleração da economia em 2027 (04/12 08h09) | G1 Economia
+- s67e198 [1] BHP estima que 200 mil pessoas sejam excluídas de ação de Mariana em Londres (04/12 10h20) | Folha Mercado
+- sb94204 [1] Brasil tem 15 novos bilionários em 2026, aponta relatório de banco suíço (04/12 10h07) | Folha Mercado
+- s265700 [1] Executivos de criptomoedas pedem mudança rápida no bitcoin para evitar hackers (04/12 10h07) | Folha Mercado
+- s4802bb [1] Pobreza segue em queda e renova mínima, mas ainda afeta 1 em cada 4 brasileiros (04/12 10h00) | Folha Mercado
+- sfe36a3 [1] Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões (03/12 19h46) | Agência Brasil Economia
 
 ## D · Mundo: geopolítica
-- sa1f0d9 [2] Syrian Military Officers Killed in Incident in Saudi Arabia (03/12 13h48) | The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen. | NYT World, Al Jazeera
-- s056c1e [2] Heavy rain floods tents, schools, hospitals in war-battered Gaza (03/12 13h19) | Displaced ⁠Palestinians in devastated Gaza ​spent Tuesday night reinforcing worn-out tents with sandbags, but heavy rain still flooded thousands of them and swamped some hospital wards with muddy water, witnesses ​and officials said. The Hamas-run Gaza… | France 24, Al Jazeera
-- sdd1182 [2] Norway ousts Nobel peace prize head, handing Donald Trump ‘political bias’ ammunition (03/12 13h14) | Ruling Labour politicians decline to nominate Jørgen Watne Frydnes for customary second term and offer zero explanation The head of the Nobel peace prize committee has been ousted by politicians from Noway’s governing Labour party in an unprecedented move… | The Guardian World, BBC World
-- s3d4a23 [2] Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary (03/12 13h07) | Trump insists he’s ‘very happy’ with Hegseth after reports the president was seeking a new Pentagon head Donald Trump has insisted he is “VERY HAPPY” with his defense secretary, Pete Hegseth , vehemently denying a report that he was considering possible… | The Guardian World, Al Jazeera
-- s98eacc [2] EU accuses Meta of failing to protect users of its sites from scam ads (03/12 12h39) | The European Union accused Meta Platforms on Thursday of failing to protect people from scam advertisements on Facebook and Instagram, putting the company at risk of a large fine. The European Commission said its investigation found “millions of these… | The Guardian World, South China Morning Post
-- s27f5b2 [2] 7 lições de Warren Buffett, que começou a investir aos 11 e se aposentou com US$ 144 bi (03/12 08h18) | Warren Buffett morreu nesta terça-feira (1º) aos 96 anos. Foi um dos maiores investidores de todos os tempos. Multibilionário, continuou morando na casa que comprou em Omaha em 1958 e usava o mesmo carro por anos. Comprometeu-se a destinar à filantropia todas… | BBC News Brasil, Folha Mundo
-- sf607dd [2] Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027 (03/12 07h36) | O presidente francês Emmanuel Macron é frequentemente descrito como interlocutor mais próximo de Lula na Europa, mas ele deixará o poder no ano que vem. EPA via BBC Com a saída de Pedro Sánchez, um importante aliado do Brasil, do governo da Espanha, e a… | G1 Mundo, BBC News Brasil
-- s633767 [2] Direita e ultradireita iniciam negociações para formar novo governo na Espanha (03/12 09h02) | Alberto Nunez Feijoo, líder do PP, e Santiago Abascal, líder do Vox Reuters/Marcelo del Pozo/Eva Manez A direita conservadora do Partido Popular e a extrema direita do Vox anunciaram nesta quinta-feira (3) que iniciaram negociações visando a formação de um… | Folha Mundo, G1 Mundo
-- sd4bb4d [1] Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It (02/12 13h52) | Just Security
-- s8f3807 [1] Caso Letícia Villar: imprensa internacional repercute história de jogadora brasileira presa na Rússia (03/12 12h18) | G1 Mundo
-- s593d59 [1] ‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – Europe live (03/12 13h40) | The Guardian World
-- s150f6f [1] ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption (03/12 13h23) | The Guardian World
-- s4c3441 [1] Super El Niño and climate change fuel fears of extreme Australian summer (03/12 13h16) | France 24
-- s15bdcf [1] What is behind Iran chemical weapons warning? (03/12 12h26) | DW
-- sa61ac9 [1] Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge (03/12 12h23) | Al Jazeera
-- s9f6d82 [1] Ukraine: Pistorius warns Putin over 'provocative' strike near embassy (03/12 11h03) | DW
-- sfa2ea7 [1] Emirados Árabes deixam grupo diplomático no Sudão em aceno a eleição na ONU (03/12 12h54) | Folha Mundo
-- sf6f912 [1] Rússia ameaça revidar se Polônia derrubar mísseis na Ucrânia (03/12 11h41) | Folha Mundo
-- s7dac2d [1] Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv (03/12 13h49) | BBC World
-- s246aac [1] Jensen Huang says he believes Nvidia chips are smuggled as lawmakers grill CEO on national security issues – live (03/12 13h43) | The Guardian World
-- sabb9a1 [1] Covering – Our reporters look back the war in Gaza – FRANCE 24's 20th anniversary (03/12 13h21) | France 24
-- s7fc65e [1] 4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes (03/12 13h17) | France 24
-- s545b70 [1] Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting? (03/12 13h14) | Al Jazeera
-- s4ef73a [1] Friendly fire? Pentagon’s tougher China mineral rules risk disrupting US weapons supply (03/12 12h00) | South China Morning Post
-- se300d5 [1] Russian Strikes, Including on Opera House, Kill Civilians in Kyiv (03/12 11h43) | NYT World
-- scaabad [1] Força internacional para Gaza prevê enviar até 500 soldados ao território nos próximos 60 dias (03/12 11h39) | G1 Mundo
-- s33d911 [1] What did North Korea's Kim get out of China state visit with Xi? (03/12 11h39) | DW
-- s86ce83 [1] EU says Meta failed to spot scam AI ads on Facebook and Instagram (03/12 11h29) | DW
-- s4b818c [1] Spirit of Hong Kong Awards: cancer survivor, Gaza-born nurse among winners (03/12 11h17) | South China Morning Post
-- sb07a58 [1] Iraq's trade with Iran increasingly under threat (03/12 11h08) | France 24
+- s4d718b [3] Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown (04/12 11h14) | The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South… | The Guardian World, BBC World, MercoPress
+- s3877a0 [3] Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump (04/12 11h26) | US President Donald Trump departs from the White House Kylie Cooper / Reuters O presidente dos Estados Unidos, Donald Trump, voltou a contestar, sem provas, a legitimidade das eleições brasileiras. Trump disse, no entanto, que gosta do presidente Luiz Inácio… | Folha Em cima da hora, Folha Poder, CNN Brasil, G1 Mundo
+- scbe6a0 [2] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (04/12 11h36) | The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled Nvidia CEO Jensen Huang for more than… | BBC World, The Guardian World
+- s8195d7 [2] Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say (04/12 10h53) | The five people killed worked at an "experimental assembly site" in the secretive Russian city of Sarov. | NYT World, DW
+- sca8df5 [2] UK, France ambassadors summoned by Russia after ‘fake’ call (04/12 10h40) | PRESS REVIEW – Friday, December 4: Russian media accuse French and British leaders Emmanuel Macron and Andy Burnham of plotting against Moscow in a phone conversation that Britain and France say is fake. But first: a national homage for the victims of an… | Al Jazeera, France 24
+- s91357d [2] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (04/12 09h41) | Nvidia chief executive Jensen Huang acknowledged under oath for the first time on Thursday that computers containing the company's chips are being smuggled into China, at a tense Senate Banking Committee hearing that questioned his credibility. | BBC Business, MercoPress
+- s952619 [2] A nova punição do Vaticano contra os lefebvrianos, grupo ultraconservador presente no Brasil: 'Grave ferida na unidade da Igreja' (04/12 08h28) | Concilio da Igreja Católica Gamma-Rapho via Getty Images Écône é uma pequena aldeia localizada aos pés dos Alpes suíços, que passou a ser o cenário de um cisma dentro da Igreja Católica. No dia 1° de julho deste ano, quatro sacerdotes foram consagrados como… | G1 Mundo, BBC News Brasil
+- s7606f0 [2] Indonesia: Over 60 killed in Papua region riots (04/12 08h11) | Riots that broke out in Indonesia's Papua region this week have killed 62 people and driven thousands more from their homes, police said Friday. Indonesia took control of the western reaches of New Guinea after the region declared its independence from the… | DW, France 24
+- s32f08c [2] Incêndio mata 5 no principal centro de armas nucleares da Rússia (04/12 07h09) | Esta foto, fornecida pela Corporação Estatal de Energia Atômica Rosatom, mostra equipamentos de pesquisa do Centro Nuclear Federal Russo - Instituto de Pesquisa Científica de Física Experimental de Toda a Rússia (RFNC-VNIIEF), em Sarov, região de Nizhny… | Folha Mundo, G1 Mundo
+- s1e4b85 [2] Edmundo González, ex-candidato à Presidência da Venezuela, retorna do exílio após mais de dois anos (04/12 00h15) | Líder opositor venezuelano Edmundo González vota nas eleições presidenciais em Caracas, em 28 de julho de 2024 Leonardo Fernandez Viloria/Reuters O ex-candidato à Presidência da Venezuela Edmundo González Urrutia chegou a Caracas nesta quinta-feira (3). Ele… | Folha Mundo, G1 Mundo
+- s4b7056 [2] What we learned from Jensen Huang's tense Senate hearing (03/12 19h57) | Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and… | BBC World, The Verge
+- sc7f238 [1] Russia is Still Fighting its War Against Ukraine – But it May Already Have Failed (04/12 11h48) | Just Security
+- s2d04ed [1] Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine (04/12 10h32) | Al Jazeera
+- s8f8c74 [1] Ukraine: Paris conference to raise pressure on Russia's 'shadow fleet' (04/12 09h21) | DW
+- se84d95 [1] Young Africans increasingly keen to study and work in China, report shows (04/12 06h59) | BBC World
+- s8f4ae8 [1] Nvidia’s Huang warned ‘further investigation is warranted’ at Senate grilling – US politics live (04/12 11h43) | The Guardian World
+- sfc0907 [1] Mercosur summit opens in Montevideo with Lula and Milei at the same table (04/12 11h37) | MercoPress
+- s92b519 [1] Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live (04/12 11h19) | The Guardian World
+- s0cdfc2 [1] What we know about deadly accident at Russian nuclear centre (04/12 11h19) | BBC World
+- s17e92b [1] Mercosul: Lula, Milei e líderes de Bolívia, Uruguai e Paraguai posam para 'foto de família' (04/12 11h00) | G1 Mundo
+- s888d15 [1] Why a former US Air Force chief is reassessing America’s edge over China’s sixth-gen jets (04/12 11h00) | South China Morning Post
+- sc3b829 [1] Russia: Diplomatic row over alleged Macron-Burnham transcript (04/12 10h39) | France 24
+- s677163 [1] Five killed in fire at Russian nuclear research centre (04/12 10h27) | The Guardian World
+- sa49bd1 [1] SCMP renews Kadin Indonesia deal to forge closer China-Indonesia business ties (04/12 10h23) | South China Morning Post
+- sfdfc06 [1] China tests alien-like hollow aircraft resembling UFO flight in Pentagon files (04/12 10h00) | South China Morning Post
+- s19a1cd [1] Looted bronzes handed back to China after being pulled from Bonhams auction in Paris (04/12 09h42) | South China Morning Post
+- sa22bca [1] BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms (04/12 09h00) | BBC World
+- s8b1364 [1] ‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript (04/12 08h50) | NYT World
+- s08a812 [1] Russia, UK and France trade barbs, summons over alleged call transcript (04/12 08h30) | South China Morning Post
+- s5e987e [1] Africa: COP32 - Philanthropy as a Lever for Africa's Financial and Climate Sovereignty (04/12 07h49) | AllAfrica
+- sc87da5 [1] Carney abandons 2030 climate target as his major projects bill advances (03/12 22h41) | BBC World
+- s2e9695 [1] Russia Pushes Widely Dismissed Tale of French-British Plot (03/12 20h31) | NYT World
+- s88edc8 [1] Milei divulga vídeo feito com inteligência artificial em que agride jornalistas; veja (03/12 18h29) | Folha Mundo
 
 ## E · Mundo: economia e mercados
-- s6d0374 [2] Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump (03/12 13h41) | Jensen Huang, CEO of US chipmaker Nvidia, is testifying before the Senate Banking Committee in Washington. Thursday’s hearing is to focus on US export controls, following closed-door sessions centred on Huang and the company’s top lawyer earlier in the week… | NYT Business, South China Morning Post
-- s5c9635 [1] Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. (03/12 11h43) | CNBC
-- se4a7a8 [1] Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker (03/12 07h18) | BBC Business
-- s55d89c [1] 'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning (03/12 12h00) | CNBC
-- s6767d9 [1] Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say. (03/12 11h52) | NYT Business
-- sad2987 [1] Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely (03/12 13h44) | CNBC
-- s23a16f [1] Major crypto political donors lend Trump Media $450 million to help repay debt (03/12 13h13) | CNBC
-- s465b67 [1] AI, quantum computing and encryption security explained (03/12 12h59) | CNBC
-- s45f36f [1] Trump Administration Urges California Not to Ban Quartz Countertops (03/12 12h03) | NYT Business
-- s1eef23 [1] Warren Buffett mourned as far more than a great investor (03/12 11h58) | CNBC
-- sd38e29 [1] Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say. (03/12 11h21) | NYT Business
-- s272904 [1] In prepared remarks, Jensen Huang says he and Nvidia broke no laws. (03/12 10h08) | NYT Business
-- s27e0de [1] Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook (03/12 10h01) | NYT Business
-- s690b30 [1] The Woman at the Center of the Nvidia Spy Saga (03/12 08h00) | NYT Business
-- s211fb5 [1] Hospitals, schools and power plants to be banned from paying hacker ransoms (02/12 21h52) | BBC Business
-- s80810c [1] Huang's Nvidia comeback sends troubling message to women, tech leaders say (02/12 21h31) | BBC Business
-- se64caa [1] Business Insider to cut a quarter of staff as AI disrupts website traffic (02/12 17h01) | The Guardian Business
-- s16339e [1] From candy-making to cloth: Warren Buffett’s biggest investment wins – and rare flops (02/12 13h43) | The Guardian Business
-- sfcba9a [1] The Briefing Room (03/12 12h17) | BBC Business
-- s30cc9f [1] Free Christmas Day lunch for those facing hardship (03/12 12h07) | BBC Business
-- s43fec5 [1] Electricity grid operator boss resigns as government backs fresh leadership (03/12 11h53) | BBC Business
-- s1900fa [1] ‘You could die on your first day’: the miners on Bolivia’s ‘mountain that eats men’ (03/12 09h00) | The Guardian Business
-- s432221 [1] Make Europe great again: how the rising far right wants to emulate America (03/12 08h00) | The Guardian Business
+- s824c17 [1] Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China (04/12 10h39) | CNBC
+- s19a73c [1] Trump says he received phone call from Warsh ahead of Fed meeting (04/12 10h25) | CNBC
+- sb79256 [1] Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint (04/12 09h50) | CNBC
+- s0eb56a [1] The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them (04/12 10h58) | CNBC
+- s10196f [1] World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth (04/12 10h57) | CNBC
+- s233de6 [1] Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’ (04/12 09h21) | CNBC
+- s63cb0f [1] Trump Said Fed Chairman Called Him to Laud Strong Economy (04/12 01h52) | NYT Business
+- s91ebe5 [1] China seeks to regulate relationships between humans and robots (03/12 15h53) | BBC Business
+- s30e896 [1] Surprise 6,000 fall in US jobs in November ahead of Fed rate decision (04/12 11h22) | BBC Business
+- sa052f1 [1] Despite Lackluster Job Gains, Fed Remains Focused on Inflation (04/12 10h55) | NYT Business
+- s139cd0 [1] Is Trump’s hold on the Federal Communications Commission cracking? (04/12 09h00) | The Guardian Business
+- s436042 [1] Bitcoin hits two-year low over AI encryption fears (04/12 07h09) | BBC Business
+- s1b3e32 [1] Trump seems more than willing to hand control to the Huang gang (04/12 04h00) | The Guardian Business
+- s6ec2d3 [1] Who are the winners and losers from the Scottish Budget? (04/12 03h26) | BBC Business
+- s189809 [1] Here’s the latest. (04/12 11h17) | NYT Business
+- scbaac8 [1] The Public Interrogation of Jensen Huang (04/12 11h14) | NYT Business
+- s21dc56 [1] You’re About to Make Your Last Mortgage Payment. Now What? (04/12 11h00) | NYT Business
+- s5707eb [1] Congress Isn’t Done With Jensen Huang (04/12 09h55) | NYT Business
+- s933e7e [1] Designer Sir Paul Smith pledges estate to foundation (04/12 09h37) | BBC Business
+- sd30471 [1] OECD upgrades UK growth outlook but says inflation risks remain (04/12 09h17) | BBC Business
+- sa91ef6 [1] Why unhappy US consumers are spending $17.5m every minute (04/12 08h00) | The Guardian Business
 
 ## F · Tecnologia, IA e inovação
-- sce24d7 [2] Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing (03/12 13h50) | In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain "leakages." | NYT Technology, DW
-- s4525da [2] Hackers podem tomar o controle do seu carro com um ataque cibernético? (03/12 02h00) | Softwares cada vez mais comuns nos carros representam uma nova era das montadoras, mas também ampliam brechas para ameaças cibernéticas que, no limite, podem até controlar os veículos à distância Getty Images via BBC Os automóveis modernos, ao contrário dos… | G1 Tecnologia, BBC News Brasil
-- s4112ee [1] Ao Senado dos EUA, CEO da Nvidia admite que alguns chips foram contrabandeados para o exterior (03/12 13h16) | G1 Mundo, G1 Tecnologia
-- s6a4110 [1] Em depoimento ao Senado, CEO da Nvidia vai dizer que empresa não vendeu chips a clientes que poderiam desviá-los para a China (03/12 00h00) | G1 Tecnologia
-- s8b342e [1] UE proíbe IA que cria imagens de nudez sem consentimento e cobra Apple, Google e Meta (02/12 13h02) | G1 Tecnologia
-- sb452e4 [1] Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns (03/12 13h15) | NYT Technology
-- s986972 [1] Snap’s $2,195 augmented reality glasses are here , who wants some Specs? (03/12 12h50) | The Verge
-- s79ba6e [1] Bitcoin prices plunge after warnings of AI cryptography risks (03/12 12h17) | The Verge
-- s17c9ed [1] Here's what we know about China's recent test of a space weapon (02/12 21h54) | Ars Technica
-- sb938e2 [1] Professor says West Point fired him for challenging climate science censorship (02/12 11h01) | Ars Technica
-- s75c02d [1] How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time (03/12 11h53) | NYT Technology
-- s20e06b [1] Amazon bans AI toys that taught kids about bondage and finding knives (03/12 13h24) | The Verge
-- scde18d [1] Como evitar ligações de spam e chamadas suspeitas no celular; VÍDEO (03/12 03h00) | G1 Tecnologia
-- scb1f06 [1] Perplexity bloqueia ataque com agente de IA que tentava roubar credenciais de serviços na nuvem (02/12 16h24) | G1 Tecnologia
-- s291160 [1] Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost (02/12 16h21) | Ars Technica
-- s28785e [1] Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference (02/12 15h55) | NYT Technology
-- s3aa799 [1] How new materials can beat copper for internal chip wiring (02/12 14h05) | Ars Technica
-- sd748a8 [1] Universal Credit back online six days after cyber attack hit DWP (02/12 10h10) | BBC Technology
-- s0cc79c [1] Spotify Wrapped 2026: como fazer sua retrospectiva de músicas mais ouvidas (02/12 10h00) | G1 Tecnologia
-- s19a7a8 [1] Ford issues massive recall after exhaust leaks kill two (03/12 12h00) | Ars Technica
-- sfea0d7 [1] Flock's cameras are everywhere. Its customers are starting to disappear (03/12 11h50) | Ars Technica
-- s0e3418 [1] What is the threat to online security and how worried should we be? (03/12 09h48) | BBC Technology
-- sb95491 [1] EA shows off first trailer for Iron Man, launching in 2027 (03/12 13h22) | The Verge
-- s10e7d1 [1] Flock is laying off 28 percent of its workers after ‘challenging’ year (03/12 13h16) | The Verge
+- sbb1f50 [2] Justiça libera retomada de lives no Discord para maiores de 18 anos (04/12 11h38) | Discord Ivan Radic/Flickr A Justiça autorizou nesta quinta-feira (3) a retomada de transmissões ao vivo no Discord para usuários maiores de 18 anos. Com a decisão, a plataforma poderá voltar a oferecer o recurso parcialmente após quatro meses de bloqueio no… | Poder360, G1 Tecnologia
+- sce1c07 [1] Ukraine’s robot missions and Russian war casualties both reach record highs (03/12 16h50) | Ars Technica
+- sc51ea9 [1] Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term? (04/12 07h02) | NYT Technology
+- sd73606 [1] De conflitos de interesse à resistência da China: o que pode barrar a fusão entre Tesla e SpaceX (04/12 03h00) | G1 Tecnologia
+- s8c828a [1] Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing (03/12 19h43) | NYT Technology
+- s117f23 [1] Tech giants agree to 10 rules for AI development after meeting with the King (04/12 10h17) | BBC Technology
+- sd00aad [1] Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive (04/12 09h00) | Ars Technica
+- s7a60c7 [1] Nvidia’s Future Is One of Unrelenting Scrutiny (04/12 07h04) | NYT Technology
+- s09aaba [1] Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea? (04/12 07h02) | NYT Technology
+- s3acae8 [1] DoorDash systems were hacked using ‘automated AI tools’ (04/12 10h57) | The Verge
+- sd344f8 [1] AI video can now reframe reality, making it harder than ever to tell what’s real (04/12 10h20) | The Verge
+- sd1b11a [1] IA ajuda a provar hipótese matemática de 167 anos e reacende debate sobre o papel humano nos avanços intelectuais (04/12 04h00) | G1 Tecnologia
+- saa857e [1] Googlebooks now let you remap Caps Lock (04/12 08h02) | The Verge
+- s179f3b [1] Amazon tightens safety rules after AI toys teach kids about knives and sex (03/12 18h38) | Ars Technica
+- s8f31ee [1] Google gives Googlebook OS some much-needed attention in big December update (03/12 17h01) | Ars Technica
+- sbfdb02 [1] Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans (03/12 16h17) | Ars Technica
+- sa2402c [1] Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing (03/12 15h39) | Ars Technica
+- sdd6541 [1] Rumors of the encryption AI apocalypse keep coming (03/12 20h24) | The Verge
+- s475467 [1] Can A.I. Help You Get a Second Date? (04/12 08h08) | NYT Technology
+- s656fec [1] Game companies told to do more to protect children from loot boxes (04/12 07h31) | BBC Technology
+- s82af9b [1] 10 Best Video Games of 2026: G.T.A. 6 and More (04/12 07h00) | NYT Technology
+- sd65df6 [1] Secretaria de Educação do Paraná é alvo de processo administrativo da ANPD por uso de reconhecimento facial dos estudantes para registrar frequência (03/12 20h42) | G1 Tecnologia
+- s00c98b [1] Valve’s canceled indie showcase has left some developers scrambling (03/12 23h28) | The Verge
 
 ## G · Esportes
-- sbfdec6 [2] CEO do Atlético-MG garante permanência de Domínguez e projeta mudanças para 2027 (03/12 12h41) | O CEO do Atlético-MG, Pedro Daniel, confirmou a permanência de Eduardo Domínguez no comando da equipe para a temporada de 2027 e anunciou que o clube passará por uma ampla reformulação após o fim de um ano considerado frustrante. Em entrevista coletiva, o… | Gazeta Esportiva, CNN Brasil
-- s2eae20 [1] Mendoza encerra Brasileirão como único jogador de linha titular nas 38 rodadas (03/12 13h34) | Gazeta Esportiva
-- s2a93cc [1] Grêmio fica 23 minutos sem tocar na bola, e Mirassol troca 394 passes; veja linha do tempo (03/12 13h25) | ge
-- s53a37b [1] Cronologia do rebaixamento: 10 minutos e três mudanças definem Z-4 na última rodada do Brasileirão (03/12 13h00) | ge
-- sd317e4 [1] Leila Pereira entrega camisas do Palmeiras a Ed Sheeran (03/12 12h03) | Gazeta Esportiva
-- sc81344 [1] Tiago Pagnussat e Willian Formiga atingem metas contratuais e renovam com o Vila Nova (03/12 13h09) | ge
-- sb6e998 [1] Endrick entra na mira do Milan, que conta com ajuda de Kaká na negociação (03/12 12h59) | Gazeta Esportiva
-- saab50c [1] Xabi Alonso elogia impacto de Estêvão após virada do Chelsea (03/12 12h10) | Gazeta Esportiva
-- s0a0a62 [1] Brasil vence Marrocos e garante vaga nas quartas de final da Copa do Mundo Sub-17 (03/12 13h55) | Gazeta Esportiva
-- s93ea69 [1] Brasil x Marrocos - Mundial Sub-17 2026 - globoesporte.com (03/12 13h52) | ge
-- sd52b4d [1] Veja as fotos do confronto entre Brasil e Marrocos (03/12 13h52) | Gazeta Esportiva
-- s9a3352 [1] Popó impressiona com potência dos golpes e faz alegria de fãs em treino aberto do FMS 9 (03/12 13h42) | ge
-- sc8b9ec [1] Módulo 2 do Mineiro 2027: veja grupos, fórmula de disputa e detalhes sobre a competição (03/12 13h38) | ge
-- s828cc0 [1] All the stories that got the Abu Dhabi paddock talking (sem data) | Fórmula 1
-- s88e729 [1] Russell ‘can’t wait for this year to be over’ (sem data) | Fórmula 1
-- sd5dcf1 [1] Hadjar confident of being ‘back in the mix’ in Abu Dhabi (sem data) | Fórmula 1
-- s06b314 [1] 'Everything is very clear' on Ferrari team orders – Leclerc (sem data) | Fórmula 1
-- sa77d1f [1] Abu Dhabi a 'different story compared to Qatar' – Antonelli (sem data) | Fórmula 1
-- sfd9dd7 [1] Norris explains why 2026 feels like his ‘best year in F1’ (sem data) | Fórmula 1
+- s7a0ab3 [2] Grêmio x Palmeiras: horário e onde assistir à final da Copa do Brasil (04/12 11h05) | Palmeiras treina para a final da Copa do Brasil O post Palmeiras treina para a final da Copa do Brasil apareceu primeiro em Gazeta Esportiva . | CNN Brasil, Gazeta Esportiva
+- s4f4901 [1] Contratações do Corinthians para 2027: veja quem chega, quem fica e quem vai embora (04/12 11h39) | ge
+- sb1c69c [1] McLaren tem bom ritmo e Norris lidera segundo treino livre para o GP de Abu Dhabi de Fórmula 1 (04/12 11h09) | Gazeta Esportiva
+- s9ba4f0 [1] Santos volta à Libertadores após seis anos; relembre última participação (04/12 10h00) | Gazeta Esportiva
+- scec6d3 [1] Bastidores da goleada que classificou o Santos à Libertadores (04/12 08h33) | Gazeta Esportiva
+- sa01554 [1] Al-Ahli x Al-Faisaly FC - Campeonato Saudita 2026/27 - globoesporte.com (04/12 11h47) | ge
+- s3fe15a [1] Ganso no Santos? Neymar posta foto com meia e brinca: "Mais um Avenger" (04/12 11h45) | ge
+- s1b8ccb [1] Vitórias, derrotas, artilheiros: confira o balanço da temporada 2026 do Bragantino (04/12 11h41) | ge
+- s90ffa4 [1] Oriximiná promove Campeonato Sub-12 de Futsal com oito equipes; final será no dia 15 (04/12 11h30) | ge
+- s0d19fa [1] Gustavo Silva destaca trabalho coletivo após permanência do Mirassol na Série A (04/12 11h23) | Gazeta Esportiva
+- sb3ec1d [1] Sevilla marca oito gols em goleada pela Copa do Rei; confira (04/12 10h42) | Gazeta Esportiva
+- s9c058f [1] Seleção masculina conhece seus adversários na Copa do Mundo de vôlei de 2027; veja grupos (04/12 09h21) | Gazeta Esportiva
+- sd41a0b [1] Play Higher or Lower for your chance to win 2027 GP tickets (sem data) | Fórmula 1
+- sa043b6 [1] Christianny Diógenes é eleita presidente do Conselho Deliberativo do Ceará por aclamação (04/12 11h45) | ge
+- s910c09 [1] Norris beats Verstappen to top spot in Abu Dhabi FP2 (sem data) | Fórmula 1
+- s7a3406 [1] Wolff explains key lessons learned in managing drivers (sem data) | Fórmula 1
+- sa4c867 [1] F2: Slater takes dominant pole in Abu Dhabi (sem data) | Fórmula 1
+- s67fbed [1] AS IT HAPPENED: Second practice for the Abu Dhabi Grand Prix (sem data) | Fórmula 1
+- sccb1dd [1] Gasly honours Prost as he reaches his 200th Grand Prix start (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- s5235bd [2] Lead azide detonation in Iowa left no toxic dust, independent testing team says (02/12 19h02) | University of Iowa researchers found no elevated levels of lead in expected path of toxic plume after army detonation The detonation of 5 tons (4.54 metric tons) of dangerous lead azide did not spread a toxic plume of lead dust across south-eastern Iowa as… | The Guardian Environment, Ars Technica
-- s5ca107 [1] The Baaja permit reform: a win for Trump – and a desperate gamble for some climate Democrats (03/12 09h30) | The Guardian Environment
-- se95cdf [1] Sure, the Greens would win seats if Labour approves Rosebank. But the climate vandals would win too | Zack Polanski (03/12 09h00) | The Guardian Environment
-- scd09e6 [1] Meet the people working to save NI's coastline from climate change (03/12 08h26) | BBC Science
-- s3c64f7 [1] Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election (03/12 10h01) | The Guardian Environment
-- sb3022a [1] Fewer than 10% of British farms were inspected last year, sparking fresh fears for animal welfare (03/12 03h00) | The Guardian Environment
-- s8c60eb [1] The project mapping out NI's coastlines for future generations (03/12 12h32) | BBC Science
-- s127e0f [1] New York put a moratorium on datacenters. A huge project may get built beside an Indigenous community anyway (03/12 10h00) | The Guardian Environment
-- se88d93 [1] Where to spot Geminid meteor shower in the West (03/12 09h07) | BBC Science
-- sc7d9a2 [1] Farmers could be 'legally exposed' unless water pollution rules approved (03/12 08h53) | BBC Science
-- s8ce41b [1] Thousands missing since Nepal flood disaster declared dead (03/12 07h29) | The Guardian Environment
-- s0b4b6d [1] Major tree and hedgerow planting drive to begin (03/12 03h05) | BBC Science
-- s0f7719 [1] Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults (03/12 00h00) | Nature
-- scced5c [1] Photochemical isomerization of alkyl pyridines (03/12 00h00) | Nature
-- s2b16b4 [1] Meet the moth with a magnificent moustache , November’s best science images (03/12 00h00) | Nature
-- scda4bb [1] What video is real and what's fake from California storm? (02/12 20h24) | BBC Science
+- s948cca [1] Republicans attack climate program teaching judges about ties to fossil fuels (04/12 09h30) | The Guardian Environment
+- sa1451f [1] 'I can't go home', Nepal flood survivor recalls (04/12 08h37) | BBC Science
+- s4cd051 [1] With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett (04/12 03h00) | The Guardian Environment
+- s0e2d8d [1] I have spent my life studying the impact of our rapidly heating world. How can the PM approve this coalmine? | Lesley Hughes (04/12 01h21) | The Guardian Environment
+- s7891b6 [1] Why AI alone can’t end language inequality in science (04/12 00h00) | Nature
+- sff5fdb [1] What the world’s biggest AI research conference reveals about the future of the field (04/12 00h00) | Nature
+- saa228b [1] Trump signs Baaja energy permitting bill into law despite environmental concerns (03/12 17h33) | The Guardian Environment
+- s7eaa22 [1] Unusual yellow warning for fog could cause longer journey times (03/12 15h34) | BBC Science
+- sc28938 [1] Top US retailers abandon commitments to reduce plastic and toxic chemical use (04/12 10h00) | The Guardian Environment
+- s6637dd [1] Dolphin sightings off west coast of Scotland reach record levels (04/12 08h56) | BBC Science
+- s075fb1 [1] Future of large hydroelectric power project in Scottish Highlands in doubt (04/12 08h21) | The Guardian Environment
+- sc0205f [1] National Trust buys block of land on Jurassic Coast (04/12 06h58) | BBC Science
+- s0cafc2 [1] Refinery closing 'proves' Scotland needs carbon capture, says new boss (04/12 03h28) | BBC Science
+- scc3a45 [1] Ex-Nasa contractor stole moon rover wheel to sell on Facebook (03/12 22h41) | BBC Science
+- s1950fd [1] Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor (04/12 00h00) | Nature
+- s8af9db [1] A rare runaway pulsar hurtles away from home (04/12 00h00) | Nature
+- s1cb129 [1] The suns of Jupiter (04/12 00h00) | Nature
 
 ## I · Cultura
-- se1ebfe [1] Primavera Sound São Paulo: 3 atrações que você já conhece e 3 que deveria conhecer (03/12 04h00) | G1 Pop & Arte
-- sfd103e [1] Cantoras se manifestam após lista de mais ouvidas do Spotify ficar sem mulheres e trazer MC Ryan SP no topo (03/12 12h38) | G1 Pop & Arte
-- seb98cb [1] CCXP26 começa nesta quinta e terá Jake Gyllenhaal, Stallone e Samuel L. Jackson; veja detalhes (03/12 12h05) | G1 Pop & Arte
-- sca5d86 [1] Com solidez, livro historia harmonias e dissonâncias da indústria do disco face às leis da ditadura militar do Brasil (03/12 10h48) | G1 Pop & Arte
-- s8822da [1] De olho em uma indicação ao Oscar, Taylor Swift recebe prêmio de liderança em Hollywood (03/12 10h45) | G1 Pop & Arte
-- s02165f [1] Editora suspende lançamento de livro de Michel Houellebecq após denúncia de estupro (03/12 10h13) | G1 Pop & Arte
+- s22c9fe [2] Russell Brand recorre de condenações por estupro e agressão sexual (04/12 11h49) | O ator e comediante britânico Russell Brand chega ao Tribunal da Coroa de Southwark durante a segunda semana de seu julgamento por acusações de estupro e agressão sexual envolvendo seis mulheres entre 1999 e 2009, acusações que ele nega, em Londres… | Folha Em cima da hora, G1 Pop & Arte
+- s0da643 [2] De Digger a Supergirl: 10 dos maiores fracassos do cinema de 2026 (03/12 15h53) | De 'Digger' a 'Supergirl': 10 dos maiores fracassos do cinema de 2026 Warner Bros Pictures/Sony Pictures Em outubro, a feroz ecossátira de Tom Cruise Digger chegou aos cinemas para se tornar um dos maiores fracassos da história de Hollywood. 📱Baixe o app do… | G1 Pop & Arte, BBC News Brasil
+- saf8bda [1] Marisa Monte tem 60 anos de vida e 40 de carreira celebrados em 2027 com a volta de musical que reconta Romeu & Julieta ao som de canções da artista (03/12 18h35) | G1 Pop & Arte
+- sdd16ad [1] João Gomes vai de Alceu Valença e Accioly Neto a Zizi Possi no EP 'PZRIN' (03/12 14h35) | G1 Pop & Arte
+- s3525b7 [1] Rodrigo Bittencourt e Zeca Baleiro juntam vozes e canções em álbum, 'Cinema brasileiro', de foco impreciso (04/12 11h00) | G1 Pop & Arte
+- sd678f6 [1] Sylvester Stallone cancela participação na CCXP 2026 (04/12 10h53) | G1 Pop & Arte
+- sa4a379 [1] 'Resenha dos Amigos' usou a lógica das redes sociais para dominar o Spotify e o YouTube (04/12 04h00) | G1 Pop & Arte
+- sf7f661 [1] Diva indie country vem ao Brasil e critica mania de números no pop: 'Não sei quantos streams eu tenho' (04/12 04h00) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- s0872e6 [1] Prefeitura de SP faz mutirão contra dengue por possível El Niño intenso (03/12 12h19) | CNN Brasil
-- sb368e2 [1] Wall Street abre em baixa com expectativa por audiência do CEO da Nvidia (03/12 12h14) | CNN Brasil
-- s05f705 [1] Vídeos mostram briga entre torcedores do Santos e Botafogo em SP; um morreu (03/12 11h36) | CNN Brasil
-- s25c38c [1] Mulheres são tratadas como 'segunda divisão' no debate sobre indicações de Lula ao STF, diz advogada Dora Cavalcanti (03/12 06h57) | BBC News Brasil
-- scc349f [1] Luz acaba durante audiência pública que discutia falhas no fornecimento de energia em Búzios (03/12 13h48) | G1
-- se0b4df [1] Vídeos do g1 e TV Subaé - quinta-feira, 3 de dezembro de 2026 (03/12 13h47) | G1
-- sde165a [1] Câmara Municipal de Três Corações lança App Cidadão com participação popular (03/12 13h38) | G1
-- s032465 [1] Norte Fluminense concentrou 42% dos focos de calor do RJ em novembro, diz Firjan (03/12 13h31) | G1
-- s53422a [1] Homem danifica equipamentos e ambulância do Samu durante ocorrência em Gameleiras (03/12 13h22) | G1
-- s5931c6 [1] El Niño bate recordes e eleva temperatura global a nível sem precedentes: saiba o que esperar para os próximos meses no Brasil (03/12 13h12) | BBC News Brasil
-- sdfcaa0 [1] Gleisi é tida como principal cotada para Secom de Lula 4 (03/12 12h23) | CNN Brasil
-- s83a890 [1] Dirigente do BCE vê alta de juros “justificada” em dezembro (03/12 11h45) | CNN Brasil
-- sa5de30 [1] Cientistas revelam que esta fruta famosa do Cerrado é, na verdade, uma espécie inédita (03/12 11h30) | CNN Brasil
-- sa84b9d [1] Empresas de tecnologia pedem medidas urgentes para reforçar a segurança diante da ameaça da IA (03/12 10h39) | BBC News Brasil
-- sbc1331 [1] Mutirão gratuito vai identificar sinais de câncer de pele neste sábado (03/12 11h58) | Agência Brasil
-- sfefc84 [1] Quem escreveu a Bíblia? Senado aprova projeto que proíbe alteração do livro sagrado do cristianismo (03/12 08h52) | BBC News Brasil
-- sc055c2 [1] A surpreendente e polêmica destituição do presidente do comitê que concede o Prêmio Nobel da Paz (03/12 07h31) | BBC News Brasil
-- sd7b7b2 [1] Filhos de Warren Buffett herdarão menos de 1% dos R$ 877 bilhões que ele deixou. Por quê? (03/12 07h15) | BBC News Brasil
-- s35fc5c [1] Bloqueio na Avenida Anchieta afeta trânsito e desvia 24 linhas de ônibus em Campinas; veja desvios (03/12 13h48) | G1
-- se5c973 [1] Omissão estratégica (03/12 13h41) | Folha Em cima da hora
-- sf525b2 [1] Xlov, grupo agênero de k-pop, celebra diversidade e amor-próprio em show (03/12 13h30) | Folha Em cima da hora
-- s66a2b2 [1] Miss Charm 2026: Capixaba Letícia Galvão defende o Brasil no mundial; conheça (03/12 13h30) | Folha Em cima da hora
+- sb5c111 [2] Zanin vota pela inconstitucionalidade da lei de escola cívico-militar em SP (04/12 11h41) | O ministro Cristiano Zanin , do STF (Supremo Tribunal Federal), votou pela inconstitucionalidade da lei sancionada pelo governador de São Paulo , Tarcísio de Freitas (Republicanos), que instituiu as escolas cívico-militares na rede pública estadual. A análise… | CNN Brasil, Folha Em cima da hora
+- s84745b [1] Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial (04/12 11h50) | G1
+- s7a93fc [1] Você deslizaria para a direita? China propõe regras para romances com robôs (04/12 11h39) | CNN Brasil
+- s38e8f3 [1] Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas (04/12 09h13) | BBC News Brasil
+- sbe0b27 [1] TV Brasil transmite Ferroviária x São Paulo pela Copinha F Petrobras (04/12 08h23) | Agência Brasil
+- sef92f0 [1] BH recebe 34 mil doses de vacina contra Covid-19 e amplia vacinação para grupo prioritário (04/12 11h51) | G1
+- s793929 [1] Cemig alerta que 191 mil famílias em Minas precisam regularizar cadastro para manter tarifa social (04/12 11h50) | G1
+- s3bde96 [1] Perícia avalia freios, carga e trajeto de caminhão desgovernado que causou morte em Ribeirão Preto (04/12 11h47) | G1
+- sfaa883 [1] Petróleo é patrimônio de todos os argentinos, diz Milei sobre disputa com Reino Unido (04/12 11h47) | G1
+- s253d15 [1] PF investiga incêndios que destruíram 65% do território Maxakali em MG (04/12 11h38) | CNN Brasil
+- s04002b [1] Especialista: Cade vai impor obrigações que antecedem conduta de Big Techs (04/12 11h05) | CNN Brasil
+- s5160d2 [1] Lula vai intermediar devolução de canhão da Guerra do Paraguai ao país (04/12 11h04) | CNN Brasil
+- sfdaf3e [1] Rei Charles III defende diretrizes de IA “focadas no ser humano” (04/12 11h01) | CNN Brasil
+- s919c03 [1] A redescoberta do sexo após deficiência física: 'Masturbação foi uma libertação' (04/12 10h00) | BBC News Brasil
+- sb88aa2 [1] Luana Piovani é cotada para apresentar versão brasileira de The Traitors (04/12 11h40) | Folha Em cima da hora
+- sa3adf8 [1] Estudo mostra avanços da influência do crime organizado na Amazônia (04/12 10h11) | Agência Brasil
+- sbca828 [1] Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro (04/12 08h02) | Agência Brasil
+- s4232b7 [1] Modelo de segurança pública do Brasil facilita a expansão das facções e novo ministério precisa mudar essa concepção, diz sociólogo (03/12 18h15) | BBC News Brasil
+- sc35a63 [1] Supermercados vão fechar até 2h mais cedo no ES com fim da escala 6x1 (04/12 11h51) | G1
+- sacc5be [1] Delegada suspeita de atuar para o PCC é exonerada da Polícia Civil de SP (04/12 11h42) | CNN Brasil
+- sacc84e [1] Quatro homens e três adolescentes são detidos por suspeita de participar de estupro coletivo de adolescentes em SP (04/12 11h37) | Folha Em cima da hora
+- sec862e [1] Justiça condena cinco por ataques racistas e misóginos a Basília Rodrigues (04/12 11h30) | Folha Em cima da hora
+- s638924 [1] Elle Fanning anuncia noivado com filho de fundador da revista Rolling Stone (04/12 11h22) | Folha Em cima da hora
 
-(216 de 515 histórias listadas; as demais estão em data/latest.json.)
+(216 de 443 histórias listadas; as demais estão em data/latest.json.)
