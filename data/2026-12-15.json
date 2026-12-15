@@ -1,0 +1,1971 @@
+{
+ "meta": {
+  "gerado_em": "2026-12-15T04:02:48.599562+00:00",
+  "gerado_em_brt": "15/12/2026 01h02",
+  "data": "2026-12-15",
+  "janela_horas": 30,
+  "feeds_ok": 48,
+  "feeds_total": 50,
+  "itens": 106,
+  "historias": 89
+ },
+ "status": [
+  {
+   "src": "Agência Brasil",
+   "ok": true,
+   "itens": 1,
+   "erro": null
+  },
+  {
+   "src": "Agência Brasil Política",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Agência Brasil Economia",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "G1",
+   "ok": true,
+   "itens": 15,
+   "erro": null
+  },
+  {
+   "src": "G1 Política",
+   "ok": true,
+   "itens": 2,
+   "erro": null
+  },
+  {
+   "src": "G1 Economia",
+   "ok": true,
+   "itens": 3,
+   "erro": null
+  },
+  {
+   "src": "G1 Mundo",
+   "ok": true,
+   "itens": 2,
+   "erro": null
+  },
+  {
+   "src": "G1 Tecnologia",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "G1 Ciência e Saúde",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "G1 Pop & Arte",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "ge",
+   "ok": true,
+   "itens": 6,
+   "erro": null
+  },
+  {
+   "src": "BBC News Brasil",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Folha Em cima da hora",
+   "ok": true,
+   "itens": 15,
+   "erro": null
+  },
+  {
+   "src": "Folha Poder",
+   "ok": true,
+   "itens": 2,
+   "erro": null
+  },
+  {
+   "src": "Folha Mercado",
+   "ok": true,
+   "itens": 6,
+   "erro": null
+  },
+  {
+   "src": "Folha Mundo",
+   "ok": true,
+   "itens": 3,
+   "erro": null
+  },
+  {
+   "src": "Poder360",
+   "ok": true,
+   "itens": 7,
+   "erro": null
+  },
+  {
+   "src": "CNN Brasil",
+   "ok": true,
+   "itens": 3,
+   "erro": null
+  },
+  {
+   "src": "InfoMoney",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Agência Senado",
+   "ok": false,
+   "itens": 0,
+   "erro": "ParseError: not well-formed (invalid token): line 207, column 48"
+  },
+  {
+   "src": "Agência Câmara",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Conjur",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "BBC World",
+   "ok": true,
+   "itens": 2,
+   "erro": null
+  },
+  {
+   "src": "BBC Business",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "BBC Technology",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "BBC Science",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "The Guardian World",
+   "ok": true,
+   "itens": 4,
+   "erro": null
+  },
+  {
+   "src": "The Guardian Business",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "The Guardian Environment",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "NYT World",
+   "ok": true,
+   "itens": 1,
+   "erro": null
+  },
+  {
+   "src": "NYT Business",
+   "ok": true,
+   "itens": 3,
+   "erro": null
+  },
+  {
+   "src": "NYT Technology",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Al Jazeera",
+   "ok": true,
+   "itens": 7,
+   "erro": null
+  },
+  {
+   "src": "France 24",
+   "ok": true,
+   "itens": 1,
+   "erro": null
+  },
+  {
+   "src": "DW",
+   "ok": true,
+   "itens": 1,
+   "erro": null
+  },
+  {
+   "src": "Just Security",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "MercoPress",
+   "ok": true,
+   "itens": 2,
+   "erro": null
+  },
+  {
+   "src": "AllAfrica",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "South China Morning Post",
+   "ok": true,
+   "itens": 10,
+   "erro": null
+  },
+  {
+   "src": "CNBC",
+   "ok": true,
+   "itens": 2,
+   "erro": null
+  },
+  {
+   "src": "The Verge",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Ars Technica",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Nature",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Fórmula 1",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Gazeta Esportiva",
+   "ok": true,
+   "itens": 4,
+   "erro": null
+  },
+  {
+   "src": "CBIC",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Sinduscon-SP",
+   "ok": true,
+   "itens": 4,
+   "erro": null
+  },
+  {
+   "src": "Secovi-SP",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Agência Infra",
+   "ok": true,
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "src": "Massa Cinzenta",
+   "ok": false,
+   "itens": 0,
+   "erro": "HTTPError: HTTP Error 403: Forbidden"
+  }
+ ],
+ "mercado": [
+  {
+   "nome": "Dólar PTAX (venda)",
+   "fonte": "Banco Central (SGS)",
+   "valor": 5.7407,
+   "data": "11/12/2026",
+   "anterior": 5.7344,
+   "data_anterior": "10/12/2026",
+   "var_pct": 0.11
+  },
+  {
+   "nome": "Selic meta (% a.a.)",
+   "fonte": "Banco Central (SGS)",
+   "erro": "IndexError: list index out of range"
+  },
+  {
+   "nome": "Ibovespa",
+   "fonte": "Yahoo Finance (não oficial)",
+   "valor": 163550.0,
+   "data": "14/12/2026",
+   "anterior": 165174.0,
+   "data_anterior": "11/12/2026",
+   "var_pct": -0.98
+  },
+  {
+   "nome": "S&P 500",
+   "fonte": "Yahoo Finance (não oficial)",
+   "valor": 6984.5801,
+   "data": "14/12/2026",
+   "anterior": 7066.1699,
+   "data_anterior": "11/12/2026",
+   "var_pct": -1.15
+  },
+  {
+   "nome": "Nasdaq",
+   "fonte": "Yahoo Finance (não oficial)",
+   "valor": 23308.75,
+   "data": "14/12/2026",
+   "anterior": 23587.9609,
+   "data_anterior": "11/12/2026",
+   "var_pct": -1.18
+  },
+  {
+   "nome": "Petróleo Brent (US$)",
+   "fonte": "Yahoo Finance (não oficial)",
+   "valor": 84.59,
+   "data": "15/12/2026",
+   "anterior": 84.78,
+   "data_anterior": "14/12/2026",
+   "var_pct": -0.22
+  },
+  {
+   "nome": "Ouro (US$/oz)",
+   "fonte": "Yahoo Finance (não oficial)",
+   "valor": 3713.8999,
+   "data": "15/12/2026",
+   "anterior": 3689.6001,
+   "data_anterior": "14/12/2026",
+   "var_pct": 0.66
+  },
+  {
+   "nome": "Dólar/Real (mercado)",
+   "fonte": "Yahoo Finance (não oficial)",
+   "valor": 5.7705,
+   "data": "14/12/2026",
+   "anterior": 5.7439,
+   "data_anterior": "13/12/2026",
+   "var_pct": 0.46
+  }
+ ],
+ "historias": [
+  {
+   "id": "s338362",
+   "titulo": "Venezuela's Delcy Rodríguez pardons more than 1,000 people linked to political conflict",
+   "resumo": "Venezuela’s interim President Delcy Rodriguez pardoned about 1,200 people on Monday, including hundreds held in custody, in what she called the largest amnesty in the country’s history. The move comes as Washington presses Caracas to release political…",
+   "secao": "D",
+   "n_veiculos": 2,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T03:48:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "MercoPress",
+     "titulo": "Venezuela's Delcy Rodríguez pardons more than 1,000 people linked to political conflict",
+     "url": "https://en.mercopress.com/2026/12/15/venezuela-s-delcy-rodriguez-pardons-more-than-1-000-people-linked-to-political-conflict?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "data": "2026-12-15T03:48:00+00:00"
+    },
+    {
+     "veiculo": "France 24",
+     "titulo": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
+     "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push",
+     "data": "2026-12-15T03:05:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sde378e",
+   "titulo": "Sesc Flamengo vence o Praia Clube e segue invicto na Superliga Feminina",
+   "resumo": "Sesc-Flamengo 3 x 1 Praia Clube |Melhores momentos | 10ª rodada | Superliga Feminina 26/27 O Sesc-Flamengo segue imparável na Superliga Feminina. Contra o Praia Clube, na noite desta segunda-feira, no Maracanãzinho, no Rio de Janeiro, o time Rubro-negro…",
+   "secao": "G",
+   "n_veiculos": 2,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T02:23:57+00:00",
+   "fontes": [
+    {
+     "veiculo": "Gazeta Esportiva",
+     "titulo": "Sesc Flamengo vence o Praia Clube e segue invicto na Superliga Feminina",
+     "url": "https://www.gazetaesportiva.com/times/flamengo/sesc-flamengo-vence-o-praia-clube-e-segue-invicto-na-superliga-feminina/",
+     "data": "2026-12-15T02:23:57+00:00"
+    },
+    {
+     "veiculo": "ge",
+     "titulo": "Embalado, Sesc-Flamengo vence Praia Clube e segue 100% na Superliga Feminina",
+     "url": "https://ge.globo.com/mg/triangulo-mineiro/volei/noticia/2026/12/14/embalado-sesc-flamengo-vence-praia-clube-e-segue-100percent-na-superliga-feminina.ghtml",
+     "data": "2026-12-15T02:16:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "se9d503",
+   "titulo": "Nepal’s flood widows mend their lives by stitching stuffed toys: ‘a kind of healing’",
+   "resumo": "Chatter fills the air at a workshop in Kathmandu as women stitch stuffed toys, seeking to rebuild their lives after a devastating flood swept away their homes and loved ones. The…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T04:02:12+00:00",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Nepal’s flood widows mend their lives by stitching stuffed toys: ‘a kind of healing’",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3378093/nepals-flood-widows-mend-their-lives-stitching-stuffed-toys-kind-healing",
+     "data": "2026-12-15T04:02:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s27f911",
+   "titulo": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft",
+   "resumo": "Australia captain Mitchell Marsh's decision to quit the IPL and sign for the PSL has provoked heated debate.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:44:58+00:00",
+   "fontes": [
+    {
+     "veiculo": "Al Jazeera",
+     "titulo": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft",
+     "url": "https://www.aljazeera.com/sports/2026/12/15/ipl-vs-psl-last-minute-player-withdrawals-late-signings-schedules-draft?traffic_source=rss",
+     "data": "2026-12-15T03:44:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s8eb0b4",
+   "titulo": "Lula invites Kirchner, Macri, Kicillof and Massa to inauguration but not Milei",
+   "resumo": "Brazilian President Luiz Inácio Lula da Silva has invited several Argentine political figures to the ceremony marking the start of his fourth term, including former presidents…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T03:43:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "MercoPress",
+     "titulo": "Lula invites Kirchner, Macri, Kicillof and Massa to inauguration but not Milei",
+     "url": "https://en.mercopress.com/2026/12/15/lula-invites-kirchner-macri-kicillof-and-massa-to-inauguration-but-not-milei?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "data": "2026-12-15T03:43:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s9c1f82",
+   "titulo": "Entire police department resigns after 70-year-old woman is tasered",
+   "resumo": "An entire Oklahoma police department has resigned after an officer pepper-sprayed and tasered a 70-year-old woman.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:37:37+00:00",
+   "fontes": [
+    {
+     "veiculo": "Al Jazeera",
+     "titulo": "Entire police department resigns after 70-year-old woman is tasered",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
+     "data": "2026-12-15T03:37:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sc63305",
+   "titulo": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+   "resumo": "Most of the billionaire’s wealth , and all of his Berkshire Hathaway stock , went to charity. But his will also spells out a range of beneficiaries.",
+   "secao": "E",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T03:32:34+00:00",
+   "fontes": [
+    {
+     "veiculo": "NYT Business",
+     "titulo": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+     "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+     "data": "2026-12-15T03:32:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s9b9b4e",
+   "titulo": "Driest November in a century parches parts of Fiji",
+   "resumo": "Parched pockets of Fiji have recorded their lowest November rainfall totals in 100 years, as El Nino fuels a severe drought baking much of the island nation. Dry weather fanned by…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:31:57+00:00",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Driest November in a century parches parts of Fiji",
+     "url": "https://www.scmp.com/news/asia/australasia/article/3378092/driest-november-century-parches-parts-fiji",
+     "data": "2026-12-15T03:31:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s357be8",
+   "titulo": "Hong Kong police arrest Porsche driver, 20, after crash and fire kill passenger",
+   "resumo": "Hong Kong police have arrested a 20-year-old driver for alleged dangerous driving after his Porsche collided with an oncoming light goods vehicle in Cheung Sha Wan, sparking a…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:31:22+00:00",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Hong Kong police arrest Porsche driver, 20, after crash and fire kill passenger",
+     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378087/hong-kong-police-arrest-porsche-driver-20-after-crash-and-fire-kill-passenger",
+     "data": "2026-12-15T03:31:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sf60477",
+   "titulo": "O encontro do G20 sob a agenda de Trump – e os interesses do Brasil - O Assunto #1866",
+   "resumo": "Começou nesta segunda-feira (14) a cúpula dos líderes das maiores potências do mundo. O encontro ocorre em um resort de golfe de Donald Trump, em Miami – em frente ao…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T03:30:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "O encontro do G20 sob a agenda de Trump – e os interesses do Brasil - O Assunto #1866",
+     "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/15/o-encontro-do-g20-sob-a-agenda-de-trump-e-os-interesses-do-brasil-o-assunto-1866.ghtml",
+     "data": "2026-12-15T03:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s1ed709",
+   "titulo": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "resumo": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+   "secao": "E",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T03:30:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "CNBC",
+     "titulo": "China's economy shows continued weakness in November as key economic indicators disappoint",
+     "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+     "data": "2026-12-15T03:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sfa60d2",
+   "titulo": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
+   "resumo": "Hong Kong stocks retreated on Tuesday, with the benchmark gauge hovering around a three-week low, as concerns about the durability of artificial-intelligence infrastructure…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 3,
+   "mais_recente": "2026-12-15T03:29:24+00:00",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
+     "url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
+     "data": "2026-12-15T03:29:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s443e18",
+   "titulo": "Milei republica post que diz que “aniquilou” Lula em crítica no G20",
+   "resumo": "Presidente agentino afirmou que governos usam impostos para conquistar votos e defendeu retirar o Estado do caminho da economia",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 3,
+   "mais_recente": "2026-12-15T03:28:14+00:00",
+   "fontes": [
+    {
+     "veiculo": "Poder360",
+     "titulo": "Milei republica post que diz que “aniquilou” Lula em crítica no G20",
+     "url": "https://www.poder360.com.br/poder-internacional/milei-republica-post-que-diz-que-aniquilou-lula-em-critica-no-g20/",
+     "data": "2026-12-15T03:28:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sbc308d",
+   "titulo": "Corpo de socorrista que desapareceu no mar de Copacabana durante competição é encontrado",
+   "resumo": "Imagens mostram desaparecimento de socorrista no Rei e Rainha do Mar O Corpo de Bombeiros encontrou, por volta das 22h15 desta segunda-feira (14), o corpo do socorrista Bruno…",
+   "secao": "G",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:25:15+00:00",
+   "fontes": [
+    {
+     "veiculo": "ge",
+     "titulo": "Corpo de socorrista que desapareceu no mar de Copacabana durante competição é encontrado",
+     "url": "https://ge.globo.com/maratona-aquatica/noticia/2026/12/15/corpo-de-socorrista-que-desapareceu-no-mar-de-copacabana-durante-competicao-e-encontrado.ghtml",
+     "data": "2026-12-15T03:25:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s4ab74a",
+   "titulo": "Read the email threatening to end the Lakers' TV deal",
+   "resumo": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
+   "secao": "E",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:17:51+00:00",
+   "fontes": [
+    {
+     "veiculo": "CNBC",
+     "titulo": "Read the email threatening to end the Lakers' TV deal",
+     "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+     "data": "2026-12-15T03:17:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s014076",
+   "titulo": "Chuva forte atinge São Paulo e deixa cidade em atenção; veja imagens",
+   "resumo": "Capital entrou em estado de atenção para alagamentos em todas as regiões e nas marginais Tietê e Pinheiros; previsão indica novas pancadas nesta terça-feira (15)",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T03:09:51+00:00",
+   "fontes": [
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Chuva forte atinge São Paulo e deixa cidade em atenção; veja imagens",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-forte-atinge-sao-paulo-e-deixa-cidade-em-atencao-veja-imagens/",
+     "data": "2026-12-15T03:09:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s92d248",
+   "titulo": "Trump gives Xi VIP treatment on opening day of divided G20: our takeaways",
+   "resumo": "Hosted by US President Donald Trump, the Group of 20 (G20) summit in Miami wrapped its first day on Monday with major divisions on show over Russia’s war with Ukraine, world…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T03:08:14+00:00",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Trump gives Xi VIP treatment on opening day of divided G20: our takeaways",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3378089/trump-gives-xi-vip-treatment-opening-day-divided-g20-our-takeaways",
+     "data": "2026-12-15T03:08:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s229f5d",
+   "titulo": "Beneficiários do Bolsa Família devem buscar postos de saúde",
+   "resumo": "Para não perder o benefício é necessário realizar o acompanhamento em saúde Secom A Prefeitura de Rio das Ostras informa que os beneficiários do Programa Bolsa Família que ainda…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:06:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Beneficiários do Bolsa Família devem buscar postos de saúde",
+     "url": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/15/beneficiarios-do-bolsa-familia-devem-buscar-postos-de-saude.ghtml",
+     "data": "2026-12-15T03:06:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sdc7e1b",
+   "titulo": "Vídeo mostra motoboy sendo atingido por Porsche em Uberlândia",
+   "resumo": "Motociclista é arremessado para o alto após ser atingido por Porsche em Uberlândia, MG Uma câmera de monitoramento registrou o momento da batida que matou o motoboy Bruno Lima…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:05:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Vídeo mostra motoboy sendo atingido por Porsche em Uberlândia",
+     "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/video-mostra-motoboy-sendo-atingido-por-porsche-em-uberlandia.ghtml",
+     "data": "2026-12-15T03:05:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s370c59",
+   "titulo": "Macaé Energy 2027 é lançada para ampliar negócios e investimentos no setor",
+   "resumo": "Solenidade de lançamento da Macaé Energy 2027 reuniu lideranças institucionais e representantes do setor produtivo no Hotel Wyndham Arquivo Secom A Macaé Energy 2027 foi…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:03:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Macaé Energy 2027 é lançada para ampliar negócios e investimentos no setor",
+     "url": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/15/macae-energy-2027-e-lancada-para-ampliar-negocios-e-investimentos-no-setor.ghtml",
+     "data": "2026-12-15T03:03:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sf06d92",
+   "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
+   "resumo": "Presidente da Colômbia diz ter sido alvo de atentado terrorista O presidente da Colômbia, Abelardo de la Espriella, rompeu nesta segunda-feira (14) as relações diplomáticas com…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:02:27+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/15/colombia-rompe-relacoes-diplomaticas-com-cuba-e-nicaragua.ghtml",
+     "data": "2026-12-15T03:02:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s4261e8",
+   "titulo": "“Detesto futebol feminino, acho feio mulheres jogando”, diz deputada",
+   "resumo": "Clarissa Tércio usou esporte como exemplo para criticar PL da misoginia, em tramitação na Câmara; disse já ter sido por diversas vezes chamada de misógina nas redes sociais por…",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:02:07+00:00",
+   "fontes": [
+    {
+     "veiculo": "Poder360",
+     "titulo": "“Detesto futebol feminino, acho feio mulheres jogando”, diz deputada",
+     "url": "https://www.poder360.com.br/poder-congresso/detesto-futebol-feminino-acho-feio-mulheres-jogando-diz-deputada/",
+     "data": "2026-12-15T03:02:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s2acbfd",
+   "titulo": "'A gente quer que ele seja preso', diz irmã de jovem assassinada por irmão após denúncia de tentativa estupro",
+   "resumo": "Antes de morrer, jovem gravou áudios denunciando ameaças e tentativa de estupro do irmão A estudante Viviane Ferreira, de 18 anos, morta pelo irmão dentro de uma padaria em…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:01:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "'A gente quer que ele seja preso', diz irmã de jovem assassinada por irmão após denúncia de tentativa estupro",
+     "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/15/a-gente-quer-que-ele-seja-preso-diz-irma-de-jovem-assassinada-por-irmao-apos-denuncia-de-tentativa-estupro.ghtml",
+     "data": "2026-12-15T03:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s9becd8",
+   "titulo": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+   "resumo": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:00:19+00:00",
+   "fontes": [
+    {
+     "veiculo": "NYT World",
+     "titulo": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+     "data": "2026-12-15T03:00:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s39a8c0",
+   "titulo": "The secrets of the ICE spies disguised as activists - podcast",
+   "resumo": "What do newly released court documents reveal about Operation Puppet Master? Helen Pidd speaks to Guardian US correspondent Sam Levin ‘My partner and I came out here after Alex…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:00:09+00:00",
+   "fontes": [
+    {
+     "veiculo": "The Guardian World",
+     "titulo": "The secrets of the ICE spies disguised as activists - podcast",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/15/the-secrets-of-the-ice-spies-disguised-as-activists-podcast",
+     "data": "2026-12-15T03:00:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s27910c",
+   "titulo": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo",
+   "resumo": "Governadora do DF, Celina Leão, em reunião com o ministro da Fazenda, Dario Durigan, na segunda (14) Washington Costa/MF O ministro da Fazenda, Dario Durigan, e a governadora do…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T03:00:01+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo",
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
+     "data": "2026-12-15T03:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s7ead35",
+   "titulo": "Após casamento em jardim que ele mesmo criou, gari revela como transforma lixo em arte em Manaus: 'Tudo serve pra alguma coisa'",
+   "resumo": "VIDEO ABRE Aos 60 anos, o gari Edinho Mendes encontrou no paisagismo uma forma de transformar materiais descartados em jardins, hortas e espaços de convivência. Sem formação…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:00:01+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Após casamento em jardim que ele mesmo criou, gari revela como transforma lixo em arte em Manaus: 'Tudo serve pra alguma coisa'",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/15/apos-casamento-em-jardim-que-ele-mesmo-criou-gari-revela-como-transforma-lixo-em-arte-em-manaus-tudo-serve-pra-alguma-coisa.ghtml",
+     "data": "2026-12-15T03:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sce018b",
+   "titulo": "Semana terá chuva acima de 300 mm no Sul e onda de calor em cinco estados; veja previsão",
+   "resumo": "Thiago Mouta A última semana da primavera será marcada por extremos meteorológicos no Brasil. Enquanto o Sul pode registrar acumulados de chuva superiores a 300 milímetros (mm)…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:00:01+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Semana terá chuva acima de 300 mm no Sul e onda de calor em cinco estados; veja previsão",
+     "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/15/semana-tera-chuva-acima-de-300-mm-no-sul-e-onda-de-calor-em-cinco-estados-veja-previsao.ghtml",
+     "data": "2026-12-15T03:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sf55b24",
+   "titulo": "Dublador do Homem-Formiga conta o que esperar do herói em 'Vingadores: Doutor Destino'",
+   "resumo": "Dublador conta o que esperar do Homem-Formiga em novo ‘Vingadores’ O Homem-Formiga estará de volta aos cinemas em \"Vingadores: Doutor Destino\", que tem estreia prevista para esta…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:00:01+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Dublador do Homem-Formiga conta o que esperar do herói em 'Vingadores: Doutor Destino'",
+     "url": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+     "data": "2026-12-15T03:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sdb3c4f",
+   "titulo": "Luta pela Amazônia, encontros com líderes mundiais, turnê com Sting: infográfico relembra trajetória de Raoni",
+   "resumo": "Morre Cacique Raoni aos 94 anos O cacique Raoni Metuktire morreu nesta segunda-feira (14), aos 94 anos, em Mato Grosso. Uma das principais lideranças indígenas do Brasil, Raoni se…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T03:00:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Luta pela Amazônia, encontros com líderes mundiais, turnê com Sting: infográfico relembra trajetória de Raoni",
+     "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/infografico-trajetoria-de-raoni.ghtml",
+     "data": "2026-12-15T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "scf4edf",
+   "titulo": "Queixas de operários chineses da BYD na BA incluem jornadas de 80 horas semanais, falta de 13º, atrasos salariais e assédio",
+   "resumo": "Funcionários chineses sobem em telhado da fábrica da BYD na Bahia para cobrar salários Os operários chineses que atuam na fábrica da BYD, na Bahia, por meio de empresas…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T03:00:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Queixas de operários chineses da BYD na BA incluem jornadas de 80 horas semanais, falta de 13º, atrasos salariais e assédio",
+     "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/queixas-de-operarios-chineses-da-byd-na-ba.ghtml",
+     "data": "2026-12-15T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s301b39",
+   "titulo": "Bebê engasgado com milho de pipoca: por que menino precisou cruzar o país para retirar grão do pulmão?",
+   "resumo": "Arthur Monteiro se engasgou com milho de pipoca e precisou ser entubado Reprodução O bebê de 1 ano e 2 meses que se engasgou com milho de pipoca há uma semana no Acre foi…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T03:00:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Bebê engasgado com milho de pipoca: por que menino precisou cruzar o país para retirar grão do pulmão?",
+     "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/bebe-engasgado-milho-pipoca-por-que-cruzar-pais-retirar-grao-pulmao.ghtml",
+     "data": "2026-12-15T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s5babef",
+   "titulo": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho, diz pesquisa",
+   "resumo": "Sem dinheiro Csamhaber/Pixabay Mais da metade dos brasileiros (55%) chega ao fim do mês sem dinheiro sobrando ou sem conseguir pagar todas as contas. O dado é de uma pesquisa da…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T03:00:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho, diz pesquisa",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
+     "data": "2026-12-15T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "se25525",
+   "titulo": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 3x0 por início na quarta",
+   "resumo": "Fachada do Supremo Tribunal Federal (STF) Fellipe Sampaio/STF O Supremo Tribunal Federal (STF) deve concluir nesta terça-feira (15) o julgamento de quatro ações que questionam a…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T03:00:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1",
+     "titulo": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 3x0 por início na quarta",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+     "data": "2026-12-15T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s0f1876",
+   "titulo": "STF deve concluir nesta terça julgamento que já tem maioria para validar Lei da Dosimetria",
+   "resumo": "Com maioria de votos formada para validar a Lei da Dosimetria, o Supremo Tribunal Federal (STF) deve concluir nesta terça-feira (15) o julgamento que abre brecha para diminuir as…",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T03:00:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1 Política",
+     "titulo": "STF deve concluir nesta terça julgamento que já tem maioria para validar Lei da Dosimetria",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/15/stf-deve-concluir-nesta-terca-julgamento-que-ja-tem-maioria-para-validar-lei-da-dosimetria.ghtml",
+     "data": "2026-12-15T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s6f88f4",
+   "titulo": "De estátua gigante a garrafas d'água: Trump espalha imagem e marca pessoal pelo G20",
+   "resumo": "Nome e imagem de Trump estão por todo lado no G20 Uma estátua dourada de 4,6 metros de altura, garrafas de água mineral com o próprio nome e até guardanapos com o brasão da…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T03:00:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "G1 Mundo",
+     "titulo": "De estátua gigante a garrafas d'água: Trump espalha imagem e marca pessoal pelo G20",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/15/de-estatua-gigante-a-garrafas-dagua-trump-espalha-imagem-e-marca-pessoal-pelo-g20.ghtml",
+     "data": "2026-12-15T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s05d481",
+   "titulo": "ICE officers say Bay Area arrests were approved with heart emojis, not warrants",
+   "resumo": "Agents testified they detained immigrants after vehicle stops based on supervisors’ heart reactions to ID photos in Microsoft Teams, with arrest orders sometimes issued later A…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T02:59:13+00:00",
+   "fontes": [
+    {
+     "veiculo": "The Guardian World",
+     "titulo": "ICE officers say Bay Area arrests were approved with heart emojis, not warrants",
+     "url": "https://www.theguardian.com/us-news/2026/dec/14/ice-bay-area-arrests-heart-emoji-warrants",
+     "data": "2026-12-15T02:59:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s0ee676",
+   "titulo": "OpenAI launches AI interface for controlling computer by voice",
+   "resumo": "ChatGPT creator says Skydive works more than 10 times faster than its existing computer use capabilities.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T02:58:24+00:00",
+   "fontes": [
+    {
+     "veiculo": "Al Jazeera",
+     "titulo": "OpenAI launches AI interface for controlling computer by voice",
+     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+     "data": "2026-12-15T02:58:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sccd8d2",
+   "titulo": "Governo Lula tem avaliação negativa em 8 de 9 áreas, diz Ipsos-Ipec",
+   "resumo": "Educação é a única categoria com mais avaliações positivas; inflação e gastos públicos lideram os índices de insatisfação",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T02:53:03+00:00",
+   "fontes": [
+    {
+     "veiculo": "Poder360",
+     "titulo": "Governo Lula tem avaliação negativa em 8 de 9 áreas, diz Ipsos-Ipec",
+     "url": "https://www.poder360.com.br/poder-pesquisas/governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec/",
+     "data": "2026-12-15T02:53:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sc30e88",
+   "titulo": "Conselho Deliberativo rejeita orçamento do Náutico para 2027; veja os votos",
+   "resumo": "Náutico confirma a contratação de sete reforços O Conselho Deliberativo do Náutico rejeitou na noite desta segunda-feira a proposta orçamentária de 2027 apresentada pela Diretoria…",
+   "secao": "G",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T02:52:32+00:00",
+   "fontes": [
+    {
+     "veiculo": "ge",
+     "titulo": "Conselho Deliberativo rejeita orçamento do Náutico para 2027; veja os votos",
+     "url": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/14/conselho-deliberativo-rejeita-orcamento-do-nautico-para-2027-veja-os-votos.ghtml",
+     "data": "2026-12-15T02:52:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sd6387c",
+   "titulo": "Amigo de Lula, Paulo Vieira diz que não aceitaria cargo público",
+   "resumo": "Em entrevista ao \"Roda Viva\", ator afirmou que prefere tratar eventuais divergências em privado e classificou sua amizade com o presidente e a primeira-dama como um \"tesouro\"",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T02:48:49+00:00",
+   "fontes": [
+    {
+     "veiculo": "Poder360",
+     "titulo": "Amigo de Lula, Paulo Vieira diz que não aceitaria cargo público",
+     "url": "https://www.poder360.com.br/poder-cultura/amigo-de-lula-paulo-vieira-diz-que-nao-aceitaria-cargo-publico/",
+     "data": "2026-12-15T02:48:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s691c64",
+   "titulo": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
+   "resumo": "Sherita Alston remembers her 'baby brother' as an aspiring veterinarian who helped support her dreams of opening a cafe.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T02:46:39+00:00",
+   "fontes": [
+    {
+     "veiculo": "Al Jazeera",
+     "titulo": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
+     "url": "https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack?traffic_source=rss",
+     "data": "2026-12-15T02:46:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "saa0b0c",
+   "titulo": "Atleta amazonense de 13 anos é convocada para a Seleção Brasileira Juvenil de Ginástica Artística",
+   "resumo": "​A ginasta amazonense Ana Aline Lima de Souza Silva, de apenas 13 anos, foi convocada para integrar a Seleção Brasileira de Conjuntos Juvenil de Ginástica Artística. A atleta, que…",
+   "secao": "G",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T02:45:34+00:00",
+   "fontes": [
+    {
+     "veiculo": "ge",
+     "titulo": "Atleta amazonense de 13 anos é convocada para a Seleção Brasileira Juvenil de Ginástica Artística",
+     "url": "https://ge.globo.com/am/noticia/2026/12/14/atleta-amazonense-de-13-anos-e-convocada-para-a-selecao-brasileira-juvenil-de-ginastica-artistica.ghtml",
+     "data": "2026-12-15T02:45:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sd15584",
+   "titulo": "Nvidia CEO Jensen Huang skips Trump’s Mar-a-Lago G20 dinner amid China export scrutiny",
+   "resumo": "Nvidia CEO Jensen Huang is skipping a Group of 20 (G20) dinner hosted by US President Donald Trump in Florida, opting to remain in California as the chipmaker faces intensifying…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 5,
+   "mais_recente": "2026-12-15T02:39:52+00:00",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Nvidia CEO Jensen Huang skips Trump’s Mar-a-Lago G20 dinner amid China export scrutiny",
+     "url": "https://www.scmp.com/tech/big-tech/article/3378085/nvidia-ceo-jensen-huang-skips-trumps-mar-lago-g20-dinner-amid-china-export-scrutiny",
+     "data": "2026-12-15T02:39:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sd73f5b",
+   "titulo": "Brasileirão 2027 terá nova regra para transferências e ajuste em critérios de desempate",
+   "resumo": "Brasileiro 2027 terá mudança em transferências e critérios de desempate O post Brasileirão 2027 terá nova regra para transferências e ajuste em critérios de desempate apareceu…",
+   "secao": "G",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T02:39:16+00:00",
+   "fontes": [
+    {
+     "veiculo": "Gazeta Esportiva",
+     "titulo": "Brasileirão 2027 terá nova regra para transferências e ajuste em critérios de desempate",
+     "url": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/brasileirao-2027-tera-nova-regra-para-transferencias-e-ajuste-em-criterios-de-desempate/",
+     "data": "2026-12-15T02:39:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s3ae77d",
+   "titulo": "Jovem com síndrome de Down conquista faixa preta no jiu-jítsu em Manaus",
+   "resumo": "Aos 33 anos, Douglas Queiroz conquistou a faixa preta no jiu-jítsu em uma cerimônia realizada na sexta-feira (11), na academia EMJJ, localizada na Avenida Nilton Lins, bairro…",
+   "secao": "G",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T02:38:14+00:00",
+   "fontes": [
+    {
+     "veiculo": "ge",
+     "titulo": "Jovem com síndrome de Down conquista faixa preta no jiu-jítsu em Manaus",
+     "url": "https://ge.globo.com/am/noticia/2026/12/14/jovem-com-sindrome-de-down-conquista-faixa-preta-no-jiu-jitsu-em-manaus.ghtml",
+     "data": "2026-12-15T02:38:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s1f9fa8",
+   "titulo": "Empresas chinesas exibem carros voadores não tripulados em feira",
+   "resumo": "Airshow China é uma bienal de tecnologias aeroespaciais e de defesa em Zhuhai, no sul do país; cães “armados” também desfilaram pelos corredores",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T02:35:04+00:00",
+   "fontes": [
+    {
+     "veiculo": "Poder360",
+     "titulo": "Empresas chinesas exibem carros voadores não tripulados em feira",
+     "url": "https://www.poder360.com.br/poder-china/empresas-chinesas-exibem-carros-voadores-nao-tripulados-em-feira/",
+     "data": "2026-12-15T02:35:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s46037e",
+   "titulo": "AGU pede que plenário do STF julgue afastamento de diretores da PF",
+   "resumo": "Petição busca retirar análise da pauta de 3ª feira (15.dez) da 2ª Turma; órgão cita prerrogativas do presidente da República",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T02:33:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "Poder360",
+     "titulo": "AGU pede que plenário do STF julgue afastamento de diretores da PF",
+     "url": "https://www.poder360.com.br/poder-justica/agu-pede-que-plenario-do-stf-julgue-afastamento-de-diretores-da-pf/",
+     "data": "2026-12-15T02:33:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s9e9126",
+   "titulo": "States Sue Federal Regulator Over New Prediction Market Rule",
+   "resumo": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.",
+   "secao": "E",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T02:31:28+00:00",
+   "fontes": [
+    {
+     "veiculo": "NYT Business",
+     "titulo": "States Sue Federal Regulator Over New Prediction Market Rule",
+     "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
+     "data": "2026-12-15T02:31:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s8d3f53",
+   "titulo": "Going days without food: Inside South Sudan’s hunger crisis",
+   "resumo": "Families are surviving on wild fruits and water lilies as conflict and drought deepen the hunger crisis.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T02:29:24+00:00",
+   "fontes": [
+    {
+     "veiculo": "Al Jazeera",
+     "titulo": "Going days without food: Inside South Sudan’s hunger crisis",
+     "url": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
+     "data": "2026-12-15T02:29:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "se97536",
+   "titulo": "China Wants to Encourage Spending, but Consumers Are Holding Back",
+   "resumo": "The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.",
+   "secao": "E",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T02:28:49+00:00",
+   "fontes": [
+    {
+     "veiculo": "NYT Business",
+     "titulo": "China Wants to Encourage Spending, but Consumers Are Holding Back",
+     "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
+     "data": "2026-12-15T02:28:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s4f07d7",
+   "titulo": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+   "resumo": "After two young men died at Sydney’s Epik festival, there’s renewed pressure on the state government to change police tactics Get our breaking news email , free app or daily news…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T02:23:52+00:00",
+   "fontes": [
+    {
+     "veiculo": "The Guardian World",
+     "titulo": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
+     "data": "2026-12-15T02:23:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s3d9eb3",
+   "titulo": "Israel strikes Lebanon in first attack under new Eisenkot government",
+   "resumo": "The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T02:22:15+00:00",
+   "fontes": [
+    {
+     "veiculo": "Al Jazeera",
+     "titulo": "Israel strikes Lebanon in first attack under new Eisenkot government",
+     "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+     "data": "2026-12-15T02:22:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s666189",
+   "titulo": "First major redesign of Euro banknotes revealed",
+   "resumo": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T02:21:05+00:00",
+   "fontes": [
+    {
+     "veiculo": "BBC World",
+     "titulo": "First major redesign of Euro banknotes revealed",
+     "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+     "data": "2026-12-15T02:21:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sf1fc9b",
+   "titulo": "Guterres laments deepening conflict and division in farewell to United Nations",
+   "resumo": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T02:18:29+00:00",
+   "fontes": [
+    {
+     "veiculo": "BBC World",
+     "titulo": "Guterres laments deepening conflict and division in farewell to United Nations",
+     "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+     "data": "2026-12-15T02:18:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sdd2a0a",
+   "titulo": "New banknotes revealed: a bold fresh look for Europe’s currency",
+   "resumo": "Birds, rivers and EU landmarks will ⁠adorn new euro ⁠banknotes in the currency’s biggest ⁠makeover in more than two decades, the European Central Bank said on Monday. The ECB has…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T02:17:24+00:00",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "New banknotes revealed: a bold fresh look for Europe’s currency",
+     "url": "https://www.scmp.com/news/world/europe/article/3378082/new-banknotes-revealed-bold-fresh-look-europes-currency",
+     "data": "2026-12-15T02:17:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s908a15",
+   "titulo": "Com cesta nos segundos finais, Caxias do Sul vence o União Corinthians pelo NBB",
+   "resumo": "Com cesta nos segundos finais, Caxias do Sul vence o União Corinthians pelo NBB O post Com cesta nos segundos finais, Caxias do Sul vence o União Corinthians pelo NBB apareceu…",
+   "secao": "G",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T02:14:26+00:00",
+   "fontes": [
+    {
+     "veiculo": "Gazeta Esportiva",
+     "titulo": "Com cesta nos segundos finais, Caxias do Sul vence o União Corinthians pelo NBB",
+     "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/com-cesta-nos-segundos-finais-caxias-do-sul-vence-o-uniao-corinthians-pelo-nbb/",
+     "data": "2026-12-15T02:14:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s82efad",
+   "titulo": "\"Vamos brigar pelos primeiros lugares\", projeta Sérgio Duarte ao iniciar pré-temporada no Princesa",
+   "resumo": "Barezão 2027 terá VAR opcional e clássico O Princesa do Solimões iniciou nesta segunda-feira (14) a preparação para a temporada 2027 com 23 atletas no Estádio Gilbertão, em…",
+   "secao": "G",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T02:07:05+00:00",
+   "fontes": [
+    {
+     "veiculo": "ge",
+     "titulo": "\"Vamos brigar pelos primeiros lugares\", projeta Sérgio Duarte ao iniciar pré-temporada no Princesa",
+     "url": "https://ge.globo.com/am/futebol/times/princesa-do-solimoes/noticia/2026/12/14/vamos-brigar-pelos-primeiros-lugares-projeta-sergio-duarte-ao-iniciar-pre-temporada-no-princesa.ghtml",
+     "data": "2026-12-15T02:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s735e98",
+   "titulo": "Nauru Airlines accused of serious safety risk as regulator urged to ground fleet",
+   "resumo": "The airline is key to Australia’s $2.5bn offshore detention deal with Pacific island nation Get our breaking news email , free app or daily news podcast The airline responsible…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T02:05:24+00:00",
+   "fontes": [
+    {
+     "veiculo": "The Guardian World",
+     "titulo": "Nauru Airlines accused of serious safety risk as regulator urged to ground fleet",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb",
+     "data": "2026-12-15T02:05:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sb6a21e",
+   "titulo": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+   "resumo": "President Faye decrees Senegal's 2027 budget, bypassing parliament again to unlock a $2.2bn IMF loan.",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T02:03:09+00:00",
+   "fontes": [
+    {
+     "veiculo": "Al Jazeera",
+     "titulo": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
+     "data": "2026-12-15T02:03:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s735e2d",
+   "titulo": "Alckmin reúne Motta e Alcolumbre para destravar Orçamento até 5ª feira",
+   "resumo": "Apesar das pendências nas Casas, líderes do governo no Congresso negaram a possibilidade de convocação extraordinária",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T02:00:53+00:00",
+   "fontes": [
+    {
+     "veiculo": "Poder360",
+     "titulo": "Alckmin reúne Motta e Alcolumbre para destravar Orçamento até 5ª feira",
+     "url": "https://www.poder360.com.br/poder-congresso/alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5a-feira/",
+     "data": "2026-12-15T02:00:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s890db1",
+   "titulo": "China law firm claims lawyer died of exhaustion after months of AI-fuelled client harassment",
+   "resumo": "A Chinese lawyer was reportedly harassed for months by a client who repeatedly questioned her legal competence using AI-generated information. She later died of an acute cerebral…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T02:00:17+00:00",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "China law firm claims lawyer died of exhaustion after months of AI-fuelled client harassment",
+     "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378049/china-law-firm-claims-lawyer-died-exhaustion-after-months-ai-fuelled-client-harassment",
+     "data": "2026-12-15T02:00:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s8131df",
+   "titulo": "Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
+   "resumo": "As Huawei Technologies rapidly scales up production of its Ascend artificial intelligence chips, Chinese tech companies are set to shift more spending towards domestic suppliers…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 3,
+   "mais_recente": "2026-12-15T02:00:13+00:00",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
+     "url": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
+     "data": "2026-12-15T02:00:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s1f44f6",
+   "titulo": "Djokovic confirma retorno às quadras no torneio de Adelaide para abrir temporada 2027",
+   "resumo": "Djokovic confirma retorno às quadras no torneio de Adelaide para abrir temporada 2027 O post Djokovic confirma retorno às quadras no torneio de Adelaide para abrir temporada 2027…",
+   "secao": "G",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T01:59:48+00:00",
+   "fontes": [
+    {
+     "veiculo": "Gazeta Esportiva",
+     "titulo": "Djokovic confirma retorno às quadras no torneio de Adelaide para abrir temporada 2027",
+     "url": "https://www.gazetaesportiva.com/mais-esportes/tenis/djokovic-confirma-retorno-as-quadras-no-torneio-de-adelaide-para-abrir-temporada-2027/",
+     "data": "2026-12-15T01:59:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sff970f",
+   "titulo": "Análise: Lula faz contraponto aos EUA sem citar Trump em discurso no G20",
+   "resumo": "No primeiro discurso na Cúpula do G20 em Miami, Lula criticou tarifas, guerras e a ausência da África do Sul, sem mencionar Trump pelo nome; análise é de Jussara Soares ao CNN…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 3,
+   "mais_recente": "2026-12-15T01:49:01+00:00",
+   "fontes": [
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Análise: Lula faz contraponto aos EUA sem citar Trump em discurso no G20",
+     "url": "https://www.cnnbrasil.com.br/internacional/analise-lula-faz-contraponto-aos-eua-sem-citar-trump-em-discurso-no-g20/",
+     "data": "2026-12-15T01:49:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s8c17b7",
+   "titulo": "Burnham seeks to draw era of cold relations with China to an end as he meets Xi",
+   "resumo": "British Prime Minister Andy Burnham held his first face-to-face meeting with Chinese President Xi Jinping on Monday on the sidelines of the G20 summit in Miami, pledging a…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 2,
+   "mais_recente": "2026-12-15T01:48:20+00:00",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Burnham seeks to draw era of cold relations with China to an end as he meets Xi",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378080/burnham-seeks-draw-era-cold-relations-china-end-he-meets-xi",
+     "data": "2026-12-15T01:48:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s638ee7",
+   "titulo": "Veto a delegados em gabinetes do STF acirra embate entre Gilmar e Mendonça",
+   "resumo": "STF formou nesta segunda-feira (14) maioria para proibir delegados da PF em gabinetes, mas André Mendonça pediu vista e suspendeu julgamento; apuração é de Jussara Soares ao CNN…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T01:33:47+00:00",
+   "fontes": [
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Veto a delegados em gabinetes do STF acirra embate entre Gilmar e Mendonça",
+     "url": "https://www.cnnbrasil.com.br/politica/veto-a-delegados-em-gabinetes-do-stf-acirra-embate-entre-gilmar-e-mendonca/",
+     "data": "2026-12-15T01:33:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s6af644",
+   "titulo": "A Fazenda 18: Ariela, Eduarda, Fran, Maíra, Renata e Sérgio disputam última roça; vote na enquete",
+   "resumo": "Ariela Carasso , Eduarda Braum , Fran Almeida , Maíra Charken , Renata Del Bianco e Sérgio Hondjakoff disputam a última roça de A Fazenda 18 ( Record ). Os seis semifinalistas…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-15T00:09:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "A Fazenda 18: Ariela, Eduarda, Fran, Maíra, Renata e Sérgio disputam última roça; vote na enquete",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/a-fazenda-18/2026/12/a-fazenda-18-ariela-eduarda-fran-maira-renata-e-sergio-disputam-ultima-roca-vote-na-enquete.shtml",
+     "data": "2026-12-15T00:09:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s153170",
+   "titulo": "Atuação de Viviane Barci para Master dependia de aval de Moraes, indica diálogo",
+   "resumo": "Mensagens extraídas pela Polícia Federal do celular de Daniel Vorcaro indicam que parte da atuação da advogada Viviane Barci de Moraes em favor do Banco Master passava por…",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-15T00:01:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Atuação de Viviane Barci para Master dependia de aval de Moraes, indica diálogo",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/atuacao-de-viviane-barci-para-master-dependia-de-aval-de-moraes-indica-dialogo.shtml",
+     "data": "2026-12-15T00:01:00-03:00"
+    },
+    {
+     "veiculo": "Folha Poder",
+     "titulo": "Atuação de Viviane Barci para Master dependia de aval de Moraes, indica diálogo",
+     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/atuacao-de-viviane-barci-para-master-dependia-de-aval-de-moraes-indica-dialogo.shtml",
+     "data": "2026-12-15T00:01:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "sd34f93",
+   "titulo": "A Fazenda 18: Mayk Leão e Tina Calamba deixam o programa em roça especial",
+   "resumo": "Mayk Leão e Tina Calamba foram eliminados de A Fazenda 18 ( Record ) nesta segunda-feira (14). Os participantes receberam 7,13% e 10,37% dos votos para ficar, respectivamente…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T23:57:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "A Fazenda 18: Mayk Leão e Tina Calamba deixam o programa em roça especial",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/a-fazenda-18/2026/12/a-fazenda-18-mayk-leao-e-tina-calamba-deixam-o-programa-em-roca-especial.shtml",
+     "data": "2026-12-14T23:57:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s608864",
+   "titulo": "Cidade de São Paulo sai do estado de atenção para alagamentos",
+   "resumo": "Todas as regiões da cidade de São Paulo entraram em estado de atenção para alagamentos na noite desta segunda-feira (14), conforme o CGE (Centro de Gerenciamento de Emergências)…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T23:07:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Cidade de São Paulo sai do estado de atenção para alagamentos",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/cidade-de-sao-paulo-entra-em-estado-de-atencao-para-alagamentos-defesa-civil-alerta-para-granizo.shtml",
+     "data": "2026-12-14T23:07:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "sb61778",
+   "titulo": "Robert Downey Jr. e Pedro Pascal publicam vídeo ao som de música brasileira",
+   "resumo": "A música brasileira ganhou espaço na divulgação do novo filme dos Vingadores . Robert Downey Jr. e Pedro Pascal publicaram um vídeo em conjunto nas redes sociais nesta…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T23:07:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Robert Downey Jr. e Pedro Pascal publicam vídeo ao som de música brasileira",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/robert-downey-jr-e-pedro-pascal-publicam-video-ao-som-de-musica-brasileira.shtml",
+     "data": "2026-12-14T23:07:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s8398ab",
+   "titulo": "Promoção de mulheres no Ministério Público de SP volta a julgamento em conselho",
+   "resumo": "O CNMP (Conselho Nacional do Ministério Público ) retoma nesta terça-feira (15) o julgamento de uma contestação à regra que reserva para mulheres uma a cada quatro vagas nas…",
+   "secao": "B",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T23:04:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Promoção de mulheres no Ministério Público de SP volta a julgamento em conselho",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/promocao-de-mulheres-no-ministerio-publico-de-sp-volta-a-julgamento-em-conselho.shtml",
+     "data": "2026-12-14T23:04:00-03:00"
+    },
+    {
+     "veiculo": "Folha Poder",
+     "titulo": "Promoção de mulheres no Ministério Público de SP volta a julgamento em conselho",
+     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/promocao-de-mulheres-no-ministerio-publico-de-sp-volta-a-julgamento-em-conselho.shtml",
+     "data": "2026-12-14T23:04:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s62320f",
+   "titulo": "Livro retrata Londres como uma capital onde se inventa até a riqueza",
+   "resumo": "Às 2h23 de 29 de novembro de 2019, uma câmera de segurança do prédio do MI6 , o serviço secreto britânico, registrou um jovem na varanda de um edifício de luxo, do outro lado do…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-14T23:00:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Livro retrata Londres como uma capital onde se inventa até a riqueza",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/livro-retrata-londres-como-uma-capital-onde-se-inventa-ate-a-riqueza.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    },
+    {
+     "veiculo": "Folha Mundo",
+     "titulo": "Livro retrata Londres como uma capital onde se inventa até a riqueza",
+     "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/livro-retrata-londres-como-uma-capital-onde-se-inventa-ate-a-riqueza.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s07edd6",
+   "titulo": "Pressão fiscal e economia fraca afastam Brasil do grau de investimento, dizem agências",
+   "resumo": "O pacote fiscal anunciado pelo governo e aprovado pelo Congresso nesta sexta-feira (11) é insuficiente para estabilizar a dívida pública, e o Brasil, por enquanto, está na direção…",
+   "secao": "C",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T23:00:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Pressão fiscal e economia fraca afastam Brasil do grau de investimento, dizem agências",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pressao-fiscal-e-economia-fraca-afastam-brasil-do-grau-de-investimento-dizem-agencias.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    },
+    {
+     "veiculo": "Folha Mercado",
+     "titulo": "Pressão fiscal e economia fraca afastam Brasil do grau de investimento, dizem agências",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pressao-fiscal-e-economia-fraca-afastam-brasil-do-grau-de-investimento-dizem-agencias.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s6e812a",
+   "titulo": "Volkswagen Caminhões e Ônibus mira licitações públicas com van Tempest",
+   "resumo": "A Volkswagen Caminhões e Ônibus (VWCO) vai concorrer em licitações promovidas por órgãos públicos com o utilitário Tempest , que é importado da China e vendido no mercado…",
+   "secao": "C",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T23:00:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Volkswagen Caminhões e Ônibus mira licitações públicas com van Tempest",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/volkswagen-caminhoes-e-onibus-mira-licitacoes-publicas-com-van-tempest.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    },
+    {
+     "veiculo": "Folha Mercado",
+     "titulo": "Volkswagen Caminhões e Ônibus mira licitações públicas com van Tempest",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/volkswagen-caminhoes-e-onibus-mira-licitacoes-publicas-com-van-tempest.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s8f0f65",
+   "titulo": "Montadoras tradicionais compram peças chinesas para enfrentar importação de carros da própria China",
+   "resumo": "Diante da pressão das importações de veículos chineses , montadoras tradicionais instaladas no Brasil têm recorrido à compra de peças da própria China para encarar a concorrência…",
+   "secao": "C",
+   "n_veiculos": 1,
+   "relevancia": 3,
+   "mais_recente": "2026-12-14T23:00:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Montadoras tradicionais compram peças chinesas para enfrentar importação de carros da própria China",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/montadoras-tradicionais-compram-pecas-chinesas-para-enfrentar-importacao-de-carros-da-propria-china.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    },
+    {
+     "veiculo": "Folha Mercado",
+     "titulo": "Montadoras tradicionais compram peças chinesas para enfrentar importação de carros da própria China",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/montadoras-tradicionais-compram-pecas-chinesas-para-enfrentar-importacao-de-carros-da-propria-china.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s5838db",
+   "titulo": "Prefeito de Cannes dispara nas pesquisas e ameaça duelo entre Le Pen e Mélenchon na França",
+   "resumo": "Até setembro, David Lisnard era um nome de rodapé na disputa pela sucessão de Emmanuel Macron na França , com 2% a 3,5% das intenções de voto. Na última terça-feira (8), uma…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T23:00:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Prefeito de Cannes dispara nas pesquisas e ameaça duelo entre Le Pen e Mélenchon na França",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/prefeito-de-cannes-dispara-nas-pesquisas-e-ameaca-duelo-entre-le-pen-e-melenchon-na-franca.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    },
+    {
+     "veiculo": "Folha Mundo",
+     "titulo": "Prefeito de Cannes dispara nas pesquisas e ameaça duelo entre Le Pen e Mélenchon na França",
+     "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/prefeito-de-cannes-dispara-nas-pesquisas-e-ameaca-duelo-entre-le-pen-e-melenchon-na-franca.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "sf9f226",
+   "titulo": "PEC permite a governo adiar pagamentos de precatórios, e críticos falam em 'fura-fila' para concessionárias",
+   "resumo": "A PEC do ajuste fiscal criou mecanismos que permitem ao governo suspender pagamentos de precatórios , negociar descontos com credores e adiar a quitação de dívidas judiciais após…",
+   "secao": "C",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T23:00:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "PEC permite a governo adiar pagamentos de precatórios, e críticos falam em 'fura-fila' para concessionárias",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-permite-a-governo-adiar-pagamentos-de-precatorios-e-criticos-falam-em-fura-fila-para-concessionarias.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    },
+    {
+     "veiculo": "Folha Mercado",
+     "titulo": "PEC permite a governo adiar pagamentos de precatórios, e críticos falam em 'fura-fila' para concessionárias",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-permite-a-governo-adiar-pagamentos-de-precatorios-e-criticos-falam-em-fura-fila-para-concessionarias.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s1fa2d3",
+   "titulo": "Argo X abre nova fase da Fiat no Brasil, que renovará Pulse, Fastback e Strada",
+   "resumo": "Com a chegada do novo hatch compacto Argo X , a Fiat inicia uma nova família de modelos no Brasil. Os próximos lançamentos devem ocorrer entre 2027 e 2028. Leia mais (12/14/2026 -…",
+   "secao": "C",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-14T23:00:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Argo X abre nova fase da Fiat no Brasil, que renovará Pulse, Fastback e Strada",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/argo-x-abre-nova-fase-da-fiat-no-brasil-que-renovara-pulse-fastback-e-strada.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    },
+    {
+     "veiculo": "Folha Mercado",
+     "titulo": "Argo X abre nova fase da Fiat no Brasil, que renovará Pulse, Fastback e Strada",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/argo-x-abre-nova-fase-da-fiat-no-brasil-que-renovara-pulse-fastback-e-strada.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s374085",
+   "titulo": "Por que amo ser a menina do tempo do Unicef",
+   "resumo": "No dia 26 de novembro, numa conversa de quatro horas com Joaquin Gonzalez-Aleman, representante do Unicef no Brasil, descobri uma coincidência que me encantou: o Unicef nasceu no…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-14T23:00:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Por que amo ser a menina do tempo do Unicef",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/miriangoldenberg/2026/12/por-que-amo-ser-a-menina-do-tempo-do-unicef.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s2cd862",
+   "titulo": "Morte de chinês no metrô de NY leva EUA a rediscutirem maioridade penal",
+   "resumo": "A morte do imigrante chinês Jacky Liang , 42, espancado por três adolescentes no metrô na cidade de Nova York , gerou novo debate sobre a maioridade penal no estado e no país. O…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-14T23:00:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Em cima da hora",
+     "titulo": "Morte de chinês no metrô de NY leva EUA a rediscutirem maioridade penal",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/morte-de-chines-no-metro-de-ny-leva-eua-a-rediscutirem-maioridade-penal.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    },
+    {
+     "veiculo": "Folha Mundo",
+     "titulo": "Morte de chinês no metrô de NY leva EUA a rediscutirem maioridade penal",
+     "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/morte-de-chines-no-metro-de-ny-leva-eua-a-rediscutirem-maioridade-penal.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s15683e",
+   "titulo": "Brasil não estabelece critérios para destinar recursos da Cide Digital ao jornalismo, ao contrário de outros países",
+   "resumo": "O Brasil segue uma tendência mundial ao aprovar uma taxa sobre as big techs destinada a financiar jornalismo . No entanto, ao contrário de países como Austrália, Canadá e Áustria…",
+   "secao": "C",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-14T23:00:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Folha Mercado",
+     "titulo": "Brasil não estabelece critérios para destinar recursos da Cide Digital ao jornalismo, ao contrário de outros países",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/brasil-nao-estabelece-criterios-para-destinar-recursos-da-cide-digital-ao-jornalismo-ao-contrario-de-outros-paises.shtml",
+     "data": "2026-12-14T23:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s7251fc",
+   "titulo": "Raoni ensinou que alegria também é forma de resistência, diz professor",
+   "resumo": "Durante uma viagem ao Reino Unido, em 2020, o cacique Raoni Metuktire encontrou diferentes autoridades do governo e do parlamento para ampliar a visibilidade internacional das…",
+   "secao": "X",
+   "n_veiculos": 1,
+   "relevancia": 0,
+   "mais_recente": "2026-12-14T21:42:00-03:00",
+   "fontes": [
+    {
+     "veiculo": "Agência Brasil",
+     "titulo": "Raoni ensinou que alegria também é forma de resistência, diz professor",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-ensinou-que-alegria-tambem-e-forma-de-resistencia-diz-professor",
+     "data": "2026-12-14T21:42:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "s5327be",
+   "titulo": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
+   "resumo": "European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war against Ukraine. Russia's Vladimir Putin, appearing by video, denied invading…",
+   "secao": "D",
+   "n_veiculos": 1,
+   "relevancia": 5,
+   "mais_recente": "2026-12-14T20:58:00+00:00",
+   "fontes": [
+    {
+     "veiculo": "DW",
+     "titulo": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
+     "url": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf",
+     "data": "2026-12-14T20:58:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s1bcd76",
+   "titulo": "Reforma tributária: como estimar o valor de imóveis",
+   "resumo": "Ato refere-se àqueles sem valor de referência no Sinter A Receita Federal e o Comitê Gestor do Imposto Sobre Bens e Serviços assinaram em 9 de dezembro o Ato Técnico Conjunto…",
+   "secao": "K",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T19:20:31+00:00",
+   "fontes": [
+    {
+     "veiculo": "Sinduscon-SP",
+     "titulo": "Reforma tributária: como estimar o valor de imóveis",
+     "url": "https://sindusconsp.com.br/reforma-tributaria-como-estimar-o-valor-de-imoveis/",
+     "data": "2026-12-14T19:20:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sc80579",
+   "titulo": "Custos da construção seguem pressionados",
+   "resumo": "ICC-SP acumula alta de 8,35% em 12 meses Até novembro, o INCC-DI acumulou alta de 6,42%, enquanto a variação em 12 meses alcançou 6,64%. No mês, o índice registrou variação mensal…",
+   "secao": "K",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T19:18:02+00:00",
+   "fontes": [
+    {
+     "veiculo": "Sinduscon-SP",
+     "titulo": "Custos da construção seguem pressionados",
+     "url": "https://sindusconsp.com.br/custos-da-construcao-seguem-pressionados/",
+     "data": "2026-12-14T19:18:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "saf0670",
+   "titulo": "SindusCon-SP acompanha o lançamento do ObrAí em Rio Preto",
+   "resumo": "Representantes de construtoras associadas à Regional marcaram presença na apresentação do pacote de R$ 391 milhões em obras da Prefeitura de Rio Preto e conferem os projetos de…",
+   "secao": "K",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T13:36:03+00:00",
+   "fontes": [
+    {
+     "veiculo": "Sinduscon-SP",
+     "titulo": "SindusCon-SP acompanha o lançamento do ObrAí em Rio Preto",
+     "url": "https://sindusconsp.com.br/sinduscon-sp-acompanha-o-lancamento-do-obrai-em-rio-preto/",
+     "data": "2026-12-14T13:36:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "s2562b4",
+   "titulo": "Diretor da Regional do SindusCon-SP em Rio Preto recebe dupla homenagem em dezembro",
+   "resumo": "Rafael Coelho foi homenageado na Câmara Municipal pelo Dia do Engenheiro e será paraninfo de quatro turmas do Senai na próxima semana O diretor da Regional de São José do Rio…",
+   "secao": "K",
+   "n_veiculos": 1,
+   "relevancia": 1,
+   "mais_recente": "2026-12-14T13:32:54+00:00",
+   "fontes": [
+    {
+     "veiculo": "Sinduscon-SP",
+     "titulo": "Diretor da Regional do SindusCon-SP em Rio Preto recebe dupla homenagem em dezembro",
+     "url": "https://sindusconsp.com.br/diretor-da-regional-do-sinduscon-sp-em-rio-preto-recebe-dupla-homenagem-em-dezembro/",
+     "data": "2026-12-14T13:32:54+00:00"
+    }
+   ]
+  }
+ ]
+}
