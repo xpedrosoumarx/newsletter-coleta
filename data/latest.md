@@ -1,9 +1,9 @@
-# Coleta 19/12/2026 09h10 (BRT) · data 2026-12-19
-Janela: últimas 30h · feeds 47/50 · 443 itens · 398 histórias.
+# Coleta 20/12/2026 09h19 (BRT) · data 2026-12-20
+Janela: últimas 30h · feeds 47/50 · 353 itens · 311 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
-Feeds com falha hoje: Agência Senado, Agência Câmara, Massa Cinzenta
+Feeds com falha hoje: MercoPress, Secovi-SP, Massa Cinzenta
 
 ## Mercado (último valor disponível no momento da coleta)
 - Dólar PTAX (venda): 5,6807 em 18/12/2026, -0,78% vs 17/12/2026 (Banco Central (SGS))
@@ -11,205 +11,182 @@ Feeds com falha hoje: Agência Senado, Agência Câmara, Massa Cinzenta
 - Ibovespa: 165.061,00 em 18/12/2026, +0,02% vs 17/12/2026 (Yahoo Finance (não oficial))
 - S&P 500: 7.301,33 em 18/12/2026, +1,46% vs 17/12/2026 (Yahoo Finance (não oficial))
 - Nasdaq: 24.888,18 em 18/12/2026, +1,92% vs 17/12/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 90,02 em 18/12/2026, +0,40% vs 17/12/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 87,80 em 18/12/2026, -2,07% vs 17/12/2026 (Yahoo Finance (não oficial))
 - Ouro (US$/oz): 3.677,90 em 18/12/2026, -1,52% vs 17/12/2026 (Yahoo Finance (não oficial))
 - Dólar/Real (mercado): 5,6782 em 18/12/2026, +0,25% vs 17/12/2026 (Yahoo Finance (não oficial))
 
-## K · Brasil: construção civil e mercado imobiliário
-- s428512 [1] Marcus Miranda Schlösser assume presidência da BP Bioenergy em 2027 (18/12 17h07) | Agência Infra
-- s21336c [1] Compagas anuncia José Eduardo Moreira como novo presidente (18/12 19h30) | Agência Infra
-- s33f4bd [1] Diretoria da ANP suspende reunião e retoma pauta na segunda-feira (18/12 19h07) | Agência Infra
-- sc22210 [1] ANP: Pietro rebate Petrobras e reclama de críticas de Magda após entendimento (18/12 19h02) | Agência Infra
-- s1f51c9 [1] Abividro critica Petrobras e governo em meio à discussão do Gas Release (18/12 18h34) | Agência Infra
-- s79a011 [1] SindusCon-SP participa de formatura de alunos do Senai em São José do Rio Preto (18/12 13h23) | Sinduscon-SP
-- se5a24f [1] CCFGTS reduz juros e amplia tetos (18/12 09h09) | Sinduscon-SP
-- s5ec360 [1] ViaRio amplia concessão da Transolímpica após acordo com prefeitura do Rio (18/12 22h18) | Agência Infra
-- s4a1085 [1] Um obstáculo à produtividade (18/12 07h30) | Sinduscon-SP
-
 ## B · Brasil: política e governo
-- s8ad896 [3] Moraes reduz pena de Débora do Batom para 9 anos e 6 meses (19/12 07h50) | Débora Rodrigues dos Santos é ré no STF por crimes como associação criminosa armada e golpe de Estado Reprodução O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta sexta-feira (18) para 9 anos e seis meses de prisão a pena a… | Poder360, Folha Poder, G1 Política
-- s367bb0 [2] Lula critica orçamento de R$ 68 bilhões para emendas parlamentares (18/12 22h59) | Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista João de Mari/g1 O presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (18) o montante destinado às emendas parlamentares no Orçamento da União de 2027… | Agência Brasil, G1 Política
-- sc5da97 [2] Sarney é transferido para hospital em SP; quadro é estável, aponta boletim (18/12 16h38) | O ex-presidente José Sarney, de 96 anos, foi transferido de São Luís, no Maranhão, para São Paulo. Ele chegou à meia-noite desta sexta-feira (18) ao Hospital Sírio-Libanês, na capital paulista, onde seguirá tratando um quadro de pneumonia e insuficiência… | Folha Poder, Agência Brasil Política
-- s44a3ae [1] Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’ (18/12 17h55) | G1 Política
-- s2763b4 [1] Quem pode se vacinar contra mpox em São Paulo? (19/12 09h00) | Poder360
-- sedfc85 [1] “Sol artificial” comercial da China bate novo recorde mundial (19/12 08h30) | Poder360
-- sc41196 [1] Governo pede e CGU retira de relatório menções a ministro do Trabalho em parceria com ONG (19/12 04h00) | Folha Poder
-- s7e157f [1] De saída para o PT, Boulos diz que não atacará PSOL e que só Lula pode falar sobre novos ministros (18/12 16h57) | Folha Poder
-- sf56f0c [1] Lula participa de Natal dos Catadores e Catadoras em São Paulo (18/12 15h43) | Agência Brasil Política
-- sfa6593 [1] Relator do Orçamento criou ação para permitir que Mesa Diretora destine R$ 40 milhões para reforma de anexo da Câmara (18/12 11h35) | G1 Política
-- sad3d60 [1] Congresso joga contra o mesmo ajuste fiscal que aprovou (18/12 10h02) | G1 Política
-- s7a4ca9 [1] SP terá Liga das Nações de Vôlei pela 1ª vez no Ibirapuera em 2027 (19/12 08h20) | Poder360
-- s6ce76c [1] Deltan não passaria por isso se fosse pró-Alcolumbre, diz Flávio (19/12 08h16) | Poder360
-- sd79176 [1] Câmara aprova PL que dá a Estados repasses de serviços metrológicos (19/12 08h10) | Poder360
-- s9ed700 [1] Fabricante deve custear troca de prótese mamária retirada do mercado (19/12 07h52) | Conjur
-- s320471 [1] PL da Misoginia parado na Câmara: impasse no governo, resistência de evangélicos e acordos descumpridos (19/12 00h00) | G1 Política
-- sba180b [1] J&F e Amil assinam como primeiras patrocinadoras de shows da posse e pagam R$ 15 mi (18/12 23h00) | Folha Poder
-- sffb773 [1] Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União (18/12 23h00) | Folha Poder
-- sbeb934 [1] Ao lado de Lula, Guilherme Boulos e Erika Hilton oficializam filiação ao PT em evento em São Bernardo do Campo (18/12 19h57) | G1 Política
-- sbe49c3 [1] Com vaias e faixas, diplomação de deputados em SP vira prévia de embates na Alesp (18/12 19h04) | Folha Poder
-- s1ab51d [1] Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal (18/12 13h58) | G1 Política
-- sc951a0 [1] Futuro ministro da Segurança, Alckmin garante firmeza contra o crime (18/12 16h45) | Agência Brasil Política
-- sabfccf [1] Bares, restaurantes e lojas divulgam mudanças com fim da 6 X 1 (19/12 08h53) | Poder360
-- s67ea11 [1] Com foco técnico, MPF combina ofensiva contra facções e grandes acordos (19/12 08h30) | Conjur
-- sde02cf [1] Regimento de tribunal não pode barrar sustentação oral prevista em lei (19/12 08h23) | Conjur
+- sea3324 [1] Interesse de jovens de China e Brasil pela cultura mútua passa de 90% (20/12 08h10) | Poder360
+- sd0e357 [1] Haddad diz ter entregado a Lula resultados “além das expectativas” (20/12 07h23) | Poder360
+- s5283e4 [1] Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções (20/12 04h06) | Folha Poder
+- sddf487 [1] Lula, na onda azul, mudou de estilo para tratar com Trump (19/12 23h00) | Folha Poder
+- s06fb34 [1] Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março (19/12 15h35) | G1 Política
+- sc0f47b [1] Brasil e França treinam operações aeronavais na Amazônia (20/12 08h50) | Poder360
+- s02f268 [1] Como o Brasil quer fazer as big techs pagarem por notícias com IA (20/12 08h20) | Poder360
+- s93039b [1] Saiba como contêineres especiais preservam alimentos em viagens (20/12 07h50) | Poder360
+- saee13d [1] Pesquisa com roedor subterrâneo pode ajudar a entender pessoas noturnas (20/12 07h20) | Poder360
+- sb3f27a [1] Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná? (20/12 05h00) | G1 Política
+- s9fecd8 [1] Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país (20/12 00h00) | G1 Política
+- s65d608 [1] Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista (20/12 00h00) | G1 Política
+- sbfa3c0 [1] Receita de campanha é maior que de última eleição com doação empresarial, e custo pode subir (19/12 23h00) | Folha Poder
+- s7dfbf1 [1] Nascidos na República Velha, centenários dizem continuar votando por dever cívico (19/12 23h00) | Folha Poder
+- sc8aaad [1] Consultoria de marketing acusa senador de calote e cobra R$ 600 mil (19/12 23h00) | Folha Poder
+- sec226f [1] Desempenho nas eleições e escândalo do INSS fazem PDT perder espaço no governo (19/12 18h00) | Folha Poder
+- s499d16 [1] Da fila do INSS ao sistema de precedentes (20/12 08h30) | Conjur
+- sb728ef [1] Às Cinco Horas da Tarde: García Lorca, poesia e política (20/12 08h00) | Conjur
+- s92341a [1] Combate à sonegação na partilha e maior autonomia patrimonial no casamento (20/12 08h00) | Conjur
+- sd8e01a [1] Fundamentos normativos, importância e limites dos protocolos do CNJ (20/12 08h00) | Conjur
+- s16f70e [1] Três linhas de defesa da democracia: para além do judiciarismo de coalizão (20/12 08h00) | Conjur
+- sd5048a [1] Prazo para cobrar seguro agrícola começa na negativa da cobertura (20/12 07h47) | Conjur
 
 ## C · Brasil: economia e negócios
-- sa302b9 [2] Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões (19/12 09h03) | Leah Marcus e Yasaman Bakhtiar afirmam que o sucesso do negócio vai muito além da venda de picles good girl snacks Em 2023, Leah Marcus e Yasaman Bakhtiar estavam no trabalho, mexendo nas redes sociais pelo celular, quando perceberam algo extraordinário… | G1 Economia, BBC News Brasil
-- s37b657 [2] AGU processa Meta e TikTok por anúncios de bets e cobra ao menos R$ 3,14 milhões (19/12 08h58) | A Advocacia-Geral da União (AGU) moveu, nesta sexta-feira (18), uma ação civil pública contra as empresas multinacionais Meta e TikTok por causa da veiculação de anúncios pagos para impulsionar sites de bets após a proibição da atividade. A ação argumenta que… | InfoMoney, Agência Brasil
-- sf39103 [2] Lula chama R$ 68 bi em emendas de ‘quase um assalto’ e fala em briga com Congresso (19/12 08h55) | SP – LULA BOULOS/FILIAÇÃO PT – POLÍTICA – O presidente Luiz Inácio Lula da Silva participa do ato de filiação do ministro Guilherme Boulos e de parlamentares federais e municipais ao Partido dos Trabalhadores. A cerimônia acontece na noite desta sexta-feira… | InfoMoney, Folha Poder
-- s077cab [2] Trump ameaça retirar tropas da Coreia do Sul e indica reunião com Kim Jong Un em 2027 (19/12 08h52) | China tenta aumentar influência sobre a Coreia do Norte O presidente dos Estados Unidos, Donald Trump, afirmou nesta sexta-feira (18) que deve se reunir com o líder da Coreia do Norte, Kim Jong-un, em algum momento de 2027. A declaração foi dada a jornalistas… | InfoMoney, G1 Mundo
-- s9501c4 [2] BC limita transferência de dinheiro recebido à noite em finais de semana e feriados (18/12 22h47) | A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. O Banco Central (BC) aprovou resolução com limites para a transferência de… | Folha Mercado, Agência Brasil
-- s488066 [2] Bradesco confirma Alexandre Glüher como substituto de Trabuco na presidência do conselho (18/12 19h17) | Aplicativo do Bradesco Divulgação O Bradesco e a Bradespar, holding ligada ao banco, confirmaram nesta sexta-feira (18) que Alexandre da Silva Glüher substituirá Luiz Carlos Trabuco na presidência de seus conselhos de administração. Glüher já atuava como… | G1 Economia, Folha Mercado
-- s674e1e [2] Como dívida recorde do México se compara à do Brasil e outros países da América Latina (18/12 17h25) | Presidente do México, Claudia Sheinbaum, durante cúpula do G20 em dezembro de 2026. REUTERS/Jonathan Ernst A dívida pública mexicana atingiu em outubro seu nível mais alto dos últimos 35 anos: 57,4% do PIB do país, cerca de US$ 1 trilhão (R$ 5,8 trilhões)… | G1 Economia, BBC News Brasil
-- s48b471 [2] ANP tem maioria para reduzir poder da Petrobras no gás, mas pedido de vista adia decisão (18/12 19h25) | Ana Luísa Egues e Gabriel Vasconcelos, da Agência iNFRA A diretoria da ANP (Agência Nacional do Petróleo, Gás Natural e Biocombustíveis) formou maioria de quatro votos para aprovar a resolução do Gas Release, o programa de desconcentração do mercado de gás… | Folha Mercado, Agência Infra
-- sdd63b7 [2] Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027 (18/12 16h05) | Atualmente acima de R$ 9,5 trilhões e em nível recorde, a Dívida Pública Federal (DPF) deverá somar entre R$ 10,9 trilhões e R$ 11,5 trilhões ao fim do ano de 2027. Os números foram divulgados nesta sexta-feira (18) pelo Tesouro Nacional, que apresentou o… | Agência Brasil Economia, G1 Economia
-- s74f2d7 [2] Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro (18/12 11h52) | A fachada da Superintendência da Receita Federal. Pillar Pedreira/Agência Senado A arrecadação do governo federal com impostos, contribuições e demais receitas somou R$ 253,9 bilhões em novembro deste ano, informou nesta sexta-feira (18) a Receita Federal. O… | Agência Brasil Economia, G1 Política
-- s59eb71 [1] Brasileirão 2027 terá menos estrangeiros e impedimento semiautomático em todo jogo (19/12 09h06) | InfoMoney
-- s95392b [1] Lula celebra filiação de Boulos ao PT, mas não confirma ministro no novo mandato (19/12 09h01) | InfoMoney
-- sb982cd [1] Câmara aprova projeto que permite dirigir a partir dos 16 anos; veja o que falta para virar lei (19/12 03h00) | G1 Economia
-- s5a5621 [1] Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses (18/12 23h00) | Folha Mercado
-- s4a3c28 [1] Conselho da Nvidia diz ao Congresso que teve de trazer Jensen Huang de volta (18/12 20h07) | Folha Mercado
-- sff9264 [1] Shows de Shakira no Brasil: o que se sabe sobre risco de cancelamento e ingressos (19/12 09h09) | InfoMoney
-- s9abe39 [1] Por que a Caixa mudou o sorteio da Mega da Virada para 1º de janeiro? (19/12 08h49) | InfoMoney
-- s7a55c0 [1] Master, Deltan e Nossa Senhora: decisões divergentes levam Fachin a cobrar ministros (19/12 08h39) | InfoMoney
-- sb086cc [1] Ucrânia abre todas as frentes de negociação para entrar na UE, diz Zelensky (19/12 08h35) | InfoMoney
-- s7063b8 [1] Congresso dos EUA aprova lei que barra carros chineses até 2042 (19/12 03h00) | G1 Economia
-- s5cd742 [1] Shoppings terão horários especiais até o Natal; veja atendimento na reta final (19/12 04h00) | Folha Mercado
-- s7af2dc [1] Ex-CEO da GE preso na Lava Jato e solto pelo STF diz que pensou em se matar: 'não acredito na Justiça' (18/12 23h00) | Folha Mercado
-- s37dc7e [1] EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições (18/12 16h26) | G1 Economia
-- s7c5729 [1] Avanço da soja no Brasil reduzirá ritmo em 10 anos, mas área ainda crescerá 24%, projeta governo (18/12 19h10) | Folha Mercado
-- s51a307 [1] Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde (19/12 08h42) | Agência Brasil Economia
-- s14e251 [1] Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet (19/12 05h00) | G1 Economia
-- s4c4400 [1] Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial (19/12 05h00) | G1 Economia
-- s7b6c83 [1] Abertura do mercado de VR foi sabotado, diz Flash (19/12 07h00) | Folha Em cima da hora, Folha Mercado
-- safcee6 [1] Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento (19/12 03h00) | G1 Economia
-- sc4e957 [1] Financial Times elege Dario e Daniela Amodei como Pessoas do Ano (19/12 04h00) | Folha Mercado
-- s4da28f [1] Salário mínimo deve chegar a R$ 1.743 em 2027 (18/12 12h43) | Agência Brasil Economia
-- s9ac6f6 [1] Contas externas têm déficit de US$ 4,4 bilhões em novembro (18/12 10h27) | Agência Brasil Economia
+- s62cc2f [2] Pesquisador e um dos fundadores da Embrapa: quem foi Eliseu Alves (20/12 00h00) | O economista agrícola Eliseu Alves, um dos fundadores da Embrapa Reprodução/Embrapa Morreu neste sábado (19), em Brasília, aos 95 anos, o economista agrícola Eliseu Alves, um dos fundadores da Empresa Brasileira de Pesquisa Agropecuária (Embrapa). Ele foi um… | G1 Economia, Folha Mercado
+- s6b74db [2] Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB (19/12 18h10) | O presidente Luiz Inácio Lula da Silva assinou neste sábado (19) uma Medida Provisória que dá as garantias jurídicas para o acordo que busca salvar o Banco de Brasília (BRB) do rombo aberto pelas negociações malsucedidas com o Banco Master, de Daniel Vorcaro… | G1 Economia, Folha Mercado
+- sc2e502 [1] Taiwan rebate falas de Trump sobre chips 'fabricados na China' (19/12 12h00) | Folha Mercado
+- s1589d9 [1] Nota fiscal pelo WhatsApp? MEIs e produtores rurais já emitem com ferramenta de IA (20/12 09h00) | InfoMoney
+- s8acf89 [1] Maioridade penal, STF e bets: o que pode avançar no novo Congresso em 2027? (20/12 07h00) | InfoMoney
+- s6d2e70 [1] Cybertruck, da Tesla, vira alvo de colecionadores após anúncio do fim da produção (20/12 06h00) | Folha Em cima da hora, Folha Mercado
+- s8b4642 [1] 500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China (20/12 03h00) | G1 Economia
+- sb0d88a [1] Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log (20/12 08h00) | InfoMoney
+- sc27bba [1] Além dos EUA: Ashmore vê valor em chips da Ásia e dívida emergente, mas não no ouro (20/12 08h00) | InfoMoney
+- s51812d [1] Viagem de última hora? Veja 4 prompts de IA para buscar passagens mais baratas (20/12 06h00) | InfoMoney
+- se0fa1a [1] Macho vira salsicha, fêmea vai à ceia: entenda por que o peru de Natal é, na verdade, uma perua (20/12 04h00) | G1 Economia
+- sb5e5ee [1] Escala 5x2 no agronegócio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo (20/12 00h00) | G1 Economia
+- saaa269 [1] Dia de Sorte: confira o resultado do concurso 1377 sorteado neste sábado (19) (19/12 21h15) | InfoMoney
+- sb003aa [1] Reforma tributária, 5x2 e cenário econômico desafiam planejamento das empresas em 2027 (19/12 23h27) | Folha Mercado
+- s9cfd7a [1] Governo fecha acordo para adiar por 2 meses começo da reforma tributária (19/12 15h38) | Folha Mercado
+- sbf4c39 [1] Projetos com cavalos ajudam crianças e jovens na região de Presidente Prudente (20/12 07h30) | G1 Economia
+- s15fe8b [1] Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros (20/12 07h30) | G1 Economia
+- s70e022 [1] 'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal (20/12 05h00) | G1 Economia
+- s64d701 [1] Como cem anos de aviação transformaram o mundo (20/12 06h00) | Folha Em cima da hora, Folha Mercado
+- sa26713 [1] Canetas nacionais já representam 31% do mercado de GLP-1 e aceleram popularização (20/12 06h00) | Folha Em cima da hora, Folha Mercado
+- s2ae828 [1] A dívida indexada (19/12 23h10) | Folha Mercado
+- s4d8e85 [1] Raízen decide contratar Moelis e Citi para vender unidade de distribuição de combustíveis (19/12 20h30) | Folha Mercado
+- s54ffa0 [1] O que se dizia no Natal de 2014, antes da explosão de crises que nos assombram até hoje (19/12 20h10) | Folha Mercado
+- s255c43 [1] Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026 (19/12 12h05) | Agência Brasil Economia
 
 ## D · Mundo: geopolítica
-- s7fc784 [3] Luigi Mangione sentenced to 35 years for the killing of Brian Thompson (19/12 07h48) | Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US health care system. | France 24, BBC World, DW
-- sfe8e77 [2] Dune apologises for costume designer's comments after China premiere cancelled (19/12 08h55) | The Chinese premiere of the new "Dune" movie has been canceled, according to the film's Weibo account. This comes amid reported displeasure in Beijing over a costume modeled on robes worn by the Dalai Lama. | BBC World, DW
-- se67ecb [2] Japan overhauls defence strategy citing 'strong sense of crisis' (19/12 07h34) | Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a "strong sense of crisis", the government announced. | France 24, BBC World
-- s1e12a2 [2] Ecuador floods kill 11, 12 missing amid El Nino storms (19/12 07h24) | At least 11 people died and 12 more were missing on Friday after intense flooding hit the western Ecuadorian towns of San Vicente and Manta, according to emergency services. Ecuador has been under a state of emergency since Sunday, following a decision from… | South China Morning Post, Al Jazeera
-- s3c29a2 [2] US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster (19/12 06h56) | An American soldier who helped capture Venezuela’s ex-leader Nicolas Maduro and made online bets on his ouster, has been convicted of wire fraud. The US Special Forces soldier placed more than $30,000 in 13 bets on Polymarket just days before Maduro’s… | France 24, DW
-- s8b8480 [2] Trump threatens to pull US troops from South Korea over trade deficit (19/12 05h55) | In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul… | Al Jazeera, The Guardian World
-- s53fbf9 [2] Militar dos EUA é condenado por lucrar R$ 2,2 milhões com apostas sobre captura de Maduro (19/12 00h00) | Nicolás Maduro vai a tribunal defender a imunidade Um militar americano foi considerado culpado de fraude eletrônica nesta sexta-feira (18) após lucrar US$ 400 mil (R$ 2,26 milhões) com apostas sobre a captura de Nicolás Maduro. Segundo a imprensa dos Estados… | G1 Mundo, Folha Mundo
-- sc3b871 [2] Luigi Mangione é condenado a 35 anos de prisão por morte de CEO de empresa de plano de saúde (18/12 18h49) | Luigi Mangione comparece a um tribunal em Nova York, na quinta-feira. Seth Wenig / Associated Press A Justiça dos Estados Unidos condenou Luigi Mangione, de 28 anos, a 35 anos e 5 meses de prisão nesta sexta-feira (18) pelo assassinato de Brian Thompson, CEO… | BBC News Brasil, G1 Mundo
-- sa7aeb1 [2] Lula decide substituir Mauro Vieira e escolhe diplomata assessor da Presidência para Itamaraty (18/12 17h26) | Palácio do Itamaraty Reprodução/ Agência Brasília O assessor-chefe-adjunto da Assessoria Especial da Presidência, Audo Faleiro, deve assumir o Ministério das Relações Exteriores no próximo governo no lugar de Mauro Vieira. Ele foi o escolhido pelo presidente… | Folha Mundo, G1 Política
-- s06be18 [1] Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine (19/12 08h10) | France 24
-- s3c427d [1] War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines (19/12 08h04) | France 24
-- s4a1e80 [1] Why Turkey and Central Asia are joining a US-backed route around Russia and Iran (19/12 05h00) | South China Morning Post
-- s822f8b [1] Trump calls Taiwan-made chips 'made in China' (18/12 21h08) | DW
-- s5ebc4e [1] Germany calls for 'safe sea routes' amid Ukraine, Iran wars (18/12 14h33) | DW
-- s412355 [1] China could lose the lead in humanoid robot race against US, industry experts warn (19/12 09h00) | South China Morning Post
-- s74e5a6 [1] Russia drones turn Ukraine city into killing zone for last few citizens (19/12 07h03) | South China Morning Post
-- s050de0 [1] Novo primeiro-ministro diz que Israel vai ficar em Gaza por muito tempo (18/12 19h08) | Folha Mundo
-- sa98135 [1] Ucrânia ataca ponte da Crimeia antes de trégua com a Rússia (18/12 11h23) | Folha Mundo
-- s57c8f2 [1] Why is the world fighting over AI chips? (19/12 08h30) | Al Jazeera
-- sba09c6 [1] Could China’s GJ-12 stealth drone variants form an ‘eyes and fist’ team? (19/12 08h21) | South China Morning Post
-- sb9ede1 [1] Israeli air attack on central Gaza kills mother and her teenage daughter (19/12 07h35) | Al Jazeera
-- sc95d3f [1] China issues first rules for joint military training with foreign forces (19/12 07h29) | South China Morning Post
-- sd91c0f [1] 'You have to keep dancing': In Ukraine, raving in the face of war (19/12 05h33) | France 24
-- sbf97f9 [1] Is China’s meme culture doomed to be lost in translation? (19/12 05h30) | South China Morning Post
-- sf3bdfa [1] France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget (19/12 02h01) | NYT World
-- sb62dcf [1] Will Russia attack Europe? Spy agencies on what could happen next (19/12 02h00) | The Guardian World
-- sd2d134 [1] Lula e Xi celebram parceria em Miami, mas se dividem na declaração do G20 (18/12 23h00) | Folha Mundo
-- s605651 [1] US renews $20 billion swap line with Argentina through 2027 election (18/12 11h28) | MercoPress
-- s0a04a1 [1] Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups (19/12 08h17) | Al Jazeera
-- sef9c31 [1] What is the scale of Israel’s ‘operation’ in the occupied West Bank? (19/12 08h08) | Al Jazeera
-- s694171 [1] Proposed $7bn US weapons deal for Israel: What we know (19/12 08h03) | Al Jazeera
+- s99d8ff [4] Cyberattack hits Australia’s Home Affairs Department (20/12 06h04) | Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline… | Al Jazeera, DW, BBC World, The Guardian World
+- se50a62 [3] Eisenkot says government 'will not surrender' as Israel protests turn violent (20/12 08h14) | Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would "not surrender" after protests against his government the night before descended into chaotic violence. | BBC World, France 24, DW
+- s688a84 [2] Hezbollah Supporters Protest Lebanese Government in Beirut (20/12 08h34) | The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters. | NYT World, France 24
+- sd77288 [2] Migrants found on remote Thai island prompt human trafficking probe (20/12 08h17) | Thai authorities have found more than 120 migrants from Bangladesh and Myanmar, including ethnic Rohingya, on an uninhabited island off Thailand’s coast, police said on Sunday, prompting a human trafficking probe. Forty-two migrants, comprising 18 members of… | South China Morning Post, France 24
+- sddcc09 [2] JD Vance booed and heckled at conservative conference in Arizona (20/12 07h34) | The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025. | Al Jazeera, BBC World
+- sb080b3 [2] A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela) (20/12 07h28) | As tensões entre os Estados Unidos e Cuba aumentaram após a captura do então presidente da Venezuela, Nicolás Maduro, no último dia 3 de janeiro Getty Images Os Estados Unidos desejam mudar um governo de esquerda no continente americano. O país bloqueia seu… | G1 Mundo, BBC News Brasil
+- sf28932 [2] Romanian president blames Russia for drone attacks on 3 ships in Black Sea (20/12 07h02) | Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine. | France 24, DW
+- sce86e9 [2] Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host (20/12 00h07) | Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more… | The Guardian World, BBC Science
+- s63b2ae [2] Melania Trump accuses lawmaker of 'lies' about Epstein files (19/12 21h26) | The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein. | DW, BBC World
+- scd4735 [2] Chile suspends Anglo American copper mine after pollution spill (19/12 18h30) | Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation. | DW, BBC World
+- se3e854 [2] Polícia prende 662 pessoas em protestos contra custo de vida na França (19/12 16h38) | Protesto contra o alto custo de vida e a austeridade em Paris, na França Reuters/Stephanie Lecocq A polícia francesa prendeu 662 pessoas e usou gás lacrimogêneo neste sábado (19) na tentativa de conter protestos contra o custo de vida que atingiram cidades de… | G1 Mundo, Folha Mundo
+- s5ba00f [2] 'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento (19/12 13h21) | Esboço feito em tribunal durante a audiência de sentença de Luigi Mangione, realizada na Corte Federal de Manhattan, em Nova York (EUA), no dia 18 de dezembro de 2026 Jane Rosenberg/REUTERS A viúva do CEO da UnitedHealthcare, Brian Thompson, chorou ao ler uma… | G1 Mundo, BBC News Brasil
+- s006ef8 [1] War in Ukraine: Russian drones have turned Kramatorsk into a kill zone (20/12 07h14) | France 24
+- sb4d396 [1] Christmas in Ukraine: Bombarded by Russia and hoping for a miracle (19/12 17h47) | DW
+- s99faa8 [1] Korean dating show where strangers swap homes to get to know each other goes viral in China (20/12 07h00) | South China Morning Post
+- sb3c1c0 [1] China widens science corruption net to civilian researchers. So who is next? (20/12 03h00) | South China Morning Post
+- s30f792 [1] Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti (19/12 15h17) | NYT World
+- s19d5fb [1] Romania accuses Russia of attacking three cargo ships in Nato country's waters (19/12 14h22) | BBC World
+- s8217ad [1] Governo Trump dribla Congresso para vender quase US$ 7 bilhões em armamentos para Israel (19/12 12h33) | Folha Mundo
+- s7b6112 [1] How severe is Iran’s energy crisis as winter sets in? (20/12 09h08) | Al Jazeera
+- sbaf2b5 [1] US believes Russia was behind Serbia explosives factory blast (NYT) (20/12 07h10) | France 24
+- s4c839b [1] Iran bans sale of GTA 6 over violence and nudity (20/12 06h37) | BBC World
+- s06b59c [1] Hong Kong businesses warned of AI automation risks as 7.5m records compromised (20/12 03h00) | South China Morning Post
+- s7574c6 [1] India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers (20/12 03h00) | NYT World
+- s642429 [1] U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions (19/12 17h04) | NYT World
+- s477b2c [1] Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia, diz NYT (19/12 16h00) | G1 Mundo
+- s099878 [1] Ukraine says it has identified suspect in Kyiv car bomb that killed senior general (19/12 12h59) | BBC World
+- s834c49 [1] Ataque mata família em Gaza; Israel diz ter 'atingido terrorista do Hamas' (19/12 10h47) | Folha Mundo
+- s36fe43 [1] Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates (20/12 09h00) | The Guardian World
+- s28883d [1] Weakened but not finished? Lebanon grapples with Hezbollah’s future (20/12 08h22) | Al Jazeera
+- sf9a7c1 [1] Health experts issue Christmas warning after early start to UK flu season (20/12 08h00) | The Guardian World
+- s932b02 [1] The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore (20/12 07h49) | France 24
+- s98e9db [1] Families wait for worst as India mine rescue enters final push (20/12 07h46) | South China Morning Post
+- s6f2c52 [1] Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos (20/12 07h39) | G1 Mundo
 
 ## E · Mundo: economia e mercados
-- sbddd24 [1] Who Should Have Stopped Nvidia Chips From Reaching China? (18/12 14h42) | NYT Business
-- sc7662c [1] Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet (18/12 18h26) | CNBC
-- sf701ea [1] Fed Vote on Bank Rules Shows Trump’s Influence (18/12 17h49) | NYT Business
-- s241421 [1] Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning (18/12 16h58) | CNBC
-- s63fd4f [1] 'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus (19/12 09h00) | CNBC
-- s5664a0 [1] Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It? (19/12 07h00) | NYT Business
-- scebcd5 [1] How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI (19/12 06h46) | CNBC
-- s5362c2 [1] Is it still affordable to study in Bristol? (19/12 04h20) | BBC Business
-- s438586 [1] Countries are racing to build small nuclear reactors. They disagree on who should pay (19/12 03h00) | CNBC
-- s3f6d47 [1] Anthropic soars 12% to close above $2 trillion market cap for the first time (18/12 19h13) | CNBC
-- s49e465 [1] Warby Parker’s Next Big Bet: Smart Glasses (18/12 16h25) | NYT Business
-- s719796 [1] Lina Khan on the ‘cowardice and complicity’ of corporate America (18/12 08h00) | The Guardian Business
-- s4dfd1d [1] ‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings (19/12 07h02) | NYT Business
-- s2e4882 [1] Holiday Catalogs Don’t Have Prices. Why? (19/12 07h01) | NYT Business
-- s016037 [1] Late Christmas shopping surge 'essential' says retail association (19/12 06h01) | BBC Business
-- s3d0677 [1] Flat owners complain about 'unfair' service charges (19/12 04h12) | BBC Business
-- s3825c9 [1] What's your total Christmas present spend? (19/12 03h39) | BBC Business
-- s930025 [1] Gas bills to rise by £237 a year from January (18/12 18h26) | BBC Business
+- s1d0c9c [1] Venezuela Gave Trump the Control Over Oil He Has Long Coveted (20/12 07h00) | NYT Business
+- s189fb9 [1] Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump (20/12 07h00) | NYT Business
+- s75b354 [1] I asked an AI bot to make my phone calls. Here's what happened (19/12 21h40) | BBC Business
+- s0b3924 [1] ‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews (19/12 18h38) | NYT Business
+- sa2dd93 [1] A Record El Niño Is Here, and It’s Disrupting Global Markets (19/12 10h00) | NYT Business
+- sc88bc9 [1] The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all' (19/12 10h00) | CNBC
+- s2c0deb [1] AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks (19/12 09h00) | The Guardian Business
+- sff0f2c [1] Forced to Take Early Retirement, and Taking a Hit to Their Savings (20/12 09h13) | NYT Business
+- s3ae5f6 [1] After Food Stamp Cuts, Everyone Is Asking This Grocer for Help (20/12 09h10) | NYT Business
+- s6a030b [1] BBQ was used to heat home, fire service says (20/12 04h40) | BBC Business
+- sce257c [1] The food banks relieving Christmas anxiety (20/12 03h47) | BBC Business
+- sd57ec3 [1] From market rout to rally: How we navigated Wall Street's wild week in stocks (19/12 15h19) | CNBC
+- s1a42bb [1] You're not a bad person if you feel weird about a friend's big work win, says expert,here's how to handle it (19/12 12h30) | CNBC
+- s7b0a5b [1] Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table (19/12 11h30) | CNBC
+- s146c98 [1] Gen Zers nearing 30 feel ready to grow up. Will the world let them? (19/12 10h10) | CNBC
+- s5bb7ff [1] Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds (19/12 10h00) | CNBC
 
 ## F · Tecnologia, IA e inovação
-- sf32d97 [1] Leaked specs reveal a better processor and battery life for the Google Pixel 11a (18/12 11h18) | The Verge
-- s153fb1 [1] Mom sues Google, says Gemini urged teen daughter to run away (18/12 18h59) | Ars Technica
-- s89e6da [1] State Department takes systems offline amid cybersecurity investigation (18/12 17h48) | Ars Technica
-- sd86bd6 [1] Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back (18/12 17h11) | NYT Technology
-- s92b78b [1] Linux app support fixes one of the Googlebooks’ biggest problems (18/12 20h47) | The Verge
-- s964c09 [1] Drone swarm talks like dolphins to hide military comms while hunting subs (18/12 14h59) | Ars Technica
-- s4d8bcf [1] Anthropic wants to solve biology. It needs scientists’ help. (18/12 14h00) | Ars Technica
-- sbd27f9 [1] The Snap Specs are a disaster (18/12 15h26) | The Verge
-- s18f9dc [1] Tech Now (18/12 22h00) | BBC Technology
-- s6a4469 [1] Chemists turn carbon dioxide from the air into recyclable plastic (18/12 20h23) | Ars Technica
-- sc4eafe [1] PBS station learned “important lessons” after losing access to 50TB of data (18/12 19h55) | Ars Technica
-- s26a5e9 [1] 007 will return - James Bond game sequel revealed to be in the works (18/12 15h08) | BBC Technology
-- s2fe628 [1] ChatGPT’s Skydive voice control is now on Windows (18/12 20h04) | The Verge
-- sd2f963 [1] FTC and DOJ say that reverse acquihires need to go through antitrust review (18/12 19h37) | The Verge
-- sb600de [1] Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday (18/12 17h18) | The Verge
+- sad82e8 [2] Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou' (19/12 15h05) | A Austrália foi um dos países a registrar ataques cibernéticos que elevaram a temperatura de refrigeradores de supermercados Asanka Ratnayake/Getty Images via BBC Observe a imagem abaixo. Cada logotipo representa uma organização atingida por um ataque… | G1 Tecnologia, BBC News Brasil
+- s99610d [1] Trump aims to cement lax methane rules for oil and gas (19/12 09h15) | Ars Technica
+- s1542d1 [1] What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer. (20/12 09h05) | Ars Technica
+- sc42d35 [1] OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics (20/12 08h59) | The Verge
+- s62ac0a [1] The year AI got better, and the backlash got worse (19/12 21h06) | The Verge
+- s4f524a [1] Review: With Dune Part III, we have a sci-fi trilogy for the ages (19/12 18h46) | Ars Technica
+- s628588 [1] Our favorite Installer things of 2026 (19/12 15h42) | The Verge
+- s996c55 [1] These are our favorite on-sale gifts you can still grab ahead of Christmas (19/12 15h00) | The Verge
+- s55036d [1] The Verge’s 2026 holiday gift guide for kids (19/12 12h22) | The Verge
 
 ## G · Esportes
-- sb4ebe9 [1] Abel mira recorde da Libertadores e marca de Felipão no Palmeiras para 2027 (19/12 07h00) | Gazeta Esportiva
-- s1b5eda [1] Raio-x de Abel Ferreira: números, títulos e o aproveitamento do técnico no Palmeiras (19/12 08h00) | ge
-- sbb7e6f [1] Veja números de Patrick, zagueiro do Novorizontino na mira do São Paulo (19/12 07h00) | Gazeta Esportiva
-- s372722 [1] Muricy celebra volta do Santos à Libertadores e compara equipe ao time de 2011 (19/12 07h00) | Gazeta Esportiva
-- s422ef5 [1] Palmeiras anuncia renovação de contrato com três jogadores da base (18/12 21h39) | Gazeta Esportiva
-- sc95ac5 [1] Bell Marques organiza corrida em São Paulo com 15 mil inscritos e show dos filhos (19/12 08h00) | Gazeta Esportiva
-- s41889b [1] Fluminense-PI e Altos encaram IAPE, campeão maranhense em 2026, em testes na pré-temporada (19/12 07h43) | ge
-- s269fd6 [1] Matheuzinho termina 2026 como líder de desarmes do Corinthians; veja números (19/12 07h00) | Gazeta Esportiva
-- s981518 [1] Quem é Ethan Ewing: adversário de Medina em bateria que vale o título da WSL (19/12 06h00) | ge
-- s4b8dc8 [1] Grêmio aguarda resposta de Amuzu sobre proposta de renovação; saiba como está situação (19/12 05h00) | ge
-- s25bc9b [1] Alto Tietê terá 14 atletas titulares nas seleções brasileiras de taekwondo em 2027 (19/12 05h00) | ge
-- s4f893e [1] REVEALED: Your favourite race from a thrilling 2026 F1 season (sem data) | Fórmula 1
-- sf311b1 [1] Sport acerta a contratação do técnico Fábio Matias, que estava no CRB (19/12 09h01) | ge
-- sa34cdd [1] Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli (sem data) | Fórmula 1
+- s1074f2 [1] Ídolo indica caminho para Santos competir com Palmeiras e Flamengo e pede reforços (20/12 07h00) | Gazeta Esportiva
+- s1735e4 [1] Entenda por que bandeira do Atlético-MG apareceu em comemoração de Gabriel Medina (20/12 08h00) | ge
+- s7d50a2 [1] Ex-goleiro do Palmeiras, Jailson abre o jogo sobre gol sofrido para dirigente de 58 anos em 2007 (20/12 07h46) | ge
+- sda6b5d [1] Veja números de Lucas Barbosa, meia-atacante do Bragantino que negocia com o Palmeiras (20/12 07h00) | Gazeta Esportiva
+- s6fbe68 [1] De terceira opção à joia de R$ 120 milhões: Otávio vive ascensão meteórica e se firma no Cruzeiro (20/12 04h00) | ge
+- sa9dc39 [1] Ferroviária x Palmeiras: saiba onde assistir ao jogo de volta da final do Paulistão F (19/12 20h00) | Gazeta Esportiva
+- se42273 [1] Arouca tropeça em casa e segue fora do G5 do Português (19/12 19h29) | Gazeta Esportiva
+- s306f65 [1] Imprensa internacional se rende a Raphinha: "Já não há palavras" (20/12 09h07) | ge
+- s1553da [1] Flamengo-PI tem 23 jogadores contratados e conta com 20 atletas em treinos na pré-temporada (20/12 09h04) | ge
+- s0fa358 [1] Sampaio Corrêa vence seleção de Morros em mais um teste da pré-temporada (20/12 09h00) | ge
+- s703731 [1] Corinthians termina ano com ataque pouco produtivo e artilheiros de futuro incerto (20/12 07h00) | Gazeta Esportiva
+- sb718c7 [1] Arsenal x Manchester United: veja as prováveis escalações e onde assistir ao jogo pelo Campeonato Inglês (19/12 20h00) | Gazeta Esportiva
+- s8199b5 [1] What Antonelli’s breakthrough F1 title win means to Italy (sem data) | Fórmula 1
+- s1007cf [1] Why each F1 driver chose their racing number (sem data) | Fórmula 1
+- s80a4a0 [1] Which drivers made the most profit for bettors in 2026? (sem data) | Fórmula 1
+- s9e8d6c [1] Check out the best photos from Antonelli’s Imola homecoming (sem data) | Fórmula 1
+- sf1b57f [1] Whatever happened to these one-time Grand Prix racers? (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- s7c5195 [1] Designs sought for new public art trail (19/12 08h22) | BBC Science
-- sb6c167 [1] The growing appeal of a handmade Christmas (19/12 04h15) | BBC Science
-- se1daf7 [1] Scientists discover first new land mammal in the US for 88 years (18/12 19h38) | The Guardian Environment
-- sd1931f [1] How are forests responding to global heating? Tree ring data has encouraging results (18/12 16h00) | The Guardian Environment
+- sa42c73 [1] The world’s most colossal trees have survived it all. Now they face an unprecedented foe (20/12 09h00) | The Guardian Environment
+- s3fb450 [1] Rare and deadly 'butcher bird' causes a stir on nature reserve (20/12 06h23) | BBC Science
+- s4707d7 [1] Ancient woodland purchase expands nature reserve (20/12 04h05) | BBC Science
+- s13954d [1] Sellafield nuclear waste dump cleanup cost jumps £40bn in a year (20/12 04h00) | The Guardian Environment
+- s2bd746 [1] Discovering birdsong's secret language during my painful year (19/12 21h17) | BBC Science
+- sbefb14 [1] How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues (19/12 20h43) | The Guardian Environment
+- s7a1e7e [1] Wales' longest drought in 20 years comes to an end (19/12 16h17) | BBC Science
 
 ## I · Cultura
-- s02a2b2 [1] MC Ryan SP diz que ex-empresário tenta impedi-lo de fazer shows: 'Está tirando meu sustento' (18/12 15h02) | G1 Pop & Arte
-- s1c9a0a [1] Chico César grava música inédita que compôs com inspiração em episódio polêmico de live de Caetano Veloso (19/12 00h02) | G1 Pop & Arte
-- s0b60ad [1] Do humor viral ao Globo de Ouro: conheça Jordan Firstman, diretor estreante de 'Club Kid' (18/12 13h34) | G1 Pop & Arte
-- s07e09e [1] Curta de animação com coprodução brasileira entra na pré-lista do Oscar 2027 (18/12 12h17) | G1 Pop & Arte
-- sc6975f [1] Geneviève Bujold: morre atriz indicada ao Oscar por 'Ana dos Mil Dias', aos 84 anos (19/12 06h21) | G1 Pop & Arte
-- sbf1fd4 [1] João Gomes documenta em álbum e filme o show festivo em que celebrou a música nordestina no Rock in Rio 2026 (19/12 04h00) | G1 Pop & Arte
+- s673cb8 [1] China cancela pré-estreia de 'Duna: Parte Três' após figurinista citar Dalai Lama (19/12 12h17) | G1 Pop & Arte
+- s3cf732 [1] Jão se firma como popstar, com álbum e show elogiados, e seduz até Elton John ao completar dez anos de carreira (20/12 06h00) | G1 Pop & Arte
+- sb7d5e9 [1] O céu e o inferno de João Nogueira se entrelaçam em livro raro que perfila o grande sambista falecido há 26 anos (20/12 04h00) | G1 Pop & Arte
+- sd908b4 [1] Guitarrista Guilherme Held grava o segundo álbum solo com Leoni, Tulipa Ruiz, Frejat, Ava Rocha e Romulo Fróes (20/12 00h00) | G1 Pop & Arte
+- sc6f74f [1] Anitta volta ao reggaeton com 'El gato', tema da trilha sonora de filme mexicano (19/12 09h14) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- sbe1697 [2] Produtora confirma cancelamento de show de Shakira em Balneário Camboriú no Réveillon e mantém demais datas (19/12 08h36) | Como pedir reembolso dos ingressos do show da Shakira em BC Após dias de especulação e desentendimentos, o show da cantora Shakira no Réveillon de Balneário Camboriú(SC) foi cancelado oficialmente. A confirmação veio em nota publicada no fim da noite de… | G1, Folha Em cima da hora
-- scfeda7 [1] EUA tentam controlar venda de chips à China: como isso já deu errado antes? (19/12 04h25) | CNN Brasil
-- sc2ea6f [1] Brasileirão 2026 teve R$ 539 milhões em bilheteria e 9,5 milhões de torcedores nos estádios (19/12 08h47) | CNN Brasil
-- s3fb949 [1] Palmeiras foca em contratações de jovens do futebol brasileiro (19/12 08h15) | CNN Brasil
-- sf59811 [1] China cancela pré-estreia de 'Duna: Parte Três' após polêmica envolvendo dalai-lama (19/12 08h46) | Folha Em cima da hora
-- sac6183 [1] Governo desperdiça capital político sem avançar no ajuste fiscal, diz especialista (19/12 05h07) | CNN Brasil
-- s35dd0d [1] Trump pode pagar caro por ofensiva contra o regime de Cuba, diz especialista (19/12 04h40) | CNN Brasil
-- s243fbd [1] Eleições no Congresso: Hugo tenta travar articulações do PL e Alcolumbre usará recesso para buscar apoio da direita (19/12 04h15) | CNN Brasil
-- s25838d [1] Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox (18/12 20h42) | Agência Brasil
-- s0e664b [1] Sorotipo da dengue que pode aumentar risco de casos graves é identificado em Rio Branco (19/12 09h00) | G1
-- s08ac55 [1] Após confusão envolvendo cachorros, ex-ministro do TCU é preso por stalking e ameaça e solto após pagar fiança de R$ 10 mil (19/12 08h49) | G1
-- sa5275f [1] Show de Shakira em Fortaleza está mantido, diz produtora (19/12 08h32) | G1
-- s2264d9 [1] Fabrício Carpinejar: 'Há pessoas mais casadas com o celular do que com o outro, sentem mais a perda dele do que o fim do relacionamento' (19/12 07h40) | BBC News Brasil
-- s756749 [1] Artistas passam a proibir celulares em shows para público viver o momento (19/12 08h45) | Folha Em cima da hora
-- s9507db [1] Tesouro lança portal com dados de diversidade em empresas estaduais (19/12 08h09) | Agência Brasil
-- s3c1b72 [1] Dólar cai 0,31% e fecha a semana cotado a R$ 5,65 (18/12 19h20) | Agência Brasil
-- s8db0a0 [1] Inés Santos: a mulher que transformou a própria casa em refúgio contra a violência em uma das regiões mais perigosas do Equador (18/12 16h17) | BBC News Brasil
-- s797d1c [1] Homem suspeito de estuprar criança de 9 anos é preso em Aldeias Altas, no MA (19/12 09h01) | G1
-- s925685 [1] Homem de 79 anos morre após explosão de gás na Serra Gaúcha (19/12 08h57) | G1
-- s19d62e [1] Operação da Polícia Civil prende mulher suspeita de aplicar golpes com falsos comprovantes de PIX na PB (19/12 08h57) | G1
-- s9e65a6 [1] Programa deve transformar patrimônios abandonados em pontos turísticos (19/12 09h00) | Folha Em cima da hora
-- s7b4991 [1] Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1 (19/12 08h32) | Agência Brasil
-- s14bb90 [1] Transposição do Velho Chico agiu como seguro durante seca, diz estudo (19/12 08h09) | Agência Brasil
+- s162b8c [1] A vida sob ataques de drones em uma cidade ucraniana controlada pela Rússia (20/12 09h00) | CNN Brasil
+- s771ddc [1] As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia (20/12 07h51) | BBC News Brasil
+- s10faa8 [1] As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro (19/12 21h03) | BBC News Brasil
+- sa3a0ec [1] Análise: Emendas podem criar tensão Lula-Congresso (20/12 06h00) | CNN Brasil
+- s42c753 [1] Ceia de Natal: preços de produtos variam mais de 130% em mercados de Rio Branco, aponta pesquisa (20/12 09h00) | G1
+- sea6e5e [1] Ceia de Natal fica 5,5% mais cara, mas pernil cai 15%; em Ribeirão Preto, SP, clientes buscam promoções (20/12 08h57) | G1
+- s52e43f [1] Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez (20/12 08h16) | G1
+- sa871ae [1] Três jovens bailarinos de comunidades do Rio e da Baixada conquistam vagas em escolas de balé de prestígio internacional (20/12 08h10) | G1
+- s512af3 [1] Familiares e amigos se despedem de Fabi Oliveira, ex-“The Voice Brasil”, em velório; veja (20/12 07h37) | CNN Brasil
+- sa964d4 [1] STF entra em recesso em meio a “guerra de liminares” e sem revezamento na Presidência (20/12 07h00) | CNN Brasil
+- s1cdcb5 [1] Lily Collins desiste de evento de 'Emily em Paris' após convite a vice de Trump (20/12 08h51) | Folha Em cima da hora
+- sb11526 [1] Conversa com o Autor encerra 2026 com especial poético na Rádio MEC (20/12 08h01) | Agência Brasil
+- s893a87 [1] Aliados avisam Bolsonaro que diminuição da pena pode demorar (20/12 05h00) | CNN Brasil
+- sc05d8f [1] Sob influência do El Niño, verão deve ter chuva e temperatura acima da média em SP (20/12 08h00) | Folha Em cima da hora
+- s7f651c [1] PL das big techs trata plataformas como infraestrutura pública; e acerta (20/12 08h00) | Folha Em cima da hora
+- sf5b7ce [1] Uberização, pejotização, laqueadura e vasectomia: as pautas que o STF deixa para julgar em 2027 (20/12 04h30) | CNN Brasil
+- se5e0da [1] Ciência precisa conversar de forma simples com todos, diz ganhadora do Nobel (20/12 06h00) | Folha Em cima da hora
+- sd06c41 [1] Aos 12 anos, ele capturou uma cobra com as próprias mãos. Hoje, ajuda Porto Rico a combater espécies invasoras (19/12 18h58) | BBC News Brasil
+- sdb6a4f [1] Setor produtivo elogia adiamento da reforma tributária pelo governo (19/12 18h20) | Agência Brasil
+- sc536ab [1] Governo aceita aumentar período de testes da reforma tributária (19/12 17h26) | Agência Brasil
+- s801dbc [1] Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí (19/12 16h49) | Agência Brasil
+- s60c590 [1] STF condena ex-assessor de Moraes a 11 anos de prisão (19/12 14h51) | Agência Brasil
 
-(177 de 398 histórias listadas; as demais estão em data/latest.json.)
+(156 de 311 histórias listadas; as demais estão em data/latest.json.)
