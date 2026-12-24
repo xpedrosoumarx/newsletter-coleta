@@ -1,240 +1,225 @@
-# Coleta 23/12/2026 10h51 (BRT) · data 2026-12-23
-Janela: últimas 30h · feeds 48/50 · 508 itens · 427 histórias.
+# Coleta 24/12/2026 10h54 (BRT) · data 2026-12-24
+Janela: últimas 30h · feeds 47/50 · 458 itens · 382 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
-Feeds com falha hoje: Secovi-SP, Massa Cinzenta
+Feeds com falha hoje: MercoPress, Secovi-SP, Massa Cinzenta
 
 ## Mercado (último valor disponível no momento da coleta)
-- Dólar PTAX (venda): 5,6635 em 22/12/2026, -0,22% vs 21/12/2026 (Banco Central (SGS))
+- Dólar PTAX (venda): 5,6568 em 23/12/2026, -0,12% vs 22/12/2026 (Banco Central (SGS))
 - Selic meta (% a.a.): indisponível (Banco Central (SGS))
-- Ibovespa: 165.691,28 em 23/12/2026, -1,01% vs 21/12/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.349,16 em 21/12/2026, +0,66% vs 18/12/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 25.017,28 em 21/12/2026, +0,52% vs 18/12/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 88,97 em 23/12/2026, -5,25% vs 22/12/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 3.604,90 em 23/12/2026, -0,07% vs 22/12/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,6614 em 22/12/2026, +0,37% vs 21/12/2026 (Yahoo Finance (não oficial))
+- Ibovespa: 166.987,00 em 23/12/2026, +0,63% vs 22/12/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.378,44 em 23/12/2026, +0,82% vs 22/12/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 25.028,96 em 23/12/2026, +1,14% vs 22/12/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 87,74 em 24/12/2026, -3,21% vs 23/12/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 3.659,00 em 24/12/2026, +1,12% vs 23/12/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,6474 em 23/12/2026, -0,19% vs 22/12/2026 (Yahoo Finance (não oficial))
 
 ## K · Brasil: construção civil e mercado imobiliário
-- sefbfbf [1] MME publica medidas para ampliar exportação de energia renovável (22/12 11h58) | Agência Infra
-- s280ba0 [1] Técnicos, construtora e bombeiros discutem medidas após piscina desabar em prédio no litoral de SP (23/12 10h32) | G1
-- s64c995 [1] Petrobras estica apuração da política de preços por ano atípico nos combustíveis (22/12 20h16) | Agência Infra
-- sa1fd82 [1] Novas concessões do MPor exigirão estudo prévio sobre seguros (22/12 18h33) | Agência Infra
-- s72621d [1] Transporte aéreo movimenta 121,9 milhões de passageiros até novembro (22/12 16h40) | Agência Infra
-- sf7aa44 [1] Secretário prevê início do mandato do SAF no 2º semestre de 2027 (22/12 15h54) | Agência Infra
-- s499297 [1] Entidades cobram do diretor-geral da ANP fim de incertezas no gás (22/12 15h41) | Agência Infra
+- s3e3ae5 [1] Artigo | Saneamento no Brasil e os desafios de uma nova virada de chave (23/12 12h00) | Agência Infra
+- s9069d3 [1] Petrobras contrata construção de FPSO para revitalizar Albacora (23/12 11h31) | Agência Infra
+- se15413 [1] 01 de Trabuco: Santoro volta à área fiscal após conduzir ciclo exitoso de Renan Filho nos Transportes (23/12 18h45) | Agência Infra
+- sf1f106 [1] Eneva vai avaliar campo onshore na Venezuela com exclusividade (23/12 12h25) | Agência Infra
+- s87d32f [1] Conta de luz não terá cobrança adicional em janeiro, divulga ANEEL (23/12 20h40) | Agência Infra
+- sd4fc5f [1] EPE mapeia projetos até 2041 para garantir margem na rede de transmissão (23/12 13h08) | Agência Infra
 
 ## B · Brasil: política e governo
-- s3adf1f [2] Saiba quem deve estar na equipe econômica de Trabuco no Lula 4 (23/12 10h42) | A indicação de nomes de perfil mais liberal para a equipe de Luiz Trabuco (Fazenda) é vista como o primeiro teste de fogo para a prometida autonomia dele na pasta. Leia mais (12/22/2026 - 23h00) | Poder360, Folha Poder
-- s05121b [2] Brasil tem 3 milhões de vendas de veículos pela 1ª vez desde 2014 (23/12 10h26) | Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos. Reprodução/EPTV O Brasil voltou a registrar mais de 3 milhões de veículos emplacados em um único ano, marca que não era alcançada desde 2014. O resultado foi atingido nesta terça-feira… | Poder360, G1 Economia
-- sad8e24 [2] Quênia declara fim do surto de ebola após 42 dias sem novos casos (23/12 09h26) | Manifestantes participam de um protesto contra um plano de quarentena para o Ebola, apoiado pelos EUA, que prevê a instalação de um centro com 50 leitos em uma base da Força Aérea do Quênia, destinado a abrigar americanos expostos ao Ebola. Monicah Mwangi /… | Poder360, G1 Mundo
-- sb40b7a [2] Datafolha: 49% dizem que Brasil é o mais prejudicado em crise com Argentina (23/12 08h50) | Quase metade da população, 49%, acha que o Brasil será o mais prejudicado pelo rebaixamento da relação com a Argentina , no início de agosto deste ano. Os que concordam com a medida do governo Lula ( PT ), no entanto, superam os insatisfeitos por cinco pontos… | Poder360, Folha Mundo
-- s82882d [2] Licença-paternidade aumenta pela 1ª vez em 40 anos, mas Brasil está longe de países com igualdade entre homens e mulheres (23/12 07h11) | Célio, engenheiro de software, e Karina, empresária, combinaram os períodos de licença no trabalho para cuidar do filho. Arquivo pessoal (via BBC) Quando Liam nasceu, Karina e Célio Latorraca passaram os primeiros 40 dias juntos em casa cuidando do bebê. Rio… | G1 Política, BBC News Brasil
-- s3508fa [2] Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro (22/12 21h12) | Operação da PF mira Flávio Bolsonaro e Willer Tomaz O advogado Edson Antônio Lenzi Filho, de Curitiba, é alvo de uma operação da Polícia Federal (PF), nesta terça-feira (22), contra um esquema suspeito de esconder dinheiro de origem ilegal por meio de… | BBC News Brasil, G1 Política
-- se0b9b5 [2] Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses (22/12 20h52) | EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores Os Estados Unidos e o Brasil chegaram a um acordo nesta terça-feira (22) para pôr fim a um impasse diplomático envolvendo os embaixadores dos dois países, após uma conversa entre o… | BBC News Brasil, G1 Política
-- sc25c15 [2] Moraes reduz pena de 49 condenados por atos golpistas que estão foragidos (22/12 17h06) | O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou a revisão das penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três… | Folha Poder, Agência Brasil Política
-- s27fa49 [1] Retrospectiva 2026: Câmara aprova propostas sobre pensão alimentícia, autismo, primeira infância e tarifa de água (23/12 09h44) | Agência Câmara
-- sfc4332 [1] TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras (22/12 19h22) | Folha Poder
-- s4410cb [1] Retrospectiva 2026: Câmara aprova acordo Mercosul-UE, ajuste fiscal, Gás do Povo e Desenrola 3.0 (23/12 10h13) | Agência Câmara
-- s0dcd84 [1] Retrospectiva 2026: Câmara aprova minirreforma eleitoral, nova agência de dados e filtro de relevância no STJ (23/12 09h50) | Agência Câmara
-- sc58f86 [1] Retrospectiva 2026: Câmara aprova projetos de combate à violência contra meninas e mulheres (23/12 09h49) | Agência Câmara
-- s6effd7 [1] Marcos Pereira diz que recusou convite para ser ministro de Lula 'por respeito ao eleitor de centro-direita' (22/12 13h22) | G1 Política
-- s08a746 [1] Ipsos-Ipec: preocupação com a inflação cresce, e otimismo pós-eleição perde força (22/12 12h29) | G1 Política
-- s97ff02 [1] Ministro defende frente ampla com lealdade a Lula no Congresso (22/12 12h43) | Agência Brasil Política
-- s73bc96 [1] Lula cede ao Republicanos e Pomini deve ser ministro de Portos e Aeroportos (23/12 10h33) | Poder360
-- s330fbf [1] Retrospectiva 2026: Câmara aprovou cancelamento simplificado de assinaturas e medidas contra a obsolescência programada (23/12 10h18) | Agência Câmara
-- s0e128c [1] Retrospectiva 2026: Câmara aprova novas regras para frete, transporte público, aviação e Código de Trânsito (23/12 10h15) | Agência Câmara
-- s4768dc [1] Casos de omissão de fundamento viram brecha para filtro da relevância no STJ (23/12 08h56) | Conjur
-- s8f76eb [1] Datafolha: Lula 3 tem a pior avaliação de fim de seus mandatos (23/12 10h21) | Folha Em cima da hora, Folha Poder
-- s4dc3dc [1] Quaest: 47% aprovam governo Lula e 45% desaprovam; veja resultados por estado (23/12 07h03) | G1 Política
-- see963f [1] Ataques a escolas têm autores cada vez mais jovens, aponta pesquisa do Ministério da Justiça (23/12 06h00) | Folha Poder
-- sf1e191 [1] Podcast discute perfil da Esplanada de Lula 4 e demora para anunciar novos ministros (23/12 05h00) | Folha Poder
-- s8291e7 [1] Luna Zarattini diz que Lula definirá candidato em SP e acusa vice-prefeito de omissão (23/12 04h00) | Folha Poder
-- sac68e6 [1] Entre avanços nos números e desafios ambientais, Lula é pressionado a reconduzir Marina Silva ao ministério (23/12 00h00) | G1 Política
-- s1c8c8a [1] Lula aceita indicação do Republicanos para ministério após resistir a nomeação (22/12 19h26) | Folha Poder
-- s6a3521 [1] Em pronunciamento, Zequinha Marinho se despede do Senado (22/12 12h38) | Agência Senado
-- s252dab [1] Congresso promulga norma que dificulta aborto legal em crianças vítimas de violência sexual (23/12 08h12) | G1 Política
-- s7c1f29 [1] Polícia faz operação contra grupo suspeito de planejar ataques na posse de Lula (23/12 09h01) | Folha Poder
+- s5d4021 [3] Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros (23/12 17h19) | O Palácio do Planalto anunciou nesta quarta-feira (23) novos nomes de ministros que farão parte do próximo governo do presidente Luiz Inácio Lula da Silva, a partir de janeiro de 2027. A lista inclui principalmente lideranças petistas, como o senador Camilo… | Agência Brasil Política, BBC News Brasil, G1 Política
+- sb19dff [3] Lula anuncia Rui Costa no Ministério de Minas e Energia (23/12 15h36) | O senador eleito Rui Costa será o próximo ministro de Minas e Energia (MME) do governo federal, a partir de janeiro de 2027. O anúncio foi oficializado nesta quarta-feira (23), após reunião do presidente Luiz Inácio Lula da Silva com Costa e o atual ministro… | Agência Brasil Política, Agência Infra, G1 Política
+- s98c07e [2] Saiba como diferentes religiões celebram o Natal (24/12 10h29) | No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo. Aqui no Brasil e em muitos países, o dia é rodeada por simbolismos: árvore, presépio, presentes, ceia. Mas nem todo mundo vive o espírito natalino… | Poder360, Agência Brasil
+- s5e0b96 [2] Zelensky pede que Rússia prolongue cessar-fogo até janeiro (24/12 10h17) | Rússia e Ucrânia se acusaram mutuamente nesta quinta-feira (24) de violar a trégua de Natal em vigor desde a noite de quarta-feira (23), em meio a relatos de que o cessar-fogo era respeitado na maior parte da linha de frente, mas registrava episódios de… | Poder360, Folha Mundo
+- s403d17 [2] Maioria crê que Lula cumprirá só parte das promessas, diz Datafolha (24/12 10h01) | Nova pesquisa do Datafolha mostra que 25% do eleitorado não acredita que o presidente Lula irá cumprir suas promessas de campanha, o maior índice desde a redemocratização. Para 52%, o petista honrará parte dos compromissos, enquanto 21% creem que ele fará a… | Poder360, Folha Poder
+- saf6916 [2] Expectativa negativa para 4º mandato de Lula é recorde, diz Datafolha (24/12 09h55) | Desde que foi reeleito para um inédito quarto mandato , o presidente Lula (PT) tem repetido que deseja fazer o melhor de seus governos a partir de janeiro. A população não está muito convencida: 35% esperam uma nova gestão ruim ou péssima. Leia mais… | Poder360, Folha Poder
+- sdda91a [2] Câmara do Distrito Federal aprova criação de estatal para socorrer BRB (24/12 09h39) | Por 17 votos a 7, a Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (23), em primeiro turno, o projeto de lei que autoriza a criação de uma empresa pública para viabilizar a reestruturação financeira do Banco de Brasília (BRB). A… | Poder360, Agência Brasil
+- s32b045 [2] Quem é Jack Rocha, anunciada por Lula como futura ministra da Igualdade Racial (24/12 04h00) | Deputada federal do Espírito Santo, Jack Rocha (PT) Arquivo/Rede Gazeta O presidente Luiz Inácio Lula da Silva (PT) anunciou que o Ministério da Igualdade Racial será chefiado, no seu quarto mandato, pela deputada Jack Rocha (PT-ES). A parlamentar será a… | Folha Poder, G1 Política
+- s35af64 [2] Wellington Dias deixará ministério para ser líder do governo no Senado (23/12 19h44) | Wellington Dias vai assumir liderança do governo no Senado a convite de Lula O ministro do Desenvolvimento e Assistência Social, Família e Combate à Fome, Wellington Dias (PT), aceitou o convite do presidente Luiz Inácio Lula da Silva (PT) para assumir a… | Agência Brasil, G1 Política
+- scf0e29 [1] Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente (24/12 00h00) | G1 Política
+- s9554ea [1] Indultos mudaram de perfil ao longo dos anos e beneficiaram policiais e ex-senador sob Bolsonaro (23/12 23h00) | Folha Poder
+- sa54314 [1] Lula nomeia Gleisi para ministério do Desenvolvimento e Assistência Social; veja perfil da ministra (23/12 16h40) | G1 Política
+- se37fa3 [1] Lula anuncia que Guilherme Boulos continua como ministro da Secretaria-Geral da Presidência; saiba quem é (23/12 16h23) | G1 Política
+- s737bfd [1] Quem é Benedita da Silva, que vai chefiar o Ministério dos Direitos e Proteção à Pessoa Idosa de Lula (23/12 16h22) | G1 Política
+- sede6c8 [1] Congresso terá comissão sobre proteção de dados e inteligência artificial (23/12 15h50) | Agência Senado
+- sdf9d84 [1] Consultoria da Câmara divulga Raio X do Orçamento de 2027 (23/12 11h46) | Agência Câmara
+- s849abb [1] Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital (23/12 11h00) | Agência Câmara
+- s40d0bb [1] Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas (23/12 10h55) | Agência Câmara
+- sd2417c [1] PEC da maioridade penal tem efeito midiático e não traz solução (24/12 09h27) | Conjur
+- s3ddc11 [1] Austrália tira do ar páginas governamentais por risco de ciberataques (24/12 09h27) | Poder360
+- s608fe7 [1] Padrão de Alexandre pode limitar dosimetria aplicada a Bolsonaro e ‘núcleo crucial’ (24/12 08h54) | Conjur
+- scca78c [1] Deputada ligada à Igreja Católica e aliada de Flávio assume PP Mulher em SP (24/12 08h00) | Folha Em cima da hora, Folha Poder
+- sef188c [1] STJ julga mais de 2.000 casos de feminicídio e violência contra a mulher em 2026 (24/12 06h00) | Folha Poder
+- sde69e5 [1] Futuro ministro quer reformular comunicação do Itamaraty e dar declarações periódicas sobre temas relevantes (24/12 00h00) | G1 Política
+- s949ed7 [1] Datafolha: 89% querem prioridade máxima ou alta no social, e 75% na economia (23/12 23h00) | Folha Poder
+- s55647b [1] MST se reúne com Lula e pede saída de ministra do Desenvolvimento Agrário (23/12 23h00) | Folha Poder
+- seb0b6e [1] Jorge Viana deve assumir Meio Ambiente de Lula 4 após reação de artistas pró-Marina (23/12 21h38) | Folha Poder
+- sedc06e [1] Governo do DF vê incoerência do PT ao votar contra acordo do BRB na Câmara Distrital (23/12 21h03) | Folha Poder
+- sd21269 [1] 'Senti que era uma convocação', diz Jack Rocha sobre convite para assumir o Ministério da Igualdade Racial (23/12 17h21) | G1 Política
+- s38d045 [1] O Senado em 2026 (23/12 16h59) | Agência Senado
+- s122b73 [1] Conselho Nacional do Ministério Público receberá R$ 223 mil para despesas com servidores (23/12 16h54) | Agência Senado
 
 ## C · Brasil: economia e negócios
-- s0e5e89 [4] IBGE: prévia da inflação sobe 0,67 em dezembro (23/12 10h36) | A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%. Os dados foram… | Agência Brasil Economia, Poder360, CNN Brasil, G1 Economia
-- sc8750a [2] Dólar hoje tem leve alta com dados de inflação no Brasil e EUA no foco (23/12 10h45) | Notas de dólar -20/12/2025 (Foto: Majid Asgaripour/WANA – Agência de Notícias da Ásia Ocidental – via REUTERS) "… | InfoMoney, CNN Brasil
-- s4ba1f3 [2] Natal: veja o que abre e fecha na véspera e no feriado em Feira de Santana (23/12 10h41) | Centro de Feira de Santana Prefeitura Municipal de Feira de Santana Os horários de funcionamento das lojas do Centro Comercial, shoppings, bancos e órgãos públicos de Feira de Santana, segunda maior cidade da Bahia, serão alterados na quinta-feira (24)… | G1, InfoMoney
-- s5ddf55 [2] Por que Canadá está pedindo à população que guarde dinheiro em espécie? (23/12 04h00) | O primeiro-ministro Mark Carney afirma que os canadenses devem manter "uma quantia modesta" de dinheiro em espécie para o caso de interrupções digitais temporárias. Getty Images O Canadá corre para tranquilizar seus cidadãos de que seus depósitos bancários… | G1 Economia, BBC News Brasil
-- s1667c4 [1] Trump diz 'vamos ver' sobre lei que restringe chips de IA à China (23/12 09h11) | G1 Economia
-- sba8f09 [1] Dólar abre perto da estabilidade com aceleração do IPCA-15 e expectativa por inflação dos EUA (23/12 09h43) | Folha Em cima da hora, Folha Mercado
-- se7ca56 [1] Trump põe em dúvida sanção de lei de restrição a chips e defende venda para China de versões menos modernas (23/12 08h50) | Folha Mercado
-- sa3b202 [1] Dólar tem volatilidade, com inflação e anúncio da equipe econômica no radar; Ibovespa cai (23/12 09h00) | G1 Economia
-- s87c023 [1] Petrobras assina contrato com a Yinson para construção da P-88 (23/12 10h14) | InfoMoney
-- s7129f0 [1] OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento' (23/12 03h00) | G1 Economia
-- s794b72 [1] Sob Lula 3, Bolsa brasileira tem menor número de aberturas de capital desde o início do Plano Real (23/12 04h00) | Folha Mercado
-- sfd672b [1] PIB dos EUA cresce à taxa anualizada de 4,3% no 3º tri, mostra estimativa final (23/12 10h33) | InfoMoney
-- s95bd2f [1] Inflação nos EUA: núcleo do PCE sobe 0,2% em novembro, em linha com o esperado (23/12 10h32) | InfoMoney
-- se4baf1 [1] Eneva (ENEV3) dá 1º passo na Venezuela e bancos veem nova avenida de crescimento (23/12 10h25) | InfoMoney
-- s33679c [1] Petrobras, PRIO e Brava: ações caem na Bolsa seguindo baixa do petróleo (23/12 10h21) | InfoMoney
-- s77d330 [1] Controles da Anthropic são fáceis de burlar e serem sabotados por agentes de IA, diz estudo (23/12 09h37) | Folha Em cima da hora, Folha Mercado
-- sb9b5e1 [1] IPCA-15 acelera em dezembro e fecha 2026 com alta de 5,08%, a maior desde 2022 (23/12 09h01) | Folha Mercado
-- sef681b [1] Quantos gramas de proteína tem um ovo? Entenda o que explica a febre de contar proteínas e se isso vale para você (23/12 04h00) | G1 Economia
-- sf5c164 [1] IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda (23/12 02h00) | G1 Economia
-- s486dbc [1] Escolha de Trabuco para Fazenda é vista como ótima ou boa por 34%, diz Datafolha (23/12 04h00) | Folha Mercado
-- sb9893f [1] REPRISE - A crise do modelo econômico e a inteligência artificial - O Assunto #1872 (23/12 00h30) | G1 Economia
-- s631bfc [1] Celina envia à Câmara projeto para executar reestruturação do BRB (22/12 18h01) | Agência Brasil Economia
-- s51b53a [1] Qual o valor do Bolsa Família em 2027? (23/12 10h40) | InfoMoney
-- s113109 [1] Bauducco e Coca-Cola são as marcas mais lembradas no Natal, mostra Instituto Locomotiva (23/12 10h32) | Folha Em cima da hora, Folha Mercado
-- s9819f9 [1] Axia, ex-Eletrobras, terá de pagar pensão a família de trabalhadores mortos em queda de torre (23/12 09h59) | Folha Em cima da hora, Folha Mercado
-- seb2417 [1] Todas as obras ao mesmo tempo (23/12 07h00) | Folha Mercado
+- s68a07a [2] Governo publica decreto e novo salário mínimo passará a valer a partir de 1º de janeiro de 2027 (24/12 10h51) | O novo salário mínimo será de R$ 1.743 a partir de 1º de janeiro de 2027, conforme decreto do presidente Luiz Inácio Lula da Silva (PT) publicado nesta quinta-feira (24). O valor altera não apenas o pagamento de salários no mercado formal , mas muda também o… | CNN Brasil, Folha Em cima da hora, Folha Mercado
+- s2f5895 [2] Trabalhadores podem sacar R$ 263 mi do abono do PIS/Pasep até dia 30; veja quem tem direito (24/12 04h00) | Mais de 276 mil trabalhadores ainda não sacaram o abono salarial; veja como receber Mais de 239 mil trabalhadores ainda não tinham sacado o abono salarial PIS/Pasep de 2026 até 22 de dezembro, segundo os dados mais recentes disponíveis. Ao todo, R$ 263,3… | Folha Mercado, G1 Economia
+- s8af193 [2] Com bandeira tarifária verde, energia não terá custo extra em janeiro (23/12 21h56) | O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo quarto mês seguido. Segundo a Aneel, a manutenção da bandeira verde… | Agência Brasil, G1 Economia
+- s687b5b [2] EUA e China concordam em prorrogar trégua comercial por seis meses, diz secretário do Tesouro americano (23/12 20h45) | Donald Trump, presidente dos EUA, é recebido em Shenzen, China, pelo presidente chinês Xi Jinping. REUTERS / Carlos Barria Os Estados Unidos e a China concordaram em prorrogar por mais seis meses a trégua comercial entre os dois países, até 10 de julho de… | Folha Mercado, G1 Economia
+- s74fcd2 [2] Petrobras volta à energia eólica com usina de R$ 1,2 bilhão na Bahia (23/12 20h29) | da Agência iNFRA A Petrobras e a EDF power solutions firmaram acordo para construir uma usina eólica de 167,4 MW (megawatts) na Bahia, com previsão de início de operação em 2029. Segundo comunicado publicado nesta quarta-feira (23), o empreendimento fornecerá… | Folha Mercado, Agência Infra
+- s9de5f3 [2] Trabuco anuncia equipe econômica do Ministério da Fazenda (23/12 15h22) | Trabuco anuncia nomes da nova equipe econômica do próximo mandato de Lula O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que ocuparão cargos estratégicos no ministério a partir de janeiro de 2027. George Santoro… | Agência Brasil Economia, G1 Economia
+- sf4a7d3 [1] Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão (24/12 04h00) | G1 Economia
+- s3b601d [1] Quem é Felipe Salto, especialista em contas públicas anunciado para a equipe de Trabuco (23/12 13h17) | G1 Economia
+- s88d728 [1] Rússia e Ucrânia iniciam cessar-fogo mediado pelos EUA, válido até a noite de Natal (24/12 09h43) | InfoMoney
+- sbbbfae [1] IA está tirando empregos dos jovens? Estudos reforçam preocupação (24/12 05h00) | G1 Economia
+- sad6c4d [1] Datafolha: 35% dos brasileiros esperam governo Lula 4 ruim/péssimo, recorde negativo (24/12 09h39) | InfoMoney
+- sbad681 [1] PEC do ajuste fiscal uniformiza regras para reduzir judicialização indevida do BPC (23/12 23h00) | Folha Mercado
+- sc2f8f9 [1] CEO da OpenAI propõe criação de agência federal nos EUA para limitar IA (23/12 19h53) | Folha Mercado
+- s0587cc [1] Consumo de energia deve crescer 8,1% em todo País na próxima semana, prevê ONS (24/12 10h37) | InfoMoney
+- s9f4f25 [1] Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses (24/12 10h32) | InfoMoney
+- sc1d62a [1] Apple diz ter corrigido falha de segurança no iOS que poderia causar 'ataque sofisticado' (24/12 10h12) | Folha Em cima da hora, Folha Mercado
+- s509b51 [1] Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027 (23/12 23h00) | Folha Mercado
+- sf52e58 [1] Governo da Austrália tira sites do ar até o Ano Novo por temor de ataques cibernéticos (23/12 21h59) | Folha Mercado
+- scdec72 [1] Aneel mantém bandeira verde para contas de luz em janeiro (23/12 21h00) | Folha Mercado
+- sf07563 [1] Lula regulamenta licença-paternidade estendida e INSS libera benefício em 2027; veja como pedir (23/12 19h18) | Folha Mercado
+- sa8ddbd [1] Projeto de lei quer proibir carros chineses na Argentina (23/12 15h17) | G1 Economia
+- s98975f [1] Europa: bolsas fecham em alta em sessão de baixa liquidez na véspera de Natal (24/12 10h49) | InfoMoney
+- s5cf675 [1] Jornal inglês elege os 100 melhores jogadores do ano sem nenhum brasileiro no Top 10 (24/12 10h46) | InfoMoney
+- s0009f4 [1] Como plantar cenoura? Cartilha gratuita ensina do preparo do solo à colheita (24/12 08h23) | G1 Economia
+- s68bef4 [1] Incentivo de R$ 5,2 bilhões a data centers deve ficar na promessa (24/12 09h24) | Folha Em cima da hora, Folha Mercado
+- s60a684 [1] As empresas chinesas que estão contratando jovens africanos para jogar videogames (24/12 04h00) | G1 Economia
+- sda5e48 [1] Receita apreende produtos com indícios de irregularidades no Rio (23/12 18h06) | Agência Brasil Economia
+- sb309e8 [1] MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026 (23/12 11h40) | Agência Brasil Economia
 
 ## D · Mundo: geopolítica
-- sbd9727 [3] Russia Attacks Ukraine Ahead of Christmas Truce (23/12 10h40) | Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several… | NYT World, France 24, DW
-- s6295dc [3] Hezbollah supporters cripple traffic in Beirut with roadblock protests (23/12 10h27) | Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery… | Al Jazeera, NYT World, France 24
-- scd1ae9 [3] Rússia ataca Kiev com mísseis horas antes do início de trégua de Natal; 5 morrem (23/12 10h15) | A poucas horas de um breve cessar-fogo de Natal, a Rússia atacou a Ucrânia na madrugada de quarta-feira (23), bombardeios que provocaram cinco mortes em Kiev e quatro no sul do país, além de importantes interrupções no fornecimento de energia elétrica. ✅ Siga… | G1 Mundo, Poder360, Folha Mundo
-- se6c3d5 [3] US President: "No immediate plan" for more stikres on Iran (23/12 09h11) | Israel's new Prime Minister Gadi Eisenkot met with Donald Trump on Tuesday for his first bilateral summit, seeking to reset relations amid a historic decline in US public support for Israel. The two leaders discussed the US war on Iran, with Trump saying no… | France 24, CNBC, DW
-- sd17924 [2] Kenya declares end of Ebola outbreak after 42 days without new case (23/12 10h44) | Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections following the discharge of its last patient. The outbreak started in October after ‌an infected traveller arrived in Kenya from the ⁠Democratic Republic… | France 24, BBC World
-- s8aa02e [2] UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon (23/12 10h43) | News media reports have renewed concern about the health of Mr. Lai, 79, a Chinese-born British national, who is serving a two-decade sentence under the city’s national security law. | NYT World, BBC World
-- sab61ac [2] Mistletoe claims world record for largest genome ever assembled (23/12 10h20) | Scientists reconstruct 94bn DNA base pairs of parasitic plant, about 30 times bigger than the human genome A distracting thought for those dragged under the mistletoe this Christmas: the hemiparasitic shrub has taken the world record for the largest genome of… | The Guardian World, BBC Science
-- s48e15f [2] Hollywood mourns death of screen legend Clint Eastwood | First Thing (23/12 09h25) | Actor and director, who died on his California ranch aged 96, described as ‘a towering, singular figure’. Plus: the best Black Christmas movies of all time • Don’t already get First Thing in your inbox? Sign up here Good morning. Clint Eastwood, a colossus of… | The Guardian World, France 24
-- s9edef2 [2] Clint Eastwood: Oscar-winning director and actor dies at 96 (23/12 09h01) | Whether on horseback or on foot, playing a cowboy, a lone cop or an ordinary citizen, Clint Eastwood became a Hollywood icon through a series of unforgettable roles. His acting career first took off in the 1950s, when he landed a breakthrough role in the… | France 24, DW
-- s2f19cf [2] Why sale of US Red Cross building to Trump foundation prompted backlash (23/12 08h45) | The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving. | Al Jazeera, BBC World
-- s63d05c [2] India-Bangladesh ties turn icy as ​Sheikh Hasina plans return (23/12 05h25) | Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal. Follow DW for the latest. | DW, BBC World
-- s033887 [2] Kenya: Ebola Outbreak Over, Says Health Ministry (23/12 05h23) | [DW] The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo. | AllAfrica, DW
-- saf5ddb [1] Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire (23/12 10h37) | BBC World
-- s290c21 [1] 5 trends defining China’s AI industry in 2026, and what to expect next year (23/12 10h00) | South China Morning Post
-- s83f9fd [1] Are the US and Israel shifting strategy in the war on Iran? (23/12 07h07) | Al Jazeera
-- s45bb24 [1] Ukraine: Waves of Russian missiles launches hours before holiday ceasefire (23/12 06h39) | France 24
-- sd12aa7 [1] Russian networks recruit vulnerable Argentines for war in Ukraine (22/12 12h16) | MercoPress
-- s344cc3 [1] Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights (23/12 08h21) | NYT World
-- saadb74 [1] Trump sinaliza ruptura histórica na ajuda dos EUA a Israel e critica Netanyahu em visita de novo premiê (23/12 08h15) | G1 Mundo
-- sf47be0 [1] Why India’s balancing act on Iran just got easier with Netanyahu out (23/12 08h00) | South China Morning Post
-- s2751d1 [1] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting (23/12 07h59) | BBC World
-- scdae53 [1] Trump nomeia especialista em energia como diretor de comunicações do governo (23/12 08h57) | Folha Mundo
-- sdcfd7b [1] China registra três casos de Mers e confirma primeira morte em 11 anos (22/12 19h50) | Folha Mundo
-- s81a070 [1] Como os controles de exportação de chips dos EUA afetam a Nvidia e o mundo (22/12 15h07) | Folha Mundo
-- s221488 [1] Stop Calling Russian Sabotage “Hybrid Warfare” (22/12 11h38) | Just Security
-- sf84607 [1] After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table (23/12 09h55) | Al Jazeera
-- s5714de [1] Can the US and China preserve their brittle truce in 2027? (23/12 09h09) | DW
-- sb91f7d [1] Kenya: WHO Congratulates Kenya On Ending Ebola, but Upholds Need for Vigilance (23/12 08h54) | AllAfrica
-- sefa01c [1] China imposes hefty fines on Japanese firms for illegal critical mineral exports (23/12 08h30) | South China Morning Post
-- s981501 [1] China mum sues son to reclaim home they swapped decades ago, sparking filial piety debate (23/12 08h01) | South China Morning Post
-- see263b [1] China rolls out photon-counting CT scanner that cuts radiation by up to 90% (23/12 08h01) | South China Morning Post
-- s4a1147 [1] Nigeria: Ai Hoaxes Imitate Nigerian Newspapers Ahead of Elections (23/12 07h51) | AllAfrica
-- s8063f6 [1] Israeli attacks kill at least five people in Gaza (23/12 07h39) | Al Jazeera
-- sa56f41 [1] US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting (23/12 07h06) | Al Jazeera
+- s64eee0 [3] Pakistan: Suicide bombing at funeral kills at least 27 people (24/12 09h52) | A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan on Thursday, killing at least 27 people and wounding about 20 others in one of the deadliest attacks in the country in recent years, police… | DW, France 24, South China Morning Post
+- s3a2198 [3] US-China trade ‘truce’ extended amid chip law tension | First Thing (24/12 07h41) | Bill aimed at blocking Beijing’s access to US-manufactured AI tech risks derailing extended agreement. Plus put your tin-foil hats on for the conspiracy theories that ran amok in the US this year Don’t already get First Thing in your inbox? Sign up here Good… | The Guardian World, DW, CNBC
+- s197835 [3] Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados (24/12 06h00) | A Noite de Natal no Japão tem um caráter romântico Getty Images via BBC Basta passear no mês de dezembro por qualquer um dos concorridos bairros da capital japonesa, Tóquio, para perceber que o Natal está chegando. Centenas de árvores cobertas de luzes… | G1 Mundo, Folha Mundo, BBC News Brasil
+- s5934d3 [2] Trump signs sweeping farm bill into law as Snap cuts delayed (24/12 10h49) | President hails legislation that aims to shore up federal safety net for farmers and low-income families Donald Trump has signed a five-year farm bill that aims to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for… | The Guardian World, CNBC
+- s66ac60 [2] Ukraine and European allies call for 48-hour truce to extend into January (24/12 10h27) | Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations. | BBC World, DW
+- s539237 [2] Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return (24/12 10h11) | Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland. | NYT World, BBC World
+- s35f220 [2] De monstros a caixões: as tradições de Natal e Ano Novo que vão te surpreender (24/12 08h37) | As tradições inusitadas de Natal e Ano Novo Getty Images/via BBC Merry Christmas, Feliz Navidad, Joyeux Noël, 聖誕快樂, Frohe Weihnachten! Ou... Feliz Natal para você! Muitas tradições relativas ao Natal e ao Ano Novo podem ser encontradas em todo o mundo, como o… | G1 Mundo, BBC News Brasil
+- s7c7e10 [2] Quem são os cristãos que não comemoram o Natal? (24/12 07h31) | Quem são os cristãos que não comemoram o Natal? Getty Images via BBC Se é praticamente consenso que Jesus existiu enquanto figura histórica, da mesma forma se entende que a data de seu nascimento é incerta. Não há nenhum documento ou texto antigo no qual… | G1 Mundo, BBC News Brasil
+- sd7b4d4 [2] U.S. and China Extend Trade Truce to July (24/12 03h37) | Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips. | NYT Business, BBC World
+- sb6ee13 [2] Um mineiro morre e 26 são resgatados em mina de ouro na Bolívia (24/12 01h29) | El Niño provoca extremos climáticos na América do Sul Militares resgataram nesta quarta-feira (23) 25 trabalhadores que estavam presos desde a véspera em uma mina de ouro na Bolívia devido a uma enxurrada causada por tempestades, informou o ministro da… | Folha Mundo, G1 Mundo
+- s04b7aa [2] Assembleia Geral da ONU confirma Catherine Pollard como chefe interina (23/12 17h27) | ONU escolhe Catherine Pollard como secretária-geral interina A Assembleia Geral das Nações Unidas (ONU) confirmou Catherine Pollard como chefe interina nesta quarta-feira (23), dois dias após a indicação do Conselho de Segurança. Pollard foi aprovada por… | G1 Mundo, Folha Mundo
+- sb140ee [1] Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran? (24/12 08h00) | South China Morning Post
+- s8a80fc [1] Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia (24/12 10h39) | The Guardian World
+- se03f1e [1] China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor (24/12 10h25) | G1 Mundo
+- s7503fd [1] Ukraine: Christmas ceasefire begins after deadly Russian attacks (24/12 08h03) | France 24
+- s43c9f8 [1] Russia-Ukraine ceasefire begins. History suggests these deals rarely hold (24/12 07h34) | Al Jazeera
+- s1c01b5 [1] Cessar-fogo entre Ucrânia e Rússia começa e Trump diz: 'Espero que honrem' (23/12 21h10) | G1 Mundo
+- s898773 [1] China unveils plans for key moon missions in 2027, including lander’s first flight (24/12 10h09) | South China Morning Post
+- sc585be [1] Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare (24/12 09h52) | BBC World
+- s943e1c [1] Turkiye begins transfer of Russian S-400 missile systems (24/12 08h43) | Al Jazeera
+- s5d342b [1] China protests to Japan after knifeman gets suspended jail term for embassy break-in (24/12 08h00) | South China Morning Post
+- scfa6f3 [1] Israeli strike kills two in Gaza as children’s hospital generator fails (24/12 07h46) | Al Jazeera
+- s775f3d [1] Ukraine: Foster families offer children a new home amid war (24/12 07h01) | France 24
+- s3f3cc4 [1] Singapore’s 2026 viral highlights: minister’s Dear You slip, haze row and AI risks (24/12 07h00) | South China Morning Post
+- sc11b7f [1] Christmas truce takes effect in war-weary Ukraine (24/12 06h53) | France 24
+- s512354 [1] Suspected AI hack hits Singapore health group, 1.1m residents’ data exposed (24/12 06h29) | South China Morning Post
+- sd693b0 [1] China patrols near Sabina Shoal in push for routine presence in contested waters (24/12 06h18) | South China Morning Post
+- sf22565 [1] Chips dos EUA equiparam drones do Irã que atacaram forças americanas (24/12 04h00) | Folha Mundo
+- s0744d6 [1] As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward (23/12 22h09) | NYT World
+- sdd2de2 [1] Tanzania: El Niño Is Still Here, Stop Taking Chances (24/12 10h35) | AllAfrica
+- s7dde75 [1] Bethlehem celebrates Christmas with hopes for post-war future in occupied West Bank (24/12 10h07) | France 24
+- sd7fd03 [1] Trump administration to scrap rules around preventing methane emissions (24/12 10h00) | The Guardian World
+- sa7ee5d [1] ‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot (24/12 10h00) | Al Jazeera
 
 ## E · Mundo: economia e mercados
-- sd8a899 [2] Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia (23/12 06h44) | The IMF approved another $1.6 billion for Kyiv but warned that public debt could exceed 130% of GDP by 2028, with the global lender expecting Russia's war to continue through next year. | CNBC, DW
-- sae6e3f [1] AI enters its voice era as OpenAI, Anthropic and Meta vie to win users (23/12 09h00) | CNBC
-- s7b2dcb [1] Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker (23/12 05h46) | CNBC
-- sa2d0da [1] Anthropic AI agents could lie, cheat and bypass safety controls, says independent report (23/12 09h36) | BBC Business
-- sf5d3e3 [1] Republicans are losing faith in the economy under Trump, surveys show (23/12 10h33) | CNBC
-- sf31e30 [1] The S&P 500's biggest winner this year isn't an AI name. How to trade it from here (23/12 08h40) | CNBC
-- s15041f [1] Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs (23/12 08h00) | The Guardian Business
-- s4756c9 [1] Idealism, Capitalism and the Law Firm That Cut a Deal With Trump (23/12 08h00) | NYT Business
-- s88d1b9 [1] 5 Warm Weather Hotels Where You Can Escape the Cold (23/12 07h03) | NYT Business
-- s8354b8 [1] AI Is Coming for the Corporate Org Chart, and Middle Managers (23/12 07h00) | NYT Business
-- se03580 [1] Why new US chip controls will be all but impossible to enforce (23/12 06h57) | BBC Business
-- s645c1c [1] Japan’s megabanks are betting billions on India’s credit boom (23/12 02h07) | CNBC
-- sb45602 [1] OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say (23/12 01h45) | CNBC
-- s4a9e24 [1] Chip Export Bills Could Reorder Trade and Risk Retaliation (22/12 22h11) | NYT Business
-- sf4f87b [1] Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’ (22/12 08h00) | The Guardian Business
-- s2ab3f4 [1] How a Taste of Very Sweet Yogurt Led to a Rash of Lawsuits (23/12 10h48) | NYT Business
-- sa64bb1 [1] Prices Remained Elevated in November Despite Falling Energy Costs (23/12 10h39) | NYT Business
-- se0dd49 [1] This Christmas, Americans are spending like Santa but feeling like Scrooge (23/12 09h30) | The Guardian Business
-- sffc880 [1] Pet owners given more information on vet costs as reforms kick in (23/12 07h39) | BBC Business
-- s576c49 [1] Cost of living squeeze hitting foodbank donations (23/12 03h09) | BBC Business
-- sbccd49 [1] Why TV prices are beating inflation (22/12 21h01) | BBC Business
-- s8203c3 [1] Share Energy set to increase electricity prices by 21% (22/12 18h37) | BBC Business
+- s996a27 [3] SpaceX Says It Throttled Starlink in Ukraine Over Drone Use (24/12 08h09) | Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more. | NYT Business, France 24, CNBC
+- s8945cd [1] Oil price falls after Trump says no immediate plans for strikes on Iran (23/12 11h22) | The Guardian Business
+- s6e6d2e [1] AI is accelerating cyberattacks , experts warn of even more damage in 2027 (24/12 03h00) | CNBC
+- s8c9473 [1] Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes (23/12 18h07) | NYT Business
+- sa349de [1] How the U.S. Blockade Has Crushed Iran’s Oil Exports (23/12 14h22) | NYT Business
+- s73954d [1] ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia (23/12 14h10) | CNBC
+- s86f6fc [1] Cancelled Nvidia orders spark glut in secondhand AI chip market (23/12 11h38) | The Guardian Business
+- s009ad5 [1] How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling (24/12 09h27) | NYT Business
+- s8065de [1] U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China (23/12 22h57) | NYT Business
+- s4713f1 [1] The controversial Rosebank oil field in Britain highlights a global energy tension (24/12 03h07) | CNBC
+- sf246c4 [1] Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation (23/12 21h27) | CNBC
+- sdf208f [1] Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ (23/12 18h37) | CNBC
+- s417c38 [1] Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses (24/12 10h43) | CNBC
+- sacb23f [1] Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover (24/12 08h59) | BBC Business
+- s21c777 [1] Singapore to Bring Criminal Charges Against Megaspeed (24/12 08h17) | NYT Business
+- sc2f2ba [1] Have You Found These Features in Your Phone’s Web Browser? (24/12 07h02) | NYT Business
+- s04d4fd [1] Chris Mason: How a chart about disposable income helps explain politics now (24/12 07h01) | BBC Business
+- sf01b2a [1] 'Isolating' but 'hopeful': Making the most of Christmas without a job (24/12 04h51) | BBC Business
+- sdd4f64 [1] Almost four out of 10 pints are short measures (24/12 03h25) | BBC Business
+- se7c51a [1] Record numbers juggling two jobs, university says (24/12 03h22) | BBC Business
+- s1d9acc [1] Foodbank welcomes Christmas vouchers to help families (24/12 03h13) | BBC Business
 
 ## F · Tecnologia, IA e inovação
-- s21babb [2] Grammarly settles lawsuit from authors over its AI ‘expert review’ feature (22/12 20h28) | Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its "Expert Review" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the… | The Verge, NYT Business
-- s689c51 [1] U.S. Chips Powered Iranian Drones That Attacked American Forces (22/12 18h00) | NYT Technology
-- se910a6 [1] Congress just made it a lot harder for Trump to keep his trade truce with China (22/12 14h20) | Ars Technica
-- s906d55 [1] Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira (22/12 14h58) | G1 Tecnologia
-- s8dda39 [1] Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit (23/12 09h00) | Ars Technica
-- sd68c7d [1] X fora do ar? Rede social tem instabilidade nesta terça-feira (22/12 16h13) | G1 Tecnologia
-- s6ec7e1 [1] Meta is glasslighting me on smart glasses privacy (22/12 19h06) | The Verge
-- s17308d [1] Mathematicians challenge OpenAI to show its receipts (22/12 16h54) | The Verge
-- s8d602c [1] Ars Technica's top video games of 2026 (23/12 09h00) | Ars Technica
-- s1bf5e3 [1] Are We Starting to Talk Like Chatbots? (23/12 07h02) | NYT Technology
-- s7b5489 [1] Season’s Greetings! With an Assist From A.I. (23/12 07h01) | NYT Technology
-- sbdd4bd [1] Have We Reached the End of Normal? (23/12 07h01) | NYT Technology
-- s1782f8 [1] I tested five of the latest MacBook Neo competitors , they’re surprisingly good (23/12 10h25) | The Verge
-- s544dbd [1] No human in the loop (23/12 09h02) | The Verge
-- s6c0ddd [1] This $99 phone has a vibe-codable OS (23/12 07h39) | The Verge
-- s0cc9e3 [1] NASA schedules emergency spacewalks for space station due to thermal issue (22/12 20h14) | Ars Technica
-- s125557 [1] SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas (22/12 19h30) | Ars Technica
-- s9f48ad [1] Tech Life (22/12 19h30) | BBC Technology
-- sd5a217 [1] Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws (22/12 17h54) | Ars Technica
-- sdc4a56 [1] The Chaos of Amazon Is Staring Right at Us (22/12 17h01) | NYT Technology
-- s638500 [1] The year wearables got creepy (22/12 19h05) | The Verge
+- see648c [2] Meta ordered to stop selling smart glasses in the Netherlands (24/12 09h34) | A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing… | The Verge, BBC World
+- s1ba380 [1] Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” (23/12 14h22) | Ars Technica
+- sef080b [1] Meta employees knew AI answers might ‘drive traffic away from publishers’ (24/12 10h08) | The Verge
+- sab2787 [1] Justiça da Holanda manda Meta suspender vendas de óculos inteligentes por risco à privacidade (24/12 10h03) | G1 Tecnologia
+- s59aa75 [1] OpenAI resumes testing model that wrote poetry and held a wedding (24/12 07h50) | The Verge
+- s70d1a5 [1] Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine (23/12 18h00) | Ars Technica
+- s2515a2 [1] Google’s A.I. Agent Has Arrived. Try These 5 Tasks. (23/12 17h11) | NYT Technology
+- sa22e85 [1] "Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts (23/12 15h30) | Ars Technica
+- sc777b2 [1] SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’ (23/12 18h40) | The Verge
+- s01bbcf [1] Tesla delivers first steering-wheel-less Cybercab to private buyer (23/12 18h15) | The Verge
+- seb5798 [1] US AI regulations, from principles to (a lack of) actions (23/12 13h01) | Ars Technica
+- sc49923 [1] We found the crypto wallets used to funnel hundreds of millions to Trump and his sons (23/12 12h30) | Ars Technica
+- sa3a5e9 [1] Samsung’s new stove will watch your pot so it doesn’t boil over (23/12 13h46) | The Verge
+- s141812 [1] The best tech of 2026 wasn't the stuff companies wanted me to buy (24/12 10h00) | Ars Technica
+- scf46db [1] The FCC is retroactively banning ‘DJI white-label’ products (24/12 08h37) | The Verge
+- s63efb0 [1] Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas. (23/12 19h11) | NYT Technology
 
 ## G · Esportes
-- s74049d [1] Goleira Kate Tapia deixa o Palmeiras após sete títulos conquistados (23/12 10h10) | Gazeta Esportiva
-- s94d9fa [1] Veja onde os jogadores do Brasileirão curtiram as férias (23/12 09h47) | Gazeta Esportiva
-- s4c4c2e [1] Ídolo de Santos e São Paulo, Serginho Chulapa completa 73 anos: relembre fotos (23/12 08h57) | Gazeta Esportiva
-- seac34e [1] As melhores dancinhas do Neymar Jr no Santos; confira! (23/12 07h08) | Gazeta Esportiva
-- s28d14d [1] Veja os três principais jogadores do Palmeiras na temporada 2026 (23/12 07h00) | Gazeta Esportiva
-- s1011cb [1] Santos espera resolver renovações nos próximos dias e mantém confiança por Gabigol (23/12 10h35) | Gazeta Esportiva
-- se81a16 [1] Mirassol 2.0? Novorizontino contrata trio de jogadores do maior rival (23/12 10h20) | ge
-- sf07b29 [1] Confira os resultados dos quatro catarinenses na 4ª rodada da Superliga B Feminina (23/12 10h18) | ge
-- s652307 [1] Barra anuncia a contratação de meia cria do Corinthians e ex-Figueirense (23/12 10h03) | ge
-- s6a2c39 [1] Time da Turquia entra na disputa para contratar o atacante Gui Negão, do Corinthians (23/12 10h02) | ge
-- sce2022 [1] Santa Cruz oficializa contratação de atacante Renan Henrique, ex-Brusque (23/12 10h34) | ge
-- sa98f5f [1] Serra Branca contrata atacante Talisson e volante formado na base de Fortaleza e CRB para Paraibano (23/12 10h33) | ge
-- s3dda00 [1] 5 of the most dramatic intra-team battle moments of 2026 (sem data) | Fórmula 1
-- s31858e [1] Alpine announce 2027 season launch date (sem data) | Fórmula 1
-- s01ae55 [1] Our writers on the best drivers and stories from 2026 (sem data) | Fórmula 1
-- s2cedfb [1] Aston Martin’s best and worst moments from 2026 (sem data) | Fórmula 1
+- sac166a [2] Richarlison é anunciado por clube turco e deixa o Tottenham após quatro temporadas (24/12 10h51) | Richarlison foi anunciado pelo Trabzonspor e deixará o Tottenham em janeiro de 2027. Fora dos planos de Roberto De Zerbi, o atacante brasileiro também esteve próximo de acertar com o Vasco. O post Richarlison é anunciado por clube turco e deixa o Tottenham… | Gazeta Esportiva, CNN Brasil
+- s8e8bdb [1] Conmebol revela quanto o Palmeiras acumulou em premiação com o tetra da Libertadores (24/12 08h38) | Gazeta Esportiva
+- s31168f [1] São Paulo abre vaga para CEO no LinkedIn; confira (24/12 08h04) | Gazeta Esportiva
+- s8adad9 [1] Morre Luis Paulo Rosenberg, ex-vice-presidente do Corinthians, aos 82 anos (24/12 10h41) | Gazeta Esportiva
+- s7c2955 [1] Victor Luis não renova com o Mirassol e fica livre no mercado (24/12 10h31) | ge
+- s243f9f [1] Alvo do Vasco, Richarlison acerta com o Trabzonspor, da Turquia (24/12 10h28) | ge
+- sdccc68 [1] Cruzeiro-PB empata contra América-RN em 1º teste de olho no retorno à elite do Paraibano (24/12 10h01) | ge
+- sa3fb65 [1] Acesso, elenco, clássicos e mais: veja cinco desafios de Pezzolano no Botafogo (24/12 10h00) | ge
+- sfbb108 [1] Athletico faz proposta pelo volante Lucas Rodrigues e aguarda definição entre Goiás e Vasco (24/12 09h50) | ge
+- sc20215 [1] São Paulo encaminha contratação do zagueiro Kanu, do Bahia (24/12 09h31) | Gazeta Esportiva
+- saa6bae [1] “Correr menos, dar mais sprints e vencer”, diz Iraola, treinador do Liverpool (24/12 09h28) | Gazeta Esportiva
+- s3265d9 [1] São Paulo inscreve sete jogadores que passaram pelo profissional para a Copinha 2027; veja lista (24/12 08h51) | Gazeta Esportiva
+- s8f5874 [1] Jolyon Palmer hands out his awards after a dramatic 2026 season (sem data) | Fórmula 1
+- s6081ba [1] São Bento lança time de futsal para formação de jogadores da base (24/12 10h36) | ge
+- s7f4269 [1] Audi’s best and worst moments from 2026 (sem data) | Fórmula 1
+- s80c2c6 [1] Did pole position prove profitable for bettors in 2026? (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- s10168f [1] ‘Everybody could become a PI’: Google research chief on how AI is changing science (23/12 00h00) | Nature
-- s390db6 [1] ‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland (23/12 05h00) | The Guardian Environment
-- sf57f31 [1] Lost in the machine: what AI still can’t translate (23/12 00h00) | Nature
-- s84ec00 [1] Severe weather threatens busy US holiday travel (23/12 09h54) | BBC Science
-- scf321a [1] ‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health? (23/12 09h39) | The Guardian Environment
-- s954bf2 [1] Millions in California brace for ‘king tides’ and flooding amid cold snap (23/12 08h00) | The Guardian Environment
-- sb13700 [1] Christmas on the island will just be us … and the dog, 300 sheep and hundreds of Atlantic grey seals (23/12 06h00) | The Guardian Environment
-- s077380 [1] Christmas Eve supermoon set to light up sky (23/12 03h06) | BBC Science
-- sdd2e9f [1] A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics (23/12 03h00) | The Guardian Environment
-- sadda2c [1] SpaceX completes first full recovery of Starship rocket (22/12 22h19) | BBC Science
-- sc4f14a [1] Meteor showers and a double rainbow - your most stunning weather photos of 2026 (22/12 21h10) | BBC Science
-- sc57a07 [1] Improving our historical record (23/12 00h00) | Nature
-- s72098b [1] PubPeer to pay moderators as numbers of comments climb (23/12 00h00) | Nature
-- sb02d82 [1] Scientists keep using the wrong antibodies: three ways to fix the problem (23/12 00h00) | Nature
-- s7257cf [1] Widespread alarm over US plan to ‘erase’ part of public lands management (22/12 18h15) | The Guardian Environment
-- s240164 [1] Severe storm to cause major holiday disruption in the US (22/12 16h30) | BBC Science
+- s3d18ec [1] Could placing datacenters to sea avoid the environmental harms they pose on land? (24/12 09h00) | The Guardian Environment
+- s61a034 [1] Christmas supermoon shines in festive skies (24/12 08h39) | BBC Science
+- sdb3ef8 [1] Biggest supermoon of 2026 lights up night sky (24/12 08h17) | BBC Science
+- s112bf6 [1] ‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica (24/12 06h00) | The Guardian Environment
+- s24eb90 [1] Curb chemicals linked to infertility, cancer and brain damage, UN urges (24/12 05h00) | The Guardian Environment
+- sea4390 [1] Beavers return to valley after 500-year absence (24/12 03h17) | BBC Science
+- s1260ed [1] Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler (23/12 12h31) | The Guardian Environment
+- sdf3d0e [1] A New Orleans backyard staple, almost erased by Hurricane Katrina, stages a comeback (23/12 12h00) | The Guardian Environment
 
 ## I · Cultura
-- s1213ee [2] Clint Eastwood: relembre filmes marcantes do ator e diretor e saiba onde assistir (23/12 07h45) | Morre Clint Eastwood aos 96 anos O ator e cineasta Clint Eastwood, vencedor do Oscar, morreu aos 96 anos nesta terça-feira (22), em sua casa em Carmel, na Califórnia. De acordo com a porta-voz da família, Susie Arons, ele morreu de causas naturais. Ator de… | G1 Pop & Arte, BBC News Brasil
-- s65b5da [1] Benito Di Paula, Claudette Soares, Rick, Claudionor Germano, Noca da Portela, Alvin L e Guto Graça Mello estão entre as perdas da música brasileira em 2026 (23/12 04h00) | G1 Pop & Arte
-- sde927e [1] Em seu último aniversário, Clint Eastwood foi alvo de Fake News com foto manipulada com IA (22/12 23h31) | G1 Pop & Arte
-- scd0f6c [1] Após fala homofóbica de Leonardo, nora do cantor publica texto contra preconceito; entenda (23/12 08h23) | G1 Pop & Arte
-- sb790ed [1] Lô Borges ganha tributo póstumo em janeiro com álbum que apresenta 17 gravações do cancioneiro do artista (23/12 06h00) | G1 Pop & Arte
-- s6e3398 [1] Película de privacidade causa dor de cabeça? Gabi Brandt faz alerta e médicos explicam (23/12 05h00) | G1 Pop & Arte
-- sd10e04 [1] as séries gringas que eu vi em 2026 (23/12 05h00) | G1 Pop & Arte
+- s5f811c [1] Sabrina Sato mostra Rio no colo pela primeira vez: 'amor imenso' (24/12 09h58) | G1 Pop & Arte
+- s6084d1 [1] Mariene de Castro apresenta o álbum audiovisual 'Cantadeira' com baiões e xotes gravados no interior da Bahia (24/12 00h00) | G1 Pop & Arte
+- s1cbc45 [1] Paula Fernandes reaviva 'Ave Maria natureza' com padre Fábio de Melo em single para o Natal (24/12 04h00) | G1 Pop & Arte
+- s2b292e [1] Quem é o personagem do século 14 que liga Jorge Ben Jor à saga 'Harry Potter' (24/12 04h00) | G1 Pop & Arte
+- s7a175f [1] Sabrina Sato divulga 'árvore da vida' em carimbo com placenta após parto de Rio; veja FOTO (23/12 14h03) | G1 Pop & Arte
+- s505e98 [1] Sabrina Sato e Nicolas Prattes: relembre a trajetória do casal até o nascimento do 1º filho (23/12 13h33) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- s78ca63 [2] Quem foram Joaquim e Ana, os avós de Jesus e pais de Maria? (23/12 10h20) | Em termos históricos, pouquíssimo se sabe sobre quem foram Joaquim e Ana, os pais de Maria, mãe de Jesus . Biologicamente, é óbvio que Jesus teve avós?mesmo que não os tenha conhecido. Leia mais (12/23/2026 - 10h20) | Folha Em cima da hora, BBC News Brasil
-- sb105df [1] Bolsas na Ásia fecham mistas após ceticismo de Trump em restringir exportação de chip (23/12 10h16) | CNN Brasil
-- sd65ece [1] Flávio Bolsonaro deverá manter foro privilegiado em processos no STF mesmo após fim do mandato, dizem juristas (22/12 21h14) | BBC News Brasil
-- s4290e2 [1] Bom Prato de Sorocaba oferece almoço especial de Natal por R$ 1; confira o cardápio (23/12 10h29) | G1
-- s241db9 [1] Presidente do Santos abre o jogo sobre Gabigol: “Temos uma boa relação com o Cruzeiro” (23/12 10h14) | CNN Brasil
-- s3e294f [1] Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (23) (23/12 10h02) | CNN Brasil
-- sf080ff [1] Alimentos sobem 1,34% no IPCA-15 de dezembro e pressionam a inflação (23/12 09h28) | CNN Brasil
-- safd540 [1] Projeto que pode mudar arrecadação do Ecad avança na Câmara e gera críticas (23/12 10h00) | Folha Em cima da hora
-- s2112ba [1] O que é broncoaspiração e o que aconteceu com o bebê que aspirou um grão de pipoca (23/12 10h42) | G1
-- s3c9ad9 [1] Copasa terá reajuste médio de 7,74% nas tarifas de água e esgoto em 2027; entenda (23/12 10h31) | G1
-- sc7aa3e [1] Franco Colapinto reage a comparação com Ayrton Senna na Fórmula 1: “Delírio” (23/12 09h42) | CNN Brasil
-- s97d30a [1] Trabuco despacha em Brasília em meio à expectativa de anúncio da equipe econômica (23/12 09h11) | CNN Brasil
-- sb5b45e [1] Palavra 'aniversário' nasce da relação entre a virada de ano e a poesia (23/12 10h00) | Folha Em cima da hora
-- s5af99e [1] O Natal, o El Niño e o mar gelado (23/12 10h00) | Folha Em cima da hora
-- s9cfca1 [1] Polícia investiga morte durante abordagem da Guarda Civil de São Paulo (23/12 08h28) | Agência Brasil
-- s33da23 [1] Casa de três andares desaba na Grande São Paulo (23/12 07h45) | Agência Brasil
-- s0f49cb [1] Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais (22/12 20h39) | Agência Brasil
-- s044a3e [1] 7 das maiores descobertas científicas de 2026 , e uma revelação exclusiva (22/12 12h47) | BBC News Brasil
-- sc2b998 [1] Uva, bacalhau e frutas cristalizadas lideram alta variação de preços para ceias de Natal e Réveillon em Fortaleza (23/12 10h41) | G1
-- s2bb6c8 [1] Inmet: alerta vermelho de onda de calor atinge 11 cidades do RN (23/12 10h40) | G1
-- sefd35b [1] Polícia indicia mulher por homofobia contra o próprio irmão após ofensas durante discussão sobre cuidados do pai idoso, no Paraná (23/12 10h36) | G1
-- s97b889 [1] O impacto nas nossas vidas com a mudança científica da definição de 1 segundo (23/12 08h49) | BBC News Brasil
-- sbff9fc [1] 'Boas Festas': a trágica história do autor de uma das mais famosas canções natalinas do Brasil (23/12 08h32) | BBC News Brasil
+- se11cde [1] Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo e recebe apoio de líderes europeus (24/12 10h41) | G1
+- sccbece [1] Hemonúcleo de Barra Mansa terá horário especial para doação de sangue no fim de ano (24/12 10h46) | G1
+- scf91ca [1] Animais do Zoológico de Volta Redonda ganham ceia especial de Natal (24/12 10h46) | G1
+- sbe7d42 [1] Jovem é preso por tráfico de drogas em Barra do Piraí (24/12 10h45) | G1
+- s51a9f3 [1] SpaceX confirma ter restringido uso do Starlink pela Ucrânia devido à utilização de drones (24/12 10h38) | CNN Brasil
+- s33a6ac [1] Inpasa investirá R$ 800 milhões para ampliar usina de etanol na Bahia (24/12 09h56) | CNN Brasil
+- s251b20 [1] Rio tem previsão de máxima de 42°C nesta quinta-feira (24); veja dicas para enfrentar o calorão (24/12 09h56) | Folha Em cima da hora
+- sa4db5e [1] TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina (24/12 09h30) | Agência Brasil
+- s627d19 [1] Linha 7-rubi tem operação parcial após queda de balão em São Paulo (24/12 09h12) | Folha Em cima da hora
+- s827073 [1] Recordar TV especial de Natal celebra Clara Nunes na TV Brasil (24/12 08h40) | Agência Brasil
+- sce6503 [1] Congresso suspende resolução que orienta abortos a vítimas de estupro (23/12 21h38) | Agência Brasil
+- sbd46c4 [1] Fachin: ameaças a membros do STF afrontam independência do Judiciário (23/12 20h26) | Agência Brasil
+- sb218a5 [1] Dólar cai para R$ 5,64 após confirmação de equipe econômica (23/12 20h13) | Agência Brasil
+- sfe5819 [1] Luxemburgo compara Ronaldinho a Pelé: “Não chegou porque não quis” (24/12 10h49) | CNN Brasil
+- sb2ef10 [1] Jovem de 19 anos é preso suspeito de esfaquear a namorada em Estreito, no MA (24/12 10h49) | G1
+- s35e7ce [1] Mãe e filho de 6 anos morrem após carro capotar em rodovia de MT (24/12 10h48) | G1
+- s70ee43 [1] Chester, o superfrango de origem misteriosa que conquistou o Natal no Brasil (24/12 10h40) | BBC News Brasil
+- s3d9dec [1] Christian Dior: família Arnault quer comprar ações restantes por 426 euros cada (24/12 10h26) | CNN Brasil
+- s8065c4 [1] Rodovias de SP devem receber mais de 105 milhões de veículos entre Natal e Ano Novo (24/12 10h19) | CNN Brasil
+- s614eb1 [1] Rio tem 38.431 clientes sem luz na véspera de Natal e enfrenta acúmulo de lixo em meio à onda de calor (24/12 10h15) | CNN Brasil
+- s31c200 [1] Última e maior superlua desde 2019 ilumina o céu ao redor do mundo (24/12 07h44) | BBC News Brasil
+- sd221d7 [1] Jesus no futebol (24/12 10h10) | Folha Em cima da hora
 
-(202 de 427 histórias listadas; as demais estão em data/latest.json.)
+(187 de 382 histórias listadas; as demais estão em data/latest.json.)
