@@ -1,5 +1,5 @@
-# Coleta 26/12/2026 10h05 (BRT) · data 2026-12-26
-Janela: últimas 30h · feeds 47/50 · 313 itens · 267 histórias.
+# Coleta 27/12/2026 10h19 (BRT) · data 2026-12-27
+Janela: últimas 30h · feeds 47/50 · 328 itens · 287 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
@@ -11,154 +11,177 @@ Feeds com falha hoje: Nature, Secovi-SP, Massa Cinzenta
 - Ibovespa: 166.987,00 em 23/12/2026, +0,63% vs 22/12/2026 (Yahoo Finance (não oficial))
 - S&P 500: 7.430,93 em 24/12/2026, +0,71% vs 23/12/2026 (Yahoo Finance (não oficial))
 - Nasdaq: 25.187,15 em 24/12/2026, +0,63% vs 23/12/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 90,80 em 24/12/2026, +0,17% vs 23/12/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 3.646,70 em 24/12/2026, +0,78% vs 23/12/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 87,94 em 24/12/2026, -2,99% vs 23/12/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 3.651,50 em 24/12/2026, +0,91% vs 23/12/2026 (Yahoo Finance (não oficial))
 - Dólar/Real (mercado): 5,6436 em 26/12/2026, -0,03% vs 23/12/2026 (Yahoo Finance (não oficial))
 
+## K · Brasil: construção civil e mercado imobiliário
+- s5f3f8e [2] Lula confirma Gilberto Kassab no Ministério das Cidades (26/12 13h14) | O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste sábado (26), que Gilberto Kassab será o ministro das Cidades no próximo mandato, a partir de janeiro. No início de dezembro, a colunista do g1, Natuza Nery, publicou que o presidente do PSD tinha… | Agência Infra, G1 Política
+- s76298d [1] Com crédito imobiliário mais caro, compra da casa própria vai exigir mais planejamento em 2027 (26/12 23h00) | Folha Mercado
+- s883390 [1] Novo ministério dará agilidade a projetos estratégicos no governo, diz Lula (26/12 12h09) | Agência Infra
+- sb3b14f [1] Incorporadoras querem Minha Casa, Minha Vida para imóvel de até R$ 1,4 milhão; entenda (26/12 23h00) | Folha Mercado
+
 ## B · Brasil: política e governo
-- sf4d53e [3] Incêndio em lar de idosos deixa ao menos 14 mortos em Santa Catarina (26/12 09h08) | (Foro: CBMSC) " data-large-file="https://www.infomoney.com.br/wp-content/uploads/2026/12/Bombeiros.jpeg?fit=1280%2C958&quality=70&strip=all" />Fogo consumiu a Casa de Repouso Lírio do Campo em Porto Belo, no litoral norte de Santa Catarina; incêndio foi… | InfoMoney, Poder360, BBC News Brasil
-- sd7278c [1] Datafolha: 40% consideram ruim ou péssimo o trabalho dos ministros do STF (26/12 08h21) | G1 Política
-- s8f7bc7 [1] Datafolha: Avaliação negativa do STF recua para 40% após recorde histórico (25/12 23h00) | Folha Poder
-- s51dc40 [1] Marinho priorizará mudança em regras para indicação no STF caso eleito para chefiar o Senado (25/12 15h00) | Folha Poder
-- s4eba62 [1] Sobreviventes da nova reforma tributária (26/12 09h20) | Conjur
-- s2ecca9 [1] Uma IA que fala português, mas conhece pouco do Brasil (26/12 08h00) | Conjur
-- sb2da01 [1] Temperatura no Rio deve chegar a 43ºC e em São Paulo a 39ºC neste sábado (26/12 07h49) | Poder360
-- s661b35 [1] STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza (26/12 07h42) | Conjur
-- s2eeead [1] Pão-de-índio preservado por quase 800 anos na Amazônia desafia mitos (26/12 06h30) | Poder360
-- se8af85 [1] Estudo indica que artrópodes gigantes surgiram por falta de predadores (26/12 06h10) | Poder360
-- s522cfa [1] Novas escolhas de Lula podem ampliar espaço do PT no primeiro escalão após queda de participação no último governo (26/12 00h00) | G1 Política
-- scd9885 [1] STF tem cinco votos contra defesa obrigatória de agentes públicos em licitações (25/12 16h35) | Conjur
-- sddb505 [1] Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico' (25/12 12h29) | G1 Política
-- seeac36 [1] Justiça condena OpenAI por bloquear advogado após perguntas sobre fraude às urnas eletrônicas (25/12 12h32) | Folha Poder
-- sccd9a2 [1] Navio militar dos Estados Unidos é avistado na costa de Cuba (26/12 09h45) | Poder360
-- s904b43 [1] Dino vota contra responsabilização automática de investidor por dívida trabalhista (26/12 08h53) | Conjur
-- s786e5f [1] Mudança em regra de conselho profissional pode retroagir em favor de réu (26/12 08h23) | Conjur
-- s8e375f [1] Passagem de frente fria aumenta risco de tempestades no RS (26/12 07h54) | Poder360
-- s7bd9ed [1] Comissão aprova sistema para mapear violência contra mulheres deficientes (26/12 07h00) | Poder360
-- s0a4422 [1] Folha inovou em cobertura, formatos e projetos; veja destaques de 2026 (26/12 10h00) | Folha Em cima da hora, Folha Poder
-- s51d541 [1] Janones pede para arquivar caso de 'rachadinha' após acordo, e Fux vai decidir (26/12 04h00) | Folha Poder
-- s974569 [1] Jornalista morre após ser baleado dentro de carro no interior de SP (25/12 20h14) | Folha Poder
-- s71e923 [1] Meu refugiado favorito (25/12 14h28) | Folha Poder
+- s50d403 [2] Sérvia realiza eleição presidencial após explosões em fábrica (27/12 09h58) | Um homem passa por um cartaz eleitoral do candidato à Presidência da Sérvia pela Lista dos Estudantes, Radomir Saicic, professor de química de 65 anos, em Belgrado, na quarta-feira (23 de dezembro de 2026). AP/Darko Vojinovic Os sérvios começaram a votar… | Poder360, G1 Mundo
+- s28daac [2] Quem é Fátima Bezerra, futura ministra das Mulheres no governo Lula (27/12 09h50) | Governadora Fátima Bezerra é anunciada ministra da mulher do governo Lula 4 Após dois mandatos à frente do governo do Rio Grande do Norte, Fátima Bezerra (PT), de 71 anos, foi convidada para assumir o Ministério das Mulheres no quarto governo do presidente… | G1, Agência Brasil, G1 Política
+- s824f45 [2] Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR (26/12 15h24) | O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da Procuradoria-Geral… | Agência Brasil, G1 Política
+- scc6526 [2] Lula lamenta incêndio em lar de idosos de SC e promete fiscalização (26/12 12h44) | O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o trágico incêndio em um lar de idosos no município de Porto Belo (SC), que deixou 14 mortos e outros sete feridos. A tragédia ocorreu na noite de sexta-feira (25) na casa de repouso… | Agência Brasil, G1 Política
+- s7c5129 [1] Kassab vira ministro de Lula após alianças com Maluf, Serra, Dilma, Temer e Tarcísio (26/12 15h16) | Folha Poder
+- se328b7 [1] Apoiei Flávio porque novo Brasil se identifica mais com ele do que com Lula, diz Mangabeira Unger (26/12 23h00) | Folha Poder
+- sfe2596 [1] Congresso cria comissão sobre proteção de dados e IA (27/12 09h00) | Poder360
+- s0f5f3f [1] Nacionalidade brasileira originária por adoção? Fundamentos da decisão do STF (27/12 07h02) | Conjur
+- s635d96 [1] Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março (27/12 09h47) | Folha Em cima da hora, Folha Poder
+- scce096 [1] Escolhido por Lula para Justiça começa a montar ministério, e cotado para Portos enfrenta escrutínio (26/12 23h00) | Folha Poder
+- sc556ea [1] Lula 4 tem 281 promessas em plano de governo, mas só 11 trazem meta mensurável (26/12 23h00) | Folha Poder
+- sb97c10 [1] STJ profere 213 mil decisões em direito privado em 2026 (27/12 10h00) | Poder360
+- sd29348 [1] Congresso muda 31 artigos da Constituição em 2026, maior nº desde 1998 (27/12 10h00) | Poder360
+- s503ba8 [1] Governo dos EUA tenta substituir Trump como réu em ação de US$ 83 mi (27/12 08h54) | Conjur
+- s1f4ec2 [1] Onda de calor associada ao El Niño deixa 13 mortos na Bolívia (27/12 08h34) | Poder360
+- s15c9b1 [1] Cientistas criam pele de silicone para robôs que gera energia (27/12 07h00) | Poder360
+- s96421a [1] Tribunais de Contas se fortalecem em 2026 e focam reforma tributária no novo ano (27/12 06h00) | Folha Em cima da hora, Folha Poder
+- s9f979d [1] Escolhido de Lula para Agricultura tem 3 assessores que acumulam empregos e jornadas incompatíveis (27/12 04h00) | Folha Poder
+- s811cd5 [1] Justiça manda EBC informar como será a transmissão do show de Roger Waters na posse de Lula (26/12 21h13) | G1 Política
+- sdd7e7c [1] Advogado que divulgou ameaças contra Lula e apoiadores é preso em Minas Gerais (26/12 19h47) | G1 Política
+- s07fa27 [1] PF prende advogado investigado por incitar atentado contra Lula (26/12 22h30) | Folha Poder
+- sde2236 [1] Trabalho por diária em supermercados tem fila de até 3 meses (27/12 10h00) | Poder360
+- s737cbc [1] Reagrupamento familiar dispensa antecedentes de solicitante de refúgio (27/12 09h49) | Conjur
+- s0faec3 [1] Dois laudos e uma sentença: a perícia do INSS depois da EC 143/2026 (27/12 09h23) | Conjur
+- sd2b0d2 [1] Aviso sobre blitz não configura crime contra serviço de utilidade pública, diz juiz (27/12 08h23) | Conjur
+- s22aaaf [1] Júlia Lopes de Almeida e o Rio de Janeiro que poderia ter sido (27/12 08h00) | Conjur
 
 ## C · Brasil: economia e negócios
-- sab4504 [2] Ganhou presente e não deu certo? Veja os direitos na troca após o Natal (26/12 08h00) | Cartão-presente ou cesta? Entenda por que o presente físico vence na memória afetiva Crédito: Divulgação Quem ganhou um presente de Natal e não gostou da cor, do modelo ou do tamanho nem sempre tem direito de trocar o produto. 🎁 Pelo Código de Defesa do… | Folha Em cima da hora, Folha Mercado, G1 Economia
-- sa1237a [1] EUA e China conseguirão manter sua frágil trégua em 2027? (26/12 02h00) | G1 Economia
-- s1ddbfa [1] Milei diz que prevê 'fim inevitável' da inflação na Argentina (25/12 18h15) | Folha Mercado
-- sa1c5aa [1] O que a nova composição do Senado pode significar para o STF? (26/12 07h00) | InfoMoney
-- se20c79 [1] Reese Witherspoon diz que sua carreira “não seria possível” na era da IA (26/12 05h00) | InfoMoney
-- sbe5062 [1] Objeto abatido na Finlândia era míssil de cruzeiro russo, diz presidente do país (26/12 09h25) | InfoMoney
-- s3954d4 [1] CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força (26/12 05h00) | InfoMoney
-- s2f6d2f [1] Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos (26/12 05h00) | InfoMoney
-- s9d3aef [1] Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron (25/12 23h00) | Folha Mercado
-- s6b2def [1] Amazon abre caminho para assistentes de compras com IA apesar da ameaça à receita publicitária (25/12 19h57) | Folha Mercado
-- s6b37e8 [1] Após Natal mais quente em 83 anos, SP pode bater novo recorde de calor (26/12 08h33) | InfoMoney
-- s6e9859 [1] Como o calor extremo afeta a saúde dos trabalhadores e a economia (26/12 04h00) | G1 Economia
-- s104312 [1] 'Sou o primeiro a ir embora', diz CEO da Pague Menos após ampliar escala 5x2 (26/12 07h00) | Folha Em cima da hora, Folha Mercado
-- se66e53 [1] As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido' (26/12 00h00) | G1 Economia
-- s51a3ad [1] Desaceleração do emprego se espalha e põe freio em pedidos de demissão (25/12 23h00) | Folha Mercado
-- s57b363 [1] Aluguel caro no Rio afasta morador de perto da praia (25/12 23h00) | Folha Mercado
-- s29a112 [1] Ceron defende regra que prioriza concessionárias em pagamento de precatórios (25/12 23h00) | Folha Mercado
+- s7583c6 [2] Prefeitura decreta emergência em área de incêndio com 14 mortos em casa de repouso em SC (27/12 09h56) | Incêndio em casa de repouso em Porto Belo (SC) – @ismaelsousa/X " data-image-caption=" Incêndio em casa de repouso em Porto Belo (SC) – @ismaelsousa/X "… | CNN Brasil, InfoMoney
+- s8c4874 [2] Israel elimina comandante do Hezbollah; Líbano condena ataque em seu território (27/12 08h55) | Comandante do Hezbollah é morto em ataque israelense, afirma grupo Israel realizou uma série de ataques aéreos na região do Vale do Bekaa, no leste do Líbano e um conhecido reduto do Hezbollah, neste domingo (27). A ofensiva ocorre um dia após as forças… | InfoMoney, G1 Mundo
+- s11981f [2] Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas' (27/12 04h00) | Nora Castro deixou seu cargo em um importante banco mexicano durante a perimenopausa . E Isabel López também se demitiu do emprego como funcionária pública na mesma etapa da vida. Leia mais (12/27/2026 - 04h00) | Folha Mercado, BBC News Brasil
+- s29f652 [1] Comércio exterior muda entre mandatos de Lula, amplia vendas à China e enfrenta tarifas dos EUA (26/12 23h00) | Folha Mercado
+- s9de6eb [1] Clima extremo: semana em SP deve ter onda de calor de até 42ºc, chuvas e ventania (27/12 09h00) | InfoMoney
+- s8df363 [1] 'Me aposentei': profissionais que abandonaram carreiras para produzir conteúdo erótico (27/12 07h56) | G1 Economia
+- se22363 [1] Por que o quarto mandato de Lula será diferente dos três anteriores? (27/12 07h00) | InfoMoney
+- s51e332 [1] Eletricidade é o novo ouro da IA: como investir na corrida por energia em 2027 (27/12 05h00) | InfoMoney
+- sf874b9 [1] Ele cobrava metade do preço dos rivais e fez deles seus fornecedores (27/12 05h00) | InfoMoney
+- s43911e [1] Busca da Amazon mistura anúncios, imagens de IA e avaliações suspeitas (27/12 04h00) | Folha Mercado
+- s258f09 [1] Resorts de esqui apostam em neve feita com água de reúso para driblar mudanças climáticas (27/12 04h00) | Folha Mercado
+- sbb4dd0 [1] Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4 (26/12 23h00) | Folha Mercado
+- sd24cb8 [1] Lula diz que vai voltar a Davos após ausência no terceiro mandato (26/12 12h31) | Folha Mercado
+- sa25831 [1] Litoral de Santa Catarina registra tsunami meteorológico e tempestade de areia (27/12 09h15) | InfoMoney
+- s05e582 [1] Na véspera do Natal, Brasil registrou temperaturas mais altas que as do Saara (27/12 08h25) | InfoMoney
+- s072e17 [1] Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação (27/12 07h30) | G1 Economia
+- s2c7324 [1] Família de Araçatuba mantém viva a cultura dos relógios cuco (27/12 07h30) | G1 Economia
+- sab64a1 [1] Do brinde ao churrasco do dia 1º: qual espumante servir no Ano-Novo (27/12 06h00) | G1 Economia
+- sb2243c [1] Casal transforma tradição de família em fábrica de chocolates e aproveita casca do cacau para fazer chá no ES (27/12 04h00) | G1 Economia
+- s59a77c [1] Qual rentabilidade você realmente precisa obter de seus investimentos? (26/12 18h00) | Folha Mercado
 
 ## D · Mundo: geopolítica
-- sf888d3 [4] Boko Haram attack kills 56 Chadian soldiers, army says (26/12 06h45) | A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday. Army spokesman General Chanane Issakha Acheikh said more than 200 of the group’s militants had been killed in the fighting. | DW, Al Jazeera, BBC World, France 24
-- s7f93bf [3] Rússia ataca Kiev após o fim da trégua de Natal firmada com a Ucrânia (26/12 09h40) | Homem prepara drone StarGate, usado para resgate de feridos, para erguer uma Estrela de Belém na Praça Sofiyska, em Kiev, na Ucrânia, na véspera de Natal. AP/Efrem Lukatsky A trégua de Natal de 48 horas entre Ucrânia e Rússia chegou ao fim nesta sexta-feira… | InfoMoney, G1 Mundo, Folha Mundo
-- sbbb8aa [3] Deslizamentos de terra deixam mortos no Equador e no Peru (26/12 09h12) | Moradores de Manta, no Equador, tentam atravessar rua alagada por chuvas associadas ao fenômeno El Niño, em 18 de dezembro de 2026. Cesar Muñoz/ AP O governo do Equador afirmou que 17 pessoas morreram após os deslizamentos de terra provocados pelas fortes… | Poder360, G1 Mundo, Folha Mundo
-- sf8ff97 [3] At least 14 elderly people killed in retirement home fire in Brazil (26/12 09h10) | At least 14 people were killed and several others were injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze. | BBC World, DW, Al Jazeera
-- sf463da [3] Ebola death toll surpasses 7,000 in DR Congo (26/12 08h35) | Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts. Congo's 17th outbreak, the worst so far, was declared on May 15 and is caused by a species of Ebola for which there is as yet… | Al Jazeera, DW, France 24
-- s9b0542 [3] Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says (26/12 08h31) | One killed and at least 12 people reported injured after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with Moscow… | The Guardian World, DW, France 24
-- s6432b5 [3] Thousands protest in Bangladesh as ousted PM Hasina plans Monday return (26/12 07h25) | Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a… | Al Jazeera, France 24, DW
-- sb56535 [3] Peru mudslide death toll rises to 73 (26/12 06h37) | El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate… | France 24, The Guardian World, DW
-- s2da983 [2] Número de mortos por Ebola na República Democrática do Congo superou 7 mil, diz governo (26/12 09h29) | Profissionais de saúde enterram Kahindo Vayirwe, que morreu em decorrência do vírus ebola, em Beni, na província de Kivu do Norte, no Congo. Sebastien Kitsa Musayi/AP O número de mortos em decorrência do surto de ebola na República Democrática do Congo… | CNN Brasil, G1 Mundo
-- s1b39e0 [2] At Least 19 Killed During Christmas Day Stampede in Nigeria (25/12 20h55) | The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages. | NYT World, DW
-- s3c08eb [2] Homem é preso após vítima de abuso fazer sinal para desconhecida (25/12 16h00) | A vítima usou um sinal com as mãos que havia visto na internet para pedir ajuda depois de ter sido agredida por Kristiyan Georgiev (ao centro, à direita). Ministério Público da Coroa via BBC Um homem controlador e abusivo foi preso após sua vítima alertar… | BBC News Brasil, G1 Mundo
-- sbe136a [2] Nigéria: tumulto mata 19 após boato sobre distribuição de comida (25/12 12h26) | Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz no Natal. O porta-voz… | Agência Brasil, G1 Mundo
-- sc89fbb [1] Russia resumes strikes across Ukraine after ceasefire ends (26/12 10h05) | BBC World
-- s3857af [1] China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range (26/12 09h53) | South China Morning Post
-- s2ae0ca [1] In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow (26/12 07h01) | NYT World
-- s38722e [1] Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say (26/12 08h00) | The Guardian World
-- sa8bd64 [1] Suspected Russian plane near Porvoo (26/12 06h31) | France 24
-- s5ed513 [1] Foreign marques are gaining ground in China’s EV war. Can the costly comeback last? (26/12 05h00) | South China Morning Post
-- saf27f6 [1] Russia Hammers Kyiv After Christmas Cease-Fire Ends (26/12 08h36) | NYT World
-- s698b3a [1] Cousin of slain New York chef Jacky Liang to break news to his mother in China (26/12 07h50) | South China Morning Post
-- s085906 [1] China says US must ‘stop threatening Cuba’ (26/12 07h24) | Al Jazeera
-- s6389b7 [1] China hopes boosting childcare will address looming demographic crisis (26/12 07h00) | The Guardian World
-- se0ef41 [1] US warship seen near Cuba after Trump’s latest threat: What we know so far (26/12 06h35) | Al Jazeera
-- s6795f3 [1] Western public opinion towards AI defined by distrust, survey finds (26/12 05h08) | The Guardian World
-- s540d6a [1] Xi urges China’s Politburo to resist ‘corrosive influence’ at year-end meeting (26/12 04h00) | South China Morning Post
-- sf61229 [1] Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia (25/12 21h09) | G1 Mundo
-- s10490e [1] O cerco internacional aos óculos inteligentes da Meta (25/12 20h42) | G1 Mundo
-- sd66e4f [1] Para prever a China em 2027, olhe para Li Qiang, possível sucessor de Xi (25/12 23h00) | Folha Mundo
-- sbdf0b7 [1] Falling birth rates: Russia's controversial anti-abortion drive (25/12 15h28) | DW
-- s1f2949 [1] Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile (25/12 14h47) | NYT World
-- scb09c0 [1] Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing (25/12 13h09) | BBC World
-- sdbf991 [1] Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election (26/12 09h00) | The Guardian World
-- s2cda88 [1] Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace (26/12 09h00) | The Guardian World
-- s2378a4 [1] The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump (26/12 09h00) | The Guardian World
+- sde93fa [3] Pro-Netanyahu supporters clash with police, set fires (27/12 06h51) | Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with… | France 24, BBC World, DW
+- s9f92ca [2] Funeral procession taking place for Hezbollah commander killed in Israeli strike (27/12 09h53) | Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior… | BBC World, The Guardian World
+- s3d1c78 [2] O gênio africano que, há mais de 2 mil anos, com um graveto, provou que a Terra é redonda (27/12 09h27) | Eratóstenes de Cirene conseguiu estimar, com boa precisão, o tamanho da circunferência do planeta Domínio público Ainda há quem não acredite que a Terra seja redonda, mesmo com todos os avanços científicos , da geografia à astronomia. Mas, para um sábio da… | G1 Mundo, BBC News Brasil
+- scaf6a3 [2] Nepal helicopter crash kills 4 (27/12 09h07) | A helicopter crashed in eastern Nepal on Sunday, killing all four people aboard, including the pilot, police said. Nepal has a woeful track record on aviation safety and the Himalayan republic has suffered a spate of deadly light plane and helicopter crashes… | South China Morning Post, DW
+- s109ee9 [2] Two women killed by intercepted Houthi missile debris in Riyadh, officials say (27/12 09h01) | Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October. | BBC World, NYT World
+- s894638 [2] Israel hits east Lebanon after strike kills Hezbollah leader (27/12 07h53) | Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut. | DW, NYT World
+- s16c63e [2] O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história (27/12 07h50) | O Primeiro-ministro britânico quer mudar a estrutura do Parlamento "O Reino Unido não pode ser um Estado-museu em que a pompa e a cerimônia importem mais do que a confiança na política", declarou o primeiro-ministro Andy Burnham em 17 de dezembro ao defender… | G1 Mundo, BBC News Brasil
+- s6f8d53 [2] At least nine killed in stadium crush before French rapper's Cameroon concert (27/12 07h08) | State broadcasters in Cameroon reported that at least nine women were crushed to death on Saturday as crowds entered a stadium in the country's capital, where 27-year-old French rapper Tiakola was set to perform. The artist, who is on a regional tour to… | France 24, BBC World
+- s09eb3b [2] Serbia votes for president in shadow of factory blasts (27/12 06h46) | Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has seen little visible campaigning since the December 12 blast… | DW, France 24
+- sbf3558 [2] Ao menos 9 morrem em tumulto antes de show de rapper francês nos Camarões (27/12 03h55) | Espectadores se reúnem no Estádio Militar de Yaoundé, em Camarões, onde ocorreu um tumulto antes do início de um show do rapper francês Tiakola, marcado para 26 de dezembro de 2026. NOUMBISSI MOYO KEVIN AUDRAN / AFP Pelo menos nove pessoas morreram em um… | Folha Mundo, G1 Mundo
+- s475417 [2] Hezbollah blocks roads to Beirut airport, flights canceled (26/12 20h28) | Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet… | DW, France 24
+- s68df3d [2] República Dominicana e EUA apreendem navio que levava combustível para Cuba (26/12 22h47) | Navio de guerra militar dos EUA na costa norte de Cuba em 24 de dezembro de 2026. AFP Photo/ Scott Sanfilippo/ Handout A República Dominicana apreendeu, com apoio dos Estados Unidos, um carregamento de combustível que tinha Cuba como destino, informou o… | Folha Mundo, G1 Mundo
+- s69bc00 [2] Como Cuba se preparou por décadas para uma invasão dos EUA (26/12 16h08) | Especialistas indicam que a preparação cubana foi militar, política e ideológica. Yamil Lage/AFP/Getty Images via BBC Eu me lembro da primeira vez em que vesti roupas militares. Em uma escola primária da capital de Cuba, Havana, fui instruído a participar de… | G1 Mundo, BBC News Brasil
+- sd4bb4d [1] Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It (26/12 09h52) | Just Security
+- s3d9f05 [1] EUA, China e Rússia aceleram militarização do espaço em 2026 (27/12 04h00) | Folha Mundo
+- s4e3174 [1] Ukraine: Zelenskyy warns of large Russian strikes before New Year (26/12 14h10) | DW
+- s0d6363 [1] Pulse device turns China’s artillery shells into smart guided warheads at low cost (27/12 09h00) | South China Morning Post
+- sa7cf03 [1] How Ukraine Is Fighting Russia Around the World (27/12 07h00) | NYT World
+- sd4f0c6 [1] Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends (26/12 18h11) | France 24
+- s3931d3 [1] Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate (26/12 15h51) | NYT World
+- sd8aad2 [1] Finland accuses Russia of new airspace violation, days after shooting down suspected missile (26/12 13h48) | BBC World
+- scf5a2a [1] Governo Trump utiliza ONU como parceira de campanha de deportação em massa (26/12 16h27) | Folha Mundo
+- s7a0a62 [1] Russians snap up new homes built on Ukraine 'graveyard' (26/12 13h03) | DW
+- se72037 [1] China rolls out unified PLA data-sharing system for joint drills to sharpen combat edge (27/12 10h00) | South China Morning Post
+- s8abadb [1] Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv (27/12 09h44) | The Guardian World
+- s895e4d [1] Why have US lawmakers warned Trump over attacking Cuba? (27/12 09h13) | Al Jazeera
+- s249fd0 [1] ‘You think things can’t get worse’: Iran’s civilians endure tumultuous year (27/12 08h11) | Al Jazeera
+- s0f5d93 [1] Gaza doctor Abu Safia completes two years in Israeli detention: All to know (27/12 08h09) | Al Jazeera
+- s0fbd53 [1] China’s students flock to gardening, baking classes to escape academic burnout (27/12 07h00) | South China Morning Post
+- s9e9ed1 [1] Live: Lebanese authorities report series of Israeli strikes in east, outside warning area (27/12 03h03) | France 24
+- sbd84b8 [1] Will Serbia’s New Government Take On Russia? (27/12 02h01) | NYT World
+- sd3dc51 [1] Comandante alertou Trump para riscos antes da guerra no Irã, mostram emails (27/12 04h00) | Folha Mundo
+- s81a98a [1] Israeli strikes on Gaza kill at least 11, including child (26/12 15h17) | France 24
+- s9afea8 [1] Bombardeios de Israel matam nove pessoas em Gaza, dizem autoridades (26/12 16h51) | Folha Mundo
+- s4b60e6 [1] Israel bombardeia Gaza após o Natal, e ataques matam 8, incluindo uma criança (26/12 12h43) | G1 Mundo
 
 ## E · Mundo: economia e mercados
-- s052a2f [1] From AI crash to El Niño: five threats to the global economy in 2027 (26/12 05h00) | The Guardian Business
-- s9e1703 [1] Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions (25/12 12h34) | NYT Business
-- s0a5aa0 [1] From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil (25/12 11h00) | The Guardian Business
-- sebabce [1] An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027 (26/12 03h00) | CNBC
-- s19e42b [1] Do We Really Need All Those Pickleball Courts? (26/12 07h01) | NYT Business
-- s53810d [1] A Father, a Son and the Stick Shift That Thawed Their Icy Relationship (26/12 07h00) | NYT Business
-- s66c334 [1] Are influencers changing the way we see car boot sales? (26/12 04h11) | BBC Business
-- sf36cdf [1] High Housing Costs Are Giving Rise to Multigenerational Living (25/12 18h05) | NYT Business
+- s16a0a5 [2] Wave of US military aircrafts deploy near Cuba as fears of strike grow (26/12 19h57) | The US military has repositioned at least 22 tanker planes from around the country to Florida, a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday, amid growing speculation that the United States could launch an… | France 24, CNBC
+- sc1edbd [1] China's lookalike cars are forcing Western automakers into a fight on two fronts (27/12 03h00) | CNBC
+- s4bbe84 [1] The woman who went from bankruptcy to helping others with money woes (27/12 04h22) | BBC Business
+- s496dd7 [1] If AI is so good, why is no one using it? | Eduardo Porter (26/12 10h00) | The Guardian Business
+- s84e3df [1] Emma Grede Is Not a ‘People Pleaser’ (27/12 07h01) | NYT Business
+- s0cde0a [1] Writers Facing a Shrinking TV Industry Find a New Home: Advertising (27/12 07h00) | NYT Business
+- s850d91 [1] The parkour coach helping children find their courage (27/12 04h20) | BBC Business
+- s36dde6 [1] The Obscure Federal Program That May Shape the Future of U.S. Science (26/12 21h43) | NYT Business
+- s0c2587 [1] Boxing Day sales footfall down 11% year on year (26/12 15h08) | BBC Business
+- s85bafd [1] Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside? (26/12 11h06) | CNBC
+- s2a643b [1] Buffett's children remain in control at Berkshire... for now (26/12 10h52) | CNBC
 
 ## F · Tecnologia, IA e inovação
-- s654138 [1] German voice actors who fear being dubbed out of existence by AI (25/12 21h15) | BBC Technology
+- s7385f4 [1] Projeções para o futuro da gerontecnologia (27/12 04h00) | G1 Tecnologia
 
 ## G · Esportes
-- sbd3043 [1] Faltando menos de 10 dias para Copa do BR, Mirandão chega a 80% das obras; Resendão aguarda nova medição (26/12 09h00) | ge
-- scd0184 [1] Parceiro de cinco clubes, programa de torcedores supera expectativa e mira 5 milhões de adesões em 2027 (26/12 08h00) | Gazeta Esportiva
-- s23444c [1] Emprestado pelo Atlético-MG, volante teve primeira passagem no Criciúma interrompida por lesão (26/12 08h00) | ge
-- sb79e18 [1] Abel de olho: veja Crias da Academia que podem ganhar mais espaço no Palmeiras em 2027 (26/12 07h00) | Gazeta Esportiva
-- s6e7898 [1] Palmeiras fecha 2026 com títulos e melhor aproveitamento entre clubes da Série A (25/12 13h00) | Gazeta Esportiva
-- s116ad9 [1] Retrospectiva 2026: ano promissor do Campinense termina com crises e decepção na Copa Paraíba (26/12 10h00) | ge
-- s01839e [1] Carlos Vinícius é o mais votado pela torcida para assumir a camisa 10 do Vasco (26/12 10h00) | ge
-- sd8ad47 [1] Vitória encaminha contratação de Samuel Xavier, que deve deixar o Fluminense (26/12 09h38) | ge
-- s2a35b0 [1] Conheça cinco promessas do Athletico para ficar de olho no Campeonato Paranaense (26/12 09h21) | ge
-- s60a386 [1] Nem todos vingaram: relembre os principais erros do Santos no mercado em 2026 (26/12 07h00) | Gazeta Esportiva
-- sbc58db [1] Em ano difícil, veja quais reforços se salvaram no Corinthians em 2026 (26/12 07h00) | Gazeta Esportiva
-- s9a3587 [1] De Maílton a Alisson: veja o desempenho dos principais emprestados pelo São Paulo em 2026 (26/12 07h00) | Gazeta Esportiva
-- sce6515 [1] The incredible stats behind the 2026 F1 season (sem data) | Fórmula 1
-- sc7f9cf [1] Alpine’s best and worst moments from 2026 (sem data) | Fórmula 1
+- s6fd472 [2] Com time em crise, técnico do Manchester United revela Natal difícil: “Não bebi, não comi” (27/12 08h36) | Mauricio Pochettino revelou ter passado um Natal "aborrecido" enquanto trabalha para tirar o Manchester United da lanterna do Inglês. O post Pochettino revela Natal “aborrecido” em meio à crise do Manchester United apareceu primeiro em Gazeta Esportiva . | CNN Brasil, Gazeta Esportiva
+- s024019 [1] Entre lesões e saídas, veja reforços do São Paulo que decepcionaram em 2026 (27/12 07h00) | Gazeta Esportiva
+- s0eff0b [1] Com Veiga de volta em 2027, Palmeiras avalia outros emprestados; veja desempenhos (27/12 07h00) | Gazeta Esportiva
+- sf50243 [1] The F1 drivers who outperformed their odds in 2026 (sem data) | Fórmula 1
+- s3eb69a [1] Coventry City x Chelsea - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com (27/12 10h14) | ge
+- s7cb56b [1] Como o Botafogo pretende enxugar em mais de R$ 10 milhões a folha salarial para 2027 (27/12 10h00) | ge
+- s4b2801 [1] Retrospectiva 2026: Noroeste mantém vaga na elite paulista, mas fecha ano sem calendário para 2027 (27/12 09h00) | ge
+- sf21964 [1] Como é o acordo que fez atacante retirar ação contra o Guarani na Justiça (27/12 09h00) | ge
+- s0c965b [1] Retrospectiva 2026: Tocantinópolis vence o Estadual, mas amarga quedas precoces nas competições nacionais (27/12 09h00) | ge
+- s810730 [1] Retrospectiva 2026: Serra Branca avança no cenário nacional e bate na trave por título estadual (27/12 08h56) | ge
+- s3b79bb [1] Veja como foi o desempenho dos jogadores emprestados pelo Santos em 2026 (27/12 07h00) | Gazeta Esportiva
+- s7dd727 [1] Manchester United x Nottingham Forest pelo Inglês: veja onde assistir, horário e prováveis escalações (26/12 20h00) | Gazeta Esportiva
+- s7b886e [1] Sylvinho revela negociação com o Corinthians em 2026 e explica por que não voltou (26/12 18h33) | Gazeta Esportiva
+- s04f421 [1] Godfrey Bitok, ex-jogador da seleção sub-23 da Nigéria, morre aos 26 anos (26/12 18h24) | Gazeta Esportiva
+- s2762c8 [1] Funniest moment and more – F1’s 2026 alternative awards (sem data) | Fórmula 1
+- s0049ce [1] The F1 drivers' best side quests of 2026 (sem data) | Fórmula 1
+- s04b7e6 [1] Racing Bulls’ best and worst moments from 2026 (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- sad354e [1] How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction (26/12 03h00) | The Guardian Environment
-- s922c36 [1] Year in wildlife – in pictures (26/12 05h00) | The Guardian Environment
-- se90c22 [1] Labour MPs fear ministers running out of time to ban trail hunting (26/12 02h00) | The Guardian Environment
-- s5222a6 [1] Italian town votes on granting rights to bees as sentient beings in European first (25/12 11h00) | The Guardian Environment
+- s9120a4 [1] Rise in rare bird sightings part of climate change (27/12 04h08) | BBC Science
+- s75d46f [1] Natural return: New Yorkers can now choose to be composted after death (27/12 10h00) | The Guardian Environment
+- s5cabb6 [1] The sky's the limit - what can you do with a school that cost £1? (27/12 06h22) | BBC Science
+- s11ac85 [1] New Manx scheme could pay landowners to help nature (27/12 04h17) | BBC Science
+- s543e72 [1] Beavers and their baby create new wetland habitat (27/12 04h14) | BBC Science
+- s35bd03 [1] Can putting away digital screens make for a happier life? (27/12 03h38) | BBC Science
 
 ## I · Cultura
-- saea42a [3] Roupa Nova anuncia aposentadora após 46 anos de carreira: “Hora de descansar” (26/12 09h37) | Foto postada hoje, 26 de dezembro, nas redes sociais do Roupa Nova juntamente com a carta de despedida da banda Reprodução / Facebook Roupa Nova ♫ NOTÍCIA ♬ Dois dias após ter encantado o Brasil com especial de Natal gravado com Fábio Jr. e exibido pela TV… | CNN Brasil, Folha Em cima da hora, G1 Pop & Arte
-- sf4bc2a [1] Canto de Maria Rita volta a atingir a dimensão do início da carreira da artista (26/12 04h00) | G1 Pop & Arte
-- s81f411 [1] Consumo de álcool nos palcos e bastidores afeta rotina de artistas, gera debates e provoca mudanças (26/12 04h00) | G1 Pop & Arte
-- s639ba3 [1] Nostalgia, K-pop e preço baixo fazem CDs ensaiarem retorno entre a Geração Z (25/12 11h22) | G1 Pop & Arte
-- s05c046 [1] Sabrina Sato celebra primeiro Natal com filho recém-nascido e brinca: 'Quase mudei o nome dele pra Natalino' (25/12 10h55) | G1 Pop & Arte
+- s64a414 [1] Saga da banda Paralamas do Sucesso na Argentina é contada em livro sobre as conexões de Charly García com o Brasil (27/12 04h00) | G1 Pop & Arte
+- s4cfc1d [1] De 'Whisky a Go-Go' a 'Dona': relembre 10 músicas que marcaram a carreira do Roupa Nova, que anunciou aposentadoria (26/12 11h02) | G1 Pop & Arte
+- s28f576 [1] Roupa Nova anuncia fim da banda: grupo gravou especial de Natal da Globo ao lado de Fábio Jr. (26/12 10h21) | G1 Pop & Arte
+- sd3cd12 [1] Black Alien apronta álbum para 2027 enquanto tem gravações raras editadas em EP produzido por Barba Negra (27/12 08h51) | G1 Pop & Arte
+- s422cac [1] QUIZ: Aconteceu em 2026 ou não? Teste seus conhecimentos sobre o ano que termina (27/12 04h00) | G1 Pop & Arte
+- s087757 [1] Walmir Lima, bamba baiano que compôs 'Ilha de maré' e lançou Zeca Pagodinho, fez história no samba de Salvador (27/12 00h00) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- s37ab30 [1] O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips (25/12 15h57) | BBC News Brasil
-- s81ad63 [1] Preocupação com inflação sobe 8 pontos em um ano e chega a 32% dos brasileiros, diz pesquisa (26/12 08h55) | CNN Brasil
-- sa85d75 [1] Em meio ao impasse pela chefia da ONU, EUA irão para 2027 sem representantes permanentes (26/12 08h00) | CNN Brasil
-- sf02133 [1] Carro derruba postes de rua e deixa moradores sem energia no Crato, interior do Ceará (26/12 09h52) | G1
-- s43a0d1 [1] Motociclista morre após pneu estourar e moto bater contra defensa metálica na Raposo Tavares; filho ficou ferido (26/12 09h48) | G1
-- s2065ea [1] Prefeitura de Petrolândia abre seleção com 150 vagas para professores e salário de R$ 3,8 mil (26/12 09h35) | G1
-- s84db1f [1] Número de cidades em nível de calor extremo deve cair de 30 para 4 neste sábado (26), prevê painel do Ministério da Saúde (26/12 08h39) | CNN Brasil
-- sefcb53 [1] Equipe de Trabuco sinaliza mudanças, mas há dúvidas sobre respaldo político, dizem especialistas (26/12 08h20) | CNN Brasil
-- s4f1397 [1] Peça sobre Keynes reflete inquietação que levou ao fim da escala 6x1 no Brasil (26/12 10h00) | Folha Em cima da hora
-- seda3dd [1] Projeto quer trazer à superfície queda d'água escondida no centro de São Paulo (26/12 10h00) | Folha Em cima da hora
-- sf8177f [1] Relembre, em seis memes, como foram as eleições 2026 (26/12 07h00) | Folha Em cima da hora
-- sa143f0 [1] De lenda medieval a 'Harry Potter': a verdadeira história de Nicolas Flamel e da pedra filosofal (25/12 13h41) | BBC News Brasil
-- sde7ccb [1] Síndrome Respiratória Aguda Grave mantém aumento no país (25/12 14h44) | Agência Brasil
-- s86c638 [1] Tríplice fronteira recebe unidade da Casa da Mulher Brasileira (25/12 14h25) | Agência Brasil
-- scb9552 [1] A ligação histórica entre o El Niño e o Natal (25/12 10h52) | BBC News Brasil
-- s7e3baa [1] Operação Tatuí encontra 387 garrafas e engradados enterrados ou escondidos na Praia de Copacabana (26/12 09h57) | G1
-- s9936b5 [1] Criança de 10 anos morre afogada no Igarapé da Fortaleza no dia de Natal (26/12 09h56) | G1
-- s994e4f [1] Homem invade casa para roubar, foge pelo muro e suspeito acaba preso no Amazonas (26/12 09h54) | G1
-- se0a61b [1] Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo (26/12 09h41) | BBC News Brasil
-- sc0e1a2 [1] Verão, praia e piscina: como lavar biquínis, sungas e roupas de banho (26/12 09h30) | CNN Brasil
-- s5ef05a [1] Ataques russos um dia após fim de cessar-fogo deixam mais de 200 mil sem luz, um morto e feridos em Kiev (26/12 09h27) | CNN Brasil
-- s44ff56 [1] 'Mais sombrio e engraçado': O que dizem fãs e críticos de Harry Potter sobre nova série (26/12 08h34) | BBC News Brasil
+- sa1aad6 [3] Incêndio em casa de repouso deixa um idoso morto e quatro feridos na Zona Leste de SP (27/12 10h01) | Residencial Novo Amanhecer, na rua Guarapu, na Vila Curuça, abrigava 14 idosos e foi alvo de incêndio. Reprodução/GoogleStreetView Um idoso morreu e outros quatro ficaram feridos após um incêndio atingir um dos cômodos de uma casa de repouso na Rua Guarapu… | G1, CNN Brasil, Folha Em cima da hora
+- s53f92d [1] Ex-Flamengo e Cruzeiro, Leonardo Jardim é cotado para assumir seleção africana, diz jornal (27/12 08h08) | CNN Brasil
+- sffafe5 [1] O que os brasileiros mais pediram para a IA do Google em 2026? Veja os cinco prompts mais usados (27/12 06h47) | CNN Brasil
+- s780b03 [1] Linguagem criada por brasileiro vira peça-chave da revolução da IA na matemática (27/12 06h00) | Folha Em cima da hora
+- sbe5e0a [1] Análise: Como Putin consegue sustentar os mais de 500 mil soldados mortos na guerra da Ucrânia? (27/12 09h00) | CNN Brasil
+- s06558a [1] 'Hamilton', fenômeno da Broadway, tem espetáculos cancelados na China (27/12 08h38) | Folha Em cima da hora
+- s97d804 [1] Projeto pode limitar uso de imagens de satélite para fiscalizar desmatamento, dizem ambientalistas (27/12 05h00) | Folha Em cima da hora
+- sc6e3dc [1] Sandra Annenberg fala pela primeira vez na TV sobre descoberta de câncer ósseo: 'Com muita saúde' (27/12 04h21) | Folha Em cima da hora
+- s6f99fb [1] A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027 (27/12 10h01) | BBC News Brasil
+- s46fe30 [1] Datafolha: 52% dizem estar satisfeitos em viver no Brasil, menor índice desde 2018 (27/12 08h44) | CNN Brasil
+- s194ed7 [1] Saiba o motivo da ausência de Gabigol na apresentação do Cruzeiro na Toca da Raposa II (27/12 08h28) | CNN Brasil
+- sc37a9b [1] Reforço de impacto, Fred terá “ano cheio” para se consolidar como ícone do Atlético-MG (27/12 08h20) | CNN Brasil
+- sc54656 [1] Do cansaço à celebração: confira as previsões da semana (27/12 10h00) | Folha Em cima da hora
+- sbf68e0 [1] Preso desde setembro, ex-vereador Milton Leite é internado em hospital particular após decisão do STJ (27/12 09h45) | Folha Em cima da hora
+- s68bea3 [1] Cidade de São Paulo tem dia mais quente do ano, com 37,2°C (26/12 17h08) | Agência Brasil
+- s7ae0c0 [1] Mobilidade urbana é questão de desigualdade social, diz especialista (26/12 12h38) | Agência Brasil
+- s2f6cf3 [1] Tempestade em Teresina: capital teve registro de 19 raios em 14 minutos durante forte chuva, diz plataforma (27/12 10h15) | G1
+- s34a6f3 [1] Mulher é morta a facadas pelo companheiro na frente do filho de 7 anos em MT (27/12 10h14) | G1
+- sd110d4 [1] Ecovias mantém serviços de conservação no Sistema Anchieta-Imigrantes até janeiro (27/12 10h13) | G1
+- s80f548 [1] Colisão entre carros deixa veículo de luxo com a frente destruída no centro de Belém (27/12 10h13) | G1
+- sef7ae0 [1] Homem com mandado de prisão por homicídio qualificado é preso dentro de ônibus em Santarém (27/12 10h12) | G1
+- s548db7 [1] Alerta de grande perigo do Inmet prevê onda de calor no Sul do Rio e Costa Verde (27/12 10h09) | G1
+- s45de13 [1] O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou Alexandre, O Grande (26/12 20h12) | BBC News Brasil
 
-(128 de 267 histórias listadas; as demais estão em data/latest.json.)
+(149 de 287 histórias listadas; as demais estão em data/latest.json.)
