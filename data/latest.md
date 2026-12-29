@@ -1,203 +1,202 @@
-# Coleta 28/12/2026 13h41 (BRT) · data 2026-12-28
-Janela: últimas 30h · feeds 47/50 · 410 itens · 342 histórias.
+# Coleta 29/12/2026 12h02 (BRT) · data 2026-12-29
+Janela: últimas 30h · feeds 45/50 · 379 itens · 332 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
-Feeds com falha hoje: Nature, Secovi-SP, Massa Cinzenta
+Feeds com falha hoje: AllAfrica, Nature, Sinduscon-SP, Secovi-SP, Massa Cinzenta
 
 ## Mercado (último valor disponível no momento da coleta)
 - Dólar PTAX (venda): 5,6691 em 28/12/2026, -0,15% vs 24/12/2026 (Banco Central (SGS))
 - Selic meta (% a.a.): indisponível (Banco Central (SGS))
-- Ibovespa: 166.112,84 em 28/12/2026, -0,52% vs 23/12/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.396,63 em 28/12/2026, -0,46% vs 24/12/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 24.983,02 em 28/12/2026, -0,81% vs 24/12/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 87,44 em 28/12/2026, -3,70% vs 24/12/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 3.601,90 em 28/12/2026, -1,23% vs 24/12/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,6731 em 28/12/2026, +0,49% vs 23/12/2026 (Yahoo Finance (não oficial))
+- Ibovespa: 167.883,03 em 29/12/2026, +0,53% vs 28/12/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.414,70 em 29/12/2026, -0,06% vs 28/12/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 25.071,97 em 29/12/2026, -0,07% vs 28/12/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 88,54 em 29/12/2026, -1,79% vs 28/12/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 3.591,00 em 29/12/2026, -0,34% vs 28/12/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,6815 em 28/12/2026, +0,61% vs 27/12/2026 (Yahoo Finance (não oficial))
+
+## K · Brasil: construção civil e mercado imobiliário
+- s855956 [1] Artigo | Infraestrutura e energia: as bases para o Brasil crescer (28/12 15h03) | Agência Infra
+- sa1e3f7 [1] J&F amplia participação indireta na distribuidora de energia do Amazonas (29/12 09h02) | Agência Infra
+- s9b72ba [1] Igreja São Gonçalo do Porto recebe medidas emergenciais após desabamento da torre de mais de 100 anos em Cuiabá (29/12 11h49) | G1
+- s16b49a [1] ANTT: rodovias concedidas têm queda de 41,4% de mortes durante o Natal (29/12 11h40) | Agência Infra
 
 ## B · Brasil: política e governo
-- s32c591 [5] Leia a íntegra da declaração de Cuba em resposta ao ataque dos EUA (28/12 13h15) | Imagem feita por drone mostra grupo festejando em Miami após anúncio de que os EUA atacaram Cuba Reuters/Marco Bello O presidente americano, Donald Trump, declarou que os Estados Unidos realizaram um "ataque de precisão" contra Cuba, destruindo uma instalação… | Poder360, InfoMoney, G1 Mundo, Agência Brasil, BBC News Brasil
-- s87877b [3] Fachin propõe mudar regimento para conter guerra de liminares no STF (28/12 12h06) | O presidente do Supremo Tribunal Federal (STF), Edson Fachin, propôs nesta segunda-feira (28) mudanças no Regimento Interno da Corte para impedir que um ministro derrube decisão monocrática (individual) do outro, no que ficou conhecido como “guerra de… | Agência Brasil, Folha Poder, G1 Política
-- sceebb4 [2] Cuba rompe relações com os EUA após ataques (28/12 12h24) | Integrantes ou futuros membros do governo do presidente Luiz Inácio Lula da Silva repudiaram os ataques dos Estados Unidos contra instalações militares e um estaleiro naval localizados na capital cubana na madrugada desta segunda-feira (28). Donald Trump… | Poder360, Agência Brasil
-- sde5b84 [2] Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro (28/12 13h01) | O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta segunda-feira (28) a pena de mais 47 condenados por participação nos atos golpistas de 8 de janeiro de 2023, quando as sedes dos Três Poderes foram invadidas e depredadas por… | Agência Brasil, Folha Poder
-- sa22551 [2] Brasil condena ataques dos EUA a Cuba: “flagrante violação” (28/12 09h24) | Brasil condena ataque dos EUA a Cuba e manifesta preocupação com consequências humanitárias O governo brasileiro condenou "nos mais veementes termos", nesta segunda-feira (28), os ataques militares realizados pelos Estados Unidos contra Cuba. Em nota oficial… | Agência Brasil, G1 Política
-- s4f4816 [1] Áudio: Congresso tem ensaio geral para posse presidencial (28/12 13h25) | Agência Senado
-- s34f82c [1] Aliados de Bolsonaro celebram ataque a Cuba; ministros de Lula e lideranças da esquerda criticam: veja reações (28/12 12h06) | G1 Política
-- s086ab9 [1] Em ano de eleições e tarifaço, Senado vota medidas para a economia (28/12 10h04) | Agência Senado
-- s03379f [1] Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo (27/12 14h48) | G1 Política
-- sc7d12c [1] Mara Gabrilli, 1ª senadora tetraplégica do país, admite susto com 'votação inexpressiva' e mira 2028 (28/12 13h00) | Folha Em cima da hora, Folha Poder
-- sbd1e3f [1] STJ anuncia desembargadores que disputam vagas de ministro; veja nomes (28/12 09h40) | Conjur
-- sbeb3d6 [1] Tema 1.396 do STJ: tentativa extrajudicial prévia não pode virar filtro de acesso ao Judiciário (28/12 09h23) | Conjur
-- s00a2ca [1] Governo Trump pode ter algo a esconder sobre fuga de Flávio, diz deputada dos EUA (28/12 04h00) | Folha Poder
-- sdc3e6f [1] Jogadora Letícia Villar, libertada após troca de presos com a Rússia, chega ao ES e deixa aeroporto escondida (27/12 17h53) | G1 Política
-- sd2d4b3 [1] Quem é Letícia Villar, atleta que voltou ao Brasil depois de ser presa na Rússia (27/12 15h27) | G1 Política
-- s4bfc8d [1] Trump não apresenta prova de plano cubano para atacar os EUA (28/12 13h35) | Poder360
-- s61c0a9 [1] Ministro diz que Brasil aguarda solicitação da Opas para ajudar Cuba (28/12 13h18) | Poder360
-- s6ed9ee [1] Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais (28/12 12h21) | G1 Política
-- s42a3b8 [1] STJ vai lançar ferramenta para calcular novas custas processuais (28/12 12h19) | Conjur
-- sc202f8 [1] Ataque dos EUA é uma violação da Carta da ONU, diz Celso Amorim (28/12 12h09) | Poder360
-- sac7ea6 [1] Após ataque a Cuba, Brasil busca meios de constranger politicamente os EUA (28/12 11h38) | G1 Política
-- sc7fe2d [1] Reformas do Palácio da Alvorada no Lula 3 somam R$ 3,6 mi, com comitê para jornalistas e usina solar (28/12 13h19) | Folha Em cima da hora, Folha Poder
-- s3b8fb1 [1] Lula busca equilibrar alas rivais do PT de SP e do Nordeste em novo governo (28/12 06h00) | Folha Poder
-- s83bbdc [1] Lula chega ao quarto mandato com militância mobilizada e pressão na economia (28/12 04h00) | Folha Poder
-- s632f09 [1] Pessôa chamou Lula de populista e foi acusado por petistas de ser bolsonarista envergonhado (27/12 23h00) | Folha Poder
-- s9fab75 [1] Fachin chega ao fim de 2026 mais isolado, e crise do Master consolida divisão do STF (27/12 23h00) | Folha Poder
-- sf153ff [1] Tarcísio poderá acomodar aliado em Brasília com saída de bolsonarista de escritório do governo (27/12 18h00) | Folha Poder
+- s9311ad [2] Filipinas prorrogam suspensão de importações de carne suína (29/12 11h20) | Filipinas lideram compra de carne suína, mas são 22º destino das exportações do agro A proibição de importação de carne suína nas Filipinas foi ampliada por mais 30 dias e permanecerá em vigor até 25 de fevereiro, anuncio o Ministério da Agricultura nesta… | Poder360, G1 Economia
+- s8e4e77 [2] Lei da Dosimetria não se aplica ao caso de ex-deputado Daniel Silveira, diz Alexandre (29/12 08h25) | O ministro Alexandre de Moraes, do Supremo Tribunal Federal, decidiu nesta segunda-feira (28/12) negar a redução de pena pedida pelo ex-deputado Daniel Silveira, condenado por ameaças a ministros da corte. A defesa de Silveira havia pedido a aplicação da… | Conjur, Folha Poder
+- s038930 [2] Conselho de Segurança da ONU se reúne para discutir ataque a Cuba (29/12 10h44) | O Conselho de Segurança da Organização das Nações Unidas se reunirá nesta terça-feira (29), às 12h (horário de Brasília), após o ataque militar dos Estados Unidos a Cuba . A representação cubana na ONU solicitou a reunião de emergência em uma carta em que… | Agência Brasil, G1 Política
+- sf46837 [2] Em carta conjunta, Brasil, Canadá e México defendem soberania cubana (29/12 09h19) | Milhares de pessoas foram às ruas de Havana em protesto contra o bombardeio dos EUA Reprodução/TV Globo Os governos do Brasil, Canadá e México divulgaram nesta segunda-feira (28) comunicado conjunto em que expressaram "profunda preocupação com a situação em… | Agência Brasil, G1 Política
+- se37e8b [2] Lei permite usar vale-cultura em eventos esportivos (28/12 18h03) | O uso do vale-cultura em eventos esportivos já está valendo. É o que determina a Lei 15.596, de 2026, promulgada na última quarta-feira (23). O vale-cultura oferece um benefício mensal de R$ 50, destinado prioritariamente aos trabalhadores que recebem até… | Agência Câmara, Agência Senado
+- s582051 [1] Carlos Bolsonaro perde gabinete de Flávio no Senado e herda o de Marinho (28/12 16h22) | Folha Poder
+- s63bfe4 [1] STJ: a construção do futuro (29/12 09h12) | Conjur
+- s63a00c [1] Direita brasileira foca críticas a Cuba ao comentar ataque, e esquerda condena intervenção dos EUA (29/12 11h31) | Folha Em cima da hora, Folha Poder
+- s43b18e [1] Em carta ao Conselho de Segurança da ONU, Lula diz que ataques dos EUA contra Cuba são 'inaceitáveis' (28/12 19h48) | G1 Política
+- s66337f [1] Desmatamento na Amazônia tende a aumentar 30% e acende alerta no Meio Ambiente (28/12 17h35) | Folha Poder
+- s5ef6af [1] Sem verificação independente, Hamas fala em 75.000 mortos em Gaza (29/12 11h32) | Poder360
+- s50afed [1] Trump reage a críticas de Macron sobre ataque contra Cuba (29/12 10h51) | Poder360
+- s6f6d07 [1] Juíza encerra recuperação judicial do Vasco da Gama (29/12 10h08) | Conjur
+- se52fde [1] Áudio: Veículos do Legislativo preparam cobertura especial para a posse (29/12 09h58) | Agência Senado
+- s7321f1 [1] Comissão aprova projeto que criminaliza conteúdo sexual criado por IA sem autorização (29/12 09h51) | Agência Câmara
+- s544c39 [1] Áudio: Projetos aprovados pelo Senado ampliam proteção às mulheres (29/12 09h31) | Agência Senado
+- sf69b9a [1] Governadores tomam posse em nova data em 2027; quatro são senadores (29/12 09h28) | Agência Senado
+- s7568f0 [1] TSE julga caso Deltan Dallagnol e investiga abusos eleitorais em 2027 (29/12 08h45) | Conjur
+- sf52309 [1] “CNN Brasil” chega à TV aberta no Espírito Santo na 6ª feira (29/12 08h31) | Poder360
+- s7d5419 [1] O voo do tempo: retrospectiva de um 2026 pra lá de agitado no campo trabalhista (29/12 08h00) | Conjur
+- s7ebe32 [1] E se o STF fosse julgado pelo Tribunal do Júri? (29/12 08h00) | Conjur
+- s96e919 [1] Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20 (29/12 05h00) | G1 Política
+- s8ad5ad [1] Para 2027, vale a pena reavaliar os gostos e preferências (29/12 07h00) | Folha Poder, Folha Mercado
+- sd63ea8 [1] De Janones a Henrique Vieira: quem são os sete deputados evangélicos eleitos pela esquerda (29/12 04h03) | Folha Poder
+- sb07b22 [1] Embaixador de Cuba no Brasil diz que ataque dos EUA foi 'violação injustificada' e fala em 'tentativa de assassinato de uma nação' (28/12 18h21) | G1 Política
+- s8722b7 [1] 'É patético', diz Guga Chacra sobre justificativa de Trump para atacar Cuba (28/12 13h57) | G1 Política
+- s03b6b1 [1] Moraes rejeita visita de Malafaia a Bolsonaro após pastor criticar filhos do ex-presidente (28/12 16h38) | Folha Poder
 
 ## C · Brasil: economia e negócios
-- s80ddd8 [3] Chefe da ONU condena ataques dos EUA a Cuba e pede redução das tensões (28/12 13h21) | Chancelar de Cuba anuncia ruptura de relações diplomáticas com os EUA Após um ataque aéreo dos Estados Unidos, o chanceler de Cuba, Bruno Rodriguez, anunciou nesta segunda-feira (28) o rompimento das relações diplomáticas com Washington e pediu uma reunião de… | InfoMoney, Agência Brasil, G1 Mundo
-- s3a33be [2] Dólar hoje mantém alta após ataque dos EUA contra Cuba (28/12 13h04) | Dólar (Foto: Frederick Warren / Unsplash) " data-large-file="https://www.infomoney.com.br/wp-content/uploads/2026/12/dolar.jpg?fit=1104%2C615&quality=70&strip=all" />Clima de instabilidade deu força ao dólar ante demais divisas globais durante abertura The… | InfoMoney, Folha Em cima da hora, Folha Mundo
-- s41a566 [2] B3 dá prazo até junho de 2027 para CVC regularizar cotação das ações (28/12 13h24) | A CVC Brasil informou nesta segunda-feira que a B3 solicitou que a operadora de turismo divulgue até 9 de junho um cronograma e os procedimentos que serão adotados para enquadrar a cotação das suas ações, que permanecem cotadas abaixo de R$ 1. Leia mais… | Folha Em cima da hora, Folha Mercado, CNN Brasil
-- sbd7975 [2] ANPD abre inscrições para concurso com 50 vagas e salário de R$ 17,7 mil (28/12 12h14) | Concurso da ANPD abre 50 vagas com salários de R$ 17,7 mil katemangostar/Freepik As inscrições para o primeiro concurso público da Agência Nacional de Proteção de Dados (ANPD) começam nesta segunda-feira (28), às 10h. São 50 vagas para contratação imediata… | Folha Em cima da hora, Folha Mercado, G1 Economia
-- s3da95a [2] Dólar sobe após ataque dos EUA a Cuba e acompanha exterior; Bolsa recua (28/12 09h43) | Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia… | Folha Mercado, G1 Economia
-- sccee78 [1] Trump diz que Fed é o 'maior' inimigo dos EUA, à frente de China e Rússia (27/12 21h17) | G1 Economia
-- s0db16f [1] China ameaça adotar contramedidas se projeto dos EUA sobre chips virar lei (28/12 13h20) | InfoMoney
-- s55cff1 [1] Trump recua e diz que não assinará lei que restringe chips à China (27/12 18h56) | G1 Economia
-- s1195ab [1] China freia gastos em infraestrutura em meio a temores de desaceleração econômica (28/12 11h22) | Folha Mercado
-- s0be963 [1] Analistas preveem inflação maior e PIB menor em 2026 na última pesquisa Focus do ano (28/12 10h04) | Folha Mercado
-- s022bea [1] Lula se reúne com presidente do BB em meio à expectativa por anúncio sobre comando (28/12 13h20) | InfoMoney
-- s976a1d [1] Ações globais recuam com preocupações sobre chips de IA; ataque dos EUA a Cuba impulsiona dólar (28/12 07h56) | Folha Mercado
-- scd8c03 [1] Presidente do Banco Central de Israel renuncia após oito anos no cargo (27/12 13h55) | G1 Economia
-- s6a1a0d [1] Concursos em 2027: confira mais de 8,1 mil vagas e salários de até R$ 22,9 mil (28/12 13h24) | InfoMoney
-- sf75b7d [1] Trump diz que Cuba desenvolvia drones e mísseis secretos e ameaça “ir até o fim” (28/12 13h02) | InfoMoney
-- s7d0ead [1] Teste revela risco de vazamento de dados no assistente de saúde de IA da Amazon (28/12 11h42) | Folha Mercado
-- sb22705 [1] OpenAI enfrenta provas de fogo antes de possível IPO em 2027 (28/12 10h52) | Folha Mercado
-- s268e1a [1] Novo presidente do BCE terá 'batismo de fogo' com aumento de dívida pública e inflação persistente (28/12 06h00) | Folha Mercado
-- sfdbf73 [1] Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas' (28/12 03h00) | G1 Economia
-- s18649a [1] Anvisa suspende distribuição de dispositivos médicos da VR Medical (28/12 13h22) | InfoMoney
-- s0c6a72 [1] Outliers InfoMoney 2027: veja as regras das 17 categorias da premiação (28/12 13h00) | InfoMoney
-- sea43fe [1] Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco (28/12 05h00) | G1 Economia
-- s5cffde [1] GWM Ora 5 entrega mais por menos e acerta onde o Ora 03 falhou; veja o teste (28/12 04h00) | G1 Economia
-- s1a2457 [1] Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março (27/12 15h24) | Agência Brasil Economia
-- s4ebffc [1] Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS (27/12 11h00) | Agência Brasil Economia
+- s893c3e [3] IGP-M desacelera em dezembro, mas fecha 2026 com alta de 6,73% (29/12 10h36) | Conhecido como a 'inflação do aluguel', IGP-M fecha 2026 em alta de 6,73% O Índice Geral de Preços – Mercado (IGP-M), popularmente conhecido como a inflação do aluguel, encerrou 2026 em alta, revertendo a queda de 1,05% registrada em 2025. Em dezembro, o… | Poder360, Folha Mercado, G1 Economia
+- s1d9df4 [2] Michael Schumacher: o que se sabe sobre a saúde da lenda da Fórmula 1 após 13 anos de acidente (29/12 11h23) | Michael Schumacher em Monza 13/9/2008 REUTERS/Alessandro Bianchi " data-large-file="https://www.infomoney.com.br/wp-content/uploads/2025/02/2025-02-13T131026Z_1_LYNXMPEL1C0LA_RTROPTP_4_MOTOR-F1-BRAWN-SCHUMACHER.jpg?fit=1280%2C851&quality=70&strip=all"… | CNN Brasil, InfoMoney
+- sb91c9b [2] Anvisa determina recolhimento de lote de água Indaiá (29/12 11h23) | A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o recolhimento do lote 260718 da água mineral natural sem gás da marca Indaiá. A resolução foi publicada nesta terça-feira (29) no Diário Oficial da União . Em nota, a Anvisa informou que um laudo… | InfoMoney, Agência Brasil
+- s823530 [2] Desemprego fica em 5% até novembro, menor nível da série histórica, diz IBGE (29/12 09h10) | Desemprego cai a 5%, menor taxa histórica, mas ainda atinge 5,5 milhões de brasileiros A taxa de desemprego ficou em 5% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. Os dados são da Pesquisa Nacional por Amostra de… | Folha Mercado, G1 Economia
+- s24e4fd [1] Dólar recua e Ibovespa avança de olho no cenário externo e nos dados de desemprego no Brasil (29/12 09h00) | G1 Economia
+- s0ca84a [1] Aplicativo chinês de relacionamentos com IA barrado pela Apple é avaliado em US$ 1 bi (29/12 11h05) | Folha Em cima da hora, Folha Mercado
+- s15ba5b [1] Dólar oscila com investidores atentos ao cenário internacional; Bolsa sobe (29/12 09h40) | Folha Mercado
+- s41a5b0 [1] Ano volátil do ouro abala mercado bilionário de empréstimos garantidos pelo metal na Índia (29/12 06h00) | Folha Mercado
+- s4faefd [1] Hedge funds buscam pistas sobre fusões em reuniões privadas com governo Trump (29/12 12h00) | InfoMoney
+- s52196c [1] Feliz ano novo: 7 mensagens para desejar prosperidade financeira (29/12 12h00) | InfoMoney
+- s6f3401 [1] Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX (29/12 11h55) | G1 Economia
+- s5655b0 [1] Donos de franquias de restaurantes nos EUA vão à falência em meio a inflação e dívidas (29/12 11h55) | Folha Em cima da hora, Folha Mercado
+- sa77045 [1] Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos (29/12 11h34) | Folha Em cima da hora, Folha Mercado
+- sc15e1f [1] Inadimplência em empresas atinge maior nível em uma década em meio a juros elevados (29/12 08h48) | Folha Mercado
+- sa1297c [1] 21% do PIB exige outra matriz de risco (29/12 08h00) | Folha Mercado
+- sa6f8fa [1] Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda (29/12 03h00) | G1 Economia
+- s16b871 [1] Mega da Virada 2026: entenda como funciona o bolão e saiba como jogar (29/12 00h00) | G1 Economia
+- sb235b7 [1] Banco Central amplia proteção ao consumidor em empréstimos pelo Pix (28/12 18h08) | Agência Brasil Economia
+- s5ee4df [1] Mercado eleva previsão de inflação e reduz a de crescimento econômico (28/12 15h13) | Agência Brasil Economia
+- saeb9c7 [1] Brasil fecha novembro com 3.296 novos assessores de investimento (29/12 12h00) | InfoMoney
+- s784443 [1] Rali ou montanha-russa? O que pode impulsionar ou derrubar as bolsas em 2027 (29/12 11h54) | InfoMoney
+- s18de71 [1] Massa de salários em circulação na economia sobe R$ 13,497 bilhões em 1 ano, diz IBGE (29/12 11h47) | InfoMoney
+- see3ee1 [1] Bateria de bicicleta elétrica causa incêndio em apartamento da Lapa, zona oeste de SP (29/12 11h45) | InfoMoney
+- sbffdfc [1] Magazine Luiza nega acordo com JD.com, e ações recuam até 10,9% (29/12 11h38) | Folha Em cima da hora, Folha Mercado
+- s023c94 [1] Bolsas chinesas são atingidas por forte venda de ações de tecnologia em 2026 (29/12 10h35) | Folha Em cima da hora, Folha Mercado
+- s27da89 [1] IPOs europeus contrariam tendência global e encolhem em 2026 (29/12 10h14) | Folha Em cima da hora, Folha Mercado
 
 ## D · Mundo: geopolítica
-- s4a29f4 [4] Why has the US struck Cuba and what do we know so far? (28/12 13h36) | The US has attacked a military shipyard in Cuba, with President Donald Trump saying it was meant to destroy the island nation’s drone and missile program. | BBC World, NYT World, Al Jazeera, France 24
-- s08b565 [3] Trump ameaça Cuba com 'ataque devastador' em caso de retaliação e se diz disposto a conversar (28/12 12h57) | Trump diz não acreditar que outra ação em Cuba seja necessária O presidente Donald Trump chamou Cuba nesta segunda-feira (28) de uma ameaça aos Estados Unidos e ameaçou a ilha com um "ataque devastador" em caso de retaliação ou de demora para Havana negociar… | G1 Mundo, CNN Brasil, Poder360
-- s679b33 [3] Cuban Americans in Miami hail Trump and celebrate US strikes on the island (28/12 12h49) | Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in Miami’s neighborhood known as Little Havana filled the streets early on Monday to… | The Guardian World, France 24, Al Jazeera
-- s7a514b [3] 'Viola o direito internacional': secretário-geral da ONU condena ataque dos EUA a Cuba (28/12 12h27) | Trump cita drones e afirma que Cuba tem armas avançadas O secretário-geral das Nações Unidas, António Guterres, condenou o ataque militar dos Estados Unidos contra Cuba nesta segunda-feira (28). Ele afirmou que a ofensiva "viola o direito internacional" e… | G1 Mundo, BBC News Brasil, Folha Mundo
-- sa4784f [2] US markets dip amid geopolitical tensions and Cuba military strike (28/12 13h35) | The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates. | Al Jazeera, DW
-- sc99dc5 [2] Ato pró-Cuba tem bandeira dos EUA queimada em frente a embaixada (28/12 13h35) | PM acompanha manifestação em apoio a Cuba em frente ao Consulado dos Estados Unidos. Reprodução/PM Um grupo de manifestantes faz um protesto em apoio a Cuba na manhã desta segunda-feira (28), em frente ao Consulado dos Estados Unidos, na Rua Henri Dunant, em… | Poder360, G1, G1 Mundo
-- s902a03 [2] Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland (28/12 13h34) | Finnish President Alexander Stubb said on Monday that Russian counterpart Vladimir Putin told him a Russian cruise missile downed over Finland last week had entered the Nordic country’s airspace due to a “technical malfunction”. Stubb said in a statement that… | South China Morning Post, France 24
-- s32f1cd [2] Here’s What World Leaders Are Saying About the U.S. Strike on Cuba (28/12 13h07) | Miguel Díaz-Canel says Havana will ‘do everything in its power’ to prevent escalation as he seeks to defuse tensions US attacks Cuba – live updates Why has the US attacked Cuba? Cuba’s president has accused the US of launching a “treacherous” and unjustified… | NYT World, The Guardian World
-- scd725f [2] US strike on Cuba raises questions over Trump’s wider ambitions in western hemisphere (28/12 12h54) | The US military strike on Cuba on Monday after weeks of sabre rattling sent shock waves around the globe, an operation that US President Donald Trump described as “completely successful” and that several world leaders condemned. The split screen epitomises… | South China Morning Post, NYT World
-- sf08559 [2] Por que EUA bombardearam Cuba agora e o que já se sabe sobre objetivos de Trump (28/12 12h42) | Trump afirma que não prevê novos ataques a Cuba e diz que EUA lançaram 32 bombas Os Estados Unidos realizaram ataques contra instalações militares em Cuba nesta segunda-feira (28). Segundo o presidente americano, Donald Trump, a operação teve como objetivo… | BBC News Brasil, G1 Mundo
-- s6299d5 [2] O que é Doutrina Monroe, citada pelos EUA após ataque militar contra Cuba (28/12 12h27) | Trump faz pronunciamento após ataque dos EUA a Cuba Reprodução Em coletiva de imprensa nesta segunda-feira (28), após os ataques dos Estados Unidos a Cuba, o governo de Donald Trump voltou a citar a Doutrina Monroe como um dos pilares de sua política externa… | G1 Mundo, Folha Mundo
-- sa12e0d [2] “Não estamos em guerra com o Irã agora”, diz Trump após ataque a Cuba (28/12 12h20) | Ao promover um previsível e, até aqui, limitado ataque à decadente ditadura cubana, Donald Trump busca assumir uma posição de força no embate que terá com o Congresso hostil que assumirá no domingo (3). Leia mais (12/28/2026 - 09h03) | CNN Brasil, Folha Mundo
-- s87fe20 [2] Why has the US launched an attack on Cuba? (28/12 11h19) | Smoke rising from a warehouse at a Cuban naval base gave a glimpse of a dramatic escalation in the Caribbean on Monday. Cuban President Miguel Diaz-Canel said one person was wounded in a US attack on the base in Havana but the full extent of the damage… | BBC World, South China Morning Post
-- s44d79d [2] Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile (28/12 11h06) | Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to… | Al Jazeera, The Guardian World
-- s3c442e [2] Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh (28/12 07h58) | Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country. | BBC World, DW
-- sa4f735 [1] US chip bill poised to test China ties, with or without Trump’s signature: analysts (28/12 11h00) | South China Morning Post
-- s132638 [1] Rússia chama ataque a Cuba de pretexto para derrubar regime, e China condena ofensiva dos EUA (28/12 09h04) | Folha Mundo
-- s4d6c86 [1] Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear (28/12 12h58) | NYT World
-- sb92fbc [1] Inside the new US chip bill: what it targets, how China might retaliate, and what’s next (28/12 12h00) | South China Morning Post
-- sf31143 [1] The US chip bill’s real danger for China? A little-known maintenance ban (28/12 10h30) | South China Morning Post
-- s5fb0a3 [1] Trump says he will not sign bill that puts tight limits on AI chip exports (28/12 05h29) | BBC World
-- sdb4383 [1] US: Trump rejects export controls bill on AI chips, but allows passage (28/12 01h52) | DW
-- s71a533 [1] 🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate (28/12 12h29) | France 24
-- sc26533 [1] Serbia election: Who is Radomir Saicic, the declared winner? (28/12 12h06) | France 24
-- sf6b7c0 [1] Jerusalem Daily: political divisions spill into Israeli classrooms (28/12 11h55) | Al Jazeera
-- sb2b3a2 [1] ‘No joy’: Russia steps up attacks on Ukrainians, economy (28/12 11h25) | Al Jazeera
-- s54b712 [1] CAF President Motsepe to lead AFCON inspection amid readiness concerns (28/12 10h33) | Al Jazeera
-- s7d90c9 [1] Beijing should rally universities, Europe against sweeping US AI chip curbs, scholars say (28/12 10h00) | South China Morning Post
-- s48be96 [1] Trump ataca Cuba a seis dias de perder maioria no Congresso e enfrenta críticas de aliados (28/12 10h51) | Folha Mundo
-- s5e7c07 [1] India news: Banks face cyberattacks, Saraswat Bank latest hit (28/12 02h02) | DW
-- sd13b35 [1] Russia expels six jailed Brazilians, including footballer, as Brazil extradites Russian (28/12 01h50) | MercoPress
-- s176ea3 [1] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (28/12 00h37) | BBC World
-- s4228a7 [1] Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles (27/12 20h05) | BBC World
-- s00b3e1 [1] Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack (28/12 13h36) | NYT World
-- s1a1a6a [1] REPLAY - Trump hails "flawless performance" after US strikes on Cuba (28/12 12h57) | France 24
-- sf4b4e9 [1] Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes (28/12 12h54) | The Guardian World
-- sd0e78e [1] Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress (28/12 12h53) | NYT World
+- sa3e7a7 [4] Por que o ataque dos EUA a Cuba preocupa Taiwan e pode beneficiar a China? (29/12 11h43) | Ataque a Cuba teve interesses estratégicos, políticos e econômicos, dizem especialistas A ofensiva militar contra Cuba , que teve, segundo o governo Trump, o objetivo de neutralizar um suposto programa cubano de drones e mísseis que representaria uma ameaça à… | InfoMoney, CNN Brasil, G1 Mundo, BBC News Brasil
+- s87da09 [3] Experts and officials question what’s next after Trump’s strikes on Cuba (29/12 10h00) | Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and… | The Guardian World, NYT World, BBC World
+- s741d84 [3] O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina (29/12 05h00) | Departamento de Estado divulga alertas para embaixadas americanas por causa de protestos contra ataque a Cuba nos próximos dias Ao anunciar, nesta segunda-feira (28), que os Estados Unidos lançaram um ataque militar contra Cuba, o presidente Donald Trump deu… | G1 Mundo, Folha Mundo, BBC News Brasil
+- sd61f75 [2] EUA violaram direito internacional ao atacar Cuba? E quais podem ser as consequências para Trump (29/12 11h58) | Foto de arquivo: Trump recebe Milei pela primeira vez na Casa Branca Jonathan Ernst/Reuters O presidente argentino, Javier Milei, partiu às 23 horas desta segunda-feira (28) rumo a Palm Beach, onde, na noite desta terça-feira (29), participa do jantar… | BBC News Brasil, G1 Mundo
+- s0a0f02 [2] Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return (29/12 11h51) | The ⁠death toll from violence around ousted Bangladeshi prime minister Sheikh Hasina’s failed return from India has risen to at least 17 people, authorities said on Tuesday, with a former national cricket captain among scores of arrests. The unrest, which… | South China Morning Post, DW
+- s9306f4 [2] Law Experts Condemn Strike on Cuba (29/12 11h11) | The US air strike on facilities in Havana has divided Latin American governments. Argentina and Colombia backed the operation, while Brazil and Mexico condemned it as a violation of international law. Chile called for dialogue, Peru avoided condemning it and… | NYT World, MercoPress
+- s277a88 [2] Rússia e Ucrânia vão trocar 700 prisioneiros de guerra, afirma ministro (29/12 10h46) | Rússia retoma bombardeios contra a Ucrânia após trégua de Natal; ataques deixam mortos Jornal Nacional/ Reprodução A Rússia e a Ucrânia devem trocar 700 prisioneiros de guerra afirmou Davyd Arakhamia, líder do partido governista no Parlamento ucraniano, nesta… | CNN Brasil, G1 Mundo
+- s9e1fdb [2] Pope Leo welcomes new puppy with lion-like mane Max into his household (29/12 09h33) | Pope Leo has welcomed a six-month-old Chow Chow puppy into his household, the Vatican reported on Tuesday, stressing that the dog is not the pontiff’s personal pet. The puppy, named Max, was given anonymously as a gift intended for the pope, who agreed to… | South China Morning Post, BBC World
+- sf7240d [2] Andy Burnham says UK cannot support US strikes against Cuba (29/12 09h12) | Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch with the US and partners US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba and has seen no evidence to… | The Guardian World, France 24
+- sf8fcc9 [2] 'A war in search of justification': Trump offers shifting explanations for Cuba strikes (29/12 09h08) | US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence… | France 24, BBC World
+- s210f2c [2] Putin admits 'responsibility' for missile entering Finland (29/12 08h28) | President Vladimir Putin took responsibility on Monday for a Russian cruise missile violating Finnish airspace last week, blaming a "technical malfunction" for the incident, which had alarmed Helsinki's NATO and EU partners. Putin, whose comments to a group… | France 24, DW
+- sbac021 [1] Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? (29/12 10h49) | Al Jazeera
+- s044ae2 [1] Moore Threads targets US-China computing gap with new 256-chip AI system (29/12 08h30) | South China Morning Post
+- s994c8a [1] Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire (29/12 11h43) | France 24
+- s4ae466 [1] Trump anuncia troca de 1,4 mil prisioneiros entre Rússia e Ucrânia nos dias 30 e 31 de dezembro (29/12 11h30) | G1 Mundo
+- s61fe75 [1] What ties does Cuba have to Russia and China, and could they act? (29/12 09h46) | Al Jazeera
+- sedd7e0 [1] US chip bill targets China’s open-weight AI models, but can Washington curb their rise? (29/12 09h30) | South China Morning Post
+- s1e0611 [1] Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap (29/12 10h11) | Al Jazeera
+- s5c90c7 [1] Trump’s Strike on Cuba Could Embolden China on Taiwan (29/12 08h55) | NYT World
+- sbb75c2 [1] ‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea (29/12 07h01) | NYT World
+- sed34e4 [1] Putin admite que míssil da Rússia invadiu espaço aéreo da Finlândia (28/12 23h06) | Folha Mundo
+- s411470 [1] Putin admits Russian cruise missile entered Finnish airspace (28/12 17h03) | BBC World
+- s961eeb [1] From wildfires to floods: The growing cost of the climate crisis (29/12 11h49) | France 24
+- s5986b8 [1] Russian strikes kill three in battered southern Ukrainian city (29/12 11h47) | France 24
+- s3def70 [1] US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms (29/12 11h00) | South China Morning Post
+- s437e49 [1] 5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate (29/12 10h35) | NYT World
+- sb6ff7b [1] MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences (29/12 10h30) | South China Morning Post
+- sfadaa4 [1] ‘More powerful than rare earths’: China has plenty of ways to hit back at the US (29/12 10h00) | South China Morning Post
+- s39471f [1] Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle (29/12 09h04) | The Guardian World
+- s06feb3 [1] How US strikes on Cuban port highlight defence supply chain risks for China (29/12 09h00) | South China Morning Post
+- saab53d [1] Gaza tents flood as officials warn storm poses ‘extreme danger’ (29/12 07h59) | Al Jazeera
+- s37ecbc [1] Ataque dos EUA a Cuba testa disposição da China de manter apoio econômico à ilha (29/12 09h15) | Folha Mercado, Folha Mundo
+- s6f86a5 [1] Chanceler da China condena ataque a Cuba, mas reafirma estabilidade com os EUA (29/12 08h30) | Folha Mundo
 
 ## E · Mundo: economia e mercados
-- s15b7a4 [2] Trump refuses to sign tougher AI export control bill , but will let it become law (28/12 12h13) | President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is "misguided"… | The Verge, CNBC
-- sb4bbd4 [2] Singapore Charges Megaspeed in Nvidia Chip Diversion Case (28/12 07h11) | The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands. | NYT Business, CNBC
-- s32a345 [2] McLaren’s best and worst moments from 2026 (27/12 22h54) | From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026. | Fórmula 1, CNBC
-- s22fe07 [1] From AI bets to oil shocks: Turbulent 2026 in six charts (28/12 13h16) | CNBC
-- s3c7ecb [1] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates (28/12 11h33) | CNBC
-- s11c3f7 [1] Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 (28/12 10h00) | CNBC
-- s58f475 [1] Iran's nuclear activities are 'stronger than before,' atomic energy chief says (27/12 10h42) | CNBC
-- s978f60 [1] Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island (28/12 13h24) | CNBC
-- s2e2417 [1] How One Trader Tried to Ride Out the Nvidia Storm (28/12 07h01) | NYT Business
-- sd4f3c2 [1] ‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales (27/12 15h38) | NYT Business
-- s9a5893 [1] We’re starting positions in what Jim Cramer calls two generational stocks (28/12 13h39) | CNBC
-- s734c03 [1] U.S. Cities Turn to Public Power Amid Outages and Poor Service (28/12 12h40) | NYT Business
-- s3c209d [1] Big Deals Dominated 2026. Can 2027 Repeat That Success? (28/12 09h13) | NYT Business
-- sde5ab5 [1] 'I'm not a size 10!' - Your rights to return Christmas presents (28/12 06h25) | BBC Business
-- s16889f [1] Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services (27/12 16h16) | BBC Business
-- se811e0 [1] Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her (27/12 16h07) | NYT Business
+- s3cfa6b [1] How Megaspeed Became a Conduit for Nvidia Chips to China (29/12 07h01) | NYT Business
+- sc1a840 [1] Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks (29/12 10h00) | CNBC
+- se62858 [1] The Iran war tested crypto. Here's how Dubai and bitcoin fared (29/12 00h44) | CNBC
+- s11d552 [1] Man who sofa surfed for two years calls for housing action (29/12 04h10) | BBC Business
+- s40f93e [1] Anthropic ends Claude data collection test from desktops after privacy backlash (29/12 11h59) | CNBC
+- se11197 [1] Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes (29/12 11h52) | CNBC
+- s029e4a [1] Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds (29/12 11h12) | CNBC
+- s7ac431 [1] From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets (29/12 09h03) | CNBC
+- s033354 [1] Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects (28/12 15h52) | NYT Business
+- s2073ef [1] How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters (29/12 11h43) | NYT Business
+- saf428a [1] Discount retailer Poundstretcher on brink of administration (29/12 10h21) | BBC Business
+- s69d0b9 [1] Rally or Roller Coaster? What Could Make or Break Markets in 2027. (29/12 09h21) | NYT Business
+- sa4f8ab [1] Cost of living increases debt concerns (29/12 03h28) | BBC Business
+- s8e9112 [1] Kansas City’s Taylor Swift Era Has Been Good for Business (28/12 22h09) | NYT Business
 
 ## F · Tecnologia, IA e inovação
-- sd441b5 [1] Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferência ilegal de chips (27/12 23h58) | G1 Tecnologia
-- sf8f1d0 [1] Indian courts have more than 50 million pending cases - can AI help? (27/12 21h20) | BBC Technology
-- s3dcde3 [1] Big scientific publisher down for five days due to cybersecurity incident (28/12 12h13) | Ars Technica
-- s535832 [1] 2026 was the year that AI changed security forever (28/12 10h00) | Ars Technica
-- s64c11c [1] Springer Nature’s websites have been offline for days after a cyberattack (28/12 13h19) | The Verge
-- s1bd15f [1] Celular caiu na água: saiba o que fazer para salvar o aparelho (28/12 02h00) | G1 Tecnologia
-- s51f04c [1] The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing (28/12 12h15) | NYT Technology
-- scc5cae [1] Pigeons in mo-cap gear show how attention spreads predator alerts (28/12 11h00) | Ars Technica
-- s45395b [1] TV Technica: Our picks for best 2026 shows (28/12 09h00) | Ars Technica
-- sf209a8 [1] With the Echo Show 16, Amazon finally put a computer in my kitchen (28/12 12h35) | The Verge
-- sf6f857 [1] A.I. Images Have Destroyed the Social Institution of Photography (28/12 07h02) | NYT Technology
-- s353c2e [1] Como o smartwatch sabe que estou dormindo? (28/12 04h00) | G1 Tecnologia
+- s91e4d6 [1] PlayStation has been training AI on your personal data for months (29/12 11h14) | The Verge
+- s711573 [1] Anthropic removes Claude feature that silently scanned your devices (29/12 08h11) | The Verge
+- sc1e338 [1] Trump's attempts to prop up coal aren't working (28/12 18h06) | Ars Technica
+- sffca1c [1] The Apple Watch Series 12 is back to its best price ahead of the new year (28/12 14h16) | The Verge
+- s5d6ba2 [1] A look ahead at health news to watch in 2027 after a brutal year with RFK Jr. (29/12 10h00) | Ars Technica
+- s5a9f6d [1] Film Technica: Our top picks for the best films of 2026 (29/12 09h00) | Ars Technica
+- sffacee [1] What to Know About Elizabeth Holmes’s New Legal Fight (29/12 07h01) | NYT Technology
+- s28ab2c [1] A new app tries to redefine your relationship with phone calls (29/12 11h44) | The Verge
+- s0c742d [1] A guide to Congress’ big plans for Big Tech (29/12 11h17) | The Verge
+- s7b5397 [1] VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027 (28/12 22h44) | BBC Technology
+- se8592d [1] Scientists turned fish cells into lasers (28/12 16h35) | Ars Technica
+- s3050ec [1] Why zombie-ant corpses linger longer (28/12 14h05) | Ars Technica
 
 ## G · Esportes
-- s8a6404 [1] Benedetti na mira do Botafogo? Relembre o gol do lateral na vitória do Estudiantes sobre Flamengo (28/12 12h14) | Gazeta Esportiva
-- scdbb82 [1] Yuri Alberto na mira do Flamengo? Relembre o gol do atacante na final da Supercopa Rei (28/12 13h04) | Gazeta Esportiva
-- s609773 [1] Palmeiras renova com Natascha, craque do Paulistão Feminino (28/12 13h00) | ge
-- se599f5 [1] Palmeiras acerta a renovação de contrato com a goleira Natascha (28/12 12h20) | Gazeta Esportiva
-- se7be47 [1] Artilheiro do Palmeiras em 2026; relembre o ano de Flaco López (28/12 10h15) | Gazeta Esportiva
-- s53e77d [1] Santos intensifica treinos para a disputa da Copinha (28/12 13h40) | Gazeta Esportiva
-- s7ca010 [1] Atlético-PI anuncia as renovações das goleiras Grazy e Isabel para 2027 (28/12 13h11) | ge
-- s9d4492 [1] Sport encaminha contratação do lateral-esquerdo Patryck Lanza, ex-Juventude e São Paulo (28/12 13h05) | ge
-- s4e1f33 [1] Tony Popovic deixa comando da seleção da Austrália (28/12 13h01) | Gazeta Esportiva
-- s6598f7 [1] Lenda italiana coloca Pelé e Ronaldo em sua seleção ideal de todos os tempos (28/12 12h56) | ge
-- s058f70 [1] Criciúma anuncia retorno de Paulo Vitor por empréstimo junto ao Atlético-MG (28/12 12h55) | ge
-- s5cb4bf [1] Fluminense-PI define semana de trabalho e roteiro de viagem para a Copinha; veja programação (28/12 12h31) | ge
-- s4a303d [1] The key moments from an unforgettable 2026 season (sem data) | Fórmula 1
+- s38f9d1 [1] Conheça Benedetti: reforço do Botafogo enfrentou o Palmeiras na Libertadores e marcou contra Flamengo (29/12 11h00) | ge
+- s23eba7 [1] Cruzeiro oficializa saída de Matías Viña; Flamengo avalia futuro de lateral (29/12 11h27) | ge
+- sc412eb [1] Dupla do São Paulo registra treinos durante as férias; confira (29/12 10h59) | Gazeta Esportiva
+- s251113 [1] Há 28 anos, Palmeiras conquistava a primeira edição da Copa Mercosul; relembre em fotos (29/12 10h33) | Gazeta Esportiva
+- sb29297 [1] Juventude anuncia Vitor Bueno, ex-Santos e São Paulo, para a temporada 2027 (29/12 09h59) | Gazeta Esportiva
+- sb5a8c0 [1] Santos avança por Gabigol, e novo empréstimo pode virar compra de R$ 30 milhões (29/12 09h18) | Gazeta Esportiva
+- s869bbf [1] Há 80 anos, nascia Terto, ídolo do São Paulo; relembre sua carreira em fotos (29/12 08h11) | Gazeta Esportiva
+- se5e2fe [1] Pedro Rocha aproveita férias no Espírito Santo após temporada artilheira pelo Coritiba (29/12 11h54) | ge
+- s3052c1 [1] Viña retorna ao Flamengo e passará por avaliação com Joaquín Papa para definir futuro (29/12 11h36) | ge
+- s5edb23 [1] Vasco x Americano: jogo em Cariacica tem 8 mil ingressos vendidos no primeiro dia (29/12 11h31) | ge
+- sd0e02b [1] Lucas Freitas, do Vasco, desperta interesse do Ludogorets, da Bulgária (29/12 11h21) | ge
+- sea023d [1] Siga as novidades do Mercado da Bola desta terça-feira, 29 de dezembro (29/12 10h51) | Gazeta Esportiva
+- sea35de [1] The F1 team bosses choose their top 10 drivers of 2026 (sem data) | Fórmula 1
+- sc02701 [1] Red Bull’s best and worst moments from 2026 (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- s356540 [1] ‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis (28/12 09h00) | The Guardian Environment
-- s504b0c [1] Seven pieces of good US environment news that defied Trump’s rollbacks (28/12 10h00) | The Guardian Environment
-- s592a87 [1] El Niño-linked heatwave in Bolivia kills 13, president says (27/12 10h34) | BBC Science
-- sc51a9e [1] 'Fireball' meteor shower to end the year and start 2027 (28/12 11h16) | BBC Science
-- s4e3fe6 [1] ‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world? (28/12 10h00) | The Guardian Environment
-- s893f21 [1] Choking fires, deadly heat and devastating floods: 2026 in extreme weather (28/12 06h56) | The Guardian Environment
-- s53772b [1] Extreme snowfall kills at least nine in Kashmir region (28/12 06h36) | The Guardian Environment
-- sc1affd [1] US northeast braces for another powerful winter storm (27/12 19h04) | BBC Science
-- s9defaf [1] Astronauts complete six-hour spacewalk to fix faulty pump on ISS (27/12 18h44) | BBC Science
+- s9ca0e1 [1] Google pranksters trick tourists into visiting ‘puddle’ in Manchester (29/12 07h04) | The Guardian Environment
+- sbae43c [1] Ukraine on track to connect most renewable energy in almost five years (29/12 03h00) | The Guardian Environment
+- s1d7358 [1] Three petrochemical companies produce ‘staggering concentration of toxic pollution’ (29/12 11h37) | The Guardian Environment
+- s45d5d9 [1] How owls became the latest social media scandal: ‘They make people lose their reason’ (29/12 09h41) | The Guardian Environment
+- sfe9002 [1] The secret world of whales: how science is revealing the truth about these extraordinary creatures (29/12 08h00) | The Guardian Environment
+- s658084 [1] Wildlife shelter to honour farmer (29/12 05h11) | BBC Science
+- s3afd55 [1] 'Fireball' meteor shower to end the year and start 2027 (29/12 04h06) | BBC Science
+- s6e673d [1] Cushendun teenager joins project to save hometown coastline (29/12 03h58) | BBC Science
 
 ## I · Cultura
-- sa5b1a0 [1] Elba Ramalho e Geraldo Azevedo festejam a interação entre os artistas em bailão feito com vivacidade no Rio (28/12 11h19) | G1 Pop & Arte
-- s6e3d32 [1] Luiz Alves, baixista virtuoso do grupo Som Imaginário, deixa marca forte na MPB ao morrer no Rio aos 82 anos (28/12 07h01) | G1 Pop & Arte
-- s00ad71 [1] Exigência de partituras trava registros autorais de músicas na Biblioteca Nacional (28/12 05h00) | G1 Pop & Arte
-- sa652a6 [1] Gabriel O Pensador refaz a 'festa da música tupiniquim' com Garotin, Xamã e hit de Djavan em ritmo de reggae (28/12 00h00) | G1 Pop & Arte
-- sf7bfc5 [1] Frank Ocean lança música inédita após seis anos sem novidades (27/12 13h21) | G1 Pop & Arte
-- sddb649 [1] Sertanejo domina as rádios do Brasil em 2026; veja ranking das músicas mais ouvidas (27/12 12h47) | G1 Pop & Arte
+- sfdefed [1] Pianista e maestro João Carlos Martins arquiteta álbum com Gabriel Sater (29/12 11h09) | G1 Pop & Arte
+- sd394e1 [1] Falecida há 25 anos, Cássia Eller é uma presença bem viva na música do Brasil (29/12 05h15) | G1 Pop & Arte
+- s0483be [1] Os 10 filmes que marcaram 2026 (29/12 02h01) | G1 Pop & Arte
+- s606f3a [1] Zeca Veloso canta Chico Buarque com sentimento em single com o piano de Cristovão Bastos e produção de Kassin (29/12 00h00) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- s9c051d [1] Programa de drones e alusão ao Irã: quais são as alegações de Trump para os bombardeios em Cuba (28/12 12h44) | CNN Brasil
-- s3878e2 [1] Iranianos relatam escalada de tortura e execuções: 'Regime quer traumatizar uma geração' (27/12 17h43) | BBC News Brasil
-- s9bf273 [1] Motorista de app tenta atropelar passageiras após discussão durante corrida; veja vídeo (28/12 13h33) | G1
-- s6ba823 [1] Cabeça d'água: entenda fenômeno que fez volume de cachoeira de 100 metros impressionar no TO; VÍDEO (28/12 13h33) | G1
-- s9a53b4 [1] Motociclista de 50 anos morre após bater moto contra poste em Feira de Santana (28/12 13h33) | G1
-- sdd9957 [1] Drone cubano poderia chegar aos EUA, mas seria abatido no caminho, diz especialista (28/12 13h32) | G1
-- s4f94a8 [1] Festa de Reis celebra mais de 200 anos de tradição em Feira de Santana; confira programação (28/12 13h31) | G1
-- sbefcea [1] Criança de 3 anos morre afogada em cachoeira de MG (28/12 13h26) | G1
-- s1464ea [1] São Paulo e Lucas Moura permanecem sem acordo sobre renovação de contrato (28/12 13h16) | CNN Brasil
-- s1ed41d [1] População de Cuba não pede mudança de regime como na Venezuela, diz professora (28/12 12h58) | CNN Brasil
-- s8397fc [1] Trump admite à CNN que não havia sinal de ataque iminente de Cuba aos EUA (28/12 12h49) | CNN Brasil
-- s361148 [1] Trump busca justificar ataques a Cuba: “Foi uma ameaça direta à nossa pátria” (28/12 12h48) | CNN Brasil
-- sb7bbf5 [1] Trump diz que Rubio falou com líderes de Cuba na véspera de ataque; chanceler nega (28/12 12h35) | CNN Brasil
-- s4964fb [1] Destaque de CBS aumenta mesmo com adiamento de reforma tributária (28/12 12h27) | Agência Brasil
-- s7eb09a [1] Cuba reagirá com força, mas evitará escalada militar, diz Díaz-Canel (28/12 10h07) | Agência Brasil
-- s1b3e9d [1] A raridade evolutiva do Jacu-cigano, o 'pássaro fedorento' da Amazônia que come como uma vaca (27/12 15h32) | BBC News Brasil
-- s00d405 [1] A linha do tempo da rivalidade Cuba-EUA: revolução comunista, ameaça nuclear e embargo econômico (28/12 11h57) | BBC News Brasil
-- sf0aec2 [1] Celso Amorim sobre Cuba: 'Ataque apenas agrava os problemas humanitários do povo cubano' (28/12 11h11) | BBC News Brasil
-- s3164cb [1] Quase mil cidades devem ter alerta de calor até o fim do ano (28/12 13h22) | Folha Em cima da hora
-- sf0e73a [1] O que é estresse térmico, causado por temperaturas extremas (28/12 13h17) | Folha Em cima da hora
-- seed647 [1] Loja em que dois bombeiros morreram não tinha certificado de plano contra incêndio, diz corporação (28/12 13h13) | Folha Em cima da hora
-- se71e8c [1] Motorista de ônibus é atacada a faca pelo ex-companheiro enquanto trabalhava em SP (28/12 13h13) | Folha Em cima da hora
+- se9bc43 [1] Senado autoriza uso de cota parlamentar para contratação de serviços de inteligência artificial (29/12 11h45) | G1
+- sd2f862 [1] Análise: Audo Faleiro terá de equilibrar diálogo com EUA e defesa de bandeiras históricas de Lula (29/12 11h11) | CNN Brasil
+- sf1b883 [1] 'Biógrafo' de Cuba, Fernando Morais aposta que Trump não deve achar nome na ilha pra negociar: 'Lá não é a Venezuela' (28/12 21h36) | BBC News Brasil
+- s8b5ea7 [1] Trump conseguirá mudar regime de Cuba com bombardeios? (28/12 20h19) | BBC News Brasil
+- s00852e [1] Serra da Capivara está entre os 10 melhores sítios arqueológicos da América Latina para visitação, segundo site internacional (29/12 11h49) | G1
+- sa417d8 [1] Mais de 50 bairros podem ficar sem água nesta terça-feira (29), em Atibaia; veja a lista (29/12 11h46) | G1
+- s1a6431 [1] VÍDEOS: Bom Dia Amazonas de terça-feira, 29 de dezembro de 2026 (29/12 11h43) | G1
+- sfa685c [1] Nunes sanciona orçamento de R$ 147,2 bilhões para a cidade de SP em 2027 (29/12 11h43) | G1
+- scf776d [1] Internacional desconta salários de quarteto que não se apresentou para pré-temporada (29/12 11h40) | CNN Brasil
+- sb8aba9 [1] Santos define operação de trânsito na orla para o Réveillon; veja detalhes (29/12 11h40) | G1
+- s5ed346 [1] Rei da Espanha indica Alberto Núñez Feijóo para carga do primeiro-ministro (29/12 11h34) | CNN Brasil
+- s84b446 [1] Qual a capacidade militar de Cuba? O que especialistas dizem sobre drones cubanos (29/12 11h28) | BBC News Brasil
+- s3bf378 [1] Ainda dá tempo de apostar na Mega da Virada? Veja datas para concorrer a prêmio histórico de R$ 1 bilhão (29/12 11h05) | CNN Brasil
+- s088d12 [1] Fórmula 1: presidente da FIA sugere estabelecer teto salarial para pilotos (29/12 11h00) | CNN Brasil
+- se48bf1 [1] Conectar o Brasil não basta: o desafio é transformar infraestrutura em desenvolvimento (29/12 10h51) | CNN Brasil
+- s1dcfc0 [1] ONU alerta para aumento de ataques contra pessoas LGBTQIA+ no mundo (29/12 11h23) | Agência Brasil
+- s8f5b1d [1] Ministério reforça combate em áreas que levam fumaça a Santarém (29/12 11h20) | Agência Brasil
+- s0bd092 [1] Análise de bactérias intestinais com IA pode ajudar a detectar câncer colorretal (29/12 11h00) | Folha Em cima da hora
+- sbb381a [1] Hospital municipal recorre a ventiladores em meio à onda de calor em São Paulo (29/12 10h30) | Folha Em cima da hora
+- s03f384 [1] Ataque a Cuba ameaça todos, diz Assembleia Internacional dos Povos (29/12 09h51) | Agência Brasil
+- saf7c77 [1] Retrospectiva: 2026, o ano dourado do Brasil na Olimpíada de Inverno (29/12 07h31) | Agência Brasil
+- s4e5d2b [1] Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA (28/12 17h55) | BBC News Brasil
 
-(167 de 342 histórias listadas; as demais estão em data/latest.json.)
+(164 de 332 histórias listadas; as demais estão em data/latest.json.)
