@@ -1,224 +1,209 @@
-# Coleta 31/12/2026 11h33 (BRT) · data 2026-12-31
-Janela: últimas 30h · feeds 48/50 · 455 itens · 389 histórias.
+# Coleta 01/01/2027 11h59 (BRT) · data 2027-01-01
+Janela: últimas 30h · feeds 47/50 · 379 itens · 318 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
-Feeds com falha hoje: Secovi-SP, Massa Cinzenta
+Feeds com falha hoje: Sinduscon-SP, Secovi-SP, Massa Cinzenta
 
 ## Mercado (último valor disponível no momento da coleta)
-- Dólar PTAX (venda): indisponível (Banco Central (SGS))
+- Dólar PTAX (venda): 5,6768 em 31/12/2026, +0,00% vs 30/12/2026 (Banco Central (SGS))
 - Selic meta (% a.a.): indisponível (Banco Central (SGS))
 - Ibovespa: 168.104,00 em 30/12/2026, -0,07% vs 29/12/2026 (Yahoo Finance (não oficial))
-- S&P 500: 7.305,88 em 31/12/2026, -0,35% vs 30/12/2026 (Yahoo Finance (não oficial))
-- Nasdaq: 24.634,05 em 31/12/2026, -0,39% vs 30/12/2026 (Yahoo Finance (não oficial))
-- Petróleo Brent (US$): 88,99 em 31/12/2026, +2,25% vs 30/12/2026 (Yahoo Finance (não oficial))
-- Ouro (US$/oz): 3.583,60 em 31/12/2026, +1,41% vs 30/12/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,7054 em 30/12/2026, +0,57% vs 29/12/2026 (Yahoo Finance (não oficial))
+- S&P 500: 7.265,61 em 31/12/2026, -0,90% vs 30/12/2026 (Yahoo Finance (não oficial))
+- Nasdaq: 24.493,17 em 31/12/2026, -0,96% vs 30/12/2026 (Yahoo Finance (não oficial))
+- Petróleo Brent (US$): 90,33 em 31/12/2026, +3,79% vs 30/12/2026 (Yahoo Finance (não oficial))
+- Ouro (US$/oz): 3.596,70 em 31/12/2026, +1,79% vs 30/12/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,7054 em 31/12/2026, -0,20% vs 30/12/2026 (Yahoo Finance (não oficial))
 
 ## K · Brasil: construção civil e mercado imobiliário
-- s9b52e2 [1] Lula 4 divulga lista de ministérios; Silveira e Marina ficam de fora (30/12 20h05) | Agência Infra
-- s48371e [1] Petrobras conclui compra de parte sobressalente do campo de Argonauta (30/12 20h44) | Agência Infra
-- sfd6382 [1] Planalto confirma retorno de Renan Filho no Ministério dos Transportes (30/12 19h47) | Agência Infra
-- s63cb14 [1] Marcos Pereira garante indicação de Pomini para Portos e Aeroportos (30/12 19h41) | Agência Infra
-- s4c299b [1] Superintendente de Fiscalização será diretora-substituta da ANA a partir de janeiro (30/12 12h02) | Agência Infra
-- sb2fae9 [1] ANAC amplia janelas em que aeronautas podem fazer teto de jornada (30/12 22h13) | Agência Infra
-- s0cc0b3 [1] Sancionada prioridade habitacional para famílias de jovens com câncer (30/12 15h39) | Agência Senado
+- s0d655a [1] Empreitada por preço global impede construtora de cobrar taxa sem previsão (01/01 10h33) | Conjur
+- s14d3c0 [1] Bahia lamenta morte de médica em Salvador após desabamento durante festa de Réveillon (01/01 10h20) | CNN Brasil
+- s12d5e5 [1] Motiva incorpora Eixão e Morro dos Cavalos a contrato da BR-101/SC (31/12 15h48) | Agência Infra
 
 ## B · Brasil: política e governo
-- secd69b [4] 'Concordar que estou cansada seria concordar que estou cansada de viver', diz Marina após ser preterida por Lula (31/12 09h04) | Marina Silva rebate Lula após ficar fora de ministério A ex-ministra do Meio Ambiente Marina Silva rebateu, nesta quarta-feira (30), uma declaração do presidente Luiz Inácio Lula da Silva (PT) de que ela estaria cansada de ocupar o cargo. A manifestação… | BBC News Brasil, Poder360, Folha Poder, G1 Política
-- s51954a [3] Prêmio de mais de R$ 1 bi: veja prazos da Mega da Virada (31/12 09h32) | As apostas na Mega-Sena da Virada (concurso 3.100) podem ser feitas até as 22h desta quinta-feira (31), horário de Brasília, nas casas lotéricas credenciadas em todo o país, nos canais digitais oficiais da Caixa e pelo Internet Banking , exclusivo para… | Poder360, Agência Brasil, G1 Economia
-- scc015e [2] Lula completa lista de ministros de seu novo mandato; confira nomes (30/12 23h34) | O presidente Luiz Inácio Lula da Silva anunciou nesta quarta-feira (30) mais 21 nomes para o gabinete ministerial de seu quarto mandato, que tem início no próximo dia 5 de janeiro. Com o anúncio, ficam confirmados 41 ministérios. Entre os anunciados estão o… | BBC News Brasil, Agência Brasil Política
-- s33936b [2] Lula amplia número de ministérios, mas reduz presença de mulheres no quarto mandato (30/12 22h04) | Presidente da República, Luiz Inácio Lula da Silva Ricardo Stuckert / PR O novo governo do presidente Luiz Inácio Lula da Silva (PT) terá menos mulheres no comando de ministérios do que em 2023, quando começou o terceiro mandato do petista. Lula iniciou o… | Folha Poder, G1 Política
-- sfcf764 [1] Díaz-Canel declarou apoio à Rússia após invasão da Ucrânia (31/12 09h52) | Poder360
-- sf34138 [1] Fundador do 'Prerrô', amigo de Lula será ministro da Justiça após oposição a Lava Jato e desconfiança do STF (30/12 23h32) | Folha Poder
-- s79bb9e [1] Ibovespa fecha 2026 com alta de 4,33% e dólar encerra a R$ 5,73 (31/12 08h07) | Poder360
-- se9b569 [1] Lula dá maior número de ministérios ao PT no próximo governo e inclui Centrão no cálculo para garantir governabilidade (31/12 00h00) | G1 Política
-- s57d31c [1] Lula deixa Marina Silva de fora do governo, diz que não conversou com ex-ministra e volta a falar em criar Autoridade Climática (30/12 20h51) | G1 Política
-- s3cb555 [1] Bancada do Republicanos no Senado diz que se manterá na oposição, apesar de ministros (30/12 23h00) | Folha Poder
-- se41931 [1] Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula (30/12 19h54) | G1 Política
-- scf8bd2 [1] Lula anuncia que Marcelo Freixo será o próximo ministro dos Direitos Humanos (30/12 19h10) | G1 Política
-- s750d14 [1] Especialistas veem coerência em decisão de Moraes sobre Bolsonaro, mas há críticas à interpretação da lei (30/12 22h08) | Folha Poder
-- s9691e5 [1] Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 17 futuros ministros; veja lista (30/12 19h04) | G1 Política
-- s4435c6 [1] Lula escolhe Jorge Viana como futuro ministro do Meio Ambiente; saiba quem é (30/12 19h04) | G1 Política
-- se9b77e [1] Lula 4 bate recorde de participação do centrão, com 25% dos ministérios para partidos que não o apoiaram (30/12 20h11) | Folha Poder
-- saa04f0 [1] Formação da base aliada será decisiva para as votações na Câmara e no Senado (30/12 16h50) | Agência Câmara
-- scae134 [1] Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados (30/12 19h11) | Folha Poder
-- sc697f0 [1] TJ-RJ determina que Light restabeleça energia em unidades de saúde (31/12 09h41) | Conjur
-- s465c7a [1] STJ julga fracking, modelo Airbnb e cessão de precatórios em 2027 (31/12 08h45) | Conjur
-- sfc4d5f [1] STF manda União antecipar R$ 3 bi a sete estados em precatórios do Fundef (31/12 07h47) | Conjur
-- sb080ff [1] Debate sobre a economia de Lula e Trabuco pode melhorar (31/12 04h02) | Folha Poder
-- s1e162b [1] Orçamento de 2027 limita espaço para prioridades do novo governo (30/12 16h27) | Agência Câmara
-- saf015b [1] Alerta no celular vai divulgar desaparecimento de idosos, crianças e PcDs (30/12 16h20) | Agência Senado
-- sbff183 [1] Lei concede prêmio de R$ 500 mil a jogadoras da seleção feminina de futebol da Copa de 1995 (30/12 15h17) | Agência Câmara
-- se7e9d7 [1] SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas (30/12 14h06) | Agência Câmara
+- s53cef0 [2] Celina exonera todos os secretários e comissionados do governo do DF e bloqueia 20% das vagas (01/01 11h43) | Governadora sinalizou que expectativa é fazer uma recomposição imediata de cargos em áreas estratégicas como segurança, saúde e o primeiro escalão do secretariado | CNN Brasil, Poder360
+- sab1a20 [2] Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann (31/12 16h37) | Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia de emergência e passou por quatro sessões de quimioterapia. Anunciada para o… | G1 Política, Folha Poder
+- s7ddda6 [1] Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso (31/12 13h00) | Folha Poder
+- sd20e68 [1] Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos (31/12 21h05) | G1 Política
+- sfaed72 [1] Fonteles justifica renúncia no Piauí dizendo atender a chamado de Lula em ministério e pede confiança (31/12 13h07) | Folha Poder
+- saa2581 [1] Lula prioriza indicados do Sudeste e terá ministro mais novo e ministra mais velha dos 4 governos (31/12 12h00) | Folha Poder
+- s157bfa [1] Esquerda comemora decisão de Moraes de manter pena de Bolsonaro; Nikolas diz que insistirá na anistia (31/12 11h49) | Folha Poder
+- s1ae4d6 [1] A Constituição não previu cláusula de prorrogação: o acordo que adiou a reforma tributária (01/01 11h13) | Conjur
+- s1c25a7 [1] Mega da Virada: saiba quais foram os números sorteados (01/01 11h13) | Poder360
+- s55f1b4 [1] Lula poderá indicar 56% dos diretores de agências reguladoras em 2027 (01/01 10h00) | Poder360
+- s38184f [1] Resgate às renováveis discutido no Congresso enfrenta resistência (01/01 10h00) | Poder360
+- s2d2aa5 [1] TJ-SP condena empresa por pulverizar agrotóxico em lavoura vizinha (01/01 08h21) | Conjur
+- sf98fbc [1] STF derruba regra que estabelece atribuições acadêmicas para enfermeiros (01/01 07h47) | Conjur
+- sc1b3ae [1] Bolsonaristas criticam deputado do PL que disputa Câmara contra Motta (01/01 06h00) | Folha Poder
+- sc1d699 [1] Tarcísio 2 tem de investir R$ 342 mi por dia e cumprir uma promessa por semana para atender plano eleitoral (31/12 23h00) | Folha Poder
+- s1d3f3d [1] Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa' (31/12 15h35) | G1 Política
+- s1b9a63 [1] Copacabana reúne 2,6 milhões para show e 12 minutos de queima de fogos (01/01 10h53) | Poder360
+- s818d1d [1] Calor e risco de tempestades no Sul e Sudeste marcam 1º dia do ano (01/01 09h56) | Poder360
+- s7c485d [1] Clínica não pode reter sinal mesmo se cliente desistir do tratamento (01/01 09h51) | Conjur
+- s379161 [1] Acordo se ganha antes da proposta (01/01 09h15) | Conjur
+- sbf8f3f [1] TJ-SP absolve mulher condenada por guardar cartucho avulso sem arma (01/01 08h51) | Conjur
+- se5480b [1] Temporais afetaram mais de 880 mil pessoas, diz Defesa Civil do RS (01/01 08h13) | Poder360
+- se5528f [1] Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra (31/12 15h39) | G1 Política
+- sc9807b [1] Fachin diz que confiança do povo no Judiciário depende da conduta de magistrados, defende ética e regras claras de remuneração (31/12 11h45) | G1 Política
 
 ## C · Brasil: economia e negócios
-- s6b2bb8 [4] Governo reduz desoneração sobre a gasolina para R$ 0,79 por litro (31/12 11h22) | Reprodução/TV Mirante O Ministério da Fazenda informou nesta quinta-feira (31) que o governo decidiu manter a desoneração sobre o etanol e sobre a gasolina até o fim de janeiro. Entretanto, o subsídio para a gasolina foi reduzido em R$ 0,10. Ao invés de R$… | InfoMoney, Agência Infra, Folha Mercado, G1 Política
-- s4df14c [3] Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042 (31/12 10h57) | Toyota nacionaliza montagem de baterias de híbrido no Brasil com criação de centro técnico em Sorocaba (SP) Marcel Scinocca/g1 O presidente Donald Trump sancionou, nesta quarta-feira, uma lei que proíbe carros chineses nos Estados Unidos pelo menos até 2042… | InfoMoney, BBC News Brasil, G1 Economia
-- s64da17 [1] Trump impõe tarifa de 15% sobre importações de cobre refinado a partir de 2027 (31/12 09h10) | InfoMoney
-- sbcdf24 [1] Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros (31/12 08h45) | Folha Mercado
-- sae0bca [1] Réveillon na praia: veja como proteger seu celular durante os shows da virada (31/12 02h00) | G1 Economia
-- sa4a366 [1] Petróleo e energia lideram altas da Bolsa em 2026; varejo sofre com juros elevados (31/12 04h00) | Folha Mercado
-- s5a863d [1] Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão (30/12 19h51) | Agência Brasil Economia
-- sb5b363 [1] Temor de ataques cibernéticos leva França a retirar sites de serviços públicos do ar (31/12 09h27) | InfoMoney
-- s1987a9 [1] Mineradoras de cobre disparam no pré-mercado de NY com novas tarifas dos EUA (31/12 09h22) | InfoMoney
-- sf58cf0 [1] CMN reduz juros para parte de famílias do Minha Casa, Minha Vida (31/12 11h22) | Agência Brasil Economia
-- s6c753b [1] Ganhador da Mega da Virada deve evitar decisões precipitadas; veja o que fazer com prêmio bilionário (31/12 04h00) | Folha Mercado
-- s5cb55b [1] 'Apagão das canetas' ajuda a explicar por que 19% das obras estão paradas, diz pesquisador (31/12 04h00) | Folha Mercado
-- sa7e3bd [1] EUA pedem que empresas acelerem troca de criptografia diante de avanços da IA (31/12 04h00) | Folha Mercado
-- s511e3c [1] Quando será o sorteio da Mega da Virada 2026? (31/12 00h00) | G1 Economia
-- se5749f [1] Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil (30/12 17h25) | Agência Brasil Economia
-- s0299ba [1] Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil (30/12 14h04) | Agência Brasil Economia
-- se4b180 [1] Lei garante Bolsa Família a trabalhador rural contratado por safra (30/12 12h54) | Agência Brasil Economia
-- s61e917 [1] Pequim condena veto a venda de veículos chineses nos EUA e avisa que se defenderá (31/12 11h09) | InfoMoney
-- se50612 [1] Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa (31/12 11h00) | InfoMoney
-- sb2612c [1] Show de luzes e fogos iluminam Sydney na chegada de 2027; veja imagens (31/12 10h25) | InfoMoney
-- sa33a1c [1] Morre aos 99 anos Peter Walker, ator que deu rosto ao homem de Marlboro (31/12 10h57) | Folha Em cima da hora, Folha Mercado
-- s985e43 [1] Desenvolvedoras oferecem dinheiro a moradores para aprovar data centers (31/12 10h39) | Folha Em cima da hora, Folha Mercado
-- s1b1e83 [1] Novo modelo da CVM para empresas menores movimentou R$ 225 milhões na Bolsa em 2026 (31/12 09h38) | Folha Mercado
-- s4fcf0f [1] MEI terá contribuição mensal maior em 2027; veja os novos valores (31/12 05h00) | G1 Economia
+- s78ef2b [4] Salário mínimo de R$ 1.743 passa a valer nesta sexta (01/01 11h17) | Governo confirma salário mínimo de R$ 1.743 a partir de janeiro O novo salário mínimo, de R$ 1.743 em 2027, passa a valer nesta sexta-feira (1º). O valor representa um aumento de R$ 122, ou 7,52%, em relação aos R$ 1.621 de 2026. Apesar de já entrar em vigor… | Agência Brasil, Poder360, Folha Mercado, G1 Economia
+- s8dbccd [3] Mega da Virada 2026: sete apostas dividem prêmio (01/01 11h50) | Mega da Virada 2026: veja os números sorteados O sorteio da Mega da Virada 2026 foi realizado na manhã desta sexta-feira (1). Em sua 18ª edição, o concurso especial de número 3100 tem prêmio de R$ 905.097.557,01. Veja os números sorteados: 05-15-35-49-54-59… | InfoMoney, G1 Economia, Folha Em cima da hora
+- s0cbed4 [3] China diz que retaliará EUA após proibição de carros chineses (01/01 10h49) | A China afirmou nesta sexta-feira (1º) que vai retaliar os Estados Unidos após o presidente Donald Trump sancionar uma lei que proíbe a venda de carros chineses no mercado americano pelo menos até 2042. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Um… | Poder360, Folha Mercado, G1 Mundo, G1 Economia
+- s812410 [2] Mega da Virada 2026: quanto ganha quem acertar cinco números? (01/01 11h32) | Rio de Janeiro (RJ), 23/12/2023 – Volante para aposta da Mega-Sena da Virada em uma casa lotérica na Lapa, região central da capital fluminense. Foto: Tomaz Silva/Agência Brasil "… | InfoMoney, CNN Brasil
+- sd1cbdf [2] Salário-paternidade pode ser pedido a partir desta sexta; entenda (01/01 10h00) | A partir desta sexta-feira, 1º de janeiro, segurados do Instituto Nacional do Seguro Social (INSS) poderão pedir o salário-paternidade pelos canais de atendimento da Previdência Social. O benefício garante renda durante o período de afastamento do trabalho… | Agência Brasil, Folha Mercado
+- s51dcb4 [2] Hoje é Dia: datas, fatos e feriados de janeiro de 2027 (01/01 07h00) | Novo ano, novo mês e, desta vez, um aniversário redondo que pede trilha sonora. Janeiro de 2027 começa com o Dia da Confraternização Universal, feriado nacional que cai numa sexta-feira e emenda com o fim de semana. A data abriu também o Hoje é Dia de janeiro… | Agência Brasil, G1 Economia
+- scec4c8 [1] Grandes economias devem resistir ao impacto da IA sobre os empregos em 2027, aponta pesquisa do Financial Times (01/01 10h30) | Folha Em cima da hora, Folha Mercado
+- s470062 [1] Quanto rende o prêmio da Mega da Virada? Veja valores (01/01 11h25) | InfoMoney
+- sc18d33 [1] Datafolha: pessimismo com 2027 quase dobra e é o maior desde 2020 (01/01 10h25) | InfoMoney
+- s76aa8c [1] AGU e Caixa negam redução do prêmio da Mega da Virada; entenda o caso (01/01 09h53) | InfoMoney
+- s5ae892 [1] Remuneração dos principais chefes de segurança cibernética dispara 50% com avanço das ameaças de IA (01/01 11h11) | Folha Em cima da hora, Folha Mercado
+- s18ac5f [1] Gigantes da IA terão de relatar rapidamente falhas de segurança sob novas leis estaduais dos EUA (01/01 10h49) | Folha Em cima da hora, Folha Mercado
+- s57fa6d [1] EUA elevam tarifa sobre carros canadenses e intensificam guerra comercial (01/01 09h14) | Folha Mercado
+- s640004 [1] Mega da Virada 2026: onde assistir ao sorteio ao vivo? (01/01 00h00) | G1 Economia
+- s99e279 [1] Mega da Virada 2026: prazo para apostas regulares já acabou; bolões vão até as 9h (31/12 22h00) | G1 Economia
+- s62e50b [1] ONS prepara novas medidas para controlar excedente de energia (31/12 14h12) | Agência Brasil Economia
+- s31df74 [1] SP tem alta de homicídios em novembro em meio a corpos desovados; roubos caem (01/01 10h55) | InfoMoney
+- s3382cd [1] Vorcaro deixa hospital em Brasília após dois dias internado com dores abdominais (01/01 09h41) | InfoMoney
+- s41e707 [1] Excesso de bancários na Suíça: desemprego no setor atinge máxima histórica (01/01 11h36) | Folha Em cima da hora, Folha Mercado
+- sf8c803 [1] Sete livros de autoajuda que realmente ajudam para começar 2027 (01/01 11h00) | Folha Em cima da hora, Folha Mercado
+- s9cc046 [1] Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio (01/01 09h33) | Folha Em cima da hora, Folha Mercado
+- sc5f7a2 [1] LISTA: veja os 10 carros de até R$ 200 mil com os maiores porta-malas (01/01 05h00) | G1 Economia
+- s88d691 [1] IPVA 2027: calendário já está disponível em 21 estados; veja datas e quais têm desconto (01/01 04h00) | G1 Economia
+- s977241 [1] Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar (01/01 03h00) | G1 Economia
+- s0f2c44 [1] Regras da aposentadoria do INSS mudam a partir desta sexta (1º); veja quem consegue o benefício em 2027 (01/01 04h00) | Folha Mercado
+- s1dbc73 [1] Aplicativos de namoro apostam em eventos em grupo para ajudar usuários a encontrar o amor (01/01 04h00) | Folha Mercado
+- s5b81d5 [1] INSS libera novo salário-paternidade de até 10 dias; veja como pedir (01/01 04h00) | Folha Mercado
+- s374800 [1] Maior rede de supermercados da Austrália registra queda de US$ 650 mi em vendas de Natal após ataques hacker (01/01 04h00) | Folha Mercado
 
 ## D · Mundo: geopolítica
-- s433a58 [4] Hungary: Man shoots dead 9-year-old Roma girl (31/12 10h45) | Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she… | DW, The Guardian World, South China Morning Post, Al Jazeera
-- s7d9ea5 [4] Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead (31/12 10h36) | More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region. DW has more. | NYT World, BBC World, Al Jazeera, DW
-- s6c56d0 [3] Bus crash on highway in northeast Turkey kills 23 people (31/12 10h54) | A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early on Thursday, killing 23 people and injuring 25 others. | France 24, NYT World, DW
-- s0fe143 [3] Iraq to Sudan: 27 Al Jazeera journalists killed since 1996 (31/12 10h48) | The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries. | Al Jazeera, NYT World, BBC World
-- s555d31 [2] The world ushers in 2027 with fireworks and festivities (31/12 09h58) | From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world are bringing in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in the new year. | France 24, DW
-- s2d30f3 [2] Cold health alert across England as Storm Eric set to bring snow and high winds to UK (31/12 09h38) | Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services in… | The Guardian World, BBC Science
-- sfea2c3 [2] Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes (31/12 09h33) | Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran. | BBC World, DW
-- s208def [2] Russia, Ukraine exchange 350 POWs each in latest swap (31/12 09h27) | Russia and Ukraine on Wednesday swapped 350 prisoners of war each under a US-mediated accord that saw hundreds return home earlier this month and will eventually involve 3,404 people. The swap would be the "largest" of its kind, according to the United… | DW, France 24
-- sa05a01 [2] 'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA (31/12 09h02) | Entenda os três pilares que sustentam o poder em Cuba O ataque dos Estados Unidos contra Cuba na segunda-feira (28/12) levantou várias dúvidas sobre o futuro da ilha, que passa por um período de deterioração de suas Forças Armadas, além de uma profunda crise… | BBC News Brasil, G1 Mundo
-- s42101d [2] Russia-Ukraine New Year's truce appears to hold (31/12 08h51) | A US-brokered, 48-hour New Year ceasefire between Russia and Ukraine began late Wednesday, after Moscow and Kyiv accused each other of deadly strikes that killed more than 20 people. The ceasefire began at 2101 GMT and will last until the same time on January… | France 24, BBC World
-- s58f6e0 [2] Irã diz estar mais pronto do que nunca para voltar à guerra contra os EUA (31/12 10h53) | O presidente dos EUA, Donald Trump, discursa em um evento para sancionar a Lei Major Richard Star de Assistência aos Veteranos Americanos em Mar-a-Lago, Palm Beach, Flórida, EUA, em 28 de dezembro de 2026 REUTERS/Eric Lee Qualquer novo ataque dos Estados… | Folha Em cima da hora, Folha Mundo, G1 Mundo
-- s4cde75 [2] Trump signs legislation to ban Chinese cars from US market (31/12 04h20) | On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the… | BBC World, The Verge
-- s7120a7 [2] California storm forces historic Rose Parade postponement (31/12 03h20) | A powerful storm bringing heavy rain, strong winds and flood risks has forced organisers to postpone the iconic New Year's Day parade for the first time in its history. | DW, BBC World
-- sfae9ae [1] Milei usa IA para retocar foto sua com Trump e vira alvo de memes nas redes sociais; VEJA (31/12 10h04) | G1 Mundo
-- sdd53a9 [1] Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes (31/12 09h18) | NYT World
-- s026ab7 [1] Tehran says scientists assassinated: Israel’s history of killings in Iran (31/12 09h12) | Al Jazeera
-- s3e7328 [1] China issues second urgent alert in 3 days over AI hackers draining corporate accounts (31/12 08h30) | South China Morning Post
-- sfbdac6 [1] How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War (31/12 08h01) | NYT World
-- s57d76e [1] Rússia acusa Ucrânia de violar trégua de Ano-Novo durante troca de 700 prisioneiros de guerra (31/12 10h38) | Folha Em cima da hora, Folha Mundo
-- s805157 [1] Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami' (31/12 06h39) | France 24
-- s77df68 [1] Rússia e Ucrânia se acusam de bombardeios mortais antes de trégua de Ano Novo (30/12 19h00) | Folha Mundo
-- sc201f4 [1] Como a China quer regulamentar a IA (30/12 13h44) | Folha Mundo
-- s61cdd7 [1] What do the US military’s 2026 advances mean for its arms race with China? (31/12 11h30) | South China Morning Post
-- s2456a2 [1] China accused of crackdown on unofficial Christian groups in 2026 (31/12 11h18) | The Guardian World
-- s4554e5 [1] In New Year’s speech, Xi focuses China on key Communist Party congress (31/12 11h12) | South China Morning Post
-- s2fcd43 [1] EUA investigam advogada suspeita de seduzir diplomatas em operação de espionagem a serviço da China, diz New York Times (31/12 10h00) | G1 Mundo
-- sf39061 [1] A China-hawkish US Congress will test American dream for Asian-Americans (31/12 09h30) | South China Morning Post
-- sdbbb33 [1] U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets (31/12 09h00) | NYT World
-- s6061e5 [1] 2026 – China’s year of intensive, strategic major-power diplomacy (31/12 08h03) | South China Morning Post
-- s7bbced [1] Petróleo dispara com notícia de que Trump avalia novos ataques ao Irã (31/12 09h46) | Folha Mercado, Folha Mundo
-- sa27563 [1] Ao menos 28 pessoas morreram e 60 estão desaparecidas após avalanche na Caxemira indiana (31/12 05h41) | Folha Mundo
-- s98acc1 [1] Lula diz que Trump mente ao justificar ataque dos EUA a Cuba (30/12 19h45) | Folha Mundo
-- s4f2b0b [1] Violência contra árabes cresce em Israel e reaviva lembranças do assassinato de premiê em 1995 (30/12 16h27) | Folha Mundo
-- s6e98dd [1] EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência (31/12 11h07) | G1 Mundo
-- s82a799 [1] Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer (31/12 11h00) | The Guardian World
+- sf9a914 [4] Trump raises Canada car tariffs: Why it’s a major escalation of trade war (01/01 11h16) | However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday… | Al Jazeera, BBC World, CNBC, The Guardian Business
+- s8ba1c4 [3] Ataques de Israel matam 12 em Gaza no último dia de 2026 (01/01 11h57) | Funeral dos membros da família al-Khalili, mortos em ataques israelenses, segundo o Ministério da Saúde palestino, na cidade de Gaza Dawoud Abu Alkas / REUTERS Ataques de Israel mataram 15 pessoas na Faixa de Gaza nesta sexta-feira (1º), entre elas duas… | Poder360, G1 Mundo, Folha Mundo
+- s12d2b7 [3] Israeli Strikes Kill 14 People in Gaza, Health Officials Say (01/01 11h23) | Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was… | NYT World, France 24, BBC World
+- s73b153 [3] California starts new year drenched by powerful winter storm (01/01 10h40) | Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours that flooded streets and caused mudslides across southern areas, while… | The Guardian World, France 24, BBC World
+- sabbf67 [2] Raúl Castro afirma que Cuba 'superará os obstáculos', enquanto Trump diz que os Castros podem deixar o país (01/01 11h52) | Former Cuban president Raul Castro said in a New Year address on Friday that the Caribbean island could "overcome all obstacles" hours after US President Donald Trump said that he expected the family of communist leaders would have to leave Cuba. Iran earlier… | BBC News Brasil, BBC World, France 24
+- sca3236 [2] France hit with travel disruptions as storm Éric brings blast of wind, rain and snow (01/01 11h39) | Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. | France 24, BBC Science
+- s0fc772 [2] Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire (01/01 10h49) | Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new… | The Guardian World, France 24
+- sc93f16 [2] Family killed as Israeli strikes on Gaza continue (01/01 09h49) | Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite the change of… | DW, France 24
+- sd76612 [2] In pictures: World rings in new year with spectacular celebrations (01/01 08h47) | People around the world ushered in 2027 with a riot of colour - see some of the best pictures. | BBC World, NYT World
+- s5c75b5 [2] New Year's Eve: How the world ushered in 2027 (01/01 08h43) | From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027. Look back at the celebrations as they unfolded with DW's coverage from around the globe. | DW, Al Jazeera
+- se0cf9b [2] 'Venceremos todos os obstáculos', diz Raúl Castro na primeira declaração desde ataque dos EUA (01/01 10h11) | Raúl Castro em 1º de maio de 2025 em Havana, Cuba Norlys Perez / Reuters O ex-presidente cubano Raúl Castro instou seus compatriotas a se unir e superar "todos os obstáculos" em uma mensagem de Ano-Novo que marca suas primeiras declarações públicas desde o… | Folha Em cima da hora, Folha Mundo, G1 Mundo
+- s0f7c6d [2] 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes (01/01 03h13) | Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a… | BBC World, The Guardian Business
+- s5e46dc [1] Russia violated new year ceasefire killing six people, says Ukraine (01/01 10h26) | The Guardian World
+- s6b22f6 [1] Russia bookends ceasefires with attacks so Ukraine gets no respite (01/01 09h52) | Al Jazeera
+- s135c14 [1] Why China’s air force has turned to Russia to ease its tanker shortage (01/01 07h00) | South China Morning Post
+- s02bb7b [1] As war drags on, what are Russians' hopes and fears for 2027? (01/01 11h39) | BBC World
+- s1a82df [1] Iran to Host Talks With Regional Powers as Trump Weighs Strikes (01/01 11h16) | NYT World
+- s47de9a [1] China proposes law to curb runaway AI models, raising hope of US safety pact (01/01 11h11) | The Guardian World
+- s685b46 [1] Just how dangerous is the theft of Google’s most advanced AI models? (01/01 11h33) | France 24
+- s0810c1 [1] Why Donald Trump’s White House revolving door is expected to keep on spinning (01/01 11h00) | South China Morning Post
+- s875f1b [1] ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads (01/01 11h00) | South China Morning Post
+- sf97526 [1] Iran to host meeting with five regional countries: Why it matters (01/01 10h20) | Al Jazeera
+- s2d626a [1] Can Japan break China's grip on rare earths? (01/01 09h00) | DW
+- sbd4e12 [1] Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language (01/01 08h49) | Al Jazeera
+- se03ecc [1] China to keep up energy aid to Cuba in aftermath of US air strikes (01/01 08h05) | South China Morning Post
+- saad717 [1] Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana (01/01 08h03) | G1 Mundo
+- sea2b28 [1] China ‘brave mother’ gathers local leads, alerts police to rescue son from Cambodia scam gang (01/01 07h00) | South China Morning Post
+- s3fb43e [1] Trump revives anti-communist Cold War law (01/01 03h10) | DW
+- s1f4f62 [1] Advogada teria usado sexo para espionar diplomatas dos EUA na China (01/01 04h00) | Folha Mundo
+- sb1089b [1] Trump nomeia Lee Zeldin como embaixador interino dos EUA na ONU (31/12 23h58) | G1 Mundo
+- s646463 [1] Avalanche deixa dezenas de mortos na Caxemira indiana (31/12 23h54) | G1 Mundo
+- s30f5b3 [1] Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones (31/12 21h21) | NYT World
+- s5a6bbb [1] Eleições em 2027 testam avanço da ultradireita na Europa e continuidade de Milei (31/12 23h00) | Folha Mundo
+- s43472f [1] From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon (01/01 11h22) | NYT World
 
 ## E · Mundo: economia e mercados
-- s084ae5 [3] Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years (31/12 07h33) | Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American… | NYT Business, The Guardian Business, DW
-- s03a5f6 [2] Oil Prices Jump on Prospect of U.S. Strikes on Iran (31/12 10h28) | Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran. | NYT Business, CNBC
-- s5985c7 [2] Copper prices surge as Trump puts 15% tariff on refined product (31/12 10h11) | US President Donald Trump has imposed a 15 per cent tariff on refined copper imports starting January 1, 2027, a move that sent copper prices soaring. Copper is a key component in electronics as well as the data centres powering the artificial intelligence… | CNBC, South China Morning Post
-- s5a7d83 [2] Fed officials see further rate hikes amid US inflation concern, minutes show (30/12 18h20) | ‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation… | The Guardian Business, CNBC
-- s1dd87d [1] China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says (31/12 02h39) | CNBC
-- s0cff84 [1] China's factory activity contracts for a third straight month (30/12 23h42) | CNBC
-- sb994a2 [1] Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio (30/12 12h32) | BBC Business
-- s79952f [1] Greek cabinet ministers barred from testifying in Predator spyware trial (31/12 03h00) | The Guardian Business
-- s7ee1b0 [1] Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ (31/12 00h30) | NYT Business
-- se8489d [1] How Elon Musk Copied Anthropic’s A.I. and Got Caught (30/12 15h35) | NYT Business
-- s2d2cfa [1] Nike: Just buy it , for less, says Mike Khouw (31/12 10h28) | CNBC
-- s75c49f [1] From Gucci to Lululemon: How a boss's blunder can hurt a business (31/12 09h06) | BBC Business
-- s5cfc56 [1] She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion? (31/12 09h00) | The Guardian Business
-- s8a55c6 [1] US housing market is in a slump – and next year might not be much better (31/12 08h00) | The Guardian Business
-- s0a4be8 [1] Stock Investors Survived 2026, but Few of Their Early Assumptions Did (31/12 07h01) | NYT Business
-- s2762bb [1] Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set (31/12 07h00) | NYT Business
-- sa4067c [1] Household energy bills forecast to fall in spring - but by just 1% (31/12 06h21) | BBC Business
-- s9768d9 [1] ‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market (31/12 06h00) | The Guardian Business
-- s46e6ef [1] Bet365 boss gets £276m payout but profits fall (31/12 05h11) | BBC Business
-- s660aa0 [1] Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs (31/12 03h00) | CNBC
-- sa2f3e3 [1] Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’ (31/12 01h53) | NYT Business
-- s83f217 [1] Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion (31/12 00h26) | CNBC
-- s3c9d7f [1] Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines (30/12 22h42) | NYT Business
-- s86d268 [1] Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on (30/12 21h07) | BBC Business
-- s343a9d [1] This tiny Asian country is set to be the first to fly tourists in air taxis (30/12 20h13) | CNBC
-- sb1f697 [1] Forget the corporate ladder: gen Zers are building careers through content creation (30/12 08h00) | The Guardian Business
+- s2a4c0f [1] OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 (01/01 08h00) | CNBC
+- sbb3534 [1] Will the Iran war end in 2027? Why experts see a prolonged standoff (01/01 05h05) | CNBC
+- se93a91 [1] Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War (31/12 23h39) | NYT Business
+- s51ff0d [1] Trump’s Ban on Payments to Somalia May Backfire (01/01 07h02) | NYT Business
+- s73112b [1] The strongest El Niño in decades is set to push up shipping and food prices in 2027 (01/01 02h01) | CNBC
+- s0a9e2a [1] Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers (31/12 22h39) | NYT Business
+- s87350b [1] FAA strikes deal for potential stake in AI firm Air Space Intelligence (31/12 18h18) | CNBC
+- s08041e [1] 2027 housing market forecast: Mortgage rates, home prices and the AI wild card (31/12 15h06) | CNBC
+- s8fbbe7 [1] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says (31/12 14h45) | CNBC
+- s4a9d88 [1] Want a Federal Tax Credit? You Can Donate to a New Scholarship Group. (01/01 11h00) | NYT Business
+- sade397 [1] Energy bills rise for millions as price cap jumps by 26% (01/01 07h43) | BBC Business
+- s0b2626 [1] Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief. (01/01 07h01) | NYT Business
+- sd73c08 [1] The Coming Collision Between Congress’s Wish List and Social Security (01/01 07h00) | NYT Business
+- s72d697 [1] Energy bills are soaring - here are four things you can do (01/01 06h15) | BBC Business
+- s6bcf63 [1] It's now easier to end a subscription - here's how to do it (01/01 05h59) | BBC Business
+- s98b974 [1] Why it's getting easier to end your subscriptions (01/01 03h41) | BBC Business
+- s5e3cc7 [1] Could you be entitled to a £100 energy payment? (01/01 03h18) | BBC Business
+- s228565 [1] Why has the US banned Chinese cars? (31/12 12h16) | BBC Business
 
 ## F · Tecnologia, IA e inovação
-- s6ab29b [2] Snapchat owner agrees to pay up to $500m in US child safety settlement (30/12 15h02) | Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat… | BBC Technology, The Verge
-- s0960f0 [1] Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso (31/12 08h23) | G1 Tecnologia
-- s08dbd3 [1] Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions (30/12 21h21) | NYT Technology
-- scbb9f8 [1] Google’s Gemini AI code breach is being investigated by the FBI (30/12 11h28) | The Verge
-- scb5f06 [1] The Trump Administration doesn't have a science policy; it has four (30/12 17h12) | Ars Technica
-- s32b8cd [1] Amazon's “indigenous breads,” thought to be a fungus, were actually bread (31/12 10h00) | Ars Technica
-- sa35d7b [1] The best cars Ars Technica drove in 2026 (31/12 09h00) | Ars Technica
-- s96841d [1] The EPA won’t pull the plug on its online archive just yet (31/12 01h54) | The Verge
-- s94bb67 [1] Do drummers face higher death risk? An analysis of the Spinal Tap curse (30/12 18h07) | Ars Technica
-- sdf5475 [1] 2026: a year in art on The Verge (30/12 13h18) | The Verge
+- sb9e991 [1] Physical AI’s big year came with warning signs of a possible slowdown (01/01 09h00) | Ars Technica
+- s49ef15 [1] How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others (01/01 07h00) | NYT Technology
+- s6d2175 [1] What to expect at CES 2027 (01/01 10h25) | The Verge
+- s2fbff5 [1] App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada (31/12 13h25) | G1 Tecnologia
+- s2a237d [1] Disney rings in the new year with full trailer for Ahsoka S2 (01/01 11h11) | Ars Technica
+- sa50bf7 [1] Strange prehistoric squid was the chunkiest of its kind (01/01 10h00) | Ars Technica
+- s4f5d8c [1] 2026 Was Unpredictable. 2027 Will Be Impossible. (01/01 08h00) | NYT Technology
+- s421560 [1] How A.I. Coaxes Us to Turn Our Brains Off (01/01 07h00) | NYT Technology
+- sc6effd [1] 2026’s biggest power play (31/12 19h50) | The Verge
+- s0cb1bc [1] What made California storms bad enough to postpone the Rose Parade (31/12 16h24) | The Verge
 
 ## G · Esportes
-- s51dd54 [2] Mercado de transferências: Corinthians acerta venda de André para o Napoli (31/12 11h25) | O Corinthians oficializou a transferência do volante André Luiz ao Napoli por 11 milhões de euros (R$ 66 milhões). Após divergências com o estafe do jogador e uma disputa judicial, o Timão receberá 50% do valor da negociação. O post Corinthians oficializa… | CNN Brasil, Gazeta Esportiva
-- s209a56 [2] Campeã da Libertadores pelo Cruzeiro, Byanca Brasil é eleita Rainha da América (31/12 11h19) | Campeã e artilheira da Libertadores Feminina pelo Cruzeiro, Byanca Brasil foi eleita a Rainha da América de 2026, ampliando o domínio brasileiro na premiação do jornal uruguaio El País. O post Campeã da Libertadores pelo Cruzeiro, Byanca Brasil é eleita… | Gazeta Esportiva, CNN Brasil
-- s6f7af3 [2] São Paulo empresta lateral Maílton ao Vila Nova; veja detalhes (31/12 11h16) | Pelo Fortaleza, Mailton foi o lateral com mais participações em gols no Brasil O São Paulo chegou a um acordo com o Vila Nova para o empréstimo do lateral-direito Mailton por uma temporada. Para liberar o jogador de 28 anos, porém, o Tricolor fez uma… | Gazeta Esportiva, ge
-- s5333c1 [1] Vitória-ES x Porto-BA - Copa do Brasil 2027 - globoesporte.com (31/12 11h10) | ge
-- s503daf [1] Entenda por que Léo Nannetti, promovido ao profissional do Flamengo, carrega tanta expectativa para 2027 (31/12 11h00) | ge
-- s29ca6e [1] Time ideal do Rei da América tem seis do Palmeiras e Abel como técnico (31/12 09h55) | Gazeta Esportiva
-- s287c10 [1] Givaldo Augusto conquista título inédito da São Silvestre entre cadeirantes (31/12 09h20) | Gazeta Esportiva
-- sb37245 [1] Atacante busca afirmação no sub-20 do Santos e terá irmão rival na Copinha (31/12 11h27) | Gazeta Esportiva
-- s31978d [1] Com filho de Hulk, Atlético-MG divulga jogadores para a Copinha; veja lista (31/12 11h26) | ge
-- s1fab4a [1] Retrospectiva 2026: Itaquá é a novidade no vôlei e tem início promissor (31/12 11h21) | ge
-- s80ea91 [1] Corinthians vende André ao Napoli por 11 milhões de euros (31/12 11h13) | ge
-- s3757a9 [1] São Silvestre 2026: confira resultados dos sergipanos no pelotão de elite (31/12 11h09) | ge
-- s5266f9 [1] Grêmio anuncia contratação de jovem destaque do Ceará (31/12 10h41) | Gazeta Esportiva
-- s6f4123 [1] Família de Diógenes opta por velório privado nesta sexta após Santos oferecer Vila Belmiro (31/12 09h37) | Gazeta Esportiva
-- s84d513 [1] Why the winter break is the perfect time for F1 bettors (sem data) | Fórmula 1
-- scbfccb [1] Courtois sofre entorse no tornozelo durante treino do Real Madrid (31/12 11h32) | Gazeta Esportiva
-- s07af00 [1] Norris appointed MBE in New Year Honours list (sem data) | Fórmula 1
+- s74db13 [1] Entre defesa de títulos, reforços e eleições: veja o que esperar do Palmeiras em 2027 (01/01 07h00) | Gazeta Esportiva
+- s8b8784 [1] Marcelo Teixeira confirma que Santos vai cumprir contrato de Diógenes e cita homenagens (01/01 11h12) | ge
+- sc6d65c [1] Campeão da Libertadores pelo Corinthians, Leandro Castán fará estreia como técnico na Copinha (01/01 11h00) | ge
+- sea5854 [1] São Paulo começa 2027 sob nova gestão e esperança de reconstrução a longo prazo (01/01 07h00) | Gazeta Esportiva
+- s5fad82 [1] Palmeiras confirma renovação contratual com Lorena Benítez (31/12 12h31) | Gazeta Esportiva
+- s30880b [1] Acertado com o Grêmio, Mandaca se despede do Juventude: "Sempre terá minha gratidão" (01/01 11h29) | ge
+- sd19fe4 [1] Guia histórico: 10 curiosidades que você precisa saber sobre o Campeonato Acreano (01/01 11h19) | ge
+- s2bff4e [1] Serginho Chulapa lamenta "perda irreparável" de Diógenes, do Santos (01/01 11h02) | ge
+- s828899 [1] Jaraguá Futsal tem ex-Seleção, volta de Richard e cinco jovens da base para 2027 (01/01 11h00) | ge
+- sab57c0 [1] O Santos pode voltar a brigar por títulos em 2027? O que esperar do time de Cuca (01/01 07h00) | Gazeta Esportiva
+- sb04eda [1] Corinthians inicia 2027 com futuro político incerto e missão de reorganizar as finanças (01/01 06h00) | Gazeta Esportiva
+- sdff2b6 [1] Melhor brasileira tira aprendizados e aprova mudança de horário da São Silvestre: “Gostei bastante” (01/01 05h00) | Gazeta Esportiva
+- sc6a49d [1] Perez evaluates the success of his return to F1 with Cadillac (sem data) | Fórmula 1
+- s1ac254 [1] Lawrence Barretto’s 5 bold predictions for the 2027 season (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- s046da2 [1] Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea (31/12 07h00) | The Guardian Environment
-- s310ce8 [1] Yellow weather warning for icy surfaces across NI on NYE (31/12 08h20) | BBC Science
-- s138145 [1] Global temperatures rise again as record-breaking El Niño wreaks havoc (30/12 16h50) | The Guardian Environment
-- sb42213 [1] Conservationists optimistic Florida flamingos can flourish after long absence (31/12 08h00) | The Guardian Environment
-- sf67c61 [1] Wildcats breed in English countryside for first time in more than a century (31/12 04h00) | The Guardian Environment
-- s849b13 [1] Record rainfall and summer heatwaves, NI's weather in 2026 (31/12 03h52) | BBC Science
-- s19a442 [1] Astronaut wants to inspire more girls into space (31/12 03h14) | BBC Science
-- sa5c7c8 [1] What hit the headlines in Sussex this year? (31/12 03h13) | BBC Science
-- s365c1c [1] How heatwaves are causing mass fish deaths (31/12 03h10) | BBC Science
-- s18b5d8 [1] Rock dust could remove millions of tonnes of CO2 from UK every year (31/12 03h00) | The Guardian Environment
-- sebf12d [1] England's record-breaking coastal path facing rerouting in battle with sea (30/12 21h10) | BBC Science
-- sd6c111 [1] Hundreds of manatees take refuge from cold snap in waters of Florida state park (30/12 14h59) | The Guardian Environment
+- sed25b2 [1] Could we fix the climate crisis by 2050? This is what it would take (01/01 04h00) | The Guardian Environment
+- s647a59 [1] Trump names EPA chief Lee Zeldin as acting US ambassador to UN (31/12 19h48) | The Guardian Environment
+- se044c1 [1] More than 40 dead and dozens missing in Kashmir avalanche that buried village (01/01 08h53) | BBC Science
+- s03d67f [1] Nature boys and girls – here’s your chance to get published in the Guardian (01/01 07h00) | The Guardian Environment
+- sa435da [1] Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox (01/01 05h00) | The Guardian Environment
+- s5259fe [1] Trust hopes to return wild beavers to county in 2027 (01/01 04h14) | BBC Science
+- sb315ae [1] Meteor shower to light up sky (01/01 03h39) | BBC Science
+- s6b5927 [1] EVs cause electricity use in Great Britain to climb for third year in a row (01/01 03h00) | The Guardian Environment
+- safac96 [1] BBC Inside Science (31/12 18h00) | BBC Science
+- sce5153 [1] Watch: Rose Parade volunteers react to historic postponement due to weather (31/12 16h11) | BBC Science
+- s118bb1 [1] Wildcats breed in England for first time in a century (31/12 13h30) | BBC Science
 
 ## I · Cultura
-- sab609a [1] E lá se vai 2026 como mais um ano pautado pela salutar diversidade da música produzida no Brasil... (31/12 08h54) | G1 Pop & Arte
-- s80dcea [1] Rapper Future é acusado de estupro e agressão por ex-namorada (31/12 08h02) | G1 Pop & Arte
-- s88b557 [1] A origem dos rituais de Réveillon do Brasil (31/12 07h34) | G1 Pop & Arte
-- s05b4a8 [1] QUIZ: teste seus conhecimentos sobre as principais notícias de 2026 (31/12 03h00) | G1 Pop & Arte
-- sfec2cf [1] Do reality de Viih Tube ao boneco de Juliano Floss: as polêmicas de famosos que marcaram 2026 (31/12 00h00) | G1 Pop & Arte
-- s6ca893 [1] Pedro Osmar, guerrilheiro cultural que se tornou referência da música da Paraíba, deixa um ideal ao morrer aos 72 anos (31/12 00h00) | G1 Pop & Arte
+- sb6dcba [1] Banda A Cor do Som inicia a festa dos 50 anos como atração do Festival do Brasil na posse do presidente Lula (01/01 11h38) | G1 Pop & Arte
+- s5221c2 [1] Mariely Santos, das Gêmeas Lacração, anuncia gravidez do primeiro filho (31/12 15h29) | G1 Pop & Arte
+- s3ecf96 [1] Brasil festeja em 2027 o centenário de Tom Jobim, compositor transcendental que fez a trilha de uma nação moderna (01/01 00h00) | G1 Pop & Arte
+- s3ebdaf [1] James Cameron vence na Justiça parte de disputa sobre suposto uso indevido da imagem de atriz em 'Avatar' (31/12 19h04) | G1 Pop & Arte
+- se07550 [1] Morre Peter Walker, um dos primeiros 'homens de Marlboro', aos 99 anos (31/12 18h40) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- s459e52 [3] A química que fornece as cores dos fogos de artifício do Ano Novo (31/12 11h25) | Autoridade de Desenvolvimento do Turismo de Ras Al Khaimah, EAU. Reuters via BBC Você sabia que, quando assistimos aos espetáculos de fogos de artifício no Ano Novo, estamos observando a tabela periódica em ação sobre nossas cabeças? As cores e os formatos… | G1, Folha Em cima da hora, BBC News Brasil
-- sdcc518 [1] Ministros do STF veem disputa ainda acirrada à presidência do Senado (31/12 10h22) | CNN Brasil
-- s75ddba [1] Com Camilo e Fonteles, mas sem Haddad e Marina: como escolhas de Lula para ministérios posicionam peças para sua sucessão (31/12 07h55) | BBC News Brasil
-- s290983 [1] Moraes autoriza Bolsonaro a receber três irmãos de Michelle na virada do ano (31/12 11h05) | CNN Brasil
-- sedb24b [1] Quem é Washington Bandeira, que deve assumir governo do Piauí após Lula escolher Rafael Fonteles para a Educação (31/12 11h02) | CNN Brasil
-- s2d71fb [1] Quem é Domingos Neto, novo ministro da Agricultura e Pecuária (31/12 10h46) | CNN Brasil
-- s9e9e08 [1] Seleção de dramaturgia de 2026 reúne cinco peças sobre impasses atuais (31/12 11h00) | Folha Em cima da hora
-- s0d6f90 [1] Lula diz que buscará posto para Marina Silva a nível internacional (30/12 21h45) | Agência Brasil
-- sbaae54 [1] Chuvas no RS deixam cerca de meio milhão de imóveis sem energia; 2 morreram e festa de Réveillon foi cancelada em Porto Alegre (31/12 11h25) | CNN Brasil
-- s877aa9 [1] Sexta-feira da Proteção: confira programação de missas na Basílica do Bonfim, em Salvador (31/12 11h24) | G1
-- scdf24d [1] Governo Federal anuncia reforço e R$ 100 milhões para combate a incêndios no Pará (31/12 11h19) | G1
-- s718f8c [1] Calor e pouca chuva: confira a previsão do tempo para o réveillon na Paraíba (31/12 11h18) | G1
-- s601e0d [1] Empresa é multada em R$ 3 mil por vender madeira sem licença ambiental no interior de SP (31/12 11h18) | G1
-- s893f5f [1] Hugo oficia ministro da Justiça e pede escolta policial de Anielle Franco e de seus familiares (31/12 11h05) | CNN Brasil
-- s1c43c9 [1] Fim do mundo? Por que alguns especialistas estão preocupados , e outros não (31/12 07h31) | BBC News Brasil
-- s358db2 [1] Presidente de Cuba, Haddad e Ancelotti; veja retrospectiva das entrevistas da coluna (31/12 10h22) | Folha Em cima da hora
-- s6dfc07 [1] Péricles abre temporada de pagode em São Paulo; veja agenda de shows da semana (31/12 10h22) | Folha Em cima da hora
-- sb3397e [1] “Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira (31/12 10h01) | Agência Brasil
-- s6e6ab1 [1] Os argumentos de Moraes para negar redução da pena de Bolsonaro sob nova lei da dosimetria (30/12 19h07) | BBC News Brasil
-- s86785f [1] Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA (30/12 21h22) | Agência Brasil
-- s570ed7 [1] Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina (30/12 15h08) | BBC News Brasil
-- s1858c4 [1] Cacique Raoni, Bonnie Tyler, Clint Eastwood, Zuenir Ventura, Warren Buffett... As mortes que marcaram 2026 (30/12 12h30) | BBC News Brasil
-- sf14259 [1] Reforma administrativa de MT cria secretarias e muda estrutura do governo (31/12 11h27) | G1
+- s12bd6e [2] Novo vídeo registra estrondo de explosão que matou pai, filho e genro durante comemoração de Ano-Novo no ABC (01/01 11h45) | Novo vídeo registra barulho de explosão que matou pai, filho e genro em SP Um novo vídeo obtido pelo g1 registrou o barulho da explosão que matou três pessoas de uma mesma família durante a comemoração de Ano-Novo na madrugada desta sexta-feira (1º), no… | G1, CNN Brasil
+- sda6f3e [2] Vai completar 18 anos no Reino Unido em 2027? Você nunca poderá comprar cigarros (01/01 11h30) | No Reino Unido, qualquer pessoa que completar 18 anos a partir de sexta-feira nunca mais poderá comprar cigarros ou tabaco legalmente. | CNN Brasil, BBC News Brasil
+- s6c1f50 [1] Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira (01/01 09h31) | Agência Brasil
+- sf2c0a1 [1] “Eterno Menino da Vila”: torcida do Santos homenageia Diógenes em velório do goleiro (01/01 10h59) | CNN Brasil
+- s19dcb9 [1] China promete retaliar lei americana que proíbe carros chineses (01/01 10h11) | CNN Brasil
+- sd5cde4 [1] FOTOS: Confira imagens da Festa do Senhor Bom Jesus dos Navegantes 2027 em Salvador (01/01 11h52) | G1
+- s6c8bca [1] Cão farejador Trump encontra drogas em casa e dois homens são presos em Boa Vista (01/01 11h50) | G1
+- s882fd1 [1] Bolão com 100 apostadores de Fortaleza leva prêmio milionário da Mega da Virada (01/01 11h49) | G1
+- sa6ce1e [1] Motociclista morre em colisão com carro na BR-406, em João Câmara (01/01 11h48) | G1
+- s6c7164 [1] Botafogo anuncia Ademir, ex-Bahia, como quarto reforço para a temporada 2027 (01/01 10h45) | CNN Brasil
+- se611d3 [1] Cuba acusa Trump de reviver política de perseguição da Guerra Fria (01/01 10h11) | CNN Brasil
+- s92596a [1] “Vamos superar”: Raúl Castro se manifesta pela primeira vez após ataques dos EUA (01/01 09h54) | CNN Brasil
+- s627cc1 [1] Celeiro do bolsonarismo, Rio apressa o esquecimento de Flávio (01/01 11h00) | Folha Em cima da hora
+- s6ce494 [1] TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury (01/01 10h53) | Agência Brasil
+- s9abda2 [1] 2027 começa com 17 brasileiros já classificados para o Olympia; confira os nomes (01/01 10h00) | Folha Em cima da hora
+- s176fb0 [1] Corpos esquartejados são encontrados em sacos plásticos na Zona Sudoeste do Rio (01/01 11h54) | G1
+- s7b8d0c [1] Passagem de ônibus aumenta em três cidades da Grande BH; veja novos valores (01/01 11h54) | G1
+- s6883a3 [1] Celina desliga cinco ex-integrantes da cúpula da PMDF condenados por omissão no 8 de janeiro (01/01 11h39) | CNN Brasil
+- sf6235c [1] Em imagens: mundo celebra Ano Novo com festividades espetaculares (01/01 11h07) | BBC News Brasil
+- se30671 [1] O que aprendi ao analisar 26 mil arrependimentos de pessoas ao redor do mundo , e as lições para ter um 2027 melhor (01/01 08h54) | BBC News Brasil
+- sb5db0d [1] Ana Castela publica foto aos beijos com Jon Vlogs durante o Réveillon (01/01 10h50) | Folha Em cima da hora
+- sacf6ad [1] Bombeiros buscam três pescadores desaparecidos após naufrágio na região dos Lagos, no RJ (01/01 10h48) | Folha Em cima da hora
+- s84f404 [1] Como a América Latina volta a se dividir por causa dos EUA e de Cuba (01/01 07h43) | BBC News Brasil
+- s369db4 [1] Filme 'Covarde' é uma ode ao cinema, ao teatro e à arte em geral (01/01 10h00) | Folha Em cima da hora
 
-(186 de 389 histórias listadas; as demais estão em data/latest.json.)
+(171 de 318 histórias listadas; as demais estão em data/latest.json.)
