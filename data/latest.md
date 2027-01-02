@@ -1,9 +1,9 @@
-# Coleta 01/01/2027 11h59 (BRT) · data 2027-01-01
-Janela: últimas 30h · feeds 47/50 · 379 itens · 318 histórias.
+# Coleta 02/01/2027 10h45 (BRT) · data 2027-01-02
+Janela: últimas 30h · feeds 47/50 · 320 itens · 268 histórias.
 Formato: id [nº de veículos] título (horário BRT) | resumo | veículos. Links completos em data/links.tsv (id, veículo, url).
 Histórias com 2+ veículos vêm com resumo; histórias de um veículo só trazem o título. Itens já coletados em dias anteriores foram removidos.
 
-Feeds com falha hoje: Sinduscon-SP, Secovi-SP, Massa Cinzenta
+Feeds com falha hoje: France 24, Secovi-SP, Massa Cinzenta
 
 ## Mercado (último valor disponível no momento da coleta)
 - Dólar PTAX (venda): 5,6768 em 31/12/2026, +0,00% vs 30/12/2026 (Banco Central (SGS))
@@ -13,197 +13,166 @@ Feeds com falha hoje: Sinduscon-SP, Secovi-SP, Massa Cinzenta
 - Nasdaq: 24.493,17 em 31/12/2026, -0,96% vs 30/12/2026 (Yahoo Finance (não oficial))
 - Petróleo Brent (US$): 90,33 em 31/12/2026, +3,79% vs 30/12/2026 (Yahoo Finance (não oficial))
 - Ouro (US$/oz): 3.596,70 em 31/12/2026, +1,79% vs 30/12/2026 (Yahoo Finance (não oficial))
-- Dólar/Real (mercado): 5,7054 em 31/12/2026, -0,20% vs 30/12/2026 (Yahoo Finance (não oficial))
+- Dólar/Real (mercado): 5,7054 em 02/01/2027, -0,20% vs 30/12/2026 (Yahoo Finance (não oficial))
 
 ## K · Brasil: construção civil e mercado imobiliário
-- s0d655a [1] Empreitada por preço global impede construtora de cobrar taxa sem previsão (01/01 10h33) | Conjur
-- s14d3c0 [1] Bahia lamenta morte de médica em Salvador após desabamento durante festa de Réveillon (01/01 10h20) | CNN Brasil
-- s12d5e5 [1] Motiva incorpora Eixão e Morro dos Cavalos a contrato da BR-101/SC (31/12 15h48) | Agência Infra
+- s77351a [1] Saneamento tem R$ 57,6 bi em projetos à espera de leilão, e setor aponta juro alto como entrave (01/01 23h00) | Folha Mercado
+- s8d035f [1] Em dezembro, Custo Unitário Básico (CUB) da construção paulista sobe 0,11% (01/01 09h00) | Sinduscon-SP
+- sd52971 [1] Construção espera crescimento modesto (01/01 07h30) | Sinduscon-SP
+- sd54409 [1] Médica que morreu em desabamento durante festa de Réveillon é enterrada na Bahia (02/01 10h15) | G1
+- sec2267 [1] Mulher morre em festa de Ano Novo em Salvador após desabamento em bar (01/01 17h28) | Agência Brasil
 
 ## B · Brasil: política e governo
-- s53cef0 [2] Celina exonera todos os secretários e comissionados do governo do DF e bloqueia 20% das vagas (01/01 11h43) | Governadora sinalizou que expectativa é fazer uma recomposição imediata de cargos em áreas estratégicas como segurança, saúde e o primeiro escalão do secretariado | CNN Brasil, Poder360
-- sab1a20 [2] Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann (31/12 16h37) | Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia de emergência e passou por quatro sessões de quimioterapia. Anunciada para o… | G1 Política, Folha Poder
-- s7ddda6 [1] Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso (31/12 13h00) | Folha Poder
-- sd20e68 [1] Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos (31/12 21h05) | G1 Política
-- sfaed72 [1] Fonteles justifica renúncia no Piauí dizendo atender a chamado de Lula em ministério e pede confiança (31/12 13h07) | Folha Poder
-- saa2581 [1] Lula prioriza indicados do Sudeste e terá ministro mais novo e ministra mais velha dos 4 governos (31/12 12h00) | Folha Poder
-- s157bfa [1] Esquerda comemora decisão de Moraes de manter pena de Bolsonaro; Nikolas diz que insistirá na anistia (31/12 11h49) | Folha Poder
-- s1ae4d6 [1] A Constituição não previu cláusula de prorrogação: o acordo que adiou a reforma tributária (01/01 11h13) | Conjur
-- s1c25a7 [1] Mega da Virada: saiba quais foram os números sorteados (01/01 11h13) | Poder360
-- s55f1b4 [1] Lula poderá indicar 56% dos diretores de agências reguladoras em 2027 (01/01 10h00) | Poder360
-- s38184f [1] Resgate às renováveis discutido no Congresso enfrenta resistência (01/01 10h00) | Poder360
-- s2d2aa5 [1] TJ-SP condena empresa por pulverizar agrotóxico em lavoura vizinha (01/01 08h21) | Conjur
-- sf98fbc [1] STF derruba regra que estabelece atribuições acadêmicas para enfermeiros (01/01 07h47) | Conjur
-- sc1b3ae [1] Bolsonaristas criticam deputado do PL que disputa Câmara contra Motta (01/01 06h00) | Folha Poder
-- sc1d699 [1] Tarcísio 2 tem de investir R$ 342 mi por dia e cumprir uma promessa por semana para atender plano eleitoral (31/12 23h00) | Folha Poder
-- s1d3f3d [1] Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa' (31/12 15h35) | G1 Política
-- s1b9a63 [1] Copacabana reúne 2,6 milhões para show e 12 minutos de queima de fogos (01/01 10h53) | Poder360
-- s818d1d [1] Calor e risco de tempestades no Sul e Sudeste marcam 1º dia do ano (01/01 09h56) | Poder360
-- s7c485d [1] Clínica não pode reter sinal mesmo se cliente desistir do tratamento (01/01 09h51) | Conjur
-- s379161 [1] Acordo se ganha antes da proposta (01/01 09h15) | Conjur
-- sbf8f3f [1] TJ-SP absolve mulher condenada por guardar cartucho avulso sem arma (01/01 08h51) | Conjur
-- se5480b [1] Temporais afetaram mais de 880 mil pessoas, diz Defesa Civil do RS (01/01 08h13) | Poder360
-- se5528f [1] Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra (31/12 15h39) | G1 Política
-- sc9807b [1] Fachin diz que confiança do povo no Judiciário depende da conduta de magistrados, defende ética e regras claras de remuneração (31/12 11h45) | G1 Política
+- sff262a [2] 'Guerra de liminares': Fachin quer reunião de comissão para tentar consenso sobre mudanças no regimento do STF (02/01 09h47) | O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, propôs neste sábado (2), aos integrantes da Comissão de Regimento da Corte, a realização de uma reunião para analisar as propostas de alteração regimental apresentadas recentemente. Ainda… | G1 Política, CNN Brasil
+- s2ec588 [2] Lula veta proteção a corte de gastos no Legislativo e Judiciário (01/01 15h46) | O presidente Luiz Inácio Lula da Silva (PT) vetou nesta quinta-feira (31) uma regra da Lei de Diretrizes Orçamentárias (LDO) de 2027 que previa que o Executivo arcasse sozinho com contingenciamento de gastos feitos para levar o resultado das contas públicas… | Folha Mercado, G1 Política
+- s4b8ed1 [1] Posse de Lula: China e Rússia enviam representantes de nível mais alto que o dos designados pelos EUA (02/01 00h00) | G1 Política
+- sc6d3c1 [1] China foi país que mais deu presentes a Lula neste mandato, e Rússia foi a única a dar vodcas (01/01 13h00) | Folha Poder
+- sbf4426 [1] Irã nega alegação de Trump sobre desenvolvimento de armas químicas (02/01 09h54) | Poder360
+- s44b549 [1] Casa Branca diz que Irã tinha planos para matar Trump e JD Vance (02/01 09h13) | Poder360
+- s0c4ac5 [1] Transporte ferroviário da China terá recorde de cargas em 2026 (02/01 08h20) | Poder360
+- s0496b3 [1] Governo Lula fala em pente-fino desde 2023; iniciativas anteriores falharam (02/01 10h00) | Poder360
+- sa62e9c [1] Versão digital do Anuário da Justiça São Paulo já está disponível (02/01 09h50) | Conjur
+- se5b3a7 [1] Leia os documentos dos EUA justificando ataque ao Irã (02/01 09h29) | Poder360
+- s4e53b6 [1] P-82, plataforma da Petrobras, chega ao campo de Búzios (02/01 08h30) | Poder360
+- s67a7b0 [1] A inteligência artificial e a força não normativa da Constituição (02/01 08h00) | Conjur
+- s67ca78 [1] A ciência da atribuição e a ofensiva política contra a educação judicial climática (02/01 08h00) | Conjur
+- s8df54a [1] Governadores eleitos e reeleitos terão que enfrentar desafios nas finanças e na relação com Lula (01/01 23h00) | Folha Poder
+- sbbc3ac [1] Posse Lula: 133 países e 37 organismos internacionais confirmam presença; veja lista completa (01/01 17h52) | G1 Política
+- s224b46 [1] Secretária de política sobre drogas recusa convite para permanecer no cargo e indica aliada, que assumirá vaga (01/01 18h00) | Folha Poder
+- s9dafac [1] STJ nega pedido para que líder do PCC retorne a hospital psiquiátrico (01/01 15h00) | Folha Poder
+- s607abb [1] Fux propõe extinguir turmas do STF e deixar execução de penas na 1ª instância (01/01 14h46) | Folha Poder
+- s6f93a5 [1] Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula (01/01 12h00) | Agência Brasil Política
+- s387dd8 [1] Chefe da PRF já discute nomes para equipe e articula permanência no cargo no Lula 4 (01/01 12h00) | Folha Poder
+- s6d1839 [1] Importador perde direito a indenização se não contestar erro em carga em 10 dias (02/01 10h33) | Conjur
+- sb23648 [1] Quando o limite de emergência para a superlotação se torna parâmetro de tolerância no TJ-SP (02/01 09h13) | Conjur
+- sfc7749 [1] Participação da vítima no processo penal pode influenciar acordos de colaboração (02/01 08h48) | Conjur
+- see23fd [1] Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor nominal é recorde (02/01 00h00) | G1 Política
 
 ## C · Brasil: economia e negócios
-- s78ef2b [4] Salário mínimo de R$ 1.743 passa a valer nesta sexta (01/01 11h17) | Governo confirma salário mínimo de R$ 1.743 a partir de janeiro O novo salário mínimo, de R$ 1.743 em 2027, passa a valer nesta sexta-feira (1º). O valor representa um aumento de R$ 122, ou 7,52%, em relação aos R$ 1.621 de 2026. Apesar de já entrar em vigor… | Agência Brasil, Poder360, Folha Mercado, G1 Economia
-- s8dbccd [3] Mega da Virada 2026: sete apostas dividem prêmio (01/01 11h50) | Mega da Virada 2026: veja os números sorteados O sorteio da Mega da Virada 2026 foi realizado na manhã desta sexta-feira (1). Em sua 18ª edição, o concurso especial de número 3100 tem prêmio de R$ 905.097.557,01. Veja os números sorteados: 05-15-35-49-54-59… | InfoMoney, G1 Economia, Folha Em cima da hora
-- s0cbed4 [3] China diz que retaliará EUA após proibição de carros chineses (01/01 10h49) | A China afirmou nesta sexta-feira (1º) que vai retaliar os Estados Unidos após o presidente Donald Trump sancionar uma lei que proíbe a venda de carros chineses no mercado americano pelo menos até 2042. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Um… | Poder360, Folha Mercado, G1 Mundo, G1 Economia
-- s812410 [2] Mega da Virada 2026: quanto ganha quem acertar cinco números? (01/01 11h32) | Rio de Janeiro (RJ), 23/12/2023 – Volante para aposta da Mega-Sena da Virada em uma casa lotérica na Lapa, região central da capital fluminense. Foto: Tomaz Silva/Agência Brasil "… | InfoMoney, CNN Brasil
-- sd1cbdf [2] Salário-paternidade pode ser pedido a partir desta sexta; entenda (01/01 10h00) | A partir desta sexta-feira, 1º de janeiro, segurados do Instituto Nacional do Seguro Social (INSS) poderão pedir o salário-paternidade pelos canais de atendimento da Previdência Social. O benefício garante renda durante o período de afastamento do trabalho… | Agência Brasil, Folha Mercado
-- s51dcb4 [2] Hoje é Dia: datas, fatos e feriados de janeiro de 2027 (01/01 07h00) | Novo ano, novo mês e, desta vez, um aniversário redondo que pede trilha sonora. Janeiro de 2027 começa com o Dia da Confraternização Universal, feriado nacional que cai numa sexta-feira e emenda com o fim de semana. A data abriu também o Hoje é Dia de janeiro… | Agência Brasil, G1 Economia
-- scec4c8 [1] Grandes economias devem resistir ao impacto da IA sobre os empregos em 2027, aponta pesquisa do Financial Times (01/01 10h30) | Folha Em cima da hora, Folha Mercado
-- s470062 [1] Quanto rende o prêmio da Mega da Virada? Veja valores (01/01 11h25) | InfoMoney
-- sc18d33 [1] Datafolha: pessimismo com 2027 quase dobra e é o maior desde 2020 (01/01 10h25) | InfoMoney
-- s76aa8c [1] AGU e Caixa negam redução do prêmio da Mega da Virada; entenda o caso (01/01 09h53) | InfoMoney
-- s5ae892 [1] Remuneração dos principais chefes de segurança cibernética dispara 50% com avanço das ameaças de IA (01/01 11h11) | Folha Em cima da hora, Folha Mercado
-- s18ac5f [1] Gigantes da IA terão de relatar rapidamente falhas de segurança sob novas leis estaduais dos EUA (01/01 10h49) | Folha Em cima da hora, Folha Mercado
-- s57fa6d [1] EUA elevam tarifa sobre carros canadenses e intensificam guerra comercial (01/01 09h14) | Folha Mercado
-- s640004 [1] Mega da Virada 2026: onde assistir ao sorteio ao vivo? (01/01 00h00) | G1 Economia
-- s99e279 [1] Mega da Virada 2026: prazo para apostas regulares já acabou; bolões vão até as 9h (31/12 22h00) | G1 Economia
-- s62e50b [1] ONS prepara novas medidas para controlar excedente de energia (31/12 14h12) | Agência Brasil Economia
-- s31df74 [1] SP tem alta de homicídios em novembro em meio a corpos desovados; roubos caem (01/01 10h55) | InfoMoney
-- s3382cd [1] Vorcaro deixa hospital em Brasília após dois dias internado com dores abdominais (01/01 09h41) | InfoMoney
-- s41e707 [1] Excesso de bancários na Suíça: desemprego no setor atinge máxima histórica (01/01 11h36) | Folha Em cima da hora, Folha Mercado
-- sf8c803 [1] Sete livros de autoajuda que realmente ajudam para começar 2027 (01/01 11h00) | Folha Em cima da hora, Folha Mercado
-- s9cc046 [1] Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio (01/01 09h33) | Folha Em cima da hora, Folha Mercado
-- sc5f7a2 [1] LISTA: veja os 10 carros de até R$ 200 mil com os maiores porta-malas (01/01 05h00) | G1 Economia
-- s88d691 [1] IPVA 2027: calendário já está disponível em 21 estados; veja datas e quais têm desconto (01/01 04h00) | G1 Economia
-- s977241 [1] Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar (01/01 03h00) | G1 Economia
-- s0f2c44 [1] Regras da aposentadoria do INSS mudam a partir desta sexta (1º); veja quem consegue o benefício em 2027 (01/01 04h00) | Folha Mercado
-- s1dbc73 [1] Aplicativos de namoro apostam em eventos em grupo para ajudar usuários a encontrar o amor (01/01 04h00) | Folha Mercado
-- s5b81d5 [1] INSS libera novo salário-paternidade de até 10 dias; veja como pedir (01/01 04h00) | Folha Mercado
-- s374800 [1] Maior rede de supermercados da Austrália registra queda de US$ 650 mi em vendas de Natal após ataques hacker (01/01 04h00) | Folha Mercado
+- sa24963 [2] Por que o Iraque é alvo de bombardeios em meio à ofensiva dos EUA e Israel contra o Irã? Entenda (02/01 09h46) | Vista de Teerã após os Estados Unidos e Israel lançarem novos ataques, em Teerã, Irã, 2 de janeiro de 2027 Majid Asgaripour/WANA (West Asia News Agency) via REUTERS Os novos ataques dos Estados Unidos e de Israel contra o Irã elevaram o risco de uma nova… | CNN Brasil, G1 Economia
+- sf90e06 [1] Retomada da guerra no Irã reacende o risco de nova crise global de energia (02/01 10h31) | InfoMoney
+- s609a13 [1] Macron: ‘Ataques ao Irã agravam instabilidade no Oriente Médio’ (02/01 10h37) | InfoMoney
+- s91f03a [1] Ataques ao Irã travam Ormuz de novo e portos do Golfo suspendem cargas (02/01 09h20) | InfoMoney
+- s0985ea [1] Petrobras reduz preço do querosene de aviação em 20,9% para distribuidoras (02/01 09h12) | G1 Economia
+- s8203b2 [1] A dois dias da maioria no Congresso, Democratas dizem que a guerra precisa acabar (02/01 09h11) | InfoMoney
+- s92773e [1] Trump anuncia para as 11h entrevista coletiva com autoridades dos EUA (02/01 09h05) | InfoMoney
+- s264655 [1] FIIs ou renda fixa em 2027? Veja para que serve cada investimento na carteira (02/01 08h00) | InfoMoney
+- secbb5d [1] EUA suspendem apoio a navios no estreito de Hormuz após novos ataques ao Irã, diz agência (02/01 08h57) | Folha Em cima da hora, Folha Mercado
+- s1ba4a1 [1] 'Brasil gasta muito mais com beleza do que o PIB sugeriria', diz presidente da Unilever (02/01 07h00) | Folha Mercado
+- s981c7a [1] GWM Tank 300 vira flex sem perder a vocação de jipão; g1 testou na cidade e na trilha (02/01 04h00) | G1 Economia
+- s43f8f1 [1] Cacau Show quer antecipar vendas de Páscoa para primeira semana de janeiro (01/01 16h15) | Folha Mercado
+- s092bce [1] Ataques dos EUA afetam transporte aéreo em países do Oriente Médio, com voos cancelados (02/01 09h35) | Folha Em cima da hora, Folha Mercado
+- s46da8d [1] Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber (02/01 00h00) | G1 Economia
+- s3b3532 [1] Chineses vivem entre choques culturais e conflitos trabalhistas na Bahia (01/01 23h00) | Folha Mercado
+- sabd172 [1] Economistas propõem rever reservas internacionais e dizem que câmbio virou 'bet de luxo' (01/01 23h00) | Folha Mercado
+- s03ef8e [1] Colunistas do C-Level recomendam cautela e adaptação na preparação para 2027 (01/01 23h00) | Folha Mercado
+- s5da630 [1] A genialidade do calendário (01/01 23h00) | Folha Mercado
+- sb8032a [1] Cartões de crédito terão novas regras a partir de janeiro (01/01 12h01) | Agência Brasil Economia
 
 ## D · Mundo: geopolítica
-- sf9a914 [4] Trump raises Canada car tariffs: Why it’s a major escalation of trade war (01/01 11h16) | However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday… | Al Jazeera, BBC World, CNBC, The Guardian Business
-- s8ba1c4 [3] Ataques de Israel matam 12 em Gaza no último dia de 2026 (01/01 11h57) | Funeral dos membros da família al-Khalili, mortos em ataques israelenses, segundo o Ministério da Saúde palestino, na cidade de Gaza Dawoud Abu Alkas / REUTERS Ataques de Israel mataram 15 pessoas na Faixa de Gaza nesta sexta-feira (1º), entre elas duas… | Poder360, G1 Mundo, Folha Mundo
-- s12d2b7 [3] Israeli Strikes Kill 14 People in Gaza, Health Officials Say (01/01 11h23) | Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was… | NYT World, France 24, BBC World
-- s73b153 [3] California starts new year drenched by powerful winter storm (01/01 10h40) | Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours that flooded streets and caused mudslides across southern areas, while… | The Guardian World, France 24, BBC World
-- sabbf67 [2] Raúl Castro afirma que Cuba 'superará os obstáculos', enquanto Trump diz que os Castros podem deixar o país (01/01 11h52) | Former Cuban president Raul Castro said in a New Year address on Friday that the Caribbean island could "overcome all obstacles" hours after US President Donald Trump said that he expected the family of communist leaders would have to leave Cuba. Iran earlier… | BBC News Brasil, BBC World, France 24
-- sca3236 [2] France hit with travel disruptions as storm Éric brings blast of wind, rain and snow (01/01 11h39) | Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. | France 24, BBC Science
-- s0fc772 [2] Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire (01/01 10h49) | Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new… | The Guardian World, France 24
-- sc93f16 [2] Family killed as Israeli strikes on Gaza continue (01/01 09h49) | Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite the change of… | DW, France 24
-- sd76612 [2] In pictures: World rings in new year with spectacular celebrations (01/01 08h47) | People around the world ushered in 2027 with a riot of colour - see some of the best pictures. | BBC World, NYT World
-- s5c75b5 [2] New Year's Eve: How the world ushered in 2027 (01/01 08h43) | From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027. Look back at the celebrations as they unfolded with DW's coverage from around the globe. | DW, Al Jazeera
-- se0cf9b [2] 'Venceremos todos os obstáculos', diz Raúl Castro na primeira declaração desde ataque dos EUA (01/01 10h11) | Raúl Castro em 1º de maio de 2025 em Havana, Cuba Norlys Perez / Reuters O ex-presidente cubano Raúl Castro instou seus compatriotas a se unir e superar "todos os obstáculos" em uma mensagem de Ano-Novo que marca suas primeiras declarações públicas desde o… | Folha Em cima da hora, Folha Mundo, G1 Mundo
-- s0f7c6d [2] 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes (01/01 03h13) | Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a… | BBC World, The Guardian Business
-- s5e46dc [1] Russia violated new year ceasefire killing six people, says Ukraine (01/01 10h26) | The Guardian World
-- s6b22f6 [1] Russia bookends ceasefires with attacks so Ukraine gets no respite (01/01 09h52) | Al Jazeera
-- s135c14 [1] Why China’s air force has turned to Russia to ease its tanker shortage (01/01 07h00) | South China Morning Post
-- s02bb7b [1] As war drags on, what are Russians' hopes and fears for 2027? (01/01 11h39) | BBC World
-- s1a82df [1] Iran to Host Talks With Regional Powers as Trump Weighs Strikes (01/01 11h16) | NYT World
-- s47de9a [1] China proposes law to curb runaway AI models, raising hope of US safety pact (01/01 11h11) | The Guardian World
-- s685b46 [1] Just how dangerous is the theft of Google’s most advanced AI models? (01/01 11h33) | France 24
-- s0810c1 [1] Why Donald Trump’s White House revolving door is expected to keep on spinning (01/01 11h00) | South China Morning Post
-- s875f1b [1] ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads (01/01 11h00) | South China Morning Post
-- sf97526 [1] Iran to host meeting with five regional countries: Why it matters (01/01 10h20) | Al Jazeera
-- s2d626a [1] Can Japan break China's grip on rare earths? (01/01 09h00) | DW
-- sbd4e12 [1] Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language (01/01 08h49) | Al Jazeera
-- se03ecc [1] China to keep up energy aid to Cuba in aftermath of US air strikes (01/01 08h05) | South China Morning Post
-- saad717 [1] Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana (01/01 08h03) | G1 Mundo
-- sea2b28 [1] China ‘brave mother’ gathers local leads, alerts police to rescue son from Cambodia scam gang (01/01 07h00) | South China Morning Post
-- s3fb43e [1] Trump revives anti-communist Cold War law (01/01 03h10) | DW
-- s1f4f62 [1] Advogada teria usado sexo para espionar diplomatas dos EUA na China (01/01 04h00) | Folha Mundo
-- sb1089b [1] Trump nomeia Lee Zeldin como embaixador interino dos EUA na ONU (31/12 23h58) | G1 Mundo
-- s646463 [1] Avalanche deixa dezenas de mortos na Caxemira indiana (31/12 23h54) | G1 Mundo
-- s30f5b3 [1] Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones (31/12 21h21) | NYT World
-- s5a6bbb [1] Eleições em 2027 testam avanço da ultradireita na Europa e continuidade de Milei (31/12 23h00) | Folha Mundo
-- s43472f [1] From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon (01/01 11h22) | NYT World
+- s81f3f4 [3] Live Updates: Israel Believes Strikes Killed Iran’s Supreme Leader, Israeli Officials Say (02/01 10h37) | The United States and Israel launched a new wave of strikes on Iran in the early hours of Saturday, with Supreme Leader Mojtaba Khamenei among the targets, according to US President Donald Trump. Iran responded by firing missiles at Israel for the first time… | NYT World, MercoPress, DW
+- s2ddba3 [3] What we know about US and Israel's latest strikes on Iran (02/01 10h36) | After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack. | BBC World, NYT World, Al Jazeera
+- s83e795 [2] Ataques ao Irã: o que se sabe até agora sobre a nova ofensiva de EUA e Israel (02/01 10h25) | Trump divulga mapa com mais de 150 locais que teriam sido atingidos no Irã em 1º de janeiro de 2026. (Foto: Divulgação/Donald Trump no Truth Social) " data-large-file="https://www.infomoney.com.br/wp-content/uploads/2027/01/60b86864d1d40f9a.avif"… | InfoMoney, Folha Em cima da hora, Folha Mundo
+- sb2bd38 [2] Quem são os líderes iranianos mortos em ataque de Israel e EUA (02/01 10h07) | Israel diz que ataque ao Irã tem como alvo destruir o programa nuclear iraniano Ao menos três líderes iranianos foram mortos no ataque dos Estados Unidos e de Israel ao Irã nesta sexta-feira (1º). Segundo a mídia iraniana, Saeed Jalili, conselheiro de Mojtaba… | Poder360, G1 Mundo
+- s7b703d [2] Ataque dos EUA e Israel contra o Irã: o que se sabe sobre o conflito no Oriente Médio (02/01 09h33) | SIGA: EUA e Israel retomam ataques de larga escala contra o Irã Teerã e diversas outras cidades iranianas registraram bombardeios. O regime iraniano respondeu lançando mísseis contra Israel e atacando os países vizinhos no Oriente Médio. EUA e Israel… | CNN Brasil, G1 Mundo
+- sbd4e30 [2] EUA atacam o Irã e têm líder supremo como alvo, Teerã diz que 100 morreram e retalia países vizinhos; o que aconteceu até agora (02/01 09h32) | O Irã afirmou a autoridades regionais que o líder supremo do país, Mojtaba Khamenei , está vivo após a retomada de ataques de larga escala dos Estados Unidos e de Israel , neste sábado (2), segundo o jornal britânico The Guardian. Leia mais (01/02/2027 -… | BBC News Brasil, Folha Em cima da hora, Folha Mundo
+- s5b4592 [2] Três instalações nucleares do Irã foram alvo de ataques dos EUA e de Israel (02/01 08h57) | Israel diz que ataque ao Irã tem como alvo destruir o programa nuclear iraniano A Agência Internacional de Energia Atômica (AIEA) informou neste sábado (2) que foi notificada pelo Irã de que o complexo nuclear de Isfahan foi alvo de ataques aéreos e de… | G1 Mundo, Folha Mundo
+- sce8a79 [2] EUA usam “mãe de todas as bombas” pela 1ª vez contra o Irã (02/01 08h24) | Os Estados Unidos usaram pela primeira vez contra o Irã a chamada "mãe de todas as bombas" no ataque desta sexta-feira (1º), segundo o Comando Central das Forças Armadas do país publicou no X. Leia mais (01/01/2027 - 23h45) | Poder360, Folha Mundo
+- s74c69e [2] How fresh attacks on Iran by US and Israel have unfolded (02/01 08h15) | The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats. | BBC World, NYT Business
+- se933cc [2] New wave of US-Iran strikes disrupts air travel across Middle East (02/01 07h43) | Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman. | Al Jazeera, CNBC
+- s69cbf2 [2] Autoridades iranianas dizem que líder supremo do país está vivo; Mojtaba Khamenei foi alvo de ataque (02/01 07h17) | Irã afirma que Líder Supremo está vivo Duas autoridades iranianas negaram nesta segunda-feira (2) que os recentes ataques de EUA e Irã tenham matado o líder supremo do país, Mojtaba Khamenei. Em entrevista por telefone à TV estatal iraniana, o principal… | G1 Mundo, Folha Mundo
+- s50659d [2] China, Rússia e Europa condenam retomada da guerra no Irã após ataques de EUA e Israel (02/01 10h16) | China , Rússia e lideranças europeias condenaram neste sábado (2) a retomada dos ataques coordenados dos Estados Unidos e de Israel contra o Irã , pedindo a interrupção das operações militares e o retorno às negociações diplomáticas. Leia mais (01/02/2027 -… | Folha Em cima da hora, Folha Mundo, CNN Brasil
+- sae8a81 [1] China slams fresh strikes on Iran as analysts warn of forever war under ‘reckless’ Trump (02/01 04h52) | South China Morning Post
+- sa016b0 [1] Ofensiva de Trump contra o Irã expõe fragilidade política do presidente diante da perda do Congresso, dizem especialistas (02/01 07h19) | G1 Mundo
+- sd7aa73 [1] India news: Modi calls for de-escalation amid renewed Iran war (02/01 05h00) | DW
+- sf3dafb [1] Analysis: Trump reignites Iran war and readies for fight with Congress (02/01 00h28) | BBC World
+- sf247b8 [1] Fate of Iran’s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks – live (02/01 10h34) | The Guardian World
+- s7ad5de [1] Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes (02/01 10h24) | Al Jazeera
+- se81147 [1] White House intelligence release offers little to back Trump justification for Iran attack (02/01 10h15) | The Guardian World
+- s02dc2e [1] How Trump calculated it was time to launch strikes against Iran again (02/01 10h10) | Al Jazeera
+- s9da716 [1] Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call (02/01 09h46) | The Guardian World
+- sabf167 [1] Trump says ‘easier to defeat Iran than do a deal’ – but what would it take? (02/01 09h36) | Al Jazeera
+- s23b917 [1] EUA documentaram 19 tentativas de assassinato do Irã contra Trump e autoridades americanas; VEJA (02/01 09h08) | G1 Mundo
+- s78bce8 [1] Why Trump’s renewed attack on Iran’s leadership is a huge gamble (02/01 09h00) | The Guardian World
+- s7cd51e [1] Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel (02/01 09h00) | The Guardian World
+- seb0817 [1] Iran retaliates after US, Israel launch new strikes (02/01 08h31) | DW
+- s5f489f [1] World reacts to renewed US-Israeli attacks on Iran (02/01 08h19) | Al Jazeera
+- s9b600d [1] Iran pledges military response after new US-Israel attacks on key officials (02/01 06h03) | Al Jazeera
+- s847f2a [1] Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency (02/01 06h01) | The Guardian World
+- s61ab08 [1] Trump diz ter atingido 159 locais no Irã, que lança mísseis contra Israel e ataca embaixadas americanas (02/01 05h57) | G1 Mundo
+- s88e2b5 [1] Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran (02/01 03h17) | South China Morning Post
+- sdc43c0 [1] O que é a 'Montanha da Picareta', instalação nuclear iraniana que Trump ameaça atacar (02/01 00h40) | Folha Mundo
+- s4eabd6 [1] China deve evitar grandes brigas em 2027 para proteger congresso de Xi (01/01 23h00) | Folha Mundo
+- s9d6068 [1] Trump lets chip export bill become law without his signature (02/01 10h26) | DW
 
 ## E · Mundo: economia e mercados
-- s2a4c0f [1] OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 (01/01 08h00) | CNBC
-- sbb3534 [1] Will the Iran war end in 2027? Why experts see a prolonged standoff (01/01 05h05) | CNBC
-- se93a91 [1] Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War (31/12 23h39) | NYT Business
-- s51ff0d [1] Trump’s Ban on Payments to Somalia May Backfire (01/01 07h02) | NYT Business
-- s73112b [1] The strongest El Niño in decades is set to push up shipping and food prices in 2027 (01/01 02h01) | CNBC
-- s0a9e2a [1] Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers (31/12 22h39) | NYT Business
-- s87350b [1] FAA strikes deal for potential stake in AI firm Air Space Intelligence (31/12 18h18) | CNBC
-- s08041e [1] 2027 housing market forecast: Mortgage rates, home prices and the AI wild card (31/12 15h06) | CNBC
-- s8fbbe7 [1] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says (31/12 14h45) | CNBC
-- s4a9d88 [1] Want a Federal Tax Credit? You Can Donate to a New Scholarship Group. (01/01 11h00) | NYT Business
-- sade397 [1] Energy bills rise for millions as price cap jumps by 26% (01/01 07h43) | BBC Business
-- s0b2626 [1] Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief. (01/01 07h01) | NYT Business
-- sd73c08 [1] The Coming Collision Between Congress’s Wish List and Social Security (01/01 07h00) | NYT Business
-- s72d697 [1] Energy bills are soaring - here are four things you can do (01/01 06h15) | BBC Business
-- s6bcf63 [1] It's now easier to end a subscription - here's how to do it (01/01 05h59) | BBC Business
-- s98b974 [1] Why it's getting easier to end your subscriptions (01/01 03h41) | BBC Business
-- s5e3cc7 [1] Could you be entitled to a £100 energy payment? (01/01 03h18) | BBC Business
-- s228565 [1] Why has the US banned Chinese cars? (31/12 12h16) | BBC Business
+- s710fba [1] Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates (02/01 10h09) | CNBC
+- s322849 [1] Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran (02/01 07h28) | CNBC
+- s255100 [1] Oil Prices Expected to Jump When Trading Resumes After Latest Strikes (02/01 10h33) | NYT Business
+- s5bc65e [1] After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions (02/01 04h55) | NYT Business
+- s4bbeb8 [1] Middle East conflict could tip world closer to recession, economist warns (02/01 07h51) | BBC Business
+- s2e216d [1] Domain experts: How industry experience can help you land your dream AI job (02/01 02h01) | CNBC
 
 ## F · Tecnologia, IA e inovação
-- sb9e991 [1] Physical AI’s big year came with warning signs of a possible slowdown (01/01 09h00) | Ars Technica
-- s49ef15 [1] How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others (01/01 07h00) | NYT Technology
-- s6d2175 [1] What to expect at CES 2027 (01/01 10h25) | The Verge
-- s2fbff5 [1] App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada (31/12 13h25) | G1 Tecnologia
-- s2a237d [1] Disney rings in the new year with full trailer for Ahsoka S2 (01/01 11h11) | Ars Technica
-- sa50bf7 [1] Strange prehistoric squid was the chunkiest of its kind (01/01 10h00) | Ars Technica
-- s4f5d8c [1] 2026 Was Unpredictable. 2027 Will Be Impossible. (01/01 08h00) | NYT Technology
-- s421560 [1] How A.I. Coaxes Us to Turn Our Brains Off (01/01 07h00) | NYT Technology
-- sc6effd [1] 2026’s biggest power play (31/12 19h50) | The Verge
-- s0cb1bc [1] What made California storms bad enough to postpone the Rose Parade (31/12 16h24) | The Verge
+- s4db02d [1] Google raises Pixel 11 prices by up to $350 (01/01 15h03) | The Verge
+- s953292 [1] Anthropic says it ‘unintentionally’ sent chat and location data to a third party (01/01 13h56) | The Verge
+- sfad645 [1] Exotic quantum vortexes can be modeled with soap bubbles (01/01 16h01) | Ars Technica
+- sc963a1 [1] Bacterial debris can reset cells' internal clocks (01/01 14h01) | Ars Technica
+- s51d23a [1] Plaud says a hacker may have accessed your private recordings and conversations (01/01 18h55) | The Verge
+- sb37f89 [1] Meet the NSA's top secret hidden figures: the Queens of Code (01/01 13h21) | Ars Technica
 
 ## G · Esportes
-- s74db13 [1] Entre defesa de títulos, reforços e eleições: veja o que esperar do Palmeiras em 2027 (01/01 07h00) | Gazeta Esportiva
-- s8b8784 [1] Marcelo Teixeira confirma que Santos vai cumprir contrato de Diógenes e cita homenagens (01/01 11h12) | ge
-- sc6d65c [1] Campeão da Libertadores pelo Corinthians, Leandro Castán fará estreia como técnico na Copinha (01/01 11h00) | ge
-- sea5854 [1] São Paulo começa 2027 sob nova gestão e esperança de reconstrução a longo prazo (01/01 07h00) | Gazeta Esportiva
-- s5fad82 [1] Palmeiras confirma renovação contratual com Lorena Benítez (31/12 12h31) | Gazeta Esportiva
-- s30880b [1] Acertado com o Grêmio, Mandaca se despede do Juventude: "Sempre terá minha gratidão" (01/01 11h29) | ge
-- sd19fe4 [1] Guia histórico: 10 curiosidades que você precisa saber sobre o Campeonato Acreano (01/01 11h19) | ge
-- s2bff4e [1] Serginho Chulapa lamenta "perda irreparável" de Diógenes, do Santos (01/01 11h02) | ge
-- s828899 [1] Jaraguá Futsal tem ex-Seleção, volta de Richard e cinco jovens da base para 2027 (01/01 11h00) | ge
-- sab57c0 [1] O Santos pode voltar a brigar por títulos em 2027? O que esperar do time de Cuca (01/01 07h00) | Gazeta Esportiva
-- sb04eda [1] Corinthians inicia 2027 com futuro político incerto e missão de reorganizar as finanças (01/01 06h00) | Gazeta Esportiva
-- sdff2b6 [1] Melhor brasileira tira aprendizados e aprova mudança de horário da São Silvestre: “Gostei bastante” (01/01 05h00) | Gazeta Esportiva
-- sc6a49d [1] Perez evaluates the success of his return to F1 with Cadillac (sem data) | Fórmula 1
-- s1ac254 [1] Lawrence Barretto’s 5 bold predictions for the 2027 season (sem data) | Fórmula 1
+- s34bc8a [2] Teixeira confirma pagamento do contrato de Diógenes com o Santos até o fim (01/01 16h22) | O presidente do Santos, Marcelo Teixeira, afirmou nesta quinta-feira (1º) que o clube cumprirá o contrato do goleiro Diógenes, válido até 31 de dezembro de 2028. O atleta, de 25 anos, morreu na última terça-feira (29), em um acidente de lancha em Armação dos… | Gazeta Esportiva, Agência Brasil
+- s517148 [1] Samas e Rosário/Pinheiro estreiam na Copinha 2027 contra Olímpia-SP e Palmeiras, respectivamente (02/01 09h37) | ge
+- s4db226 [1] Janeiro do Palmeiras terá estreia em dois campeonatos e disputa de título; veja agenda de jogos (02/01 07h00) | Gazeta Esportiva
+- s27a4ab [1] América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com (02/01 10h43) | ge
+- sfb1987 [1] Artur Jorge explica recusa ao Flamengo e coloca preço em zagueiro do Cruzeiro (02/01 10h07) | ge
+- s62ab67 [1] Da capoeira ao futebol: irmãos levam ensinamentos das rodas para as categorias de base de Atlético e Santos (02/01 10h00) | ge
+- sb9dc49 [1] Antes de ser anunciado, Lucas Barbosa canta hino do Palmeiras em festa de Réveillon (01/01 17h09) | Gazeta Esportiva
+- s4e3dc8 [1] Botafogo anuncia rescisão de contrato amigável com Medina (02/01 10h39) | ge
+- se08478 [1] Real Madrid sofre terceira baixa por lesão em poucos dias (02/01 10h31) | ge
+- s09ba76 [1] Mercado da bola do São Paulo: veja chegadas, saídas e negociações do Tricolor (02/01 07h00) | Gazeta Esportiva
+- sc6bcc1 [1] Arsenal x Ipswich Town: veja as prováveis escalações e onde assistir ao jogo pelo Campeonato Inglês (01/01 20h00) | Gazeta Esportiva
+- sc660fa [1] Promessa brasileira rouba a cena com nocaute relâmpago no Japão (01/01 17h29) | Gazeta Esportiva
+- s99c2ec [1] Rodrigo Caetano assume cargo de CEO do futebol do Botafogo (01/01 15h24) | Gazeta Esportiva
+- sb3fdb8 [1] 5 things to be excited for in the 2027 F1 season (sem data) | Fórmula 1
+- s4a9c60 [1] Betting stats to learn from before the 2027 season (sem data) | Fórmula 1
 
 ## H · Ciência, saúde e meio ambiente
-- sed25b2 [1] Could we fix the climate crisis by 2050? This is what it would take (01/01 04h00) | The Guardian Environment
-- s647a59 [1] Trump names EPA chief Lee Zeldin as acting US ambassador to UN (31/12 19h48) | The Guardian Environment
-- se044c1 [1] More than 40 dead and dozens missing in Kashmir avalanche that buried village (01/01 08h53) | BBC Science
-- s03d67f [1] Nature boys and girls – here’s your chance to get published in the Guardian (01/01 07h00) | The Guardian Environment
-- sa435da [1] Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox (01/01 05h00) | The Guardian Environment
-- s5259fe [1] Trust hopes to return wild beavers to county in 2027 (01/01 04h14) | BBC Science
-- sb315ae [1] Meteor shower to light up sky (01/01 03h39) | BBC Science
-- s6b5927 [1] EVs cause electricity use in Great Britain to climb for third year in a row (01/01 03h00) | The Guardian Environment
-- safac96 [1] BBC Inside Science (31/12 18h00) | BBC Science
-- sce5153 [1] Watch: Rose Parade volunteers react to historic postponement due to weather (31/12 16h11) | BBC Science
-- s118bb1 [1] Wildcats breed in England for first time in a century (31/12 13h30) | BBC Science
+- s00078a [1] Another solar eclipse? Five celestial highlights to look forward to in 2027 (01/01 22h17) | BBC Science
+- sdc24c9 [1] Four new year wildlife walks in Lincolnshire (02/01 04h25) | BBC Science
+- se25290 [1] Turbulent times for farming and environment - but what's ahead? (02/01 03h50) | BBC Science
 
 ## I · Cultura
-- sb6dcba [1] Banda A Cor do Som inicia a festa dos 50 anos como atração do Festival do Brasil na posse do presidente Lula (01/01 11h38) | G1 Pop & Arte
-- s5221c2 [1] Mariely Santos, das Gêmeas Lacração, anuncia gravidez do primeiro filho (31/12 15h29) | G1 Pop & Arte
-- s3ecf96 [1] Brasil festeja em 2027 o centenário de Tom Jobim, compositor transcendental que fez a trilha de uma nação moderna (01/01 00h00) | G1 Pop & Arte
-- s3ebdaf [1] James Cameron vence na Justiça parte de disputa sobre suposto uso indevido da imagem de atriz em 'Avatar' (31/12 19h04) | G1 Pop & Arte
-- se07550 [1] Morre Peter Walker, um dos primeiros 'homens de Marlboro', aos 99 anos (31/12 18h40) | G1 Pop & Arte
+- sab8eb4 [2] Tomb Raider, Final Fantasy: Os games e trends da indústria de jogos para ficar de olho em 2027 (01/01 17h03) | 'Resident Evil Veronica', 'Metroid Ravenous', 'God of War Laufey' e 'Fable' têm previsão de lançamento para 2027 Divulgação 2026 foi um ano que ficará marcado na história da indústria de videogames. Isso se deve, em grande parte, ao lançamento de um jogo que… | G1 Pop & Arte, BBC News Brasil
+- s09c002 [1] Álbum de Gal Costa, 'Caras & bocas' completa 50 anos como título atípico e diverso da discografia da cantora (02/01 09h37) | G1 Pop & Arte
+- sfc2b14 [1] Com feats com Mosquito e Domenico Lancellotti, Arthur Martins programa para abril a edição do álbum 'Dom' (02/01 00h00) | G1 Pop & Arte
+- sda1474 [1] Governador reduz pena de prisão perpétua de Brendan Dassey, da série 'Making a Murderer' (01/01 20h08) | G1 Pop & Arte
+- s7cd3c8 [1] Mário Jorge Bruno, mestre na captação do som ouvido em discos de samba e de MPB, morre no Rio aos 72 anos (01/01 17h00) | G1 Pop & Arte
 
 ## X · Geral (sem editoria definida)
-- s12bd6e [2] Novo vídeo registra estrondo de explosão que matou pai, filho e genro durante comemoração de Ano-Novo no ABC (01/01 11h45) | Novo vídeo registra barulho de explosão que matou pai, filho e genro em SP Um novo vídeo obtido pelo g1 registrou o barulho da explosão que matou três pessoas de uma mesma família durante a comemoração de Ano-Novo na madrugada desta sexta-feira (1º), no… | G1, CNN Brasil
-- sda6f3e [2] Vai completar 18 anos no Reino Unido em 2027? Você nunca poderá comprar cigarros (01/01 11h30) | No Reino Unido, qualquer pessoa que completar 18 anos a partir de sexta-feira nunca mais poderá comprar cigarros ou tabaco legalmente. | CNN Brasil, BBC News Brasil
-- s6c1f50 [1] Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira (01/01 09h31) | Agência Brasil
-- sf2c0a1 [1] “Eterno Menino da Vila”: torcida do Santos homenageia Diógenes em velório do goleiro (01/01 10h59) | CNN Brasil
-- s19dcb9 [1] China promete retaliar lei americana que proíbe carros chineses (01/01 10h11) | CNN Brasil
-- sd5cde4 [1] FOTOS: Confira imagens da Festa do Senhor Bom Jesus dos Navegantes 2027 em Salvador (01/01 11h52) | G1
-- s6c8bca [1] Cão farejador Trump encontra drogas em casa e dois homens são presos em Boa Vista (01/01 11h50) | G1
-- s882fd1 [1] Bolão com 100 apostadores de Fortaleza leva prêmio milionário da Mega da Virada (01/01 11h49) | G1
-- sa6ce1e [1] Motociclista morre em colisão com carro na BR-406, em João Câmara (01/01 11h48) | G1
-- s6c7164 [1] Botafogo anuncia Ademir, ex-Bahia, como quarto reforço para a temporada 2027 (01/01 10h45) | CNN Brasil
-- se611d3 [1] Cuba acusa Trump de reviver política de perseguição da Guerra Fria (01/01 10h11) | CNN Brasil
-- s92596a [1] “Vamos superar”: Raúl Castro se manifesta pela primeira vez após ataques dos EUA (01/01 09h54) | CNN Brasil
-- s627cc1 [1] Celeiro do bolsonarismo, Rio apressa o esquecimento de Flávio (01/01 11h00) | Folha Em cima da hora
-- s6ce494 [1] TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury (01/01 10h53) | Agência Brasil
-- s9abda2 [1] 2027 começa com 17 brasileiros já classificados para o Olympia; confira os nomes (01/01 10h00) | Folha Em cima da hora
-- s176fb0 [1] Corpos esquartejados são encontrados em sacos plásticos na Zona Sudoeste do Rio (01/01 11h54) | G1
-- s7b8d0c [1] Passagem de ônibus aumenta em três cidades da Grande BH; veja novos valores (01/01 11h54) | G1
-- s6883a3 [1] Celina desliga cinco ex-integrantes da cúpula da PMDF condenados por omissão no 8 de janeiro (01/01 11h39) | CNN Brasil
-- sf6235c [1] Em imagens: mundo celebra Ano Novo com festividades espetaculares (01/01 11h07) | BBC News Brasil
-- se30671 [1] O que aprendi ao analisar 26 mil arrependimentos de pessoas ao redor do mundo , e as lições para ter um 2027 melhor (01/01 08h54) | BBC News Brasil
-- sb5db0d [1] Ana Castela publica foto aos beijos com Jon Vlogs durante o Réveillon (01/01 10h50) | Folha Em cima da hora
-- sacf6ad [1] Bombeiros buscam três pescadores desaparecidos após naufrágio na região dos Lagos, no RJ (01/01 10h48) | Folha Em cima da hora
-- s84f404 [1] Como a América Latina volta a se dividir por causa dos EUA e de Cuba (01/01 07h43) | BBC News Brasil
-- s369db4 [1] Filme 'Covarde' é uma ode ao cinema, ao teatro e à arte em geral (01/01 10h00) | Folha Em cima da hora
+- sb7b3d4 [2] Ataques dos EUA e Israel ao Irã provocam reações pelo mundo; países pedem fim da escalada (02/01 10h10) | Trump diz ter atingido 159 locais no Irã A retomada de ataques dos Estados Unidos e Israel contra o Irã, que provocou uma onda de contra-ataques aéreos iranianos em toda a região, gerou uma onda de reações pelo mundo. A guerra entre os países já dura 10… | G1, BBC News Brasil
+- s217d44 [1] Restos de míssil iraniano caem na Cisjordânia em meio a ataques dos EUA-Israel; veja imagem (02/01 09h32) | CNN Brasil
+- s46f0d3 [1] Análise: Trump reacende a guerra com o Irã e se prepara para o confronto com o Congresso (02/01 09h21) | BBC News Brasil
+- s247606 [1] Irã lança nova onda de mísseis contra Israel após ataques conjuntos com EUA (02/01 09h47) | CNN Brasil
+- s48696f [1] Peça se inspira em tirinha de André Dahmer para satirizar mundo hiperconectado (02/01 10h00) | Folha Em cima da hora
+- sf480cc [1] Maranhense entra para a lista Forbes Under 30 com inteligência artificial que automatiza vendas no varejo (02/01 10h33) | G1
+- s79e5a2 [1] Voos entre São Paulo e Doha são cancelados em meio à escalada da guerra no Oriente Médio (02/01 10h24) | G1
+- s136568 [1] Moradores relatam falta de energia e estragos no dia seguinte a temporal que atingiu Campinas (02/01 10h24) | G1
+- sca660b [1] Dupla Zé Neto & Cristiano cancela participação no Festival Virada Salvador neste sábado (02/01 10h22) | G1
+- sac1aac [1] Esposa de jogador da Seleção Equatoriana é assassinada a tiros (02/01 10h03) | CNN Brasil
+- s21c45e [1] Libanês Hezbollah critica novos ataques ao Irã, mas não faz indicação de envolvimento em conflito (02/01 09h43) | CNN Brasil
+- sc6308b [1] Cinegrafista morre no Iraque após equipe ser atingida em transmissão ao vivo (02/01 09h10) | CNN Brasil
+- s2cd711 [1] Shakira envia áudio para fãs brasileiros e diz estar ansiosa para reencontro (02/01 10h20) | Folha Em cima da hora
+- s19d526 [1] Pouco lembrado, governo Itamar Franco aplainou o terreno para FHC e Lula (02/01 10h00) | Folha Em cima da hora
+- s1283ca [1] Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump (01/01 14h41) | BBC News Brasil
+- s7c87bc [1] Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza (01/01 17h37) | Agência Brasil
+- s94e2ba [1] Campeã da Libertadores, Byanca Brasil se consagra Rainha da América (01/01 17h13) | Agência Brasil
+- s4c784b [1] Acidente na Ponte Presidente Dutra mata motociclista e deixa ferido em Petrolina (02/01 10h40) | G1
+- s3e319b [1] Homem é baleado e preso após atropelar policiais em blitz no Sul de MG (02/01 10h37) | G1
+- s16b659 [1] Batida leve: quando o reparo custa menos que a franquia (02/01 09h30) | CNN Brasil
+- s3f46d3 [1] Chuvas deixam 22 desalojados e uma motociclista ferida em SP (02/01 10h21) | Folha Em cima da hora
+- sf614cc [1] Agência de proteção de dados tem cúpula desfalcada e desafios ampliados para regulação das redes (02/01 10h00) | Folha Em cima da hora
+- sf59c52 [1] Não sei que astros armam pegadinhas para astrólogos, mas parabéns (02/01 10h00) | Folha Em cima da hora
 
-(171 de 318 histórias listadas; as demais estão em data/latest.json.)
+(140 de 268 histórias listadas; as demais estão em data/latest.json.)
